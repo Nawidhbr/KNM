@@ -7,7 +7,7 @@
   // exam finished, a purchase started and completed. Nothing about the reader; the queue is read by /_vercel/insights.
   window.va = window.va || ((...params) => { (window.vaq = window.vaq || []).push(params); });
   window.__track = (name, data) => { try { window.va("event", { name, data }); } catch {} };
-  const { path, gates, tracks, paid = [] } = window.__studyVars || { path: [], gates: {}, tracks: [] };
+  const { path, gates, tracks, paid = [], paidW = [] } = window.__studyVars || { path: [], gates: {}, tracks: [] };
   try {
     const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "") ?? d; } catch { return d; } };
     const scores = read("scores", {});
@@ -23,6 +23,8 @@
     if (access) root.dataset.access = "";
     const theme = location.pathname.match(/\/study\/([a-z-]+)\/(?:\d+\/)?$/);
     if (theme && paid.includes(theme[1]) && !access) root.dataset.paywall = "";
+    const unit = location.pathname.match(/\/wegwijs\/([a-z-]+)\/\d+\/$/);
+    if (unit && paidW.includes(unit[1]) && !access) root.dataset.paywall = "";
     // The practice exam draws on every theme, so it needs access too while selling is on.
     if (/\/exam\/$/.test(location.pathname) && paid.length && !access) root.dataset.paywall = "";
     // Smart review: every answer to a question (lesson test, review, exam) is passed here; wrong ones come back later.

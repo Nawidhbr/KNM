@@ -6,7 +6,7 @@
  */
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { Eindtermen, Glossary, HELP_LANGS, HelpTheme, LOCALES, News, Reviews, Theme, ThemeIndex, Topic } from "../src/schema.ts";
+import { Eindtermen, Glossary, HELP_LANGS, HelpTheme, LOCALES, News, Reviews, Theme, ThemeIndex, Topic, WegwijsUnit } from "../src/schema.ts";
 import { RTL_LANGS, isolate } from "../src/bidi.ts";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -155,9 +155,50 @@ for (const code of HELP_LANGS) {
   }
 }
 
+// Wegwijs (everyday Dutch): units numbered 1, 2, …, situations in order, translations complete where begun, the KNM
+// lessons they link to existing. Right-to-left translations get their isolates (src/bidi.ts).
+const lessonKeys = new Set(themes.flatMap(({ t }) => t.lessons.map((l) => `${t.id}-${l.n}`)));
+const rtlIsolate = (v: unknown): unknown =>
+  Array.isArray(v) ? v.map(rtlIsolate)
+  : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, RTL_LANGS.includes(k) ? (Array.isArray(x) ? x.map((s) => isolate(s)) : typeof x === "string" ? isolate(x) : x) : rtlIsolate(x)]))
+  : v;
+const wegwijsDir = join(root, "wegwijs");
+const wegwijs = (existsSync(wegwijsDir) ? readdirSync(wegwijsDir).filter((f) => f.endsWith(".json")) : [])
+  .map((f) => ({ f, u: parse(WegwijsUnit, read(`wegwijs/${f}`), `wegwijs/${f}`) }))
+  .filter((x): x is { f: string; u: WegwijsUnit } => x.u !== null)
+  .sort((a, b) => a.u.n - b.u.n);
+let situationCount = 0;
+wegwijs.forEach(({ f, u }, i) => {
+  const where = `wegwijs/${f}`;
+  if (`${u.id}.json` !== f) fail(where, `id ${u.id} does not match the file name`);
+  if (u.n !== i + 1) fail(where, `units must be numbered 1, 2, … (found ${u.n} at place ${i + 1})`);
+  u.situations.forEach((s, k) => {
+    const sw = `${where} situation ${s.n}`;
+    situationCount++;
+    if (s.n !== k + 1) fail(sw, `situations must be numbered 1, 2, … in order (found ${s.n} at place ${k + 1})`);
+    for (const l of s.dialogue) if (l.who >= s.speakers.length) fail(sw, `a line names speaker ${l.who}, there are ${s.speakers.length}`);
+    for (const key of s.knm ?? []) if (!lessonKeys.has(key)) fail(sw, `KNM lesson ${key} does not exist`);
+    // A translation begun in the title must be there everywhere.
+    for (const code of ["en", ...HELP_LANGS] as const) {
+      if (!s.title[code]) continue;
+      const missing = [s.goal, s.tip, ...s.speakers, ...s.words, ...s.phrases, ...s.dialogue.map((l) => l.text), ...s.quiz.flatMap((q) => [q.prompt, q.explanation])].filter((x) => !x[code]).length
+        + s.quiz.filter((q) => !q.options[code] || q.options[code]!.length !== q.options.nl.length).length;
+      if (missing) fail(sw, `${code}: ${missing} text(s) not translated`);
+    }
+    for (const q of s.quiz) {
+      const qw = `${sw} question ${q.id}`;
+      if (questionIds.has(q.id)) fail(qw, "id used twice");
+      questionIds.add(q.id);
+      if (!q.id.startsWith(`wegwijs-${u.id}-${s.n}-`)) fail(qw, `id must start with wegwijs-${u.id}-${s.n}-`);
+      if (q.options.nl.length !== 3) fail(qw, "a question has three options (nl)");
+      if (q.answer >= q.options.nl.length) fail(qw, "answer is out of range");
+      if (new Set(q.options.nl).size !== q.options.nl.length) fail(qw, "two options are the same");
+    }
+  });
+});
+
 const news = parse(News, read("news.json"), "news.json");
 const reviews = parse(Reviews, read("reviews.json"), "reviews.json") ?? {};
-const lessonKeys = new Set(themes.flatMap(({ t }) => t.lessons.map((l) => `${t.id}-${l.n}`)));
 for (const k of Object.keys(reviews)) {
   const ok = k.startsWith("topic:") ? topicSlugs.has(k.slice(6)) : lessonKeys.has(k);
   if (!ok) fail("reviews.json", `${k} is not a lesson or topic`);
@@ -177,6 +218,7 @@ write("glossary.json", glossary);
 write("news.json", [...news!.items].sort((a, b) => b.date.localeCompare(a.date)));
 write("reviews.json", reviews);
 write("help.json", helpState);
+write("wegwijs.json", wegwijs.map((x) => rtlIsolate(x.u)));
 
 // Coverage: per knowledge item of the eindtermen, the lessons and questions that test it and the topics that explain
 // it (a question on a crucial action counts for that action's items). `npm run coverage` prints it.
@@ -194,4 +236,5 @@ write("coverage.json", coverage);
 const lessonCount = themes.reduce((n, x) => n + x.t.lessons.length, 0);
 const covered = coverage.filter((c) => c.questions > 0).length;
 console.log(`Content OK: ${themes.length} course(s), ${lessonCount} lessons, ${questionIds.size} questions, ${topics.length} topics; ${covered} of ${coverage.length} eindtermen tested.`);
+if (wegwijs.length) console.log(`Wegwijs: ${wegwijs.length} unit(s), ${situationCount} situations.`);
 for (const [code, c] of Object.entries(helpCount)) if (c.lessons) console.log(`Help translation ${code}: ${c.lessons} of ${lessonCount} lessons (${c.checked} checked).`);

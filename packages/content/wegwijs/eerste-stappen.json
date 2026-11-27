@@ -1,0 +1,385 @@
+{
+  "id": "eerste-stappen",
+  "n": 1,
+  "title": { "nl": "Eerste stappen", "en": "First steps", "fa-af": "قدم‌های اول" },
+  "lead": {
+    "nl": "Jezelf voorstellen, zeggen dat je iets niet begrijpt, de weg vragen en een afspraak maken.",
+    "en": "Introducing yourself, saying you don't understand, asking the way and making an appointment.",
+    "fa-af": "معرفی خود، گفتن اینکه چیزی را نمی‌فهمید، پرسیدن راه و گرفتن وقت ملاقات."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "Jezelf voorstellen", "en": "Introducing yourself", "fa-af": "معرفی خود" },
+      "level": "A0",
+      "goal": {
+        "nl": "Je kunt zeggen hoe je heet, waar je vandaan komt en hoe lang je hier woont.",
+        "en": "You can say your name, where you come from and how long you have lived here.",
+        "fa-af": "می‌توانید بگویید که نام شما چیست، از کجا آمده‌اید و چه مدت است که این‌جا زندگی می‌کنید."
+      },
+      "picture": "people",
+      "speakers": [
+        { "nl": "Begeleider", "en": "Counsellor", "fa-af": "رهنما" },
+        { "nl": "Samira", "en": "Samira", "fa-af": "سمیرا" }
+      ],
+      "words": [
+        { "nl": "de naam", "en": "the name", "fa-af": "نام" },
+        { "nl": "heten", "en": "to be called", "fa-af": "نام داشتن" },
+        { "nl": "komen uit", "en": "to come from", "fa-af": "آمدن از" },
+        { "nl": "wonen", "en": "to live (somewhere)", "fa-af": "زندگی کردن (در جایی)" },
+        { "nl": "het land", "en": "the country", "fa-af": "کشور" },
+        { "nl": "de taal", "en": "the language", "fa-af": "زبان" },
+        { "nl": "spreken", "en": "to speak", "fa-af": "صحبت کردن" },
+        { "nl": "een beetje", "en": "a little", "fa-af": "کمی" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemorgen. Ik ben Petra. Hoe heet jij?", "en": "Good morning. I'm Petra. What's your name?", "fa-af": "صبح بخیر. من پترا هستم. نام تو چیست؟" } },
+        { "who": 1, "text": { "nl": "Goedemorgen. Ik heet Samira.", "en": "Good morning. My name is Samira.", "fa-af": "صبح بخیر. نام من سمیرا است." } },
+        { "who": 0, "text": { "nl": "Waar kom je vandaan, Samira?", "en": "Where are you from, Samira?", "fa-af": "از کجا آمده‌ای، سمیرا؟" } },
+        { "who": 1, "text": { "nl": "Ik kom uit Syrië.", "en": "I'm from Syria.", "fa-af": "من از سوریه هستم." } },
+        { "who": 0, "text": { "nl": "Hoe lang woon je al in Nederland?", "en": "How long have you lived in the Netherlands?", "fa-af": "چه مدت است که در هالند زندگی می‌کنی؟" } },
+        { "who": 1, "text": { "nl": "Ik woon hier drie maanden.", "en": "I have lived here for three months.", "fa-af": "سه ماه است که این‌جا زندگی می‌کنم." } },
+        { "who": 0, "text": { "nl": "Welkom! Spreek je al een beetje Nederlands?", "en": "Welcome! Do you speak a little Dutch already?", "fa-af": "خوش آمدی! آیا کمی هالندی صحبت می‌کنی؟" } },
+        { "who": 1, "text": { "nl": "Een beetje. Ik leer elke dag.", "en": "A little. I learn every day.", "fa-af": "کمی. هر روز یاد می‌گیرم." } }
+      ],
+      "phrases": [
+        { "nl": "Ik heet …", "en": "My name is …", "fa-af": "نام من … است." },
+        { "nl": "Ik kom uit …", "en": "I come from …", "fa-af": "من از … هستم." },
+        { "nl": "Ik woon in …", "en": "I live in …", "fa-af": "من در … زندگی می‌کنم." },
+        { "nl": "Ik spreek een beetje Nederlands.", "en": "I speak a little Dutch.", "fa-af": "من کمی هالندی صحبت می‌کنم." }
+      ],
+      "tip": {
+        "nl": "Bij kennismaken zeggen veel mensen hun voornaam en geven ze elkaar een hand. Niet iedereen doet dat: knikken en goedendag zeggen is ook goed. Tegen iemand die je niet kent, zoals een dokter of een medewerker van de gemeente, zeg je 'u'. Tegen buren en collega's zeg je vaak 'je'.",
+        "en": "When meeting someone, many people say their first name and shake hands. Not everyone does: nodding and saying hello is fine too. To someone you don't know, such as a doctor or someone at the municipality, you say 'u' (formal 'you'). To neighbours and colleagues you often say 'je'.",
+        "fa-af": "وقتی با کسی آشنا می‌شوید، بسیاری از مردم نام کوچک خود را می‌گویند و دست می‌دهند. همه این کار را نمی‌کنند: سر تکان دادن و سلام گفتن هم خوب است. به کسی که نمی‌شناسید، مانند داکتر یا کارمند شاروالی، «u» (شما) می‌گویید. به همسایه‌ها و همکاران اکثراً «je» (تو) می‌گویید."
+      },
+      "knm": ["omgangsvormen-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-1-1",
+          "prompt": { "nl": "Iemand vraagt: 'Hoe heet je?' Wat zeg je?", "en": "Someone asks: 'Hoe heet je?' (What's your name?) What do you say?", "fa-af": "کسی می‌پرسد: «Hoe heet je?» (نامت چیست؟) چه می‌گویید؟" },
+          "options": {
+            "nl": ["Ik heet Samira.", "Ik kom uit Syrië.", "Ik woon in Zwolle."],
+            "en": ["Ik heet Samira. (My name is Samira.)", "Ik kom uit Syrië. (I'm from Syria.)", "Ik woon in Zwolle. (I live in Zwolle.)"],
+            "fa-af": ["Ik heet Samira. (نام من سمیرا است.)", "Ik kom uit Syrië. (من از سوریه هستم.)", "Ik woon in Zwolle. (من در زوله زندگی می‌کنم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Hoe heet je?' gaat over je naam. Je zegt: 'Ik heet …'.", "en": "'Hoe heet je?' is about your name. You say: 'Ik heet …'.", "fa-af": "«Hoe heet je?» دربارۀ نام شماست. می‌گویید: «Ik heet …»." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-2",
+          "prompt": { "nl": "Iemand vraagt: 'Waar kom je vandaan?' Wat is een goed antwoord?", "en": "Someone asks: 'Waar kom je vandaan?' (Where are you from?) What is a good answer?", "fa-af": "کسی می‌پرسد: «Waar kom je vandaan?» (از کجا هستی؟) جواب خوب کدام است؟" },
+          "options": {
+            "nl": ["Ik kom uit Eritrea.", "Ik heet Yonas.", "Het gaat goed."],
+            "en": ["Ik kom uit Eritrea. (I'm from Eritrea.)", "Ik heet Yonas. (My name is Yonas.)", "Het gaat goed. (I'm fine.)"],
+            "fa-af": ["Ik kom uit Eritrea. (من از اریتریا هستم.)", "Ik heet Yonas. (نام من یوناس است.)", "Het gaat goed. (خوب هستم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Waar kom je vandaan?' gaat over je land. Je zegt: 'Ik kom uit …'.", "en": "'Waar kom je vandaan?' is about your country. You say: 'Ik kom uit …'.", "fa-af": "«Waar kom je vandaan?» دربارۀ کشور شماست. می‌گویید: «Ik kom uit …»." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-3",
+          "prompt": { "nl": "Je spreekt nog niet veel Nederlands. Wat zeg je?", "en": "You don't speak much Dutch yet. What do you say?", "fa-af": "شما هنوز زیاد هالندی صحبت نمی‌کنید. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Ik spreek een beetje Nederlands.", "Ik woon een beetje Nederlands.", "Ik kom een beetje Nederlands."],
+            "en": ["Ik spreek een beetje Nederlands. (I speak a little Dutch.)", "Ik woon een beetje Nederlands. (wrong verb: 'live')", "Ik kom een beetje Nederlands. (wrong verb: 'come')"],
+            "fa-af": ["Ik spreek een beetje Nederlands. (کمی هالندی صحبت می‌کنم.)", "Ik woon een beetje Nederlands. (فعل نادرست: «زندگی کردن»)", "Ik kom een beetje Nederlands. (فعل نادرست: «آمدن»)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een taal spreek je: 'Ik spreek een beetje Nederlands.'", "en": "You speak (spreken) a language: 'Ik spreek een beetje Nederlands.'", "fa-af": "زبان را صحبت می‌کنید (spreken): «Ik spreek een beetje Nederlands.»" }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-4",
+          "prompt": { "nl": "Je ziet de dokter voor het eerst. Wat zeg je?", "en": "You see the doctor for the first time. What do you say?", "fa-af": "برای اولین بار داکتر را می‌بینید. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Goedemorgen, dokter. Hoe gaat het met u?", "Hoi! Hoe gaat het met jou?", "Hé, jij daar!"],
+            "en": ["Goedemorgen, dokter. Hoe gaat het met u? (Good morning, doctor. How are you? – formal)", "Hoi! Hoe gaat het met jou? (Hi! How are you? – informal)", "Hé, jij daar! (Hey, you there!)"],
+            "fa-af": ["Goedemorgen, dokter. Hoe gaat het met u? (صبح بخیر داکتر صاحب. شما چطور هستید؟ – رسمی)", "Hoi! Hoe gaat het met jou? (سلام! تو چطوری؟ – خودمانی)", "Hé, jij daar! (هی، تو!)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Tegen iemand die je niet kent, zoals een dokter, zeg je meestal 'u'.", "en": "To someone you don't know, such as a doctor, you usually say 'u'.", "fa-af": "به کسی که نمی‌شناسید، مانند داکتر، معمولاً «u» (شما) می‌گویید." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Ik begrijp het niet", "en": "I don't understand", "fa-af": "نمی‌فهمم" },
+      "level": "A0",
+      "goal": {
+        "nl": "Je kunt zeggen dat je iets niet begrijpt en vragen of iemand het herhaalt, langzamer zegt of opschrijft.",
+        "en": "You can say you don't understand and ask someone to repeat it, say it more slowly or write it down.",
+        "fa-af": "می‌توانید بگویید که چیزی را نمی‌فهمید و از کسی بخواهید که آن را تکرار کند، آهسته‌تر بگوید یا بنویسد."
+      },
+      "picture": "speech",
+      "speakers": [
+        { "nl": "Medewerker", "en": "Staff member", "fa-af": "کارمند" },
+        { "nl": "Yonas", "en": "Yonas", "fa-af": "یوناس" }
+      ],
+      "words": [
+        { "nl": "begrijpen", "en": "to understand", "fa-af": "فهمیدن" },
+        { "nl": "herhalen", "en": "to repeat", "fa-af": "تکرار کردن" },
+        { "nl": "langzaam", "en": "slow, slowly", "fa-af": "آهسته" },
+        { "nl": "betekenen", "en": "to mean", "fa-af": "معنی داشتن" },
+        { "nl": "het woord", "en": "the word", "fa-af": "واژه" },
+        { "nl": "opschrijven", "en": "to write down", "fa-af": "نوشتن (یادداشت کردن)" },
+        { "nl": "alstublieft", "en": "please; here you are", "fa-af": "لطفاً؛ بفرمایید" },
+        { "nl": "dank u wel", "en": "thank you", "fa-af": "تشکر" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemiddag. Heeft u uw identiteitsbewijs bij u?", "en": "Good afternoon. Do you have your proof of identity with you?", "fa-af": "روز بخیر. آیا سند هویت خود را با خود دارید؟" } },
+        { "who": 1, "text": { "nl": "Sorry, ik begrijp het niet. Kunt u dat herhalen?", "en": "Sorry, I don't understand. Could you repeat that?", "fa-af": "ببخشید، نمی‌فهمم. آیا می‌توانید آن را تکرار کنید؟" } },
+        { "who": 0, "text": { "nl": "Natuurlijk. Heeft u uw identiteitsbewijs?", "en": "Of course. Do you have your proof of identity?", "fa-af": "البته. آیا سند هویت خود را دارید؟" } },
+        { "who": 1, "text": { "nl": "Kunt u wat langzamer praten, alstublieft?", "en": "Could you speak a bit more slowly, please?", "fa-af": "لطفاً آیا می‌توانید کمی آهسته‌تر صحبت کنید؟" } },
+        { "who": 0, "text": { "nl": "Ja hoor. Uw pas. Uw verblijfsdocument.", "en": "Sure. Your card. Your residence document.", "fa-af": "بلی. کارت شما. سند اقامت شما." } },
+        { "who": 1, "text": { "nl": "Ah, ja. Alstublieft. Wat betekent 'identiteitsbewijs'?", "en": "Ah, yes. Here you are. What does 'identiteitsbewijs' mean?", "fa-af": "آه، بلی. بفرمایید. «identiteitsbewijs» چه معنی دارد؟" } },
+        { "who": 0, "text": { "nl": "Dat is een pas of paspoort met uw foto en uw naam.", "en": "That's a card or passport with your photo and your name.", "fa-af": "این یک کارت یا پاسپورت با عکس و نام شماست." } },
+        { "who": 1, "text": { "nl": "Dank u wel!", "en": "Thank you!", "fa-af": "تشکر!" } }
+      ],
+      "phrases": [
+        { "nl": "Sorry, ik begrijp het niet.", "en": "Sorry, I don't understand.", "fa-af": "ببخشید، نمی‌فهمم." },
+        { "nl": "Kunt u dat herhalen?", "en": "Could you repeat that?", "fa-af": "آیا می‌توانید آن را تکرار کنید؟" },
+        { "nl": "Kunt u wat langzamer praten?", "en": "Could you speak more slowly?", "fa-af": "آیا می‌توانید آهسته‌تر صحبت کنید؟" },
+        { "nl": "Wat betekent …?", "en": "What does … mean?", "fa-af": "… چه معنی دارد؟" },
+        { "nl": "Kunt u het opschrijven?", "en": "Could you write it down?", "fa-af": "آیا می‌توانید آن را بنویسید؟" }
+      ],
+      "tip": {
+        "nl": "Het is heel normaal om te vragen of iemand iets herhaalt. Bij de huisarts, de gemeente en andere instanties kun je ook om een tolk vragen als je het gesprek niet kunt volgen. Vraag dat al als je de afspraak maakt.",
+        "en": "It is quite normal to ask someone to repeat something. At the GP, the municipality and other organisations you can also ask for an interpreter if you cannot follow the conversation. Ask for one when you make the appointment.",
+        "fa-af": "کاملاً عادی است که از کسی بخواهید چیزی را تکرار کند. نزد داکتر خانوادگی، شاروالی و ادارات دیگر، اگر نمی‌توانید گفتگو را دنبال کنید، می‌توانید ترجمان (tolk) هم بخواهید. این را از همان وقتی که ملاقات را می‌گیرید بخواهید."
+      },
+      "knm": ["gezondheid-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-2-1",
+          "prompt": { "nl": "De medewerker praat heel snel. Wat zeg je?", "en": "The staff member speaks very fast. What do you say?", "fa-af": "کارمند بسیار تیز صحبت می‌کند. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Kunt u wat langzamer praten?", "Kunt u wat sneller praten?", "Ik praat langzaam."],
+            "en": ["Kunt u wat langzamer praten? (Could you speak more slowly?)", "Kunt u wat sneller praten? (Could you speak faster?)", "Ik praat langzaam. (I speak slowly.)"],
+            "fa-af": ["Kunt u wat langzamer praten? (آیا می‌توانید آهسته‌تر صحبت کنید؟)", "Kunt u wat sneller praten? (آیا می‌توانید تیزتر صحبت کنید؟)", "Ik praat langzaam. (من آهسته صحبت می‌کنم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Als iemand te snel praat, vraag je: 'Kunt u wat langzamer praten?'", "en": "If someone speaks too fast, you ask: 'Kunt u wat langzamer praten?'", "fa-af": "اگر کسی خیلی تیز صحبت می‌کند، می‌پرسید: «Kunt u wat langzamer praten?»" }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-2",
+          "prompt": { "nl": "Je kent het woord 'afspraak' niet. Wat vraag je?", "en": "You don't know the word 'afspraak'. What do you ask?", "fa-af": "واژۀ «afspraak» را نمی‌دانید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Wat betekent 'afspraak'?", "Waar is 'afspraak'?", "Hoe heet 'afspraak'?"],
+            "en": ["Wat betekent 'afspraak'? (What does 'afspraak' mean?)", "Waar is 'afspraak'? (Where is 'afspraak'?)", "Hoe heet 'afspraak'? (What is 'afspraak' called?)"],
+            "fa-af": ["Wat betekent 'afspraak'? («afspraak» چه معنی دارد؟)", "Waar is 'afspraak'? («afspraak» کجاست؟)", "Hoe heet 'afspraak'? (نام «afspraak» چیست؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Naar de betekenis van een woord vraag je met 'Wat betekent …?'.", "en": "You ask what a word means with 'Wat betekent …?'.", "fa-af": "معنی یک واژه را با «Wat betekent …?» می‌پرسید." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-3",
+          "prompt": { "nl": "Je hebt de vraag niet goed gehoord. Wat zeg je?", "en": "You didn't hear the question properly. What do you say?", "fa-af": "سؤال را خوب نشنیدید. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Kunt u dat herhalen?", "Dank u wel, tot ziens.", "Ik kom uit Eritrea."],
+            "en": ["Kunt u dat herhalen? (Could you repeat that?)", "Dank u wel, tot ziens. (Thank you, goodbye.)", "Ik kom uit Eritrea. (I'm from Eritrea.)"],
+            "fa-af": ["Kunt u dat herhalen? (آیا می‌توانید آن را تکرار کنید؟)", "Dank u wel, tot ziens. (تشکر، خدا حافظ.)", "Ik kom uit Eritrea. (من از اریتریا هستم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met 'Kunt u dat herhalen?' vraag je of iemand het nog een keer zegt.", "en": "With 'Kunt u dat herhalen?' you ask someone to say it again.", "fa-af": "با «Kunt u dat herhalen?» از کسی می‌خواهید که آن را یک بار دیگر بگوید." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-4",
+          "prompt": { "nl": "Je wilt een adres niet vergeten. Wat vraag je?", "en": "You don't want to forget an address. What do you ask?", "fa-af": "نمی‌خواهید یک آدرس را فراموش کنید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Kunt u het opschrijven?", "Kunt u langzamer lopen?", "Mag ik het vergeten?"],
+            "en": ["Kunt u het opschrijven? (Could you write it down?)", "Kunt u langzamer lopen? (Could you walk more slowly?)", "Mag ik het vergeten? (May I forget it?)"],
+            "fa-af": ["Kunt u het opschrijven? (آیا می‌توانید آن را بنویسید؟)", "Kunt u langzamer lopen? (آیا می‌توانید آهسته‌تر راه بروید؟)", "Mag ik het vergeten? (آیا می‌توانم آن را فراموش کنم؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Kunt u het opschrijven?' Dan heb je het adres op papier.", "en": "'Kunt u het opschrijven?' Then you have the address on paper.", "fa-af": "«Kunt u het opschrijven?» در آن صورت آدرس را روی کاغذ دارید." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "De weg vragen", "en": "Asking the way", "fa-af": "پرسیدن راه" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt vragen waar iets is en de weg begrijpen: rechtdoor, linksaf, rechtsaf.",
+        "en": "You can ask where something is and understand directions: straight on, left, right.",
+        "fa-af": "می‌توانید بپرسید که چیزی کجاست و راه را بفهمید: مستقیم، به چپ، به راست."
+      },
+      "picture": "map",
+      "speakers": [
+        { "nl": "Ahmed", "en": "Ahmed", "fa-af": "احمد" },
+        { "nl": "Voorbijganger", "en": "Passer-by", "fa-af": "رهگذر" }
+      ],
+      "words": [
+        { "nl": "rechtdoor", "en": "straight on", "fa-af": "مستقیم" },
+        { "nl": "linksaf", "en": "(turn) left", "fa-af": "به چپ (دور زدن)" },
+        { "nl": "rechtsaf", "en": "(turn) right", "fa-af": "به راست (دور زدن)" },
+        { "nl": "het stoplicht", "en": "the traffic light", "fa-af": "چراغ ترافیک" },
+        { "nl": "de straat", "en": "the street", "fa-af": "سرک، کوچه" },
+        { "nl": "ver", "en": "far", "fa-af": "دور" },
+        { "nl": "dichtbij", "en": "close by", "fa-af": "نزدیک" },
+        { "nl": "lopen", "en": "to walk", "fa-af": "پیاده رفتن" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Pardon, mag ik u iets vragen? Waar is het gemeentehuis?", "en": "Excuse me, may I ask you something? Where is the town hall?", "fa-af": "ببخشید، می‌توانم از شما چیزی بپرسم؟ ساختمان شاروالی کجاست؟" } },
+        { "who": 1, "text": { "nl": "Het gemeentehuis? Ga hier rechtdoor.", "en": "The town hall? Go straight on here.", "fa-af": "ساختمان شاروالی؟ از این‌جا مستقیم بروید." } },
+        { "who": 0, "text": { "nl": "Rechtdoor. En dan?", "en": "Straight on. And then?", "fa-af": "مستقیم. بعد چه؟" } },
+        { "who": 1, "text": { "nl": "Bij het stoplicht gaat u linksaf. Dan ziet u het aan de rechterkant.", "en": "At the traffic light you turn left. Then you'll see it on the right.", "fa-af": "نزد چراغ ترافیک به چپ بروید. بعد آن را در طرف راست می‌بینید." } },
+        { "who": 0, "text": { "nl": "Is het ver?", "en": "Is it far?", "fa-af": "آیا دور است؟" } },
+        { "who": 1, "text": { "nl": "Nee, het is dichtbij. Vijf minuten lopen.", "en": "No, it's close by. Five minutes' walk.", "fa-af": "نخیر، نزدیک است. پنج دقیقه پیاده." } },
+        { "who": 0, "text": { "nl": "Dank u wel!", "en": "Thank you!", "fa-af": "تشکر!" } },
+        { "who": 1, "text": { "nl": "Graag gedaan.", "en": "You're welcome.", "fa-af": "خواهش می‌کنم." } }
+      ],
+      "phrases": [
+        { "nl": "Pardon, waar is …?", "en": "Excuse me, where is …?", "fa-af": "ببخشید، … کجاست؟" },
+        { "nl": "Is het ver?", "en": "Is it far?", "fa-af": "آیا دور است؟" },
+        { "nl": "Hoe lang is het lopen?", "en": "How long a walk is it?", "fa-af": "چقدر پیاده‌روی است؟" },
+        { "nl": "Kunt u het op de kaart laten zien?", "en": "Could you show me on the map?", "fa-af": "آیا می‌توانید آن را روی نقشه نشان دهید؟" }
+      ],
+      "tip": {
+        "nl": "Op je telefoon vind je de weg met een kaart. Wil je met de bus of de trein? Kijk dan in een reisplanner, zoals 9292. Daarin zie je hoe laat je vertrekt en waar je overstapt.",
+        "en": "On your phone you can find the way with a map. Going by bus or train? Then use a journey planner such as 9292. It shows when you leave and where you change.",
+        "fa-af": "در تیلفون خود با نقشه راه را پیدا می‌کنید. می‌خواهید با بس یا قطار بروید؟ پس در یک برنامه‌ریز سفر، مانند 9292، نگاه کنید. در آن می‌بینید که چه وقت حرکت می‌کنید و کجا وسیله را عوض می‌کنید."
+      },
+      "knm": ["geschiedenis-en-geografie-8"],
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-3-1",
+          "prompt": { "nl": "Iemand zegt: 'Ga rechtdoor.' Wat doe je?", "en": "Someone says: 'Ga rechtdoor.' What do you do?", "fa-af": "کسی می‌گوید: «Ga rechtdoor.» چه می‌کنید؟" },
+          "options": {
+            "nl": ["Je loopt rechtdoor.", "Je gaat naar links.", "Je gaat terug."],
+            "en": ["Je loopt rechtdoor. (You walk straight on.)", "Je gaat naar links. (You go left.)", "Je gaat terug. (You go back.)"],
+            "fa-af": ["Je loopt rechtdoor. (مستقیم می‌روید.)", "Je gaat naar links. (به چپ می‌روید.)", "Je gaat terug. (برمی‌گردید.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Rechtdoor betekent: niet naar links of rechts, maar steeds verder vooruit.", "en": "Rechtdoor means: not left or right, but straight ahead.", "fa-af": "Rechtdoor یعنی: نه به چپ و نه به راست، بلکه مستقیم به پیش." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-2",
+          "prompt": { "nl": "Je zoekt het station. Wat vraag je?", "en": "You are looking for the station. What do you ask?", "fa-af": "دنبال ایستگاه قطار هستید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Pardon, waar is het station?", "Pardon, wie is het station?", "Pardon, hoe heet het station?"],
+            "en": ["Pardon, waar is het station? (Excuse me, where is the station?)", "Pardon, wie is het station? (Excuse me, who is the station?)", "Pardon, hoe heet het station? (Excuse me, what is the station called?)"],
+            "fa-af": ["Pardon, waar is het station? (ببخشید، ایستگاه کجاست؟)", "Pardon, wie is het station? (ببخشید، ایستگاه کیست؟)", "Pardon, hoe heet het station? (ببخشید، نام ایستگاه چیست؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Naar een plek vraag je met 'waar': 'Waar is het station?'", "en": "You ask about a place with 'waar' (where): 'Waar is het station?'", "fa-af": "دربارۀ یک جا با «waar» (کجا) می‌پرسید: «Waar is het station?»" }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-3",
+          "prompt": { "nl": "'Het is dichtbij.' Wat betekent dat?", "en": "'Het is dichtbij.' What does that mean?", "fa-af": "«Het is dichtbij.» این یعنی چه؟" },
+          "options": {
+            "nl": ["Het is niet ver.", "Het is heel ver.", "Het is dicht."],
+            "en": ["Het is niet ver. (It isn't far.)", "Het is heel ver. (It's very far.)", "Het is dicht. (It's closed.)"],
+            "fa-af": ["Het is niet ver. (دور نیست.)", "Het is heel ver. (خیلی دور است.)", "Het is dicht. (بسته است.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Dichtbij is het tegenovergestelde van ver. Let op: 'dicht' betekent iets anders, namelijk gesloten.", "en": "Dichtbij is the opposite of ver (far). Note: 'dicht' means something else: closed.", "fa-af": "Dichtbij برعکس ver (دور) است. دقت کنید: «dicht» معنی دیگری دارد، یعنی بسته." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-4",
+          "prompt": { "nl": "Je wilt weten hoe lang je moet lopen. Wat vraag je?", "en": "You want to know how long you have to walk. What do you ask?", "fa-af": "می‌خواهید بدانید چقدر باید پیاده بروید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Hoe lang is het lopen?", "Hoe oud is het?", "Hoe laat is het?"],
+            "en": ["Hoe lang is het lopen? (How long a walk is it?)", "Hoe oud is het? (How old is it?)", "Hoe laat is het? (What time is it?)"],
+            "fa-af": ["Hoe lang is het lopen? (چقدر پیاده‌روی است؟)", "Hoe oud is het? (چند ساله است؟)", "Hoe laat is het? (ساعت چند است؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Hoe lang is het lopen?' Het antwoord is bijvoorbeeld: 'Vijf minuten.'", "en": "'Hoe lang is het lopen?' The answer is, for example: 'Vijf minuten.' (five minutes)", "fa-af": "«Hoe lang is het lopen?» جواب مثلاً این است: «Vijf minuten.» (پنج دقیقه)" }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Een afspraak maken", "en": "Making an appointment", "fa-af": "گرفتن وقت ملاقات" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt een dag en een tijd afspreken en zeggen of je wel of niet kunt.",
+        "en": "You can agree on a day and a time and say whether you can make it.",
+        "fa-af": "می‌توانید یک روز و یک ساعت را تعیین کنید و بگویید که می‌توانید بیایید یا نه."
+      },
+      "picture": "calendar",
+      "speakers": [
+        { "nl": "Medewerker", "en": "Staff member", "fa-af": "کارمند" },
+        { "nl": "Lina", "en": "Lina", "fa-af": "لینا" }
+      ],
+      "words": [
+        { "nl": "de afspraak", "en": "the appointment", "fa-af": "وقت ملاقات، قرار" },
+        { "nl": "de dag", "en": "the day", "fa-af": "روز" },
+        { "nl": "de tijd", "en": "the time", "fa-af": "وقت" },
+        { "nl": "het uur", "en": "the hour; o'clock", "fa-af": "ساعت" },
+        { "nl": "'s ochtends", "en": "in the morning", "fa-af": "صبح" },
+        { "nl": "'s middags", "en": "in the afternoon", "fa-af": "بعد از ظهر" },
+        { "nl": "langskomen", "en": "to come by", "fa-af": "سر زدن، آمدن" },
+        { "nl": "afzeggen", "en": "to cancel", "fa-af": "لغو کردن" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Wanneer kunt u langskomen?", "en": "When can you come by?", "fa-af": "چه وقت می‌توانید بیایید؟" } },
+        { "who": 1, "text": { "nl": "Ik kan op dinsdag of donderdag.", "en": "I can on Tuesday or Thursday.", "fa-af": "روز سه‌شنبه یا پنجشنبه می‌توانم." } },
+        { "who": 0, "text": { "nl": "Donderdag om tien uur. Kan dat?", "en": "Thursday at ten o'clock. Is that possible?", "fa-af": "پنجشنبه ساعت ده. آیا ممکن است؟" } },
+        { "who": 1, "text": { "nl": "Om tien uur heb ik les. Kan het ook om twee uur?", "en": "At ten I have a class. Could it also be at two?", "fa-af": "ساعت ده درس دارم. آیا ساعت دو هم ممکن است؟" } },
+        { "who": 0, "text": { "nl": "Ja, donderdag om twee uur is goed.", "en": "Yes, Thursday at two is fine.", "fa-af": "بلی، پنجشنبه ساعت دو خوب است." } },
+        { "who": 1, "text": { "nl": "Dus donderdag, twee uur 's middags.", "en": "So Thursday, two in the afternoon.", "fa-af": "پس پنجشنبه، ساعت دو بعد از ظهر." } },
+        { "who": 0, "text": { "nl": "Precies. Tot donderdag!", "en": "Exactly. See you on Thursday!", "fa-af": "دقیقاً. تا پنجشنبه!" } },
+        { "who": 1, "text": { "nl": "Tot donderdag. Dank u wel.", "en": "See you Thursday. Thank you.", "fa-af": "تا پنجشنبه. تشکر." } }
+      ],
+      "phrases": [
+        { "nl": "Ik kan op …", "en": "I can on …", "fa-af": "روز … می‌توانم." },
+        { "nl": "Kan het ook om … uur?", "en": "Could it also be at … o'clock?", "fa-af": "آیا ساعت … هم ممکن است؟" },
+        { "nl": "Dat komt niet goed uit.", "en": "That's not convenient.", "fa-af": "آن وقت برایم مناسب نیست." },
+        { "nl": "Ik wil mijn afspraak afzeggen.", "en": "I want to cancel my appointment.", "fa-af": "می‌خواهم وقت ملاقات خود را لغو کنم." }
+      ],
+      "tip": {
+        "nl": "In Nederland maak je bijna altijd eerst een afspraak, en je komt op tijd. Kun je niet komen? Zeg de afspraak dan zo snel mogelijk af, bijvoorbeeld door te bellen.",
+        "en": "In the Netherlands you almost always make an appointment first, and you arrive on time. Can't make it? Cancel as soon as possible, for example by phone.",
+        "fa-af": "در هالند تقریباً همیشه اول وقت ملاقات می‌گیرید و به وقت می‌رسید. نمی‌توانید بیایید؟ پس هر چه زودتر ملاقات را لغو کنید، مثلاً با زنگ زدن."
+      },
+      "knm": ["omgangsvormen-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-4-1",
+          "prompt": { "nl": "De medewerker vraagt: 'Donderdag om tien uur. Kan dat?' Je kunt niet om tien uur. Wat zeg je?", "en": "The staff member asks: 'Thursday at ten. Is that possible?' You can't at ten. What do you say?", "fa-af": "کارمند می‌پرسد: «پنجشنبه ساعت ده. آیا ممکن است؟» شما ساعت ده نمی‌توانید. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Dat komt niet goed uit. Kan het ook om twee uur?", "Ja, tien uur is goed.", "Ik heet Lina."],
+            "en": ["Dat komt niet goed uit. Kan het ook om twee uur? (That's not convenient. Could it be at two?)", "Ja, tien uur is goed. (Yes, ten is fine.)", "Ik heet Lina. (My name is Lina.)"],
+            "fa-af": ["Dat komt niet goed uit. Kan het ook om twee uur? (آن وقت مناسب نیست. آیا ساعت دو ممکن است؟)", "Ja, tien uur is goed. (بلی، ساعت ده خوب است.)", "Ik heet Lina. (نام من لینا است.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je zegt dat het niet uitkomt, en je stelt een andere tijd voor.", "en": "You say it isn't convenient and suggest another time.", "fa-af": "می‌گویید که آن وقت مناسب نیست و وقت دیگری پیشنهاد می‌کنید." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-2",
+          "prompt": { "nl": "Hoe laat is 'twee uur 's middags'?", "en": "What time is 'twee uur 's middags'?", "fa-af": "«twee uur 's middags» چه ساعتی است؟" },
+          "options": {
+            "nl": ["14.00 uur", "02.00 uur 's nachts", "12.00 uur"],
+            "en": ["14.00 (2 p.m.)", "02.00 at night (2 a.m.)", "12.00 (noon)"],
+            "fa-af": ["14.00 (ساعت دو بعد از ظهر)", "02.00 شب (ساعت دو نیمه‌شب)", "12.00 (ساعت دوازده ظهر)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'s Middags is na twaalf uur. Twee uur 's middags is 14.00 uur.", "en": "'s Middags is after noon. Two in the afternoon is 14.00.", "fa-af": "'s middags بعد از ساعت دوازده است. ساعت دو بعد از ظهر یعنی 14.00." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-3",
+          "prompt": { "nl": "Je bent ziek en kunt niet naar je afspraak. Wat doe je?", "en": "You are ill and can't go to your appointment. What do you do?", "fa-af": "مریض هستید و نمی‌توانید به ملاقات بروید. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Ik bel en zeg de afspraak af.", "Ik ga niet en zeg niets.", "Ik kom een week later zonder afspraak."],
+            "en": ["Ik bel en zeg de afspraak af. (I call and cancel.)", "Ik ga niet en zeg niets. (I don't go and say nothing.)", "Ik kom een week later zonder afspraak. (I come a week later without an appointment.)"],
+            "fa-af": ["Ik bel en zeg de afspraak af. (زنگ می‌زنم و ملاقات را لغو می‌کنم.)", "Ik ga niet en zeg niets. (نمی‌روم و چیزی نمی‌گویم.)", "Ik kom een week later zonder afspraak. (یک هفته بعد بدون وقت قبلی می‌آیم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Zeg een afspraak die je niet kunt nakomen altijd af, het liefst zo snel mogelijk.", "en": "Always cancel an appointment you can't keep, preferably as soon as possible.", "fa-af": "ملاقاتی را که نمی‌توانید بیایید همیشه لغو کنید، بهتر است هر چه زودتر." }
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-4",
+          "prompt": { "nl": "Welke dag komt na dinsdag?", "en": "Which day comes after Tuesday (dinsdag)?", "fa-af": "کدام روز بعد از سه‌شنبه (dinsdag) می‌آید؟" },
+          "options": {
+            "nl": ["Woensdag", "Maandag", "Vrijdag"],
+            "en": ["Woensdag (Wednesday)", "Maandag (Monday)", "Vrijdag (Friday)"],
+            "fa-af": ["Woensdag (چهارشنبه)", "Maandag (دوشنبه)", "Vrijdag (جمعه)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "De dagen zijn: maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag.", "en": "The days are: maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag (Monday to Sunday).", "fa-af": "روزها: maandag (دوشنبه)، dinsdag (سه‌شنبه)، woensdag (چهارشنبه)، donderdag (پنجشنبه)، vrijdag (جمعه)، zaterdag (شنبه)، zondag (یکشنبه)." }
+        }
+      ]
+    }
+  ]
+}

@@ -73,6 +73,12 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
     </ul>
   </section>
 
+  <section class="card practice-exam" aria-labelledby="wegwijs-title">
+    <h2 id="wegwijs-title">{ui.wegwijs.homeTitle}</h2>
+    <p>{ui.wegwijs.homeLead}</p>
+    <p class="practice-more"><a class="btn btn-outline" href={`/${locale}/wegwijs/`}>{ui.wegwijs.homeCta}</a></p>
+  </section>
+
   <div class="split-2">
     <section aria-labelledby="topics-title">
       <h2 id="topics-title">{H.topicsTitle}</h2>

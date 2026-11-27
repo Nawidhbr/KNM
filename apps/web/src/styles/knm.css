@@ -196,3 +196,33 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 /* Arrows that point onward point to the left in right-to-left pages. */
 .arr { display: inline-block; }
 [dir="rtl"] .arr { transform: scaleX(-1); }
+
+/* Wegwijs (pages/[locale]/wegwijs/): the Dutch conversation, words and sentences, each with its meaning and a small
+   button to hear it. The Dutch is the text; the meaning is quieter, under it. */
+.ww-dutch-title { margin: 2px 0 0; color: var(--muted); font-weight: 700; }
+.ww-level { margin: 12px 0 0; color: var(--muted); }
+.ww-level-chip { display: inline-block; padding: 0 6px; border: 1.5px solid var(--ink); color: var(--ink); font-family: var(--font-head); font-weight: 800; font-size: 0.8rem; line-height: 1.5; vertical-align: middle; }
+.ww-goal { margin: 10px 0 0; }
+.ww-dialogue { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; flex: 1; min-width: 0; }
+.ww-line { padding-block: 8px; padding-inline: 12px; border-inline-start: 4px solid var(--blue); background: var(--primary-soft); }
+.ww-line[data-who="1"] { margin-inline-start: 28px; border-inline-start-color: var(--red-fill); }
+.ww-line[data-who="2"] { margin-inline-start: 14px; border-inline-start-color: var(--ink); }
+.ww-who { display: block; font-size: 0.85rem; font-weight: 700; color: var(--muted); }
+.ww-say { display: flex; align-items: center; gap: 8px; }
+.ww-nl { font-size: 1.08rem; }
+.ww-line .ww-nl { font-size: 1.12rem; }
+.meaning { display: block; margin-top: 2px; color: var(--muted); font-size: 0.97rem; }
+.meaning:lang(fa) { font-size: 1.02rem; }
+.meaning.help-tr { display: none; margin: 2px 0 0; }
+.say-mini { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 1.5px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; flex: none; }
+.say-mini svg { width: 18px; height: 18px; fill: var(--ink); stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.say-mini[aria-pressed="true"] { background: var(--red-fill); }
+.say-mini[aria-pressed="true"] svg { fill: var(--on-red); stroke: var(--on-red); }
+.say-mini:hover { background: var(--primary-soft); }
+.say-mini[hidden] { display: none; }
+.ww-words { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 10px; }
+.ww-words li { padding: 10px 12px; border: 1.5px solid var(--line); }
+.ww-phrases { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ww-phrases li { padding-block: 6px; border-block-end: 1px solid var(--line); }
+.ww-phrases li:last-child { border-block-end: 0; }
+.ww-path .ww-level-chip { margin-inline-start: 4px; font-size: 0.72rem; }

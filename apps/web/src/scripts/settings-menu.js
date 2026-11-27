@@ -60,6 +60,15 @@ themeButton.addEventListener("click", () => {
       s.hidden = false;
     }
   }
+  // Wegwijs lists: no locks, only the stars of a situation once its test is taken.
+  for (const a of document.querySelectorAll(".ww-path a[data-wslug]")) {
+    const score = study.scores[a.dataset.wslug];
+    if (typeof score !== "number") continue;
+    const n = study.stars(score);
+    if (n >= 2) a.dataset.state = "done";
+    const s = a.querySelector(".stars");
+    if (s) { s.dataset.n = String(n); s.textContent = starText(n); s.title = s.dataset.label.replace("{n}", n); s.hidden = false; }
+  }
   // Theme cards and theme pages: "n of m passed" and the button to continue.
   for (const el of document.querySelectorAll("[data-theme-progress]")) {
     const tr = study.tracks[el.dataset.themeProgress];

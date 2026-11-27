@@ -133,6 +133,43 @@ export const ThemeIndex = z.object({
 });
 export type ThemeIndex = z.infer<typeof ThemeIndex>;
 
+/**
+ * Wegwijs: everyday Dutch beside the KNM course, for finding one's way sooner (wegwijs/<unit>.json). A unit is one
+ * area of life (health, housing, …) with a few situations: what you can do after it (goal), the Dutch words, a short
+ * conversation, sentences to use, a tip about how things work, and a test. The Dutch is what is learned, so it is
+ * always shown; the other languages give its meaning (`nl` of a word or line is the Dutch, the rest translations).
+ */
+export const WegwijsQuestion = Question.omit({ eindterm: true, source: true });
+export const WegwijsLine = z.object({ who: z.number().int().min(0).max(2), text: Text });
+export const Situation = z.object({
+  n: z.number().int().min(1),
+  title: Text,
+  /** The CEFR level of the Dutch (A0: first words, A1, A2). */
+  level: z.enum(["A0", "A1", "A2"]),
+  /** "After this you can …" */
+  goal: Text,
+  picture: z.string().regex(/^[a-z]+$/).optional(),
+  /** Who speaks in the conversation (1–3 people), by their role or name. */
+  speakers: z.array(Text).min(1).max(3),
+  words: z.array(Text).min(4).max(14),
+  dialogue: z.array(WegwijsLine).min(4).max(16),
+  phrases: z.array(Text).min(2).max(8),
+  tip: Text,
+  /** KNM lessons about the same subject ("<theme>-<n>"), linked from the tip. */
+  knm: z.array(z.string()).optional(),
+  checked: Day.optional(),
+  quiz: z.array(WegwijsQuestion).min(3).max(6),
+});
+export type Situation = z.infer<typeof Situation>;
+export const WegwijsUnit = z.object({
+  id: z.string().regex(/^[a-z-]+$/),
+  n: z.number().int().min(1).max(12),
+  title: Text,
+  lead: Text,
+  situations: z.array(Situation).min(1),
+});
+export type WegwijsUnit = z.infer<typeof WegwijsUnit>;
+
 /** A page of the knowledge base: one subject from the eindtermen, explained for reading, not tested. */
 export const Topic = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),

@@ -1,0 +1,57 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { localePaths, fmt, t } from "../../../i18n";
+import { tx } from "@knm/content";
+import { needsAccess } from "../../../lib/offer";
+import { situationKey, situationPath, units, wegwijsPath } from "../../../lib/wegwijs";
+import { breadcrumbs, course } from "../../../lib/structured-data";
+
+/** Wegwijs: everyday Dutch beside the KNM course. Every unit with its situations, all open, with stars once tested. */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const W = ui.wegwijs;
+const all = units();
+const first = all[0];
+---
+
+<BaseLayout
+  title={W.fullTitle}
+  description={W.description}
+  path="/wegwijs/"
+  locale={locale}
+  jsonLd={[
+    breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: W.title, path: wegwijsPath(locale) }]),
+    course({ name: W.fullTitle, description: W.description, path: wegwijsPath(locale), locale }),
+  ]}
+>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {W.title}</p>
+  <header class="study-head">
+    <p class="eyebrow">{W.title}</p>
+    <h1>{W.fullTitle}</h1>
+    <p class="lead">{W.lead}</p>
+    {first && <div class="hero-actions"><a class="btn btn-red" href={situationPath(locale, first.id, 1)}>{W.start}</a></div>}
+  </header>
+
+  {all.map((u) => (
+    <section class="card" id={u.id}>
+      <p class="eyebrow">{fmt(W.unitLabel, { n: u.n })} · {fmt(W.situations, { n: u.situations.length })}{needsAccess(u.n) && <> · <span class="lock-glyph" aria-hidden="true"></span>{ui.buy.tag}</>}</p>
+      <h2>{tx(u.title, locale)}</h2>
+      <p class="muted">{tx(u.lead, locale)}</p>
+      <ol class="path ww-path">
+        {u.situations.map((s) => (
+          <li>
+            <a href={situationPath(locale, u.id, s.n)} data-wslug={situationKey(u.id, s.n)}>
+              <span class="tile-wrap" aria-hidden="true"><span class="tile"><span>{s.n}</span></span></span>
+              <span class="name">
+                <strong>{tx(s.title, locale)}</strong> <span class="ww-level-chip">{s.level}</span>
+                <span class="stars" hidden data-label={ui.quiz.starsLabel}></span>
+                <br /><small>{tx(s.goal, locale)}</small>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+</BaseLayout>

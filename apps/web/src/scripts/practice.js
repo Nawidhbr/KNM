@@ -4,7 +4,13 @@
   const ds = form.dataset;
   const study = window.__study;
   const scores = study ? study.scores : {};
-  const passed = (slug) => { if (!study) return false; const x = study.info(slug); return x.done && x.step?.q; };
+  // A KNM lesson is passed by the rules of the path; a Wegwijs situation (no path) once its test has two stars.
+  const passed = (slug) => {
+    if (!study) return false;
+    if (slug.startsWith("wegwijs-")) return typeof scores[slug] === "number" && study.stars(scores[slug]) >= 2;
+    const x = study.info(slug);
+    return x.done && x.step?.q;
+  };
   const lessons = [...form.querySelectorAll("[data-lesson]")];
   let data = null;
   const load = () => (data ??= fetch(ds.src).then((r) => r.json()));

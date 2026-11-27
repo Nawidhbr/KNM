@@ -18,7 +18,8 @@
     "themes": "Thema's",
     "contact": "Contact",
     "privacy": "Privacy",
-    "exam": "Oefenexamen"
+    "exam": "Oefenexamen",
+    "wegwijs": "Wegwijs"
   },
   "header": {
     "search": "Zoeken",
@@ -295,6 +296,10 @@
     "/exam/": {
       "title": "KNM oefenexamen: 40 oefenvragen in 45 minuten",
       "description": "Maak een proefexamen KNM met oefenvragen uit alle thema's en een klok van 45 minuten. Zie je score per thema en de uitleg bij je fouten."
+    },
+    "/wegwijs/": {
+      "title": "Nederlands voor elke dag: oefenen voor nieuwkomers",
+      "description": "Leer het Nederlands dat je elke dag nodig hebt: de huisarts bellen, de weg vragen, de gemeente, de winkel en school. Korte gesprekken met woorden en een toets."
     }
   },
   "buy": {
@@ -459,11 +464,46 @@
   "say": {
     "lesson": "Lees de les voor",
     "question": "Lees voor",
-    "stop": "Stop"
+    "stop": "Stop",
+    "listen": "Luister",
+    "dialogue": "Luister naar het gesprek"
   },
   "help": {
     "label": "hulpvertaling",
     "toggle": "Hulpvertaling",
     "setting": "Hulpvertaling {lang}"
+  },
+  "wegwijs": {
+    "title": "Wegwijs",
+    "fullTitle": "Wegwijs: Nederlands voor elke dag",
+    "description": "Leer Nederlands voor elke dag: de huisarts bellen, de weg vragen, boodschappen doen, een brief van de gemeente begrijpen. Korte gesprekken met woorden en een toets.",
+    "lead": "Naast de KNM: het Nederlands dat je elke dag nodig hebt. Elke situatie heeft een kort gesprek, de belangrijkste woorden, zinnen die je kunt gebruiken, een tip over hoe het in Nederland gaat en een korte toets.",
+    "unitLabel": "Deel {n}",
+    "situations": "{n} situaties",
+    "of": "Situatie {n} van {m}",
+    "goal": "Na deze les kun je:",
+    "dialogue": "Het gesprek",
+    "words": "Woorden",
+    "phrases": "Zo zeg je het",
+    "tip": "Goed om te weten",
+    "knm": "Meer hierover voor het KNM-examen:",
+    "next": "Volgende situatie:",
+    "unitDone": "Je hebt alle situaties van {unit} gedaan.",
+    "toIndex": "Naar Wegwijs",
+    "quizIntro": "{n} vragen over deze situatie.",
+    "quizPassed": "Goed gedaan!",
+    "quizFailed": "Lees het gesprek nog eens en probeer het opnieuw.",
+    "seoTitle": "{situation} – Nederlands voor elke dag",
+    "unitSeoTitle": "{unit} – Wegwijs: Nederlands voor elke dag",
+    "levels": {
+      "A0": "Eerste woorden",
+      "A1": "Beginner (A1)",
+      "A2": "Iets verder (A2)"
+    },
+    "homeTitle": "Wegwijs: Nederlands voor elke dag",
+    "homeLead": "Naast de KNM: korte gesprekken voor de huisarts, de gemeente, de winkel en de school, met de woorden en zinnen die je nodig hebt.",
+    "homeCta": "Naar Wegwijs",
+    "start": "Begin met situatie 1",
+    "dutchTitle": "In het Nederlands:"
   }
 }

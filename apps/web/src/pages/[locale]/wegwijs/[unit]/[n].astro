@@ -1,0 +1,161 @@
+---
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import ReviewBadge from "../../../../components/ReviewBadge.astro";
+import TermQuiz from "../../../../components/TermQuiz.astro";
+import Picture from "../../../../components/Picture.astro";
+import Help from "../../../../components/Help.astro";
+import Meaning from "../../../../components/Meaning.astro";
+import { helpFor } from "../../../../config/help";
+import { LIVE_LOCALES, fmt, t } from "../../../../i18n";
+import { getReview, getTheme, tx, txl, type Situation, type WegwijsUnit } from "@knm/content";
+import { needsAccess, priceText } from "../../../../lib/offer";
+import { lessonPath } from "../../../../lib/course";
+import { situationKey, situationPath, units, wegwijsPath } from "../../../../lib/wegwijs";
+import { breadcrumbs } from "../../../../lib/structured-data";
+import readAloudScript from "../../../../scripts/read-aloud.js?url";
+
+/**
+ * One Wegwijs situation: what you can do after it, a short conversation in Dutch, the words, sentences to use, a tip
+ * about how things work (with the KNM lessons on it) and a test. The Dutch is always shown (lang="nl"); its meaning in
+ * the page's language, or on the Dutch pages as a help text the reader turns on (components/Meaning.astro). Every
+ * Dutch word, line and sentence can be heard with a Dutch voice (scripts/read-aloud.js). No locks.
+ */
+export function getStaticPaths() {
+  return LIVE_LOCALES.flatMap((locale) => units().flatMap((u) => u.situations.map((s, i) => ({ params: { locale, unit: u.id, n: String(s.n) }, props: { u, i } }))));
+}
+const { locale } = Astro.params as { locale: string };
+const { u, i } = Astro.props as { u: WegwijsUnit; i: number };
+const ui = t(locale);
+const W = ui.wegwijs;
+const s: Situation = u.situations[i];
+const next = u.situations[i + 1];
+const nextUnit = !next ? units()[units().indexOf(u) + 1] : undefined;
+const unit = tx(u.title, locale);
+const title = tx(s.title, locale);
+const of = fmt(W.of, { n: s.n, m: u.situations.length });
+const path = `/wegwijs/${u.id}/${s.n}/`;
+const key = situationKey(u.id, s.n);
+const quiz = { items: s.quiz.map((q) => ({ id: q.id, prompt: tx(q.prompt, locale), options: txl(q.options, locale), answer: q.answer, explanation: tx(q.explanation, locale), src: q })) };
+// On the Dutch pages: the help languages this situation has (on other pages the meaning is always shown).
+const helps = locale === "nl" ? helpFor(locale).filter((h) => (s.title as Record<string, string>)[h.code]) : [];
+const knm = (s.knm ?? []).map((k) => {
+  const m = k.match(/^(.*)-(\d+)$/)!;
+  const lesson = getTheme(m[1])?.lessons.find((l) => l.n === Number(m[2]));
+  return lesson ? { href: lessonPath(locale, m[1], lesson.n), title: tx(lesson.title, locale) } : null;
+}).filter((x) => x !== null);
+const mic = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none"/></svg>';
+---
+
+<BaseLayout
+  title={fmt(W.seoTitle, { situation: title })}
+  description={`${tx(s.goal, locale)} ${unit}, ${of}.`}
+  path={path}
+  locale={locale}
+  jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: W.title, path: wegwijsPath(locale) }, { name: title, path: `/${locale}${path}` }])]}
+>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={wegwijsPath(locale)}>{W.title}</a> / <a href={`${wegwijsPath(locale)}#${u.id}`}>{unit}</a> / {of}</p>
+
+  {needsAccess(u.n) && (
+    <section class="card paywall-note">
+      <p class="eyebrow"><span class="lock-glyph" aria-hidden="true"></span>{ui.buy.lockTitle}</p>
+      <p class="lock-title" role="heading" aria-level="1">{title}</p>
+      <p>{fmt(ui.buy.lessonBody, { price: priceText(locale) })}</p>
+      <p class="paywall-actions">
+        <a class="btn btn-red" href={`/${locale}/unlock/`}>{fmt(ui.buy.cta, { price: priceText(locale) })}</a>
+        <a class="btn btn-outline" href={wegwijsPath(locale)}>{ui.buy.tryFree}</a>
+      </p>
+    </section>
+  )}
+
+  <div class="lockable wegwijs-page">
+    <section class="card card-current">
+      <p class="eyebrow">{W.title} · {fmt(W.unitLabel, { n: u.n })} · {unit} · {of}</p>
+      <div class="term-hero lesson-hero">
+        <span class="tile-wrap" aria-hidden="true"><span class="tile tile-current"><span>{s.n}</span></span></span>
+        <div class="titles">
+          <h1>{title}</h1>
+          {locale !== "nl" && <p class="ww-dutch-title" lang="nl" dir="ltr">{s.title.nl}</p>}
+          <Help text={s.title} locale={locale} open class="help-title" />
+        </div>
+      </div>
+      <p class="ww-level"><span class="ww-level-chip">{s.level}</span> {(W.levels as Record<string, string>)[s.level]}</p>
+      <p class="ww-goal"><strong>{W.goal}</strong> {tx(s.goal, locale)}</p>
+      <Help text={s.goal} locale={locale} />
+      <ReviewBadge review={getReview(key)} locale={locale} />
+    </section>
+
+    <p class="say-row">{helps.map((h) => (
+      <button type="button" class="say-btn help-btn" data-help-switch={h.code} aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" class="help-icon" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg><span>{ui.help.toggle}</span> <span lang={h.lang} dir={h.dir}>{h.name}</span></button>
+    ))}<button type="button" class="say-btn" data-say="dialogue" aria-pressed="false" hidden><Fragment set:html={mic} /><span class="say-label">{ui.say.dialogue}</span></button></p>
+
+    <section class="card">
+      <h2>{W.dialogue}</h2>
+      <div class={s.picture ? "situation-with-pic" : undefined}>
+        {s.picture && <Picture id={s.picture} class="situation-pic" />}
+        <ol class="ww-dialogue">
+          {s.dialogue.map((l) => (
+            <li class="ww-line" data-who={l.who}>
+              <span class="ww-who">{tx(s.speakers[l.who], locale)}</span>
+              <span class="ww-say" dir="ltr">
+                <span class="ww-nl" lang="nl" dir="ltr" data-say-line>{l.text.nl}</span>
+                <button type="button" class="say-mini" data-say="nl" data-say-text={l.text.nl} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button>
+              </span>
+              <Meaning text={l.text} locale={locale} />
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>{W.words}</h2>
+      <ul class="ww-words">
+        {s.words.map((w) => (
+          <li>
+            <span class="ww-say" dir="ltr"><strong class="ww-nl" lang="nl" dir="ltr">{w.nl}</strong><button type="button" class="say-mini" data-say="nl" data-say-text={w.nl} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button></span>
+            <Meaning text={w} locale={locale} />
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>{W.phrases}</h2>
+      <ul class="ww-phrases">
+        {s.phrases.map((p) => (
+          <li>
+            <span class="ww-say" dir="ltr"><span class="ww-nl" lang="nl" dir="ltr">{p.nl}</span><button type="button" class="say-mini" data-say="nl" data-say-text={p.nl.replace(/…/g, "")} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button></span>
+            <Meaning text={p} locale={locale} />
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="card remember">
+      <h2>{W.tip}</h2>
+      <p>{tx(s.tip, locale)}</p>
+      <Help text={s.tip} locale={locale} />
+      {knm.length > 0 && (
+        <p class="u-mt14"><strong>{W.knm}</strong> {knm.map((k, j) => <>{j > 0 && ", "}<a href={k!.href}>{k!.title}</a></>)}</p>
+      )}
+    </section>
+
+    <TermQuiz quiz={quiz} slug={key} locale={locale} intro={fmt(W.quizIntro, { n: quiz.items.length })} passed={W.quizPassed} failed={W.quizFailed} />
+
+    <section class="card next">
+      {next ? (
+        <>
+          <p class="u-m0"><strong>{W.next}</strong> {tx(next.title, locale)}</p>
+          <a class="btn btn-red" href={situationPath(locale, u.id, next.n)}>{ui.lesson.continue}</a>
+        </>
+      ) : (
+        <>
+          <p class="u-m0"><strong>{fmt(W.unitDone, { unit })}</strong></p>
+          <a class="btn btn-red" href={nextUnit ? situationPath(locale, nextUnit.id, 1) : wegwijsPath(locale)}>{nextUnit ? tx(nextUnit.title, locale) : W.toIndex}</a>
+        </>
+      )}
+    </section>
+  </div>
+
+  <script is:inline src={readAloudScript} data-vars={JSON.stringify(ui.say)}></script>
+</BaseLayout>

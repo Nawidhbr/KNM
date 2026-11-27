@@ -1,10 +1,11 @@
-import type { GlossaryEntry, NewsItem, ReviewState, Text, TextList, Theme, ThemeIndex, Topic } from "./schema.ts";
+import type { GlossaryEntry, NewsItem, ReviewState, Text, TextList, Theme, ThemeIndex, Topic, WegwijsUnit } from "./schema.ts";
 import themeData from "../generated/themes.json" with { type: "json" };
 import topicData from "../generated/topics.json" with { type: "json" };
 import glossaryData from "../generated/glossary.json" with { type: "json" };
 import newsData from "../generated/news.json" with { type: "json" };
 import reviewData from "../generated/reviews.json" with { type: "json" };
 import helpData from "../generated/help.json" with { type: "json" };
+import wegwijsData from "../generated/wegwijs.json" with { type: "json" };
 
 export * from "./schema.ts";
 export * from "./bidi.ts";
@@ -48,3 +49,7 @@ export const getReview = (key: string): ReviewState => {
  */
 export const getHelp = (code: string, theme: string): { by: string; date: string } | null | undefined =>
   (helpData as Record<string, Record<string, { by: string; date: string } | null>>)[code]?.[theme];
+
+/** Wegwijs: the units of everyday Dutch, in order. */
+export const getWegwijs = (): WegwijsUnit[] => wegwijsData as WegwijsUnit[];
+export const getWegwijsUnit = (id: string): WegwijsUnit | undefined => getWegwijs().find((u) => u.id === id);

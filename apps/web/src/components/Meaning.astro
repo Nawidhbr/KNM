@@ -1,0 +1,18 @@
+---
+import type { Text } from "@knm/content";
+import { helpFor } from "../config/help";
+import { dirOf } from "../i18n";
+
+/**
+ * The meaning of a Dutch word or sentence in Wegwijs. On a page in another language it is shown in that language;
+ * on a Dutch page it is a help text (config/help.ts), shown only when the reader turned that language on.
+ */
+interface Props { text: Text; locale: string; class?: string }
+const { text, locale } = Astro.props;
+const t = text as Record<string, string | undefined>;
+const own = locale !== "nl" ? t[locale] : undefined;
+const helps = locale === "nl" ? helpFor(locale).filter((h) => t[h.code]) : [];
+---
+
+{own && <span class:list={["meaning", Astro.props.class]} lang={locale === "fa-af" ? "fa-AF" : locale} dir={dirOf(locale)}>{own}</span>}
+{helps.map((h) => <span class:list={["meaning help-tr", Astro.props.class]} data-help-lang={h.code} lang={h.lang} dir={h.dir}>{t[h.code]}</span>)}

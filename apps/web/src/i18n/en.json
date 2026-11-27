@@ -18,7 +18,8 @@
     "themes": "Themes",
     "contact": "Contact",
     "privacy": "Privacy",
-    "exam": "Practice exam"
+    "exam": "Practice exam",
+    "wegwijs": "Wegwijs"
   },
   "header": {
     "search": "Search",
@@ -295,6 +296,10 @@
     "/exam/": {
       "title": "KNM practice exam: 40 questions in 45 minutes",
       "description": "Take a KNM mock exam with practice questions from all themes and a 45-minute clock. See your score per theme and explanations of your mistakes."
+    },
+    "/wegwijs/": {
+      "title": "Everyday Dutch for newcomers: short conversations",
+      "description": "Learn the Dutch you need every day: calling the GP, asking the way, the municipality, shops and school. Short conversations with words and a test."
     }
   },
   "buy": {
@@ -459,11 +464,46 @@
   "say": {
     "lesson": "Read the lesson aloud",
     "question": "Read aloud",
-    "stop": "Stop"
+    "stop": "Stop",
+    "listen": "Listen",
+    "dialogue": "Listen to the conversation"
   },
   "help": {
     "label": "help translation",
     "toggle": "Help translation",
     "setting": "Help translation {lang}"
+  },
+  "wegwijs": {
+    "title": "Wegwijs",
+    "fullTitle": "Wegwijs: everyday Dutch",
+    "description": "Learn the Dutch you need every day: calling the GP, asking the way, shopping, understanding a letter from the municipality. Short conversations with words and a test.",
+    "lead": "Beside the KNM: the Dutch you need every day. Each situation has a short conversation, the key words, sentences you can use, a tip about how things work in the Netherlands and a short test. The Dutch is always shown, with its meaning in English.",
+    "unitLabel": "Part {n}",
+    "situations": "{n} situations",
+    "of": "Situation {n} of {m}",
+    "goal": "After this lesson you can:",
+    "dialogue": "The conversation",
+    "words": "Words",
+    "phrases": "How to say it",
+    "tip": "Good to know",
+    "knm": "More on this for the KNM exam:",
+    "next": "Next situation:",
+    "unitDone": "You have done all situations of {unit}.",
+    "toIndex": "To Wegwijs",
+    "quizIntro": "{n} questions about this situation.",
+    "quizPassed": "Well done!",
+    "quizFailed": "Read the conversation again and try once more.",
+    "seoTitle": "{situation} – everyday Dutch",
+    "unitSeoTitle": "{unit} – Wegwijs: everyday Dutch",
+    "levels": {
+      "A0": "First words",
+      "A1": "Beginner (A1)",
+      "A2": "A bit further (A2)"
+    },
+    "homeTitle": "Wegwijs: everyday Dutch",
+    "homeLead": "Beside the KNM: short conversations for the GP, the municipality, the shop and school, with the words and sentences you need.",
+    "homeCta": "To Wegwijs",
+    "start": "Start with situation 1",
+    "dutchTitle": "In Dutch:"
   }
 }

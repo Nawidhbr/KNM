@@ -73,6 +73,12 @@ const courses = new Map(themes().map((x) => [x.id, x]));
   </ul>
 
   <section class="card practice-exam">
+    <h2>{ui.wegwijs.homeTitle}</h2>
+    <p>{ui.wegwijs.homeLead}</p>
+    <p class="practice-more"><a class="btn btn-outline" href={`/${locale}/wegwijs/`}>{ui.wegwijs.homeCta}</a></p>
+  </section>
+
+  <section class="card practice-exam">
     <h2>{ui.exam.title}</h2>
     <p>{ui.practice.examLead}</p>
     <p class="practice-more">

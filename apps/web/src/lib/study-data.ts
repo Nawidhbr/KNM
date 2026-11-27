@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { themes, trackSteps } from "./course";
+import { units } from "./wegwijs";
 import { needsAccess } from "./offer";
 import progressSource from "./progress.js?raw";
 
@@ -15,7 +16,9 @@ export function studyData(locale: string): { body: string; v: string } {
   if (hit) return hit;
   // The themes that need access, only while selling is on (otherwise every theme is free).
   const paid = themes().filter((x) => needsAccess(x.n)).map((x) => x.id);
-  const data = { path: [], gates: {}, tracks: trackSteps(locale), previews: [], paid };
+  // The same for the units of Wegwijs (everyday Dutch).
+  const paidW = units().filter((x) => needsAccess(x.n)).map((x) => x.id);
+  const data = { path: [], gates: {}, tracks: trackSteps(locale), previews: [], paid, paidW };
   const rules = progressSource.replace(/^export /gm, "");
   const body = `window.__studyVars=${JSON.stringify(data)};\nwindow.__progress=(()=>{${rules}\nreturn { progress, stars, hasAccess, reviewAfter, reviewDue, mergeProgress };})();\n`;
   const out = { body, v: createHash("sha256").update(body).digest("hex").slice(0, 10) };

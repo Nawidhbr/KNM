@@ -39,3 +39,16 @@ test("without a voice for the language there is no button", async ({ page }) => 
   await expect(page.locator('[data-say="lesson"]')).toBeHidden();
   await expect(page.locator(".question .say-btn")).toHaveCount(0);
 });
+
+test("Wegwijs reads the Dutch with a Dutch voice, also on a Dari page", async ({ page }) => {
+  await page.goto("/fa-af/wegwijs/eerste-stappen/1/");
+  // No Dari voice: the page's own reading stays off, the Dutch buttons are there.
+  await expect(page.locator(".question .say-btn")).toHaveCount(0);
+  const word = page.locator(".ww-words .say-mini").first();
+  await expect(word).toBeVisible();
+  await word.click();
+  expect(await page.evaluate(() => (window as any).__said.at(-1))).toBe("de naam");
+  await page.locator('[data-say="dialogue"]').click();
+  const said = await page.evaluate(() => (window as any).__said as string[]);
+  expect(said.at(-1)).toBe("Een beetje. Ik leer elke dag.");
+});

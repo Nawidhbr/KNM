@@ -4,6 +4,7 @@ import PictureLibrary from "../../../components/PictureLibrary.astro";
 import { fmt, localePaths, t } from "../../../i18n";
 import { tx } from "@knm/content";
 import { lessonKey, themePath, themes } from "../../../lib/course";
+import { situationKey, units, wegwijsPath } from "../../../lib/wegwijs";
 import { helpFor } from "../../../config/help";
 import practiceScript from "../../../scripts/practice.js?url";
 import readAloudScript from "../../../scripts/read-aloud.js?url";
@@ -87,6 +88,36 @@ const letters = "ABC";
                 <p class="tikrar-rest muted" hidden><span class="lock-glyph" aria-hidden="true"></span><span data-rest-text></span></p>
               </fieldset>
               <p class="tikrar-go"><a href={themePath(locale, th.id)}>{fmt(P.toBook, { book: tx(th.title, locale) })} <span class="arr" aria-hidden="true">→</span></a></p>
+            </div>
+          </details>
+        ))}
+        {units().map((u) => (
+          <details class="card tikrar-book" data-book={`wegwijs-${u.id}`}>
+            <summary>
+              <span class="tikrar-book-titles">
+                <span class="eyebrow">{ui.wegwijs.title} · {fmt(ui.wegwijs.unitLabel, { n: u.n })}</span>
+                <strong>{tx(u.title, locale)}</strong>
+              </span>
+              <span class="tikrar-book-count" data-book-count data-total={u.situations.length}>{fmt(P.passedOf, { n: "0", m: String(u.situations.length) })}</span>
+            </summary>
+            <div class="tikrar-book-body">
+              <label class="check tikrar-book-all"><input type="checkbox" data-book-all /> <span>{P.selectBook}</span></label>
+              <fieldset class="tikrar-chapter" data-chapter={`wegwijs-${u.id}`}>
+                <legend class="sr-only">{tx(u.title, locale)}</legend>
+                <ul class="tikrar-lessons">
+                  {u.situations.map((s) => (
+                    <li>
+                      <label class="check" data-lesson={situationKey(u.id, s.n)}>
+                        <input type="checkbox" name="lesson" value={situationKey(u.id, s.n)} />
+                        <span class="tikrar-name">{s.n}. {tx(s.title, locale)}</span>
+                        <span class="stars" hidden data-label={ui.quiz.starsLabel}></span>
+                      </label>
+                    </li>
+                  ))}
+                </ul>
+                <p class="tikrar-rest muted" hidden><span class="lock-glyph" aria-hidden="true"></span><span data-rest-text></span></p>
+              </fieldset>
+              <p class="tikrar-go"><a href={`${wegwijsPath(locale)}#${u.id}`}>{fmt(P.toBook, { book: tx(u.title, locale) })} <span class="arr" aria-hidden="true">→</span></a></p>
             </div>
           </details>
         ))}
