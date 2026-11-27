@@ -1,0 +1,387 @@
+{
+  "id": "gezondheid",
+  "n": 2,
+  "title": { "nl": "Gezondheid", "en": "Health", "fa-af": "صحت" },
+  "lead": {
+    "nl": "De huisarts bellen, vertellen wat je hebt, medicijnen halen bij de apotheek en 112 bellen.",
+    "en": "Calling the GP, saying what is wrong, collecting medicine at the pharmacy and calling 112.",
+    "fa-af": "زنگ زدن به داکتر خانوادگی، گفتن اینکه چه مشکلی دارید، گرفتن دوا از دواخانه و زنگ زدن به ۱۱۲."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "De huisarts bellen", "en": "Calling the GP", "fa-af": "زنگ زدن به داکتر خانوادگی" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt de huisarts bellen, zeggen dat je ziek bent en een afspraak maken.",
+        "en": "You can call the GP, say you are ill and make an appointment.",
+        "fa-af": "می‌توانید به داکتر خانوادگی زنگ بزنید، بگویید که مریض هستید و وقت ملاقات بگیرید."
+      },
+      "picture": "doctor",
+      "speakers": [
+        { "nl": "Assistente", "en": "Assistant", "fa-af": "دستیار داکتر" },
+        { "nl": "Karim", "en": "Karim", "fa-af": "کریم" }
+      ],
+      "words": [
+        { "nl": "de huisarts", "en": "the GP (family doctor)", "fa-af": "داکتر خانوادگی" },
+        { "nl": "de assistente", "en": "the (doctor's) assistant", "fa-af": "دستیار" },
+        { "nl": "de geboortedatum", "en": "the date of birth", "fa-af": "تاریخ تولد" },
+        { "nl": "de klacht", "en": "the complaint, symptom", "fa-af": "شکایت، علامت مریضی" },
+        { "nl": "de koorts", "en": "the fever", "fa-af": "تب" },
+        { "nl": "hoesten", "en": "to cough", "fa-af": "سرفه کردن" },
+        { "nl": "ziek", "en": "ill, sick", "fa-af": "مریض" },
+        { "nl": "half vier", "en": "half past three", "fa-af": "سه و نیم" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Huisartsenpraktijk De Linde, goedemorgen. Waarmee kan ik u helpen?", "en": "De Linde GP practice, good morning. How can I help you?", "fa-af": "مطب داکتر خانوادگی د لینده، صبح بخیر. چه کمکی می‌توانم بکنم؟" } },
+        { "who": 1, "text": { "nl": "Goedemorgen. Ik wil graag een afspraak maken. Ik ben ziek.", "en": "Good morning. I would like to make an appointment. I'm ill.", "fa-af": "صبح بخیر. می‌خواهم وقت ملاقات بگیرم. مریض هستم." } },
+        { "who": 0, "text": { "nl": "Wat is uw naam en uw geboortedatum?", "en": "What is your name and date of birth?", "fa-af": "نام و تاریخ تولد شما چیست؟" } },
+        { "who": 1, "text": { "nl": "Karim Haddad. Twaalf mei 1987.", "en": "Karim Haddad. Twelve May 1987.", "fa-af": "کریم حداد. دوازدهم می ۱۹۸۷." } },
+        { "who": 0, "text": { "nl": "Wat zijn uw klachten?", "en": "What are your symptoms?", "fa-af": "چه مشکلی دارید؟" } },
+        { "who": 1, "text": { "nl": "Ik heb al vijf dagen koorts en ik hoest veel.", "en": "I've had a fever for five days and I cough a lot.", "fa-af": "پنج روز است که تب دارم و زیاد سرفه می‌کنم." } },
+        { "who": 0, "text": { "nl": "Kunt u vanmiddag om half vier komen?", "en": "Can you come this afternoon at half past three?", "fa-af": "آیا می‌توانید امروز بعد از ظهر ساعت سه و نیم بیایید؟" } },
+        { "who": 1, "text": { "nl": "Ja, dat kan. Dank u wel.", "en": "Yes, I can. Thank you.", "fa-af": "بلی، می‌توانم. تشکر." } }
+      ],
+      "phrases": [
+        { "nl": "Ik wil graag een afspraak maken.", "en": "I would like to make an appointment.", "fa-af": "می‌خواهم وقت ملاقات بگیرم." },
+        { "nl": "Ik ben ziek.", "en": "I am ill.", "fa-af": "مریض هستم." },
+        { "nl": "Ik heb koorts.", "en": "I have a fever.", "fa-af": "تب دارم." },
+        { "nl": "Kan ik vandaag nog komen?", "en": "Can I still come today?", "fa-af": "آیا امروز می‌توانم بیایم؟" }
+      ],
+      "tip": {
+        "nl": "Bel de huisarts het liefst 's ochtends: dan kun je vaak dezelfde dag nog komen. De assistente vraagt naar je klachten; zo weet ze hoe snel je moet komen. Is het dringend en is de praktijk dicht? Bel dan de huisartsenpost.",
+        "en": "Preferably call the GP in the morning: you can often come the same day. The assistant asks about your symptoms so she knows how soon you need to come. Is it urgent and is the practice closed? Then call the out-of-hours GP service (huisartsenpost).",
+        "fa-af": "بهتر است صبح به داکتر خانوادگی زنگ بزنید: در آن صورت اکثراً همان روز می‌توانید بروید. دستیار دربارۀ مشکل شما می‌پرسد تا بداند که چقدر زود باید بیایید. آیا کار عاجل است و مطب بسته است؟ پس به مرکز داکتر نوکریوال (huisartsenpost) زنگ بزنید."
+      },
+      "knm": ["gezondheid-1", "gezondheid-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-1-1",
+          "prompt": { "nl": "De assistente vraagt: 'Waarmee kan ik u helpen?' Wat zeg je?", "en": "The assistant asks: 'Waarmee kan ik u helpen?' (How can I help you?) What do you say?", "fa-af": "دستیار می‌پرسد: «Waarmee kan ik u helpen?» (چه کمکی می‌توانم بکنم؟) چه می‌گویید؟" },
+          "options": {
+            "nl": ["Ik wil graag een afspraak maken.", "Ik woon in Leeuwarden.", "Ik heb een fiets."],
+            "en": ["Ik wil graag een afspraak maken. (I'd like to make an appointment.)", "Ik woon in Leeuwarden. (I live in Leeuwarden.)", "Ik heb een fiets. (I have a bicycle.)"],
+            "fa-af": ["Ik wil graag een afspraak maken. (می‌خواهم وقت ملاقات بگیرم.)", "Ik woon in Leeuwarden. (در لیواردن زندگی می‌کنم.)", "Ik heb een fiets. (یک بایسکل دارم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je belt voor een afspraak. Dat zeg je meteen: 'Ik wil graag een afspraak maken.'", "en": "You are calling for an appointment, so you say so straight away.", "fa-af": "برای وقت ملاقات زنگ می‌زنید. پس همان اول آن را می‌گویید." }
+        },
+        {
+          "id": "wegwijs-gezondheid-1-2",
+          "prompt": { "nl": "De assistente vraagt naar je geboortedatum. Wat zeg je?", "en": "The assistant asks for your date of birth. What do you say?", "fa-af": "دستیار تاریخ تولد شما را می‌پرسد. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Twaalf mei 1987.", "Karim Haddad.", "Vanmiddag om half vier."],
+            "en": ["Twaalf mei 1987. (12 May 1987.)", "Karim Haddad. (your name)", "Vanmiddag om half vier. (This afternoon at 3.30.)"],
+            "fa-af": ["Twaalf mei 1987. (دوازدهم می ۱۹۸۷.)", "Karim Haddad. (نام شما)", "Vanmiddag om half vier. (امروز بعد از ظهر ساعت سه و نیم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je geboortedatum is de dag waarop je geboren bent. Met je naam en geboortedatum vindt de praktijk jouw gegevens.", "en": "Your date of birth is the day you were born. With your name and date of birth the practice finds your records.", "fa-af": "تاریخ تولد روزی است که به دنیا آمده‌اید. مطب با نام و تاریخ تولد شما دوسیۀ شما را پیدا می‌کند." }
+        },
+        {
+          "id": "wegwijs-gezondheid-1-3",
+          "prompt": { "nl": "Hoe laat is 'half vier'?", "en": "What time is 'half vier'?", "fa-af": "«half vier» چه ساعتی است؟" },
+          "options": {
+            "nl": ["15.30 uur", "16.30 uur", "14.30 uur"],
+            "en": ["15.30 (3.30)", "16.30 (4.30)", "14.30 (2.30)"],
+            "fa-af": ["15.30 (سه و نیم)", "16.30 (چهار و نیم)", "14.30 (دو و نیم)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Half vier is een half uur vóór vier uur: 15.30 uur. Let op: in het Engels zeg je 'half past three'.", "en": "'Half vier' is half an hour before four: 15.30. Careful: in English you say 'half past three'.", "fa-af": "«half vier» یعنی نیم ساعت پیش از ساعت چهار: 15.30. دقت کنید: هالندی‌ها نیم ساعت پیش از ساعت بعدی را می‌گویند." }
+        },
+        {
+          "id": "wegwijs-gezondheid-1-4",
+          "prompt": { "nl": "Waarom vraagt de assistente naar je klachten?", "en": "Why does the assistant ask about your symptoms?", "fa-af": "چرا دستیار دربارۀ مشکل شما می‌پرسد؟" },
+          "options": {
+            "nl": ["Om te weten hoe snel je moet komen.", "Omdat ze nieuwsgierig is.", "Om je een rekening te sturen."],
+            "en": ["To know how soon you need to come.", "Because she is curious.", "To send you a bill."],
+            "fa-af": ["تا بداند که چقدر زود باید بیایید.", "چون کنجکاو است.", "تا برای شما بل بفرستد."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "De assistente is opgeleid om te bepalen hoe dringend het is. Wat je vertelt, blijft geheim.", "en": "The assistant is trained to judge how urgent it is. What you tell her stays confidential.", "fa-af": "دستیار آموزش دیده است که تشخیص دهد کار چقدر عاجل است. آنچه می‌گویید محرمانه می‌ماند." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Bij de huisarts", "en": "At the GP's", "fa-af": "نزد داکتر خانوادگی" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt vertellen wat je klachten zijn, sinds wanneer, en vragen wat je moet doen.",
+        "en": "You can say what your symptoms are, since when, and ask what to do.",
+        "fa-af": "می‌توانید بگویید که چه مشکلی دارید، از چه وقت، و بپرسید که چه کار کنید."
+      },
+      "picture": "doctor",
+      "speakers": [
+        { "nl": "Huisarts", "en": "GP", "fa-af": "داکتر خانوادگی" },
+        { "nl": "Karim", "en": "Karim", "fa-af": "کریم" }
+      ],
+      "words": [
+        { "nl": "de pijn", "en": "the pain", "fa-af": "درد" },
+        { "nl": "de keel", "en": "the throat", "fa-af": "گلو" },
+        { "nl": "het hoofd", "en": "the head", "fa-af": "سر" },
+        { "nl": "de buik", "en": "the belly, stomach", "fa-af": "شکم" },
+        { "nl": "ademhalen", "en": "to breathe", "fa-af": "نفس کشیدن" },
+        { "nl": "ernstig", "en": "serious", "fa-af": "جدی، خطرناک" },
+        { "nl": "het medicijn", "en": "the medicine", "fa-af": "دوا" },
+        { "nl": "beter worden", "en": "to get better", "fa-af": "بهتر شدن، جور شدن" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemiddag, meneer Haddad. Wat kan ik voor u doen?", "en": "Good afternoon, Mr Haddad. What can I do for you?", "fa-af": "روز بخیر آقای حداد. چه کاری برای شما می‌توانم بکنم؟" } },
+        { "who": 1, "text": { "nl": "Ik heb koorts en ik hoest. Mijn keel doet ook pijn.", "en": "I have a fever and a cough. My throat hurts too.", "fa-af": "تب دارم و سرفه می‌کنم. گلویم هم درد می‌کند." } },
+        { "who": 0, "text": { "nl": "Sinds wanneer heeft u dat?", "en": "Since when have you had that?", "fa-af": "از چه وقت این مشکل را دارید؟" } },
+        { "who": 1, "text": { "nl": "Sinds vrijdag. Ik slaap ook slecht.", "en": "Since Friday. I'm also sleeping badly.", "fa-af": "از جمعه. خواب من هم بد است." } },
+        { "who": 0, "text": { "nl": "Ik ga naar uw longen luisteren. Wilt u diep ademhalen?", "en": "I'm going to listen to your lungs. Would you breathe in deeply?", "fa-af": "به شش‌های شما گوش می‌دهم. لطفاً عمیق نفس بکشید." } },
+        { "who": 1, "text": { "nl": "Is het ernstig?", "en": "Is it serious?", "fa-af": "آیا جدی است؟" } },
+        { "who": 0, "text": { "nl": "Nee, het is een virus. Rust goed uit en drink veel water.", "en": "No, it's a virus. Get plenty of rest and drink lots of water.", "fa-af": "نخیر، یک ویروس است. خوب استراحت کنید و زیاد آب بنوشید." } },
+        { "who": 1, "text": { "nl": "Moet ik medicijnen nemen?", "en": "Do I need to take medicine?", "fa-af": "آیا باید دوا بخورم؟" } },
+        { "who": 0, "text": { "nl": "Paracetamol mag. Wordt het na een week niet beter, bel dan opnieuw.", "en": "Paracetamol is fine. If it isn't better after a week, call again.", "fa-af": "پاراستامول می‌توانید بخورید. اگر پس از یک هفته بهتر نشد، دوباره زنگ بزنید." } }
+      ],
+      "phrases": [
+        { "nl": "Mijn … doet pijn.", "en": "My … hurts.", "fa-af": "… من درد می‌کند." },
+        { "nl": "Ik heb hoofdpijn.", "en": "I have a headache.", "fa-af": "سردرد دارم." },
+        { "nl": "Ik heb dit sinds …", "en": "I have had this since …", "fa-af": "این مشکل را از … دارم." },
+        { "nl": "Moet ik medicijnen nemen?", "en": "Do I need to take medicine?", "fa-af": "آیا باید دوا بخورم؟" },
+        { "nl": "Wat moet ik doen als het niet beter wordt?", "en": "What should I do if it doesn't get better?", "fa-af": "اگر بهتر نشد، چه کار کنم؟" }
+      ],
+      "tip": {
+        "nl": "De huisarts vraagt vaak: sinds wanneer, hoe erg, en wat heeft u al geprobeerd? Schrijf je klachten van tevoren op. Je mag iemand meenemen naar de afspraak, en je mag om een tolk vragen. Wat je vertelt, blijft geheim.",
+        "en": "The GP often asks: since when, how bad, and what have you tried? Write your symptoms down beforehand. You may bring someone to the appointment, and you may ask for an interpreter. What you say stays confidential.",
+        "fa-af": "داکتر خانوادگی اکثراً می‌پرسد: از چه وقت، چقدر شدید، و تا حالا چه کاری کرده‌اید؟ مشکلات خود را از قبل بنویسید. می‌توانید کسی را با خود ببرید و می‌توانید ترجمان بخواهید. آنچه می‌گویید محرمانه می‌ماند."
+      },
+      "knm": ["gezondheid-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-2-1",
+          "prompt": { "nl": "Je hebt pijn in je keel. Wat zeg je?", "en": "Your throat hurts. What do you say?", "fa-af": "گلویتان درد می‌کند. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Mijn keel doet pijn.", "Mijn keel is ziek.", "Ik heb een keel."],
+            "en": ["Mijn keel doet pijn. (My throat hurts.)", "Mijn keel is ziek. (My throat is ill.)", "Ik heb een keel. (I have a throat.)"],
+            "fa-af": ["Mijn keel doet pijn. (گلویم درد می‌کند.)", "Mijn keel is ziek. (گلویم مریض است.)", "Ik heb een keel. (من یک گلو دارم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In het Nederlands zeg je: 'Mijn … doet pijn.' Bijvoorbeeld: 'Mijn keel doet pijn.'", "en": "In Dutch you say: 'Mijn … doet pijn.' For example: 'Mijn keel doet pijn.'", "fa-af": "به هالندی می‌گویید: «Mijn … doet pijn.» مثلاً: «Mijn keel doet pijn.»" }
+        },
+        {
+          "id": "wegwijs-gezondheid-2-2",
+          "prompt": { "nl": "De huisarts vraagt: 'Sinds wanneer heeft u dat?' Wat is een goed antwoord?", "en": "The GP asks: 'Sinds wanneer heeft u dat?' (Since when?) What is a good answer?", "fa-af": "داکتر می‌پرسد: «Sinds wanneer heeft u dat?» (از چه وقت؟) جواب خوب کدام است؟" },
+          "options": {
+            "nl": ["Sinds vrijdag.", "Tot vrijdag.", "Om vrijdag."],
+            "en": ["Sinds vrijdag. (Since Friday.)", "Tot vrijdag. (Until Friday.)", "Om vrijdag. (wrong word)"],
+            "fa-af": ["Sinds vrijdag. (از جمعه.)", "Tot vrijdag. (تا جمعه.)", "Om vrijdag. (واژۀ نادرست)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Op 'Sinds wanneer?' antwoord je met 'sinds': 'Sinds vrijdag.'", "en": "You answer 'Sinds wanneer?' with 'sinds': 'Sinds vrijdag.'", "fa-af": "به «Sinds wanneer?» با «sinds» (از) جواب می‌دهید: «Sinds vrijdag.»" }
+        },
+        {
+          "id": "wegwijs-gezondheid-2-3",
+          "prompt": { "nl": "De dokter zegt: 'Rust goed uit.' Wat doe je?", "en": "The doctor says: 'Rust goed uit.' What do you do?", "fa-af": "داکتر می‌گوید: «Rust goed uit.» چه می‌کنید؟" },
+          "options": {
+            "nl": ["Veel slapen en niet hard werken.", "Veel sporten.", "Snel naar je werk gaan."],
+            "en": ["Sleep a lot and don't work hard.", "Do a lot of sport.", "Go to work quickly."],
+            "fa-af": ["زیاد بخوابید و سخت کار نکنید.", "زیاد ورزش کنید.", "زود به کار بروید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Uitrusten betekent: rust nemen, slapen, niet zwaar werken.", "en": "Uitrusten means: rest, sleep, don't do heavy work.", "fa-af": "Uitrusten یعنی: استراحت کردن، خوابیدن، کار سنگین نکردن." }
+        },
+        {
+          "id": "wegwijs-gezondheid-2-4",
+          "prompt": { "nl": "De huisarts zegt: 'Wordt het na een week niet beter, bel dan opnieuw.' Wat betekent dat?", "en": "The GP says: 'Wordt het na een week niet beter, bel dan opnieuw.' What does that mean?", "fa-af": "داکتر می‌گوید: «Wordt het na een week niet beter, bel dan opnieuw.» این یعنی چه؟" },
+          "options": {
+            "nl": ["Als je na een week nog ziek bent, bel je weer.", "Je moet elke dag bellen.", "Je mag niet meer bellen."],
+            "en": ["If you are still ill after a week, you call again.", "You must call every day.", "You may not call again."],
+            "fa-af": ["اگر پس از یک هفته هنوز مریض هستید، دوباره زنگ می‌زنید.", "باید هر روز زنگ بزنید.", "دیگر نباید زنگ بزنید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Opnieuw bellen betekent nog een keer bellen. Dat doe je als je na een week niet beter bent.", "en": "Opnieuw bellen means calling again. You do that if you are not better after a week.", "fa-af": "Opnieuw bellen یعنی دوباره زنگ زدن. این کار را می‌کنید اگر پس از یک هفته بهتر نشده باشید." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Bij de apotheek", "en": "At the pharmacy", "fa-af": "در دواخانه" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt medicijnen ophalen en vragen hoe je ze moet gebruiken.",
+        "en": "You can collect medicine and ask how to use it.",
+        "fa-af": "می‌توانید دوا بگیرید و بپرسید که چطور باید آن را استفاده کنید."
+      },
+      "picture": "pharmacy",
+      "speakers": [
+        { "nl": "Medewerker apotheek", "en": "Pharmacy assistant", "fa-af": "کارمند دواخانه" },
+        { "nl": "Amina", "en": "Amina", "fa-af": "امینه" }
+      ],
+      "words": [
+        { "nl": "de apotheek", "en": "the pharmacy", "fa-af": "دواخانه" },
+        { "nl": "het recept", "en": "the prescription", "fa-af": "نسخه" },
+        { "nl": "de tablet", "en": "the tablet, pill", "fa-af": "تابلیت، قرص" },
+        { "nl": "innemen", "en": "to take (medicine)", "fa-af": "خوردن (دوا)" },
+        { "nl": "per dag", "en": "a day, per day", "fa-af": "در روز" },
+        { "nl": "na het eten", "en": "after meals", "fa-af": "بعد از غذا" },
+        { "nl": "de bijsluiter", "en": "the package leaflet", "fa-af": "ورقۀ راهنمای دوا" },
+        { "nl": "de zorgverzekering", "en": "the health insurance", "fa-af": "بیمۀ صحی" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemiddag. Komt u medicijnen ophalen?", "en": "Good afternoon. Have you come to collect medicine?", "fa-af": "روز بخیر. آیا برای گرفتن دوا آمده‌اید؟" } },
+        { "who": 1, "text": { "nl": "Ja, de huisarts heeft een recept gestuurd. Ik ben Amina Yusuf.", "en": "Yes, the GP has sent a prescription. I'm Amina Yusuf.", "fa-af": "بلی، داکتر خانوادگی نسخه فرستاده است. من امینه یوسف هستم." } },
+        { "who": 0, "text": { "nl": "Wat is uw geboortedatum?", "en": "What is your date of birth?", "fa-af": "تاریخ تولد شما چیست؟" } },
+        { "who": 1, "text": { "nl": "Drie maart 1995.", "en": "Third of March 1995.", "fa-af": "سوم مارچ ۱۹۹۵." } },
+        { "who": 0, "text": { "nl": "Hier zijn uw tabletten. Neem drie keer per dag één tablet, na het eten.", "en": "Here are your tablets. Take one tablet three times a day, after meals.", "fa-af": "این هم تابلیت‌های شما. روزی سه بار یک تابلیت بخورید، بعد از غذا." } },
+        { "who": 1, "text": { "nl": "Drie keer per dag. Mag ik ze met melk innemen?", "en": "Three times a day. May I take them with milk?", "fa-af": "روزی سه بار. آیا می‌توانم آن‌ها را با شیر بخورم؟" } },
+        { "who": 0, "text": { "nl": "Liever met water. En niet samen met alcohol.", "en": "Preferably with water. And not together with alcohol.", "fa-af": "بهتر است با آب. و نه همراه با الکول." } },
+        { "who": 1, "text": { "nl": "Moet ik betalen?", "en": "Do I have to pay?", "fa-af": "آیا باید پول بپردازم؟" } },
+        { "who": 0, "text": { "nl": "Nee, dit betaalt uw zorgverzekering.", "en": "No, your health insurance pays for this.", "fa-af": "نخیر، این را بیمۀ صحی شما می‌پردازد." } }
+      ],
+      "phrases": [
+        { "nl": "Ik kom mijn medicijnen ophalen.", "en": "I've come to collect my medicine.", "fa-af": "آمده‌ام دوای خود را بگیرم." },
+        { "nl": "Hoe vaak moet ik dit innemen?", "en": "How often should I take this?", "fa-af": "چند بار باید این را بخورم؟" },
+        { "nl": "Mag ik dit samen met … gebruiken?", "en": "May I use this together with …?", "fa-af": "آیا می‌توانم این را همراه با … استفاده کنم؟" },
+        { "nl": "Kunt u het nog een keer uitleggen?", "en": "Could you explain it once more?", "fa-af": "آیا می‌توانید یک بار دیگر توضیح دهید؟" }
+      ],
+      "tip": {
+        "nl": "Medicijnen op recept haal je bij de apotheek. Een pijnstiller zoals paracetamol koop je ook bij de drogist of de supermarkt. Lees de bijsluiter: daarin staat hoe je het medicijn gebruikt. Twijfel je? Vraag het aan de apotheek.",
+        "en": "You collect prescription medicine at the pharmacy. A painkiller such as paracetamol you can also buy at a chemist (drogist) or the supermarket. Read the package leaflet: it says how to use the medicine. In doubt? Ask the pharmacy.",
+        "fa-af": "دواهای نسخه‌ای را از دواخانه می‌گیرید. دوای ضد درد مانند پاراستامول را از دکان دوا و لوازم آرایشی (drogist) یا سوپرمارکیت هم می‌خرید. ورقۀ راهنمای دوا (bijsluiter) را بخوانید: در آن نوشته شده که دوا را چطور استفاده کنید. شک دارید؟ از دواخانه بپرسید."
+      },
+      "knm": ["gezondheid-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-3-1",
+          "prompt": { "nl": "'Neem drie keer per dag één tablet.' Hoeveel tabletten neem je op een dag?", "en": "'Neem drie keer per dag één tablet.' How many tablets do you take in a day?", "fa-af": "«Neem drie keer per dag één tablet.» در یک روز چند تابلیت می‌خورید؟" },
+          "options": {
+            "nl": ["Drie", "Eén", "Zes"],
+            "en": ["Drie (three)", "Eén (one)", "Zes (six)"],
+            "fa-af": ["Drie (سه)", "Eén (یک)", "Zes (شش)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Drie keer per dag één tablet is samen drie tabletten per dag.", "en": "One tablet three times a day makes three tablets a day.", "fa-af": "روزی سه بار یک تابلیت، روی هم سه تابلیت در روز است." }
+        },
+        {
+          "id": "wegwijs-gezondheid-3-2",
+          "prompt": { "nl": "Wat is een bijsluiter?", "en": "What is a 'bijsluiter'?", "fa-af": "«bijsluiter» چیست؟" },
+          "options": {
+            "nl": ["Een papier bij het medicijn met uitleg.", "Een rekening van de apotheek.", "Een afspraak met de huisarts."],
+            "en": ["A leaflet with the medicine explaining it.", "A bill from the pharmacy.", "An appointment with the GP."],
+            "fa-af": ["ورقه‌ای همراه دوا با توضیحات.", "بل دواخانه.", "وقت ملاقات با داکتر خانوادگی."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In de bijsluiter staat hoe je het medicijn gebruikt en waar je op moet letten.", "en": "The leaflet says how to use the medicine and what to watch out for.", "fa-af": "در ورقۀ راهنما نوشته شده که دوا را چطور استفاده کنید و به چه چیزی توجه کنید." }
+        },
+        {
+          "id": "wegwijs-gezondheid-3-3",
+          "prompt": { "nl": "Je weet niet hoe vaak je het medicijn moet nemen. Wat vraag je?", "en": "You don't know how often to take the medicine. What do you ask?", "fa-af": "نمی‌دانید چند بار باید دوا را بخورید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Hoe vaak moet ik dit innemen?", "Hoe heet dit medicijn?", "Waar is de apotheek?"],
+            "en": ["Hoe vaak moet ik dit innemen? (How often should I take this?)", "Hoe heet dit medicijn? (What is this medicine called?)", "Waar is de apotheek? (Where is the pharmacy?)"],
+            "fa-af": ["Hoe vaak moet ik dit innemen? (چند بار باید این را بخورم؟)", "Hoe heet dit medicijn? (نام این دوا چیست؟)", "Waar is de apotheek? (دواخانه کجاست؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Hoe vaak' vraagt naar het aantal keer.", "en": "'Hoe vaak' asks how many times.", "fa-af": "«Hoe vaak» دربارۀ تعداد دفعات می‌پرسد." }
+        },
+        {
+          "id": "wegwijs-gezondheid-3-4",
+          "prompt": { "nl": "Wat betekent 'na het eten'?", "en": "What does 'na het eten' mean?", "fa-af": "«na het eten» یعنی چه؟" },
+          "options": {
+            "nl": ["Als je klaar bent met eten.", "Voordat je eet.", "In plaats van eten."],
+            "en": ["When you have finished eating.", "Before you eat.", "Instead of eating."],
+            "fa-af": ["وقتی غذا خوردن تمام شد.", "پیش از غذا.", "به جای غذا."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Na betekent: daarna. Voor betekent: daarvoor.", "en": "Na means after. Voor means before.", "fa-af": "Na یعنی بعد. Voor یعنی پیش." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "112 bellen", "en": "Calling 112", "fa-af": "زنگ زدن به ۱۱۲" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je weet wanneer je 112 belt en je kunt zeggen wat er is en waar je bent.",
+        "en": "You know when to call 112 and you can say what has happened and where you are.",
+        "fa-af": "می‌دانید که چه وقت به ۱۱۲ زنگ بزنید و می‌توانید بگویید که چه شده و کجا هستید."
+      },
+      "picture": "ambulance",
+      "speakers": [
+        { "nl": "Meldkamer", "en": "Emergency operator", "fa-af": "مرکز اضطراری" },
+        { "nl": "Omar", "en": "Omar", "fa-af": "عمر" }
+      ],
+      "words": [
+        { "nl": "het noodgeval", "en": "the emergency", "fa-af": "حالت اضطراری" },
+        { "nl": "de ambulance", "en": "the ambulance", "fa-af": "امبولانس" },
+        { "nl": "de politie", "en": "the police", "fa-af": "پولیس" },
+        { "nl": "de brandweer", "en": "the fire brigade", "fa-af": "اطفائیه" },
+        { "nl": "het adres", "en": "the address", "fa-af": "آدرس" },
+        { "nl": "vallen", "en": "to fall", "fa-af": "افتادن" },
+        { "nl": "ademen", "en": "to breathe", "fa-af": "نفس کشیدن" },
+        { "nl": "ophangen", "en": "to hang up", "fa-af": "تیلفون را قطع کردن" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "112, welke hulpdienst heeft u nodig?", "en": "112, which emergency service do you need?", "fa-af": "۱۱۲، به کدام خدمت اضطراری ضرورت دارید؟" } },
+        { "who": 1, "text": { "nl": "Een ambulance! Mijn buurman is gevallen. Hij beweegt niet.", "en": "An ambulance! My neighbour has fallen. He isn't moving.", "fa-af": "امبولانس! همسایه‌ام افتاده است. حرکت نمی‌کند." } },
+        { "who": 0, "text": { "nl": "Wat is het adres?", "en": "What is the address?", "fa-af": "آدرس چیست؟" } },
+        { "who": 1, "text": { "nl": "Stationsstraat 12 in Assen.", "en": "Stationsstraat 12 in Assen.", "fa-af": "Stationsstraat شمارۀ ۱۲ در آسن." } },
+        { "who": 0, "text": { "nl": "Ademt hij nog?", "en": "Is he still breathing?", "fa-af": "آیا هنوز نفس می‌کشد؟" } },
+        { "who": 1, "text": { "nl": "Ja, hij ademt, maar hij praat niet.", "en": "Yes, he is breathing, but he isn't talking.", "fa-af": "بلی، نفس می‌کشد، ولی حرف نمی‌زند." } },
+        { "who": 0, "text": { "nl": "De ambulance komt eraan. Blijf bij hem en hang niet op.", "en": "The ambulance is on its way. Stay with him and don't hang up.", "fa-af": "امبولانس در راه است. نزد او بمانید و تیلفون را قطع نکنید." } },
+        { "who": 1, "text": { "nl": "Goed. Ik blijf bij hem.", "en": "All right. I'll stay with him.", "fa-af": "خوب. نزد او می‌مانم." } }
+      ],
+      "phrases": [
+        { "nl": "Ik heb een ambulance nodig.", "en": "I need an ambulance.", "fa-af": "به امبولانس ضرورت دارم." },
+        { "nl": "Het adres is …", "en": "The address is …", "fa-af": "آدرس … است." },
+        { "nl": "Er is brand.", "en": "There is a fire.", "fa-af": "آتش‌سوزی است." },
+        { "nl": "Ik spreek weinig Nederlands. Spreekt u Engels?", "en": "I speak little Dutch. Do you speak English?", "fa-af": "کم هالندی صحبت می‌کنم. آیا انگلیسی صحبت می‌کنید؟" }
+      ],
+      "tip": {
+        "nl": "Bel 112 alleen als iemands leven in gevaar is, bij brand of bij een misdrijf dat nu gebeurt. Wel politie nodig, maar geen spoed? Bel 0900-8844. Zeg bij 112 eerst waar je bent; zoek je adres op als je het niet weet.",
+        "en": "Call 112 only when someone's life is in danger, for a fire or a crime happening now. Need the police but it isn't urgent? Call 0900-8844. When calling 112, first say where you are; look up your address if you don't know it.",
+        "fa-af": "تنها وقتی به ۱۱۲ زنگ بزنید که زندگی کسی در خطر است، در آتش‌سوزی یا در جرمی که همین حالا اتفاق می‌افتد. به پولیس ضرورت دارید ولی عاجل نیست؟ به 0900-8844 زنگ بزنید. در تماس با ۱۱۲ اول بگویید که کجا هستید؛ اگر آدرس خود را نمی‌دانید، آن را پیدا کنید."
+      },
+      "knm": ["gezondheid-4", "instanties-7"],
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-4-1",
+          "prompt": { "nl": "Je buurman valt en ademt niet goed. Welk nummer bel je?", "en": "Your neighbour falls and isn't breathing properly. Which number do you call?", "fa-af": "همسایۀ شما می‌افتد و خوب نفس نمی‌کشد. به کدام شماره زنگ می‌زنید؟" },
+          "options": {
+            "nl": ["112", "0900-8844", "9292"],
+            "en": ["112", "0900-8844 (police, not urgent)", "9292 (public transport)"],
+            "fa-af": ["112", "0900-8844 (پولیس، غیر عاجل)", "9292 (ترانسپورت عامه)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Als iemands leven in gevaar is, bel je 112.", "en": "When someone's life is in danger, you call 112.", "fa-af": "وقتی زندگی کسی در خطر است، به ۱۱۲ زنگ می‌زنید." }
+        },
+        {
+          "id": "wegwijs-gezondheid-4-2",
+          "prompt": { "nl": "De meldkamer vraagt: 'Wat is het adres?' Wat zeg je?", "en": "The operator asks: 'Wat is het adres?' What do you say?", "fa-af": "مرکز اضطراری می‌پرسد: «Wat is het adres?» چه می‌گویید؟" },
+          "options": {
+            "nl": ["Stationsstraat 12 in Assen.", "Mijn buurman is gevallen.", "Ik heet Omar."],
+            "en": ["Stationsstraat 12 in Assen. (the address)", "Mijn buurman is gevallen. (My neighbour has fallen.)", "Ik heet Omar. (My name is Omar.)"],
+            "fa-af": ["Stationsstraat 12 in Assen. (آدرس)", "Mijn buurman is gevallen. (همسایه‌ام افتاده است.)", "Ik heet Omar. (نام من عمر است.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Het adres is de straat, het huisnummer en de plaats. Daar komt de ambulance naartoe.", "en": "The address is the street, house number and town. That's where the ambulance goes.", "fa-af": "آدرس یعنی نام سرک، شمارۀ خانه و نام شهر. امبولانس به همان‌جا می‌آید." }
+        },
+        {
+          "id": "wegwijs-gezondheid-4-3",
+          "prompt": { "nl": "Wat betekent 'Hang niet op'?", "en": "What does 'Hang niet op' mean?", "fa-af": "«Hang niet op» یعنی چه؟" },
+          "options": {
+            "nl": ["Stop het gesprek niet.", "Bel later terug.", "Ga naar huis."],
+            "en": ["Don't end the call.", "Call back later.", "Go home."],
+            "fa-af": ["تماس را قطع نکنید.", "بعداً دوباره زنگ بزنید.", "به خانه بروید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Ophangen is een telefoongesprek beëindigen. De meldkamer wil met je verbonden blijven.", "en": "Ophangen is ending a phone call. The operator wants to stay on the line with you.", "fa-af": "Ophangen یعنی قطع کردن تماس تیلفونی. مرکز اضطراری می‌خواهد با شما در تماس بماند." }
+        },
+        {
+          "id": "wegwijs-gezondheid-4-4",
+          "prompt": { "nl": "Je fiets is gestolen, maar er is geen gevaar. Wat bel je?", "en": "Your bicycle has been stolen, but there is no danger. What do you call?", "fa-af": "بایسکل شما دزدی شده، ولی خطری نیست. به کجا زنگ می‌زنید؟" },
+          "options": {
+            "nl": ["0900-8844, de politie zonder spoed.", "112", "De huisarts"],
+            "en": ["0900-8844, the police without urgency.", "112", "The GP"],
+            "fa-af": ["0900-8844، پولیس بدون عجله.", "112", "داکتر خانوادگی"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Geen spoed, wel politie nodig: bel 0900-8844. 112 is alleen voor spoed.", "en": "Police needed but no urgency: call 0900-8844. 112 is only for emergencies.", "fa-af": "به پولیس ضرورت دارید ولی عاجل نیست: به 0900-8844 زنگ بزنید. ۱۱۲ تنها برای حالت عاجل است." }
+        }
+      ]
+    }
+  ]
+}

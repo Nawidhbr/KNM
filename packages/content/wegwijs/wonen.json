@@ -1,0 +1,385 @@
+{
+  "id": "wonen",
+  "n": 3,
+  "title": { "nl": "Wonen", "en": "Housing", "fa-af": "مسکن" },
+  "lead": {
+    "nl": "Kennismaken met de buren, een reparatie melden, afval wegbrengen en een brief over je huur begrijpen.",
+    "en": "Meeting the neighbours, reporting a repair, getting rid of waste and understanding a letter about your rent.",
+    "fa-af": "آشنا شدن با همسایه‌ها، اطلاع دادن ترمیم، انداختن کثافات و فهمیدن نامه‌ای دربارۀ کرایۀ خانه."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "Kennismaken met de buren", "en": "Meeting the neighbours", "fa-af": "آشنا شدن با همسایه‌ها" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt je voorstellen aan je buren en iets vragen over de straat.",
+        "en": "You can introduce yourself to your neighbours and ask something about the street.",
+        "fa-af": "می‌توانید خود را به همسایه‌ها معرفی کنید و دربارۀ کوچه چیزی بپرسید."
+      },
+      "picture": "home",
+      "speakers": [
+        { "nl": "Buurvrouw", "en": "Neighbour", "fa-af": "همسایه (زن)" },
+        { "nl": "Tesfay", "en": "Tesfay", "fa-af": "تسفای" }
+      ],
+      "words": [
+        { "nl": "de buurman, de buurvrouw", "en": "the neighbour (man, woman)", "fa-af": "همسایه (مرد، زن)" },
+        { "nl": "hiernaast", "en": "next door", "fa-af": "خانۀ پهلو" },
+        { "nl": "nieuw", "en": "new", "fa-af": "نو، جدید" },
+        { "nl": "aanbellen", "en": "to ring the doorbell", "fa-af": "زنگ دروازه را زدن" },
+        { "nl": "aardig", "en": "kind, nice", "fa-af": "مهربان" },
+        { "nl": "de container", "en": "the (waste) bin", "fa-af": "سطل بزرگ کثافات" },
+        { "nl": "ophalen", "en": "to collect", "fa-af": "جمع کردن، بردن" },
+        { "nl": "de wijk", "en": "the neighbourhood", "fa-af": "محله" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Hallo! Bent u de nieuwe buurman?", "en": "Hello! Are you the new neighbour?", "fa-af": "سلام! آیا شما همسایۀ نو هستید؟" } },
+        { "who": 1, "text": { "nl": "Ja, ik ben Tesfay. Ik woon sinds vorige week op nummer 14.", "en": "Yes, I'm Tesfay. I've lived at number 14 since last week.", "fa-af": "بلی، من تسفای هستم. از هفتۀ گذشته در شمارۀ ۱۴ زندگی می‌کنم." } },
+        { "who": 0, "text": { "nl": "Welkom in de straat! Ik ben Ineke. Ik woon hiernaast.", "en": "Welcome to the street! I'm Ineke. I live next door.", "fa-af": "به کوچه خوش آمدید! من اینکه هستم. در خانۀ پهلو زندگی می‌کنم." } },
+        { "who": 1, "text": { "nl": "Leuk u te ontmoeten. Woont u hier al lang?", "en": "Nice to meet you. Have you lived here long?", "fa-af": "از دیدن شما خوشحالم. آیا مدت زیادی است که این‌جا زندگی می‌کنید؟" } },
+        { "who": 0, "text": { "nl": "Al twintig jaar. Als u iets nodig heeft, kunt u bij mij aanbellen.", "en": "Twenty years now. If you need anything, you can ring my bell.", "fa-af": "بیست سال است. اگر چیزی لازم داشتید، می‌توانید زنگ دروازۀ مرا بزنید." } },
+        { "who": 1, "text": { "nl": "Dank u wel, dat is aardig. Wanneer wordt het afval opgehaald?", "en": "Thank you, that's kind. When is the rubbish collected?", "fa-af": "تشکر، لطف دارید. کثافات چه وقت برده می‌شود؟" } },
+        { "who": 0, "text": { "nl": "De groene container op dinsdag, de grijze op vrijdag.", "en": "The green bin on Tuesday, the grey one on Friday.", "fa-af": "سطل سبز روز سه‌شنبه، سطل خاکستری روز جمعه." } },
+        { "who": 1, "text": { "nl": "Dank u. Tot ziens!", "en": "Thank you. Goodbye!", "fa-af": "تشکر. خدا حافظ!" } }
+      ],
+      "phrases": [
+        { "nl": "Ik ben uw nieuwe buurman.", "en": "I'm your new neighbour (man).", "fa-af": "من همسایۀ نو شما هستم." },
+        { "nl": "Ik woon op nummer …", "en": "I live at number …", "fa-af": "من در شمارۀ … زندگی می‌کنم." },
+        { "nl": "Leuk u te ontmoeten.", "en": "Nice to meet you.", "fa-af": "از دیدن شما خوشحالم." },
+        { "nl": "Wanneer wordt het afval opgehaald?", "en": "When is the rubbish collected?", "fa-af": "کثافات چه وقت برده می‌شود؟" }
+      ],
+      "tip": {
+        "nl": "Veel Nederlanders vinden het prettig als nieuwe buren zich even voorstellen. Houd rekening met elkaar: 's avonds laat is het meestal stil in de straat. Heb je last van je buren? Praat er eerst rustig over. Komen jullie er niet uit, dan kan buurtbemiddeling helpen.",
+        "en": "Many Dutch people like it when new neighbours briefly introduce themselves. Be considerate: late in the evening the street is usually quiet. Bothered by your neighbours? First talk about it calmly. If you can't sort it out, neighbourhood mediation (buurtbemiddeling) can help.",
+        "fa-af": "بسیاری از هالندی‌ها خوش دارند که همسایه‌های نو خود را کوتاه معرفی کنند. مراعات یکدیگر را بکنید: شب‌ها دیروقت معمولاً کوچه آرام است. از همسایه‌ها اذیت می‌شوید؟ اول با آرامش با آن‌ها صحبت کنید. اگر به نتیجه نرسیدید، میانجی‌گری محله (buurtbemiddeling) می‌تواند کمک کند."
+      },
+      "knm": ["omgangsvormen-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-1-1",
+          "prompt": { "nl": "Je bent net verhuisd. Wat zeg je tegen de buurvrouw?", "en": "You have just moved. What do you say to the neighbour?", "fa-af": "تازه خانه عوض کرده‌اید. به همسایه چه می‌گویید؟" },
+          "options": {
+            "nl": ["Hallo, ik ben uw nieuwe buurman.", "Hallo, waar is de huisarts?", "Hallo, ik ben ziek."],
+            "en": ["Hallo, ik ben uw nieuwe buurman. (Hello, I'm your new neighbour.)", "Hallo, waar is de huisarts? (Hello, where is the GP?)", "Hallo, ik ben ziek. (Hello, I'm ill.)"],
+            "fa-af": ["Hallo, ik ben uw nieuwe buurman. (سلام، من همسایۀ نو شما هستم.)", "Hallo, waar is de huisarts? (سلام، داکتر خانوادگی کجاست؟)", "Hallo, ik ben ziek. (سلام، من مریض هستم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je stelt je voor als nieuwe buurman of buurvrouw.", "en": "You introduce yourself as the new neighbour.", "fa-af": "خود را به عنوان همسایۀ نو معرفی می‌کنید." }
+        },
+        {
+          "id": "wegwijs-wonen-1-2",
+          "prompt": { "nl": "'Ik woon hiernaast.' Wat betekent dat?", "en": "'Ik woon hiernaast.' What does that mean?", "fa-af": "«Ik woon hiernaast.» یعنی چه؟" },
+          "options": {
+            "nl": ["In het huis naast jou.", "In een andere stad.", "Boven de winkel."],
+            "en": ["In the house next to you.", "In another town.", "Above the shop."],
+            "fa-af": ["در خانۀ پهلوی شما.", "در شهر دیگر.", "بالای دکان."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Hiernaast is het huis direct naast dit huis.", "en": "Hiernaast is the house right next to this one.", "fa-af": "Hiernaast یعنی خانه‌ای که درست پهلوی این خانه است." }
+        },
+        {
+          "id": "wegwijs-wonen-1-3",
+          "prompt": { "nl": "Je wilt weten wanneer het afval wordt opgehaald. Wat vraag je?", "en": "You want to know when the rubbish is collected. What do you ask?", "fa-af": "می‌خواهید بدانید کثافات چه وقت برده می‌شود. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Wanneer wordt het afval opgehaald?", "Waar is het afval?", "Wie is het afval?"],
+            "en": ["Wanneer wordt het afval opgehaald? (When is the rubbish collected?)", "Waar is het afval? (Where is the rubbish?)", "Wie is het afval? (Who is the rubbish?)"],
+            "fa-af": ["Wanneer wordt het afval opgehaald? (کثافات چه وقت برده می‌شود؟)", "Waar is het afval? (کثافات کجاست؟)", "Wie is het afval? (کثافات کیست؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Naar een tijd vraag je met 'wanneer'.", "en": "You ask about a time with 'wanneer' (when).", "fa-af": "دربارۀ وقت با «wanneer» (چه وقت) می‌پرسید." }
+        },
+        {
+          "id": "wegwijs-wonen-1-4",
+          "prompt": { "nl": "Je buren maken elke avond veel lawaai. Wat doe je eerst?", "en": "Your neighbours make a lot of noise every evening. What do you do first?", "fa-af": "همسایه‌های شما هر شب زیاد سر و صدا می‌کنند. اول چه کاری می‌کنید؟" },
+          "options": {
+            "nl": ["Er rustig met ze over praten.", "Meteen 112 bellen.", "Zelf nog hardere muziek draaien."],
+            "en": ["Talk to them about it calmly.", "Call 112 straight away.", "Play even louder music yourself."],
+            "fa-af": ["با آرامش با آن‌ها صحبت می‌کنم.", "فوراً به ۱۱۲ زنگ می‌زنم.", "خودم موسیقی بلندتری می‌گذارم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Eerst rustig praten. Lukt dat niet, dan kan buurtbemiddeling helpen. 112 is alleen voor spoed.", "en": "Talk calmly first. If that fails, neighbourhood mediation can help. 112 is only for emergencies.", "fa-af": "اول با آرامش صحبت کنید. اگر نشد، میانجی‌گری محله می‌تواند کمک کند. ۱۱۲ تنها برای حالت عاجل است." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Een reparatie melden", "en": "Reporting a repair", "fa-af": "اطلاع دادن ترمیم" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt zeggen wat er kapot is in je huis en een afspraak maken met een monteur.",
+        "en": "You can say what is broken in your home and arrange a visit from a repairer.",
+        "fa-af": "می‌توانید بگویید که در خانۀ شما چه چیزی خراب است و با یک مستری وقت بگیرید."
+      },
+      "picture": "plug",
+      "speakers": [
+        { "nl": "Woningcorporatie", "en": "Housing association", "fa-af": "شرکت مسکن" },
+        { "nl": "Nadia", "en": "Nadia", "fa-af": "نادیه" }
+      ],
+      "words": [
+        { "nl": "de verwarming", "en": "the heating", "fa-af": "سیستم گرمایش" },
+        { "nl": "kapot", "en": "broken", "fa-af": "خراب" },
+        { "nl": "het doet het niet", "en": "it doesn't work", "fa-af": "کار نمی‌کند" },
+        { "nl": "de reparatie", "en": "the repair", "fa-af": "ترمیم" },
+        { "nl": "de monteur", "en": "the repairer, mechanic", "fa-af": "مستری" },
+        { "nl": "lekken", "en": "to leak", "fa-af": "چکه کردن" },
+        { "nl": "de verhuurder", "en": "the landlord", "fa-af": "مالک خانه" },
+        { "nl": "thuis zijn", "en": "to be at home", "fa-af": "در خانه بودن" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Woningcorporatie Thuis, met Jeroen. Waar gaat het over?", "en": "Thuis housing association, Jeroen speaking. What is it about?", "fa-af": "شرکت مسکن تویس، یرون صحبت می‌کند. موضوع چیست؟" } },
+        { "who": 1, "text": { "nl": "Goedemorgen. Mijn verwarming doet het niet. Het is koud in huis.", "en": "Good morning. My heating isn't working. It's cold in the house.", "fa-af": "صبح بخیر. گرمایش خانه‌ام کار نمی‌کند. خانه سرد است." } },
+        { "who": 0, "text": { "nl": "Wat is uw adres?", "en": "What is your address?", "fa-af": "آدرس شما چیست؟" } },
+        { "who": 1, "text": { "nl": "Kerkstraat 5 in Groningen.", "en": "Kerkstraat 5 in Groningen.", "fa-af": "Kerkstraat شمارۀ ۵ در خرونینگن." } },
+        { "who": 0, "text": { "nl": "Sinds wanneer werkt de verwarming niet?", "en": "Since when has the heating not worked?", "fa-af": "از چه وقت گرمایش کار نمی‌کند؟" } },
+        { "who": 1, "text": { "nl": "Sinds gisteravond. Ik heb kleine kinderen.", "en": "Since last night. I have small children.", "fa-af": "از دیشب. اطفال خورد دارم." } },
+        { "who": 0, "text": { "nl": "Ik stuur morgenochtend een monteur. Bent u thuis tussen acht en twaalf?", "en": "I'll send a repairer tomorrow morning. Are you at home between eight and twelve?", "fa-af": "فردا صبح یک مستری می‌فرستم. آیا بین ساعت هشت و دوازده در خانه هستید؟" } },
+        { "who": 1, "text": { "nl": "Ja, dan ben ik thuis. Dank u wel.", "en": "Yes, I'll be home then. Thank you.", "fa-af": "بلی، آن وقت در خانه هستم. تشکر." } }
+      ],
+      "phrases": [
+        { "nl": "… is kapot.", "en": "… is broken.", "fa-af": "… خراب است." },
+        { "nl": "… doet het niet.", "en": "… doesn't work.", "fa-af": "… کار نمی‌کند." },
+        { "nl": "Er lekt water.", "en": "Water is leaking.", "fa-af": "آب چکه می‌کند." },
+        { "nl": "Wanneer komt de monteur?", "en": "When is the repairer coming?", "fa-af": "مستری چه وقت می‌آید؟" }
+      ],
+      "tip": {
+        "nl": "Huur je een huis? Grote reparaties, zoals de cv-ketel, zijn voor de verhuurder. Kleine dingen, zoals een lamp of een kraanleertje, doe je zelf. Meld een probleem op tijd, ook als het nog klein is. Vaak kan dat ook via de website of de app van je verhuurder.",
+        "en": "Renting? Big repairs, such as the boiler, are for the landlord. Small things, such as a light bulb or a tap washer, you do yourself. Report a problem in time, even while it is small. Often you can do so on your landlord's website or app.",
+        "fa-af": "خانه کرایه دارید؟ ترمیمات بزرگ، مانند دیگ گرمایش، به عهدۀ مالک خانه است. چیزهای کوچک، مانند گروپ یا واشر شیر آب، را خودتان درست می‌کنید. مشکل را به وقتش اطلاع دهید، حتی اگر هنوز کوچک است. اکثراً این کار از طریق ویب‌سایت یا اپلیکیشن مالک خانه هم ممکن است."
+      },
+      "knm": ["wonen-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-2-1",
+          "prompt": { "nl": "Je verwarming werkt niet. Wat zeg je?", "en": "Your heating isn't working. What do you say?", "fa-af": "گرمایش شما کار نمی‌کند. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Mijn verwarming doet het niet.", "Mijn verwarming is ziek.", "Ik doe de verwarming."],
+            "en": ["Mijn verwarming doet het niet. (My heating doesn't work.)", "Mijn verwarming is ziek. (My heating is ill.)", "Ik doe de verwarming. (I do the heating.)"],
+            "fa-af": ["Mijn verwarming doet het niet. (گرمایش من کار نمی‌کند.)", "Mijn verwarming is ziek. (گرمایش من مریض است.)", "Ik doe de verwarming. (من گرمایش را انجام می‌دهم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Als iets niet werkt, zeg je: '… doet het niet' of '… is kapot'.", "en": "When something doesn't work, you say '… doet het niet' or '… is kapot'.", "fa-af": "وقتی چیزی کار نمی‌کند، می‌گویید: «… doet het niet» یا «… is kapot»." }
+        },
+        {
+          "id": "wegwijs-wonen-2-2",
+          "prompt": { "nl": "De monteur komt 'tussen acht en twaalf'. Wanneer ben je thuis?", "en": "The repairer comes 'tussen acht en twaalf'. When are you at home?", "fa-af": "مستری «tussen acht en twaalf» می‌آید. چه وقت در خانه هستید؟" },
+          "options": {
+            "nl": ["In de ochtend, van 8.00 tot 12.00 uur.", "Om 20.00 uur.", "Alleen om 12.00 uur."],
+            "en": ["In the morning, from 8.00 to 12.00.", "At 20.00.", "Only at 12.00."],
+            "fa-af": ["صبح، از ساعت ۸ تا ۱۲.", "ساعت ۸ شب.", "تنها ساعت ۱۲."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Tussen acht en twaalf: de hele ochtend. De monteur kan op elk moment komen.", "en": "Between eight and twelve: the whole morning. The repairer can come at any moment.", "fa-af": "بین هشت و دوازده: تمام صبح. مستری ممکن است هر وقتی بیاید." }
+        },
+        {
+          "id": "wegwijs-wonen-2-3",
+          "prompt": { "nl": "Wie betaalt een nieuwe cv-ketel in een huurhuis?", "en": "Who pays for a new boiler in a rented home?", "fa-af": "در خانۀ کرایی، پول دیگ گرمایش نو را چه کسی می‌پردازد؟" },
+          "options": {
+            "nl": ["De verhuurder.", "De huurder.", "De buren."],
+            "en": ["De verhuurder. (The landlord.)", "De huurder. (The tenant.)", "De buren. (The neighbours.)"],
+            "fa-af": ["De verhuurder. (مالک خانه.)", "De huurder. (کرایه‌نشین.)", "De buren. (همسایه‌ها.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Grote reparaties zijn voor de verhuurder; kleine reparaties doe je zelf.", "en": "Big repairs are for the landlord; small ones you do yourself.", "fa-af": "ترمیمات بزرگ به عهدۀ مالک خانه است؛ ترمیمات کوچک را خودتان انجام می‌دهید." }
+        },
+        {
+          "id": "wegwijs-wonen-2-4",
+          "prompt": { "nl": "Onder de gootsteen komt water uit een buis. Wat zeg je?", "en": "Water is coming out of a pipe under the sink. What do you say?", "fa-af": "زیر ظرفشویی از یک نل آب بیرون می‌آید. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Er lekt water.", "Er is brand.", "Het water is koud."],
+            "en": ["Er lekt water. (Water is leaking.)", "Er is brand. (There is a fire.)", "Het water is koud. (The water is cold.)"],
+            "fa-af": ["Er lekt water. (آب چکه می‌کند.)", "Er is brand. (آتش‌سوزی است.)", "Het water is koud. (آب سرد است.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Als water ergens uit komt waar het niet hoort, zeg je: 'Er lekt water.'", "en": "When water comes out where it shouldn't, you say: 'Er lekt water.'", "fa-af": "وقتی آب از جایی بیرون می‌آید که نباید، می‌گویید: «Er lekt water.»" }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Afval wegbrengen", "en": "Getting rid of waste", "fa-af": "انداختن کثافات" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt vragen waar je afval naartoe moet en je begrijpt het antwoord.",
+        "en": "You can ask where your waste should go and understand the answer.",
+        "fa-af": "می‌توانید بپرسید که کثافات شما کجا برود و جواب را بفهمید."
+      },
+      "picture": "bins",
+      "speakers": [
+        { "nl": "Buurman", "en": "Neighbour", "fa-af": "همسایه" },
+        { "nl": "Ali", "en": "Ali", "fa-af": "علی" }
+      ],
+      "words": [
+        { "nl": "het afval", "en": "the waste, rubbish", "fa-af": "کثافات" },
+        { "nl": "de glasbak", "en": "the bottle bank", "fa-af": "سطل شیشه" },
+        { "nl": "het papier", "en": "the paper", "fa-af": "کاغذ" },
+        { "nl": "de schil", "en": "the peel", "fa-af": "پوست (میوه و سبزی)" },
+        { "nl": "gft", "en": "vegetable, fruit and garden waste", "fa-af": "کثافات سبزی، میوه و باغ" },
+        { "nl": "het grof vuil", "en": "bulky waste", "fa-af": "کثافات بزرگ (مانند مبل و الماری)" },
+        { "nl": "de milieustraat", "en": "the recycling centre", "fa-af": "مرکز جمع‌آوری کثافات" },
+        { "nl": "aanmelden", "en": "to register, book", "fa-af": "ثبت کردن، اطلاع دادن" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Pardon, mag ik u iets vragen? Waar moet het glas naartoe?", "en": "Excuse me, may I ask you something? Where does the glass go?", "fa-af": "ببخشید، می‌توانم چیزی بپرسم؟ شیشه کجا برود؟" } },
+        { "who": 0, "text": { "nl": "Glas gaat in de glasbak, bij de supermarkt.", "en": "Glass goes in the bottle bank, by the supermarket.", "fa-af": "شیشه در سطل شیشه می‌رود، کنار سوپرمارکیت." } },
+        { "who": 1, "text": { "nl": "En de oude kranten?", "en": "And the old newspapers?", "fa-af": "و روزنامه‌های کهنه؟" } },
+        { "who": 0, "text": { "nl": "Papier gaat in de blauwe container.", "en": "Paper goes in the blue bin.", "fa-af": "کاغذ در سطل آبی می‌رود." } },
+        { "who": 1, "text": { "nl": "En de schillen van groente en fruit?", "en": "And vegetable and fruit peels?", "fa-af": "و پوست سبزی و میوه؟" } },
+        { "who": 0, "text": { "nl": "Die gaan in de groene container. Dat is gft.", "en": "They go in the green bin. That's gft.", "fa-af": "آن‌ها در سطل سبز می‌روند. این gft است." } },
+        { "who": 1, "text": { "nl": "Ik heb ook een oude stoel. Mag die naast de container?", "en": "I also have an old chair. May it go next to the bin?", "fa-af": "یک چوکی کهنه هم دارم. آیا می‌توانم آن را کنار سطل بگذارم؟" } },
+        { "who": 0, "text": { "nl": "Nee, grof vuil meld je aan bij de gemeente. Of je brengt het naar de milieustraat.", "en": "No, you book bulky waste with the municipality. Or you take it to the recycling centre.", "fa-af": "نخیر، کثافات بزرگ را به شاروالی اطلاع می‌دهید. یا آن را به مرکز جمع‌آوری کثافات می‌برید." } },
+        { "who": 1, "text": { "nl": "Bedankt voor de uitleg!", "en": "Thanks for explaining!", "fa-af": "از توضیح شما تشکر!" } }
+      ],
+      "phrases": [
+        { "nl": "Waar moet … naartoe?", "en": "Where does … go?", "fa-af": "… کجا برود؟" },
+        { "nl": "In welke bak gaat …?", "en": "Which bin does … go in?", "fa-af": "… در کدام سطل می‌رود؟" },
+        { "nl": "Wanneer wordt … opgehaald?", "en": "When is … collected?", "fa-af": "… چه وقت برده می‌شود؟" },
+        { "nl": "Hoe meld ik grof vuil aan?", "en": "How do I book bulky waste collection?", "fa-af": "کثافات بزرگ را چطور اطلاع دهم؟" }
+      ],
+      "tip": {
+        "nl": "Elke gemeente heeft eigen regels voor afval. In de afvalapp of op de website van je gemeente zie je welke container voor wat is en wanneer hij geleegd wordt. Zet afval nooit naast een volle container: dan kun je een boete krijgen.",
+        "en": "Every municipality has its own rules for waste. In the waste app or on your municipality's website you can see which bin is for what and when it is emptied. Never put rubbish next to a full bin: you can get a fine.",
+        "fa-af": "هر شاروالی قواعد خود را برای کثافات دارد. در اپلیکیشن کثافات یا ویب‌سایت شاروالی خود می‌بینید که کدام سطل برای چیست و چه وقت خالی می‌شود. هرگز کثافات را کنار یک سطل پُر نگذارید: ممکن است جریمه شوید."
+      },
+      "knm": ["wonen-6"],
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-3-1",
+          "prompt": { "nl": "Waar gaat een lege pot jam?", "en": "Where does an empty jam jar go?", "fa-af": "قوطی شیشه‌ای خالی مربا کجا می‌رود؟" },
+          "options": {
+            "nl": ["In de glasbak.", "In de blauwe container.", "In de groene container."],
+            "en": ["In de glasbak. (In the bottle bank.)", "In de blauwe container. (In the blue bin.)", "In de groene container. (In the green bin.)"],
+            "fa-af": ["In de glasbak. (در سطل شیشه.)", "In de blauwe container. (در سطل آبی.)", "In de groene container. (در سطل سبز.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een pot is van glas. Glas gaat in de glasbak.", "en": "A jar is glass. Glass goes in the bottle bank.", "fa-af": "قوطی از شیشه است. شیشه در سطل شیشه می‌رود." }
+        },
+        {
+          "id": "wegwijs-wonen-3-2",
+          "prompt": { "nl": "Wat is gft?", "en": "What is gft?", "fa-af": "gft چیست؟" },
+          "options": {
+            "nl": ["Groente-, fruit- en tuinafval.", "Glas en flessen.", "Oude kleren."],
+            "en": ["Vegetable, fruit and garden waste.", "Glass and bottles.", "Old clothes."],
+            "fa-af": ["کثافات سبزی، میوه و باغ.", "شیشه و بوتل.", "لباس‌های کهنه."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Gft staat voor groente-, fruit- en tuinafval, zoals schillen en koffiedik.", "en": "Gft stands for vegetable, fruit and garden waste, such as peels and coffee grounds.", "fa-af": "gft یعنی کثافات سبزی، میوه و باغ، مانند پوست میوه و تفالۀ قهوه." }
+        },
+        {
+          "id": "wegwijs-wonen-3-3",
+          "prompt": { "nl": "Je hebt een oude kast. Wat doe je ermee?", "en": "You have an old cupboard. What do you do with it?", "fa-af": "یک الماری کهنه دارید. با آن چه می‌کنید؟" },
+          "options": {
+            "nl": ["Grof vuil aanmelden bij de gemeente, of naar de milieustraat brengen.", "Naast de container zetten.", "In de glasbak gooien."],
+            "en": ["Book bulky waste with the municipality, or take it to the recycling centre.", "Put it next to the bin.", "Throw it in the bottle bank."],
+            "fa-af": ["کثافات بزرگ را به شاروالی اطلاع می‌دهم یا آن را به مرکز جمع‌آوری می‌برم.", "آن را کنار سطل می‌گذارم.", "آن را در سطل شیشه می‌اندازم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een kast is grof vuil. Die mag niet naast de container: dat kan een boete opleveren.", "en": "A cupboard is bulky waste. It may not go next to the bin: that can mean a fine.", "fa-af": "الماری کثافات بزرگ است. نباید کنار سطل گذاشته شود: ممکن است جریمه شوید." }
+        },
+        {
+          "id": "wegwijs-wonen-3-4",
+          "prompt": { "nl": "Je wilt weten in welke bak papier gaat. Wat vraag je?", "en": "You want to know which bin paper goes in. What do you ask?", "fa-af": "می‌خواهید بدانید کاغذ در کدام سطل می‌رود. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["In welke bak gaat papier?", "Wanneer is het papier?", "Wie heeft papier?"],
+            "en": ["In welke bak gaat papier? (Which bin does paper go in?)", "Wanneer is het papier? (When is the paper?)", "Wie heeft papier? (Who has paper?)"],
+            "fa-af": ["In welke bak gaat papier? (کاغذ در کدام سطل می‌رود؟)", "Wanneer is het papier? (کاغذ چه وقت است؟)", "Wie heeft papier? (چه کسی کاغذ دارد؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'In welke bak gaat …?' vraagt naar de juiste container.", "en": "'In welke bak gaat …?' asks for the right bin.", "fa-af": "«In welke bak gaat …?» دربارۀ سطل درست می‌پرسد." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Een brief over je huur", "en": "A letter about your rent", "fa-af": "نامه‌ای دربارۀ کرایۀ خانه" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je begrijpt de belangrijkste woorden in een brief over je huur en je kunt om hulp vragen.",
+        "en": "You understand the key words in a letter about your rent and can ask for help.",
+        "fa-af": "مهم‌ترین واژه‌های نامه‌ای دربارۀ کرایۀ خانه را می‌فهمید و می‌توانید کمک بخواهید."
+      },
+      "picture": "letter",
+      "speakers": [
+        { "nl": "Hamid", "en": "Hamid", "fa-af": "حمید" },
+        { "nl": "Vrijwilliger", "en": "Volunteer", "fa-af": "رضاکار" }
+      ],
+      "words": [
+        { "nl": "de brief", "en": "the letter", "fa-af": "نامه" },
+        { "nl": "de huur", "en": "the rent", "fa-af": "کرایه" },
+        { "nl": "de huurverhoging", "en": "the rent increase", "fa-af": "بلند شدن کرایه" },
+        { "nl": "het bedrag", "en": "the amount", "fa-af": "مبلغ" },
+        { "nl": "per maand", "en": "a month, per month", "fa-af": "در ماه، ماهانه" },
+        { "nl": "bezwaar maken", "en": "to object", "fa-af": "اعتراض کردن" },
+        { "nl": "het eens zijn", "en": "to agree", "fa-af": "موافق بودن" },
+        { "nl": "vóór", "en": "before", "fa-af": "پیش از" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Ik heb een brief van mijn verhuurder. Ik begrijp hem niet goed.", "en": "I have a letter from my landlord. I don't understand it well.", "fa-af": "نامه‌ای از مالک خانه دارم. آن را خوب نمی‌فهمم." } },
+        { "who": 1, "text": { "nl": "Laat eens zien. Het gaat over een huurverhoging.", "en": "Let me see. It's about a rent increase.", "fa-af": "نشان بده. دربارۀ بلند شدن کرایه است." } },
+        { "who": 0, "text": { "nl": "Wat is een huurverhoging?", "en": "What is a rent increase?", "fa-af": "بلند شدن کرایه یعنی چه؟" } },
+        { "who": 1, "text": { "nl": "Vanaf 1 juli wordt de huur hoger: 25 euro per maand meer.", "en": "From 1 July the rent goes up: 25 euros a month more.", "fa-af": "از ۱ جولای کرایه بلندتر می‌شود: ماهانه ۲۵ یورو بیشتر." } },
+        { "who": 0, "text": { "nl": "Moet ik iets doen?", "en": "Do I have to do anything?", "fa-af": "آیا باید کاری بکنم؟" } },
+        { "who": 1, "text": { "nl": "Ben je het niet eens? Dan kun je bezwaar maken. Dat moet vóór 1 juli.", "en": "Don't you agree? Then you can object. That has to be before 1 July.", "fa-af": "موافق نیستی؟ پس می‌توانی اعتراض کنی. این کار باید پیش از ۱ جولای باشد." } },
+        { "who": 0, "text": { "nl": "En als ik het wel eens ben?", "en": "And if I do agree?", "fa-af": "و اگر موافق باشم؟" } },
+        { "who": 1, "text": { "nl": "Dan hoef je niets te doen. Betaal vanaf juli het nieuwe bedrag.", "en": "Then you don't need to do anything. Pay the new amount from July.", "fa-af": "پس لازم نیست کاری بکنی. از جولای مبلغ نو را بپرداز." } }
+      ],
+      "phrases": [
+        { "nl": "Ik begrijp deze brief niet.", "en": "I don't understand this letter.", "fa-af": "این نامه را نمی‌فهمم." },
+        { "nl": "Wat moet ik doen?", "en": "What do I have to do?", "fa-af": "چه باید بکنم؟" },
+        { "nl": "Tot wanneer kan ik reageren?", "en": "Until when can I respond?", "fa-af": "تا چه وقت می‌توانم جواب بدهم؟" },
+        { "nl": "Kunt u mij helpen met deze brief?", "en": "Could you help me with this letter?", "fa-af": "آیا می‌توانید در این نامه به من کمک کنید؟" }
+      ],
+      "tip": {
+        "nl": "Begrijp je een brief niet? Laat hem niet liggen. Vraag hulp aan een vrijwilliger, het buurthuis, de bibliotheek of het sociaal wijkteam. Let altijd op de datum in de brief: vaak moet je vóór een bepaalde dag reageren.",
+        "en": "Don't understand a letter? Don't leave it lying around. Ask a volunteer, the community centre, the library or the neighbourhood team for help. Always look at the date in the letter: you often have to respond before a certain day.",
+        "fa-af": "نامه‌ای را نمی‌فهمید؟ آن را کنار نگذارید. از یک رضاکار، خانۀ محله، کتابخانه یا تیم اجتماعی محله کمک بخواهید. همیشه به تاریخ در نامه توجه کنید: اکثراً باید پیش از یک روز معین جواب بدهید."
+      },
+      "knm": ["wonen-2", "instanties-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-4-1",
+          "prompt": { "nl": "Wat betekent 'huurverhoging'?", "en": "What does 'huurverhoging' mean?", "fa-af": "«huurverhoging» یعنی چه؟" },
+          "options": {
+            "nl": ["De huur wordt hoger.", "De huur wordt lager.", "Je krijgt een nieuw huis."],
+            "en": ["The rent goes up.", "The rent goes down.", "You get a new house."],
+            "fa-af": ["کرایه بلندتر می‌شود.", "کرایه کمتر می‌شود.", "یک خانۀ نو می‌گیرید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Verhoging komt van 'hoog': de huur wordt hoger.", "en": "Verhoging comes from 'hoog' (high): the rent goes up.", "fa-af": "Verhoging از «hoog» (بلند) می‌آید: کرایه بلندتر می‌شود." }
+        },
+        {
+          "id": "wegwijs-wonen-4-2",
+          "prompt": { "nl": "In de brief staat: 'Reageer vóór 1 juli.' Wanneer moet je uiterlijk reageren?", "en": "The letter says: 'Reageer vóór 1 juli.' By when must you respond?", "fa-af": "در نامه نوشته شده: «Reageer vóór 1 juli.» تا چه وقت باید جواب بدهید؟" },
+          "options": {
+            "nl": ["Uiterlijk 30 juni.", "Na 1 juli.", "Op 1 augustus."],
+            "en": ["By 30 June at the latest.", "After 1 July.", "On 1 August."],
+            "fa-af": ["حداکثر تا ۳۰ جون.", "پس از ۱ جولای.", "در ۱ اگست."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vóór 1 juli betekent: voordat 1 juli begint, dus uiterlijk 30 juni.", "en": "Vóór 1 juli means before 1 July begins, so by 30 June at the latest.", "fa-af": "Vóór 1 juli یعنی پیش از شروع ۱ جولای، پس حداکثر تا ۳۰ جون." }
+        },
+        {
+          "id": "wegwijs-wonen-4-3",
+          "prompt": { "nl": "Je begrijpt een brief niet. Wat zeg je tegen een vrijwilliger?", "en": "You don't understand a letter. What do you say to a volunteer?", "fa-af": "یک نامه را نمی‌فهمید. به یک رضاکار چه می‌گویید؟" },
+          "options": {
+            "nl": ["Kunt u mij helpen met deze brief?", "Ik heb geen brief.", "Deze brief is mooi."],
+            "en": ["Kunt u mij helpen met deze brief? (Could you help me with this letter?)", "Ik heb geen brief. (I don't have a letter.)", "Deze brief is mooi. (This letter is nice.)"],
+            "fa-af": ["Kunt u mij helpen met deze brief? (آیا می‌توانید در این نامه کمکم کنید؟)", "Ik heb geen brief. (نامه ندارم.)", "Deze brief is mooi. (این نامه زیباست.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vraag om hulp: 'Kunt u mij helpen met deze brief?'", "en": "Ask for help: 'Kunt u mij helpen met deze brief?'", "fa-af": "کمک بخواهید: «Kunt u mij helpen met deze brief?»" }
+        },
+        {
+          "id": "wegwijs-wonen-4-4",
+          "prompt": { "nl": "Je bent het niet eens met de huurverhoging. Wat kun je doen?", "en": "You don't agree with the rent increase. What can you do?", "fa-af": "با بلند شدن کرایه موافق نیستید. چه کاری می‌توانید بکنید؟" },
+          "options": {
+            "nl": ["Bezwaar maken bij de verhuurder.", "De huur niet meer betalen.", "Niets; je moet het altijd betalen."],
+            "en": ["Object to the landlord.", "Stop paying the rent.", "Nothing; you always have to pay it."],
+            "fa-af": ["نزد مالک خانه اعتراض می‌کنم.", "دیگر کرایه نمی‌پردازم.", "هیچ؛ همیشه باید آن را بپردازم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je kunt bezwaar maken bij de verhuurder. Blijf wel je huur betalen.", "en": "You can object to the landlord. Do keep paying your rent.", "fa-af": "می‌توانید نزد مالک خانه اعتراض کنید. ولی پرداخت کرایه را ادامه دهید." }
+        }
+      ]
+    }
+  ]
+}

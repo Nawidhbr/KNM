@@ -1,0 +1,375 @@
+{
+  "id": "onderweg",
+  "n": 4,
+  "title": { "nl": "Onderweg", "en": "Getting around", "fa-af": "در راه" },
+  "lead": {
+    "nl": "Met de trein, de bus en de fiets: een kaartje kopen, inchecken, een vertraging begrijpen en veilig fietsen.",
+    "en": "By train, bus and bike: buying a ticket, checking in, understanding a delay and cycling safely.",
+    "fa-af": "با قطار، بس و بایسکل: خریدن تکت، چک‌این کردن، فهمیدن تأخیر و بایسکل‌رانی مصئون."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "Op het station", "en": "At the station", "fa-af": "در ایستگاه قطار" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt vragen hoe je reist, een kaartje kopen en weet dat je moet inchecken.",
+        "en": "You can ask how to travel, buy a ticket and know that you have to check in.",
+        "fa-af": "می‌توانید بپرسید چطور سفر کنید، تکت بخرید و می‌دانید که باید چک‌این کنید."
+      },
+      "picture": "train",
+      "speakers": [
+        { "nl": "Medewerker NS", "en": "Rail staff", "fa-af": "کارمند راه‌آهن" },
+        { "nl": "Samira", "en": "Samira", "fa-af": "سمیرا" }
+      ],
+      "words": [
+        { "nl": "het station", "en": "the station", "fa-af": "ایستگاه قطار" },
+        { "nl": "de trein", "en": "the train", "fa-af": "قطار" },
+        { "nl": "het kaartje", "en": "the ticket", "fa-af": "تکت" },
+        { "nl": "enkele reis", "en": "single (one-way)", "fa-af": "یک‌طرفه" },
+        { "nl": "retour", "en": "return", "fa-af": "رفت و برگشت" },
+        { "nl": "het perron", "en": "the platform", "fa-af": "سکوی قطار" },
+        { "nl": "inchecken", "en": "to check in", "fa-af": "چک‌این کردن (کارت را به دستگاه زدن)" },
+        { "nl": "uitchecken", "en": "to check out", "fa-af": "چک‌اوت کردن" },
+        { "nl": "overstappen", "en": "to change (trains)", "fa-af": "قطار عوض کردن" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Goedemorgen. Ik wil naar Utrecht. Hoe doe ik dat?", "en": "Good morning. I want to go to Utrecht. How do I do that?", "fa-af": "صبح بخیر. می‌خواهم به اوترخت بروم. چطور این کار را کنم؟" } },
+        { "who": 0, "text": { "nl": "U kunt hier bij de automaat een kaartje kopen. Enkele reis of retour?", "en": "You can buy a ticket at the machine here. Single or return?", "fa-af": "این‌جا از ماشین تکت می‌توانید تکت بخرید. یک‌طرفه یا رفت و برگشت؟" } },
+        { "who": 1, "text": { "nl": "Retour, graag. Ik kom vanavond terug.", "en": "Return, please. I'm coming back tonight.", "fa-af": "رفت و برگشت، لطفاً. امشب برمی‌گردم." } },
+        { "who": 0, "text": { "nl": "U kunt ook inchecken met uw bankpas. Houd hem tegen de paal, hier bij de poortjes.", "en": "You can also check in with your bank card. Hold it against the post, here by the gates.", "fa-af": "با کارت بانکی خود هم می‌توانید چک‌این کنید. آن را به ستون نزدیک دروازه‌ها بزنید." } },
+        { "who": 1, "text": { "nl": "En als ik aankom?", "en": "And when I arrive?", "fa-af": "و وقتی می‌رسم؟" } },
+        { "who": 0, "text": { "nl": "Dan checkt u uit met dezelfde pas. Anders betaalt u te veel.", "en": "Then you check out with the same card. Otherwise you pay too much.", "fa-af": "آن وقت با همان کارت چک‌اوت می‌کنید. وگرنه پول زیاد می‌پردازید." } },
+        { "who": 1, "text": { "nl": "Van welk perron vertrekt de trein?", "en": "Which platform does the train leave from?", "fa-af": "قطار از کدام سکو حرکت می‌کند؟" } },
+        { "who": 0, "text": { "nl": "Van spoor 5. U hoeft niet over te stappen.", "en": "From track 5. You don't need to change.", "fa-af": "از خط ۵. لازم نیست قطار عوض کنید." } },
+        { "who": 1, "text": { "nl": "Dank u wel!", "en": "Thank you!", "fa-af": "تشکر!" } }
+      ],
+      "phrases": [
+        { "nl": "Ik wil naar …", "en": "I want to go to …", "fa-af": "می‌خواهم به … بروم." },
+        { "nl": "Een retour naar …, graag.", "en": "A return to …, please.", "fa-af": "یک تکت رفت و برگشت به …، لطفاً." },
+        { "nl": "Van welk perron vertrekt de trein?", "en": "Which platform does the train leave from?", "fa-af": "قطار از کدام سکو حرکت می‌کند؟" },
+        { "nl": "Moet ik overstappen?", "en": "Do I have to change?", "fa-af": "آیا باید قطار عوض کنم؟" }
+      ],
+      "tip": {
+        "nl": "Zonder geldig kaartje of zonder in te checken reizen mag niet: je krijgt dan een boete. Check altijd in én uit, ook als het poortje openstaat. Reis je vaak? Vraag bij de klantenservice naar een abonnement met korting. De NS-app laat zien hoe laat de trein gaat en van welk spoor.",
+        "en": "Travelling without a valid ticket or without checking in is not allowed: you will get a fine. Always check in and out, even when the gate is open. Travel often? Ask customer service about a discount subscription. The NS app shows when the train leaves and from which track.",
+        "fa-af": "سفر بدون تکت معتبر یا بدون چک‌این اجازه نیست: جریمه می‌شوید. همیشه چک‌این و چک‌اوت کنید، حتی اگر دروازه باز باشد. زیاد سفر می‌کنید؟ از خدمات مشتریان دربارۀ اشتراک با تخفیف بپرسید. اپلیکیشن NS نشان می‌دهد که قطار چه وقت و از کدام خط حرکت می‌کند."
+      },
+      "knm": ["geschiedenis-en-geografie-8"],
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-1-1",
+          "prompt": { "nl": "Je gaat naar Utrecht en komt dezelfde dag terug. Welk kaartje koop je?", "en": "You go to Utrecht and come back the same day. Which ticket do you buy?", "fa-af": "به اوترخت می‌روید و همان روز برمی‌گردید. کدام تکت را می‌خرید؟" },
+          "options": {
+            "nl": ["Een retour.", "Een enkele reis.", "Een abonnement voor een jaar."],
+            "en": ["Een retour. (A return.)", "Een enkele reis. (A single.)", "Een abonnement voor een jaar. (A year's subscription.)"],
+            "fa-af": ["Een retour. (رفت و برگشت.)", "Een enkele reis. (یک‌طرفه.)", "Een abonnement voor een jaar. (اشتراک یک‌ساله.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Retour is heen en terug. Enkele reis is alleen heen.", "en": "Retour is there and back. Enkele reis is one way only.", "fa-af": "Retour یعنی رفت و برگشت. Enkele reis تنها رفتن است." }
+        },
+        {
+          "id": "wegwijs-onderweg-1-2",
+          "prompt": { "nl": "Je reist met je bankpas. Wat moet je doen als je aankomt?", "en": "You travel with your bank card. What must you do when you arrive?", "fa-af": "با کارت بانکی سفر می‌کنید. وقتی می‌رسید چه باید بکنید؟" },
+          "options": {
+            "nl": ["Uitchecken met dezelfde pas.", "Niets.", "Een nieuw kaartje kopen."],
+            "en": ["Check out with the same card.", "Nothing.", "Buy a new ticket."],
+            "fa-af": ["با همان کارت چک‌اوت کنم.", "هیچ کاری.", "یک تکت نو بخرم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Check altijd uit met dezelfde pas. Anders betaal je te veel.", "en": "Always check out with the same card. Otherwise you pay too much.", "fa-af": "همیشه با همان کارت چک‌اوت کنید. وگرنه پول زیاد می‌پردازید." }
+        },
+        {
+          "id": "wegwijs-onderweg-1-3",
+          "prompt": { "nl": "'U moet in Amersfoort overstappen.' Wat betekent dat?", "en": "'U moet in Amersfoort overstappen.' What does that mean?", "fa-af": "«U moet in Amersfoort overstappen.» یعنی چه؟" },
+          "options": {
+            "nl": ["In Amersfoort neem je een andere trein.", "In Amersfoort moet je uitstappen en naar huis.", "In Amersfoort koop je een kaartje."],
+            "en": ["In Amersfoort you take another train.", "In Amersfoort you get off and go home.", "In Amersfoort you buy a ticket."],
+            "fa-af": ["در امرسفورت قطار دیگری می‌گیرید.", "در امرسفورت پیاده می‌شوید و به خانه می‌روید.", "در امرسفورت تکت می‌خرید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Overstappen: uit de ene trein stappen en in een andere trein verder reizen.", "en": "Overstappen: getting off one train and travelling on in another.", "fa-af": "Overstappen: از یک قطار پیاده شدن و با قطار دیگری ادامه دادن سفر." }
+        },
+        {
+          "id": "wegwijs-onderweg-1-4",
+          "prompt": { "nl": "Wat gebeurt er als je zonder kaartje of zonder inchecken reist?", "en": "What happens if you travel without a ticket or without checking in?", "fa-af": "اگر بدون تکت یا بدون چک‌این سفر کنید، چه می‌شود؟" },
+          "options": {
+            "nl": ["Je kunt een boete krijgen.", "Niets, dat mag.", "Je krijgt korting."],
+            "en": ["You can get a fine.", "Nothing, it's allowed.", "You get a discount."],
+            "fa-af": ["ممکن است جریمه شوید.", "هیچ، اجازه است.", "تخفیف می‌گیرید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Zonder geldig kaartje reizen mag niet. De conducteur kan je een boete geven.", "en": "Travelling without a valid ticket is not allowed. The conductor can give you a fine.", "fa-af": "سفر بدون تکت معتبر اجازه نیست. کنترولر قطار می‌تواند شما را جریمه کند." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "De trein heeft vertraging", "en": "The train is delayed", "fa-af": "قطار تأخیر دارد" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je begrijpt een omroepbericht over vertraging en je kunt vragen wat je nu moet doen.",
+        "en": "You understand an announcement about a delay and can ask what to do now.",
+        "fa-af": "اعلان دربارۀ تأخیر را می‌فهمید و می‌توانید بپرسید حالا چه کنید."
+      },
+      "picture": "calendar",
+      "speakers": [
+        { "nl": "Omroep", "en": "Announcement", "fa-af": "اعلان بلندگو" },
+        { "nl": "Yusuf", "en": "Yusuf", "fa-af": "یوسف" },
+        { "nl": "Reiziger", "en": "Passenger", "fa-af": "مسافر" }
+      ],
+      "words": [
+        { "nl": "de vertraging", "en": "the delay", "fa-af": "تأخیر" },
+        { "nl": "vervallen", "en": "to be cancelled", "fa-af": "لغو شدن" },
+        { "nl": "het spoor", "en": "the track", "fa-af": "خط ریل" },
+        { "nl": "de storing", "en": "the breakdown, fault", "fa-af": "خرابی، اختلال" },
+        { "nl": "de bus in plaats van de trein", "en": "the replacement bus", "fa-af": "بس به جای قطار" },
+        { "nl": "vertrekken", "en": "to depart", "fa-af": "حرکت کردن" },
+        { "nl": "de minuut, de minuten", "en": "the minute, minutes", "fa-af": "دقیقه، دقیقه‌ها" },
+        { "nl": "de volgende trein", "en": "the next train", "fa-af": "قطار بعدی" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "De trein naar Rotterdam van 10.15 uur heeft ongeveer 20 minuten vertraging.", "en": "The 10.15 train to Rotterdam is about 20 minutes late.", "fa-af": "قطار ساعت ۱۰:۱۵ به روتردام حدود ۲۰ دقیقه تأخیر دارد." } },
+        { "who": 1, "text": { "nl": "Pardon, wat zeiden ze? Ik verstond het niet.", "en": "Excuse me, what did they say? I didn't catch it.", "fa-af": "ببخشید، چه گفتند؟ نفهمیدم." } },
+        { "who": 2, "text": { "nl": "De trein naar Rotterdam is twintig minuten later.", "en": "The train to Rotterdam is twenty minutes late.", "fa-af": "قطار روتردام بیست دقیقه دیرتر است." } },
+        { "who": 0, "text": { "nl": "Let op: de trein vertrekt niet van spoor 3, maar van spoor 7.", "en": "Attention: the train does not leave from track 3, but from track 7.", "fa-af": "توجه: قطار از خط ۳ حرکت نمی‌کند، بلکه از خط ۷." } },
+        { "who": 1, "text": { "nl": "Spoor 7? Dus ik moet naar een ander perron?", "en": "Track 7? So I have to go to another platform?", "fa-af": "خط ۷؟ پس باید به سکوی دیگری بروم؟" } },
+        { "who": 2, "text": { "nl": "Ja, de trap op en dan naar links. Ik ga ook die kant op.", "en": "Yes, up the stairs and then left. I'm going that way too.", "fa-af": "بلی، از زینه بالا و بعد به سمت چپ. من هم همان طرف می‌روم." } },
+        { "who": 1, "text": { "nl": "Fijn, dank u. Kom ik nu te laat voor mijn afspraak?", "en": "Great, thank you. Will I be late for my appointment now?", "fa-af": "خوب است، تشکر. آیا حالا به وعده‌ام دیر می‌رسم؟" } },
+        { "who": 2, "text": { "nl": "Misschien. Bel ze even dat je later bent.", "en": "Maybe. Give them a quick call to say you'll be late.", "fa-af": "شاید. به آن‌ها زنگ بزن که دیرتر می‌رسی." } }
+      ],
+      "phrases": [
+        { "nl": "Wat zeiden ze? Ik verstond het niet.", "en": "What did they say? I didn't catch it.", "fa-af": "چه گفتند؟ نفهمیدم." },
+        { "nl": "Van welk spoor vertrekt de trein nu?", "en": "Which track does the train leave from now?", "fa-af": "قطار حالا از کدام خط حرکت می‌کند؟" },
+        { "nl": "Is er een andere trein?", "en": "Is there another train?", "fa-af": "آیا قطار دیگری هست؟" },
+        { "nl": "Ik ben later, de trein heeft vertraging.", "en": "I'll be late, the train is delayed.", "fa-af": "دیرتر می‌رسم، قطار تأخیر دارد." }
+      ],
+      "tip": {
+        "nl": "Vertraging gebeurt vaak. Kijk op de borden op het station of in de NS-app; daar staat ook het spoor. Kom je te laat voor een afspraak? Bel of stuur een bericht. Bij veel vertraging kun je soms geld terugkrijgen: kijk daarvoor op de website van de vervoerder.",
+        "en": "Delays happen often. Look at the boards in the station or in the NS app; they also show the track. Late for an appointment? Call or send a message. With a long delay you can sometimes get money back: see the transport company's website.",
+        "fa-af": "تأخیر زیاد پیش می‌آید. به تخته‌های ایستگاه یا اپلیکیشن NS نگاه کنید؛ خط ریل هم آن‌جا نوشته شده. به وعده دیر می‌رسید؟ زنگ بزنید یا پیام بفرستید. در تأخیر زیاد گاهی می‌توانید پول پس بگیرید: برای این به ویب‌سایت شرکت ترانسپورت نگاه کنید."
+      },
+      "knm": ["geschiedenis-en-geografie-8", "omgangsvormen-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-2-1",
+          "prompt": { "nl": "'De trein heeft 20 minuten vertraging.' Wat betekent dat?", "en": "'De trein heeft 20 minuten vertraging.' What does that mean?", "fa-af": "«De trein heeft 20 minuten vertraging.» یعنی چه؟" },
+          "options": {
+            "nl": ["De trein komt 20 minuten later.", "De trein komt 20 minuten eerder.", "De trein rijdt niet."],
+            "en": ["The train comes 20 minutes later.", "The train comes 20 minutes early.", "The train isn't running."],
+            "fa-af": ["قطار ۲۰ دقیقه دیرتر می‌آید.", "قطار ۲۰ دقیقه زودتر می‌آید.", "قطار حرکت نمی‌کند."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vertraging betekent dat de trein later is dan gepland.", "en": "Vertraging means the train is later than planned.", "fa-af": "Vertraging یعنی قطار دیرتر از وقت معین است." }
+        },
+        {
+          "id": "wegwijs-onderweg-2-2",
+          "prompt": { "nl": "'De trein vertrekt niet van spoor 3, maar van spoor 7.' Wat doe je?", "en": "'The train does not leave from track 3, but from track 7.' What do you do?", "fa-af": "«قطار از خط ۳ حرکت نمی‌کند، بلکه از خط ۷.» چه می‌کنید؟" },
+          "options": {
+            "nl": ["Je loopt naar spoor 7.", "Je blijft op spoor 3.", "Je gaat naar huis."],
+            "en": ["You walk to track 7.", "You stay at track 3.", "You go home."],
+            "fa-af": ["به خط ۷ می‌روم.", "در خط ۳ می‌مانم.", "به خانه می‌روم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Het spoor is veranderd. Je gaat naar het nieuwe spoor: spoor 7.", "en": "The track has changed. You go to the new track: track 7.", "fa-af": "خط ریل تغییر کرده. به خط نو می‌روید: خط ۷." }
+        },
+        {
+          "id": "wegwijs-onderweg-2-3",
+          "prompt": { "nl": "'De trein vervalt.' Wat betekent dat?", "en": "'De trein vervalt.' What does that mean?", "fa-af": "«De trein vervalt.» یعنی چه؟" },
+          "options": {
+            "nl": ["De trein rijdt niet.", "De trein is vol.", "De trein is gratis."],
+            "en": ["The train isn't running.", "The train is full.", "The train is free."],
+            "fa-af": ["قطار حرکت نمی‌کند (لغو شده).", "قطار پُر است.", "قطار مجانی است."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vervallen betekent: de trein rijdt niet. Neem de volgende trein of kijk in de app.", "en": "Vervallen means the train isn't running. Take the next train or look in the app.", "fa-af": "Vervallen یعنی قطار حرکت نمی‌کند. با قطار بعدی بروید یا در اپلیکیشن نگاه کنید." }
+        },
+        {
+          "id": "wegwijs-onderweg-2-4",
+          "prompt": { "nl": "Door de vertraging kom je te laat bij de huisarts. Wat doe je?", "en": "Because of the delay you will be late at the GP. What do you do?", "fa-af": "به خاطر تأخیر به داکتر خانوادگی دیر می‌رسید. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Je belt de huisarts dat je later bent.", "Je zegt niets.", "Je gaat een andere dag zonder te bellen."],
+            "en": ["You call the GP to say you'll be late.", "You say nothing.", "You go another day without calling."],
+            "fa-af": ["به داکتر زنگ می‌زنم که دیرتر می‌رسم.", "هیچ چیز نمی‌گویم.", "روز دیگری بدون زنگ زدن می‌روم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In Nederland laat je het weten als je te laat bent voor een afspraak.", "en": "In the Netherlands you let people know when you'll be late for an appointment.", "fa-af": "در هالند اگر به وعده دیر می‌رسید، خبر می‌دهید." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Met de bus", "en": "By bus", "fa-af": "با بس" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt de chauffeur vragen of de bus naar je bestemming gaat en waar je moet uitstappen.",
+        "en": "You can ask the driver whether the bus goes to your destination and where to get off.",
+        "fa-af": "می‌توانید از دریور بپرسید که آیا بس به مقصد شما می‌رود و کجا پیاده شوید."
+      },
+      "picture": "map",
+      "speakers": [
+        { "nl": "Buschauffeur", "en": "Bus driver", "fa-af": "دریور بس" },
+        { "nl": "Mariam", "en": "Mariam", "fa-af": "مریم" }
+      ],
+      "words": [
+        { "nl": "de bus", "en": "the bus", "fa-af": "بس" },
+        { "nl": "de bushalte", "en": "the bus stop", "fa-af": "ایستگاه بس" },
+        { "nl": "de chauffeur", "en": "the driver", "fa-af": "دریور" },
+        { "nl": "uitstappen", "en": "to get off", "fa-af": "پیاده شدن" },
+        { "nl": "instappen", "en": "to get on", "fa-af": "سوار شدن" },
+        { "nl": "de halte", "en": "the stop", "fa-af": "ایستگاه" },
+        { "nl": "op de knop drukken", "en": "to press the button", "fa-af": "دکمه را فشار دادن" },
+        { "nl": "het ziekenhuis", "en": "the hospital", "fa-af": "شفاخانه" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Goedemiddag. Gaat deze bus naar het ziekenhuis?", "en": "Good afternoon. Does this bus go to the hospital?", "fa-af": "روز بخیر. آیا این بس به شفاخانه می‌رود؟" } },
+        { "who": 0, "text": { "nl": "Ja. Checkt u maar in bij het kastje.", "en": "Yes. Just check in at the little box.", "fa-af": "بلی. لطفاً به دستگاه کوچک چک‌این کنید." } },
+        { "who": 1, "text": { "nl": "Waar moet ik uitstappen?", "en": "Where should I get off?", "fa-af": "کجا باید پیاده شوم؟" } },
+        { "who": 0, "text": { "nl": "Bij de halte Ziekenhuis. Dat is over zes haltes.", "en": "At the Ziekenhuis stop. That's six stops from here.", "fa-af": "در ایستگاه Ziekenhuis. شش ایستگاه بعد است." } },
+        { "who": 1, "text": { "nl": "Kunt u het zeggen als we er zijn?", "en": "Could you tell me when we're there?", "fa-af": "می‌توانید وقتی رسیدیم بگویید؟" } },
+        { "who": 0, "text": { "nl": "U ziet de naam van de halte op het scherm. Druk dan op de rode knop.", "en": "You'll see the name of the stop on the screen. Then press the red button.", "fa-af": "نام ایستگاه را روی صفحه می‌بینید. آن وقت دکمۀ سرخ را فشار دهید." } },
+        { "who": 1, "text": { "nl": "En dan stopt de bus?", "en": "And then the bus stops?", "fa-af": "و آن وقت بس ایستاد می‌شود؟" } },
+        { "who": 0, "text": { "nl": "Ja. Vergeet niet uit te checken!", "en": "Yes. Don't forget to check out!", "fa-af": "بلی. چک‌اوت کردن را فراموش نکنید!" } }
+      ],
+      "phrases": [
+        { "nl": "Gaat deze bus naar …?", "en": "Does this bus go to …?", "fa-af": "آیا این بس به … می‌رود؟" },
+        { "nl": "Waar moet ik uitstappen?", "en": "Where should I get off?", "fa-af": "کجا باید پیاده شوم؟" },
+        { "nl": "Hoeveel haltes is het?", "en": "How many stops is it?", "fa-af": "چند ایستگاه است؟" },
+        { "nl": "Kunt u het zeggen als we er zijn?", "en": "Could you tell me when we're there?", "fa-af": "می‌توانید وقتی رسیدیم بگویید؟" }
+      ],
+      "tip": {
+        "nl": "In de bus stap je meestal voorin in en check je meteen in. Wil je uitstappen? Druk op tijd op de knop, anders rijdt de bus door. Bij de bushalte staat hoe laat de bus komt. Geef je plaats aan iemand die slecht ter been is, zwanger is of een kind draagt: dat wordt gewaardeerd.",
+        "en": "On the bus you usually get on at the front and check in straight away. Want to get off? Press the button in time, or the bus drives on. The bus stop shows when the bus comes. Offer your seat to someone who walks with difficulty, is pregnant or is carrying a child: that is appreciated.",
+        "fa-af": "در بس معمولاً از دروازۀ پیش سوار می‌شوید و فوراً چک‌این می‌کنید. می‌خواهید پیاده شوید؟ به وقتش دکمه را فشار دهید، وگرنه بس ادامه می‌دهد. در ایستگاه بس نوشته شده که بس چه وقت می‌آید. جای خود را به کسی که به سختی راه می‌رود، حامله است یا طفل در بغل دارد بدهید: این کار قدر می‌شود."
+      },
+      "knm": ["geschiedenis-en-geografie-8", "omgangsvormen-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-3-1",
+          "prompt": { "nl": "Je wilt weten of de bus naar het station gaat. Wat vraag je?", "en": "You want to know whether the bus goes to the station. What do you ask?", "fa-af": "می‌خواهید بدانید که آیا بس به ایستگاه قطار می‌رود. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Gaat deze bus naar het station?", "Waar is deze bus?", "Hoe oud is deze bus?"],
+            "en": ["Gaat deze bus naar het station? (Does this bus go to the station?)", "Waar is deze bus? (Where is this bus?)", "Hoe oud is deze bus? (How old is this bus?)"],
+            "fa-af": ["Gaat deze bus naar het station? (آیا این بس به ایستگاه قطار می‌رود؟)", "Waar is deze bus? (این بس کجاست؟)", "Hoe oud is deze bus? (این بس چند ساله است؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met 'Gaat deze bus naar …?' vraag je of de bus naar jouw bestemming gaat.", "en": "With 'Gaat deze bus naar …?' you ask whether the bus goes where you want.", "fa-af": "با «Gaat deze bus naar …?» می‌پرسید که آیا بس به مقصد شما می‌رود." }
+        },
+        {
+          "id": "wegwijs-onderweg-3-2",
+          "prompt": { "nl": "Je halte komt eraan. Wat doe je?", "en": "Your stop is coming up. What do you do?", "fa-af": "ایستگاه شما نزدیک است. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Op tijd op de knop drukken.", "Wachten tot de bus vanzelf stopt.", "Naar de chauffeur roepen."],
+            "en": ["Press the button in time.", "Wait until the bus stops by itself.", "Shout to the driver."],
+            "fa-af": ["به وقتش دکمه را فشار می‌دهم.", "صبر می‌کنم تا بس خودش ایستاد شود.", "دریور را صدا می‌زنم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Druk op tijd op de knop. Anders rijdt de bus door als er niemand bij de halte staat.", "en": "Press the button in time. Otherwise the bus drives on if nobody is waiting at the stop.", "fa-af": "به وقتش دکمه را فشار دهید. وگرنه اگر کسی در ایستگاه نباشد، بس ادامه می‌دهد." }
+        },
+        {
+          "id": "wegwijs-onderweg-3-3",
+          "prompt": { "nl": "'Dat is over zes haltes.' Wat betekent dat?", "en": "'Dat is over zes haltes.' What does that mean?", "fa-af": "«Dat is over zes haltes.» یعنی چه؟" },
+          "options": {
+            "nl": ["Je stapt uit bij de zesde halte.", "Je wacht zes minuten.", "Er rijden zes bussen."],
+            "en": ["You get off at the sixth stop.", "You wait six minutes.", "Six buses are running."],
+            "fa-af": ["در ایستگاه ششم پیاده می‌شوید.", "شش دقیقه صبر می‌کنید.", "شش بس حرکت می‌کنند."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Over zes haltes: na zes keer stoppen ben je er.", "en": "Over zes haltes: after six stops you are there.", "fa-af": "Over zes haltes: پس از شش ایستگاه می‌رسید." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Op de fiets", "en": "On the bike", "fa-af": "با بایسکل" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kent de belangrijkste regels voor fietsen en je kunt vragen waar je je fiets mag parkeren.",
+        "en": "You know the main rules for cycling and can ask where you may park your bike.",
+        "fa-af": "مهم‌ترین قواعد بایسکل‌رانی را می‌دانید و می‌توانید بپرسید بایسکل خود را کجا پارک کنید."
+      },
+      "picture": "lock",
+      "speakers": [
+        { "nl": "Toezichthouder", "en": "Warden", "fa-af": "مأمور نظارت" },
+        { "nl": "Omid", "en": "Omid", "fa-af": "امید" }
+      ],
+      "words": [
+        { "nl": "de fiets", "en": "the bicycle", "fa-af": "بایسکل" },
+        { "nl": "het fietspad", "en": "the cycle path", "fa-af": "راه بایسکل" },
+        { "nl": "de fietsenstalling", "en": "the bike park", "fa-af": "جای پارک بایسکل" },
+        { "nl": "het slot", "en": "the lock", "fa-af": "قفل" },
+        { "nl": "het licht", "en": "the light", "fa-af": "چراغ" },
+        { "nl": "voorrang", "en": "right of way", "fa-af": "حق تقدم" },
+        { "nl": "weggehaald", "en": "removed, taken away", "fa-af": "برده شده" },
+        { "nl": "de boete", "en": "the fine", "fa-af": "جریمه" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Meneer, hier mag u uw fiets niet neerzetten.", "en": "Sir, you can't leave your bike here.", "fa-af": "آقا، این‌جا نمی‌توانید بایسکل خود را بگذارید." } },
+        { "who": 1, "text": { "nl": "O, sorry. Waar mag het wel?", "en": "Oh, sorry. Where is it allowed?", "fa-af": "اوه، ببخشید. کجا اجازه است؟" } },
+        { "who": 0, "text": { "nl": "In de fietsenstalling, daar bij het station. Daar staat hij veilig.", "en": "In the bike park, over there by the station. It's safe there.", "fa-af": "در جای پارک بایسکل، آن‌جا کنار ایستگاه قطار. آن‌جا مصئون است." } },
+        { "who": 1, "text": { "nl": "En als ik hem hier laat staan?", "en": "And if I leave it here?", "fa-af": "و اگر آن را این‌جا بگذارم؟" } },
+        { "who": 0, "text": { "nl": "Dan kan hij worden weggehaald. Terugkrijgen kost dan geld.", "en": "Then it may be removed. Getting it back then costs money.", "fa-af": "آن وقت ممکن است برده شود. پس گرفتن آن پول دارد." } },
+        { "who": 1, "text": { "nl": "Dank u. Ik zet hem in de stalling.", "en": "Thank you. I'll put it in the bike park.", "fa-af": "تشکر. آن را در جای پارک می‌گذارم." } },
+        { "who": 0, "text": { "nl": "Goed zo. En vergeet uw licht niet als het donker is.", "en": "Good. And don't forget your light when it's dark.", "fa-af": "خوب است. و وقتی تاریک است، چراغ خود را فراموش نکنید." } }
+      ],
+      "phrases": [
+        { "nl": "Waar mag ik mijn fiets neerzetten?", "en": "Where may I leave my bike?", "fa-af": "بایسکل خود را کجا می‌توانم بگذارم؟" },
+        { "nl": "Is de fietsenstalling gratis?", "en": "Is the bike park free?", "fa-af": "آیا جای پارک بایسکل مجانی است؟" },
+        { "nl": "Mijn fiets is gestolen.", "en": "My bike has been stolen.", "fa-af": "بایسکلم دزدیده شده." },
+        { "nl": "Mijn band is lek.", "en": "I have a flat tyre.", "fa-af": "تایر بایسکلم پنچر است." }
+      ],
+      "tip": {
+        "nl": "Fiets op het fietspad als dat er is, en rechts op de weg. In het donker moet je licht voor (wit) en achter (rood) aanhebben. Je telefoon vasthouden tijdens het fietsen mag niet. Zet je fiets altijd op slot, het liefst met twee sloten. Is je fiets gestolen? Doe aangifte bij de politie.",
+        "en": "Ride on the cycle path where there is one, and on the right of the road. In the dark you must have a light at the front (white) and at the back (red). Holding your phone while cycling is not allowed. Always lock your bike, preferably with two locks. Bike stolen? Report it to the police.",
+        "fa-af": "اگر راه بایسکل هست، در آن برانید، و در سمت راست سرک. در تاریکی باید چراغ پیش (سفید) و چراغ پشت (سرخ) روشن باشد. گرفتن تیلفون در دست هنگام بایسکل‌رانی اجازه نیست. همیشه بایسکل خود را قفل کنید، بهتر است با دو قفل. بایسکل شما دزدیده شده؟ نزد پولیس شکایت ثبت کنید."
+      },
+      "knm": ["geschiedenis-en-geografie-8", "instanties-7"],
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-4-1",
+          "prompt": { "nl": "Het is donker en je gaat fietsen. Wat moet je doen?", "en": "It's dark and you're going to cycle. What must you do?", "fa-af": "تاریک است و می‌خواهید بایسکل برانید. چه باید بکنید؟" },
+          "options": {
+            "nl": ["Je licht voor en achter aandoen.", "Snel fietsen.", "Op de stoep fietsen."],
+            "en": ["Turn on your front and rear lights.", "Ride fast.", "Ride on the pavement."],
+            "fa-af": ["چراغ پیش و پشت را روشن می‌کنم.", "تیز می‌رانم.", "روی پیاده‌رو می‌رانم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In het donker moet je licht hebben: wit voor en rood achter.", "en": "In the dark you must have lights: white at the front and red at the back.", "fa-af": "در تاریکی باید چراغ داشته باشید: سفید در پیش و سرخ در پشت." }
+        },
+        {
+          "id": "wegwijs-onderweg-4-2",
+          "prompt": { "nl": "Waar zet je je fiets bij het station?", "en": "Where do you leave your bike at the station?", "fa-af": "کنار ایستگاه قطار بایسکل خود را کجا می‌گذارید؟" },
+          "options": {
+            "nl": ["In de fietsenstalling.", "Voor de ingang van het station.", "Op het perron."],
+            "en": ["In the bike park.", "In front of the station entrance.", "On the platform."],
+            "fa-af": ["در جای پارک بایسکل.", "پیش دروازۀ ورودی ایستگاه.", "روی سکوی قطار."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Zet je fiets in de stalling. Een fiets op een verkeerde plek kan worden weggehaald.", "en": "Put your bike in the bike park. A bike in the wrong place can be removed.", "fa-af": "بایسکل را در جای پارک بگذارید. بایسکلی که در جای نادرست باشد، ممکن است برده شود." }
+        },
+        {
+          "id": "wegwijs-onderweg-4-3",
+          "prompt": { "nl": "Mag je je telefoon in je hand houden tijdens het fietsen?", "en": "May you hold your phone in your hand while cycling?", "fa-af": "آیا هنگام بایسکل‌رانی می‌توانید تیلفون را در دست بگیرید؟" },
+          "options": {
+            "nl": ["Nee, dat mag niet.", "Ja, dat mag altijd.", "Alleen 's avonds."],
+            "en": ["No, that is not allowed.", "Yes, always.", "Only in the evening."],
+            "fa-af": ["نخیر، اجازه نیست.", "بلی، همیشه اجازه است.", "تنها شب‌ها."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je telefoon vasthouden op de fiets mag niet. Je kunt er een boete voor krijgen.", "en": "Holding your phone on a bike is not allowed. You can get a fine for it.", "fa-af": "گرفتن تیلفون در دست روی بایسکل اجازه نیست. ممکن است جریمه شوید." }
+        },
+        {
+          "id": "wegwijs-onderweg-4-4",
+          "prompt": { "nl": "'Mijn band is lek.' Wat is er aan de hand?", "en": "'Mijn band is lek.' What is the matter?", "fa-af": "«Mijn band is lek.» چه مشکلی است؟" },
+          "options": {
+            "nl": ["Er zit geen lucht meer in de band.", "De fiets is gestolen.", "Het licht doet het niet."],
+            "en": ["The tyre has lost its air.", "The bike has been stolen.", "The light doesn't work."],
+            "fa-af": ["هوای تایر خالی شده.", "بایسکل دزدیده شده.", "چراغ کار نمی‌کند."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een lekke band heeft een gaatje: de lucht gaat eruit. Een fietsenmaker kan hem plakken.", "en": "A flat tyre has a small hole: the air gets out. A bike repairer can patch it.", "fa-af": "تایر پنچر سوراخ کوچکی دارد: هوا بیرون می‌رود. بایسکل‌ساز می‌تواند آن را پینه کند." }
+        }
+      ]
+    }
+  ]
+}
