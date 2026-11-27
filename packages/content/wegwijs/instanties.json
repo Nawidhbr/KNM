@@ -1,0 +1,352 @@
+{
+  "id": "instanties",
+  "n": 8,
+  "title": { "nl": "Gemeente en instanties", "en": "Municipality and public bodies", "fa-af": "شاروالی و ادارات" },
+  "lead": {
+    "nl": "Aan het loket van de gemeente, hulp bij DigiD, aangifte doen bij de politie en een rekening die je niet kunt betalen.",
+    "en": "At the municipality's desk, help with DigiD, reporting to the police and a bill you can't pay.",
+    "fa-af": "نزد کلکین شاروالی، کمک در DigiD، ثبت شکایت نزد پولیس و بلی که نمی‌توانید بپردازید."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "Aan het loket van de gemeente", "en": "At the municipality's desk", "fa-af": "نزد کلکین شاروالی" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt zeggen waarvoor je komt en je begrijpt wat je moet meenemen.",
+        "en": "You can say what you've come for and understand what you have to bring.",
+        "fa-af": "می‌توانید بگویید برای چه آمده‌اید و می‌فهمید چه چیزی باید با خود بیاورید."
+      },
+      "picture": "townhall",
+      "speakers": [
+        { "nl": "Baliemedewerker", "en": "Desk clerk", "fa-af": "کارمند کلکین" },
+        { "nl": "Mohammed", "en": "Mohammed", "fa-af": "محمد" }
+      ],
+      "words": [
+        { "nl": "de gemeente", "en": "the municipality", "fa-af": "شاروالی" },
+        { "nl": "het loket, de balie", "en": "the desk, counter", "fa-af": "کلکین، میز پذیرش" },
+        { "nl": "het nummertje", "en": "the queue ticket", "fa-af": "نمبر نوبت" },
+        { "nl": "verhuizen", "en": "to move house", "fa-af": "خانه عوض کردن" },
+        { "nl": "het adres", "en": "the address", "fa-af": "آدرس" },
+        { "nl": "het identiteitsbewijs", "en": "the proof of identity", "fa-af": "سند هویت" },
+        { "nl": "de verblijfsvergunning", "en": "the residence permit", "fa-af": "اجازۀ اقامت" },
+        { "nl": "de afspraak", "en": "the appointment", "fa-af": "وقت ملاقات" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemiddag. Waarmee kan ik u helpen?", "en": "Good afternoon. How can I help you?", "fa-af": "روز بخیر. چطور می‌توانم کمکتان کنم؟" } },
+        { "who": 1, "text": { "nl": "Goedemiddag. Ik ben verhuisd. Ik wil mijn nieuwe adres doorgeven.", "en": "Good afternoon. I've moved. I want to give my new address.", "fa-af": "روز بخیر. خانه عوض کرده‌ام. می‌خواهم آدرس نو خود را اطلاع بدهم." } },
+        { "who": 0, "text": { "nl": "Heeft u een afspraak?", "en": "Do you have an appointment?", "fa-af": "آیا وقت ملاقات دارید؟" } },
+        { "who": 1, "text": { "nl": "Ja, om twee uur.", "en": "Yes, at two o'clock.", "fa-af": "بلی، ساعت دو." } },
+        { "who": 0, "text": { "nl": "Mag ik uw identiteitsbewijs zien?", "en": "May I see your proof of identity?", "fa-af": "می‌توانم سند هویت شما را ببینم؟" } },
+        { "who": 1, "text": { "nl": "Alstublieft, hier is mijn verblijfsvergunning.", "en": "Here you are, this is my residence permit.", "fa-af": "بفرمایید، این اجازۀ اقامت من است." } },
+        { "who": 0, "text": { "nl": "Dank u. Heeft u ook uw huurcontract bij u?", "en": "Thank you. Do you also have your tenancy agreement with you?", "fa-af": "تشکر. آیا قرارداد کرایۀ خانه را هم با خود دارید؟" } },
+        { "who": 1, "text": { "nl": "Ja, hier is het.", "en": "Yes, here it is.", "fa-af": "بلی، این است." } },
+        { "who": 0, "text": { "nl": "Prima. Uw nieuwe adres is nu ingeschreven. U krijgt een brief thuis.", "en": "Fine. Your new address is now registered. You'll get a letter at home.", "fa-af": "خوب. آدرس نو شما حالا ثبت شد. یک نامه به خانه‌تان می‌آید." } }
+      ],
+      "phrases": [
+        { "nl": "Ik kom voor …", "en": "I've come for …", "fa-af": "برای … آمده‌ام." },
+        { "nl": "Ik heb een afspraak om … uur.", "en": "I have an appointment at … o'clock.", "fa-af": "ساعت … وقت ملاقات دارم." },
+        { "nl": "Wat moet ik meenemen?", "en": "What do I need to bring?", "fa-af": "چه چیزی باید با خود بیاورم؟" },
+        { "nl": "Ik wil mijn adres doorgeven.", "en": "I want to give my address.", "fa-af": "می‌خواهم آدرس خود را اطلاع بدهم." }
+      ],
+      "tip": {
+        "nl": "Voor veel dingen bij de gemeente moet je eerst een afspraak maken, via de website of telefonisch. Neem altijd een geldig identiteitsbewijs mee. Ben je verhuisd? Geef je nieuwe adres binnen vijf dagen door aan de gemeente. Dat kan vaak ook online met DigiD.",
+        "en": "For many things at the municipality you first have to make an appointment, on the website or by phone. Always bring a valid proof of identity. Moved house? Give your new address to the municipality within five days. That can often be done online with DigiD too.",
+        "fa-af": "برای بسیاری از کارها در شاروالی اول باید وقت ملاقات بگیرید، از طریق ویب‌سایت یا تیلفون. همیشه یک سند هویت معتبر با خود ببرید. خانه عوض کرده‌اید؟ آدرس نو را در پنج روز به شاروالی اطلاع دهید. این کار اکثراً آنلاین با DigiD هم ممکن است."
+      },
+      "knm": ["instanties-3", "instanties-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-1-1",
+          "prompt": { "nl": "'Waarmee kan ik u helpen?' Wat zeg je?", "en": "'How can I help you?' What do you say?", "fa-af": "«چطور می‌توانم کمکتان کنم؟» چه می‌گویید؟" },
+          "options": {
+            "nl": ["Ik kom voor mijn nieuwe adres.", "Het gaat goed, dank u.", "Ik heet de gemeente."],
+            "en": ["Ik kom voor mijn nieuwe adres. (I've come about my new address.)", "Het gaat goed, dank u. (I'm fine, thank you.)", "Ik heet de gemeente. (My name is the municipality.)"],
+            "fa-af": ["Ik kom voor mijn nieuwe adres. (برای آدرس نوم آمده‌ام.)", "Het gaat goed, dank u. (خوب هستم، تشکر.)", "Ik heet de gemeente. (نام من شاروالی است.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Zeg waarvoor je komt: 'Ik kom voor …'", "en": "Say what you've come for: 'Ik kom voor …'", "fa-af": "بگویید برای چه آمده‌اید: «Ik kom voor …»" }
+        },
+        {
+          "id": "wegwijs-instanties-1-2",
+          "prompt": { "nl": "Wat neem je altijd mee naar de gemeente?", "en": "What do you always take to the municipality?", "fa-af": "همیشه چه چیزی با خود به شاروالی می‌برید؟" },
+          "options": {
+            "nl": ["Een geldig identiteitsbewijs.", "Je bankpas en pincode.", "Je rapport van school."],
+            "en": ["A valid proof of identity.", "Your bank card and PIN.", "Your school report."],
+            "fa-af": ["یک سند هویت معتبر.", "کارت بانکی و رمز آن.", "کارنامۀ مکتب."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met je identiteitsbewijs laat je zien wie je bent. Je pincode geef je nooit aan iemand.", "en": "Your proof of identity shows who you are. Never give your PIN to anyone.", "fa-af": "سند هویت نشان می‌دهد که شما کی هستید. رمز کارت را هرگز به کسی ندهید." }
+        },
+        {
+          "id": "wegwijs-instanties-1-3",
+          "prompt": { "nl": "Je bent verhuisd. Wanneer geef je je nieuwe adres door?", "en": "You've moved. When do you give your new address?", "fa-af": "خانه عوض کرده‌اید. چه وقت آدرس نو را اطلاع می‌دهید؟" },
+          "options": {
+            "nl": ["Binnen vijf dagen.", "Na een jaar.", "Dat hoeft niet."],
+            "en": ["Within five days.", "After a year.", "There's no need."],
+            "fa-af": ["در پنج روز.", "پس از یک سال.", "لازم نیست."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Geef een verhuizing binnen vijf dagen door aan de gemeente.", "en": "Report a move to the municipality within five days.", "fa-af": "تغییر خانه را در پنج روز به شاروالی اطلاع دهید." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Hulp bij DigiD", "en": "Help with DigiD", "fa-af": "کمک در DigiD" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt hulp vragen bij iets wat je online moet regelen.",
+        "en": "You can ask for help with something you have to arrange online.",
+        "fa-af": "می‌توانید برای کاری که باید آنلاین انجام دهید کمک بخواهید."
+      },
+      "picture": "laptop",
+      "speakers": [
+        { "nl": "Medewerker bibliotheek", "en": "Library staff", "fa-af": "کارمند کتابخانه" },
+        { "nl": "Roya", "en": "Roya", "fa-af": "رویا" }
+      ],
+      "words": [
+        { "nl": "DigiD", "en": "DigiD (digital ID)", "fa-af": "DigiD (هویت دیجیتال)" },
+        { "nl": "inloggen", "en": "to log in", "fa-af": "وارد شدن" },
+        { "nl": "het wachtwoord", "en": "the password", "fa-af": "رمز" },
+        { "nl": "de activeringscode", "en": "the activation code", "fa-af": "کد فعال‌سازی" },
+        { "nl": "aanvragen", "en": "to apply for", "fa-af": "درخواست کردن" },
+        { "nl": "de computer", "en": "the computer", "fa-af": "کمپیوتر" },
+        { "nl": "het informatiepunt", "en": "the information point", "fa-af": "مرکز معلومات" },
+        { "nl": "geheim", "en": "secret", "fa-af": "مخفی" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Goedemorgen. Ik moet iets regelen bij de Belastingdienst, maar ik weet niet hoe.", "en": "Good morning. I have to sort something out with the Tax Administration, but I don't know how.", "fa-af": "صبح بخیر. باید کاری را نزد ادارۀ مالیات انجام بدهم، ولی نمی‌دانم چطور." } },
+        { "who": 0, "text": { "nl": "Dan bent u hier goed, bij het Informatiepunt Digitale Overheid. Heeft u DigiD?", "en": "Then you're in the right place, at the Digital Government Information Point. Do you have DigiD?", "fa-af": "پس درست آمده‌اید، به مرکز معلومات حکومت دیجیتال. آیا DigiD دارید؟" } },
+        { "who": 1, "text": { "nl": "Nee, nog niet.", "en": "No, not yet.", "fa-af": "نخیر، هنوز ندارم." } },
+        { "who": 0, "text": { "nl": "Dan vragen we dat eerst samen aan. U krijgt daarna een brief met een activeringscode.", "en": "Then we'll apply for it together first. You'll then get a letter with an activation code.", "fa-af": "پس اول با هم آن را درخواست می‌کنیم. بعد یک نامه با کد فعال‌سازی می‌گیرید." } },
+        { "who": 1, "text": { "nl": "Hoe lang duurt dat?", "en": "How long does that take?", "fa-af": "چقدر طول می‌کشد؟" } },
+        { "who": 0, "text": { "nl": "Een paar dagen. Komt u daarna terug, dan helpen we u verder.", "en": "A few days. Come back after that and we'll help you further.", "fa-af": "چند روز. بعد از آن دوباره بیایید، کمکتان را ادامه می‌دهیم." } },
+        { "who": 1, "text": { "nl": "Moet ik daarvoor betalen?", "en": "Do I have to pay for that?", "fa-af": "آیا برای این باید پول بپردازم؟" } },
+        { "who": 0, "text": { "nl": "Nee, de hulp is gratis. Let op: uw wachtwoord is geheim. Geef het nooit aan iemand.", "en": "No, the help is free. Mind you: your password is secret. Never give it to anyone.", "fa-af": "نخیر، کمک مجانی است. توجه کنید: رمز شما مخفی است. هرگز آن را به کسی ندهید." } }
+      ],
+      "phrases": [
+        { "nl": "Ik weet niet hoe dit werkt.", "en": "I don't know how this works.", "fa-af": "نمی‌دانم این چطور کار می‌کند." },
+        { "nl": "Kunt u mij helpen met DigiD?", "en": "Could you help me with DigiD?", "fa-af": "می‌توانید در DigiD کمکم کنید؟" },
+        { "nl": "Ik heb mijn wachtwoord vergeten.", "en": "I've forgotten my password.", "fa-af": "رمزم را فراموش کرده‌ام." },
+        { "nl": "Is de hulp gratis?", "en": "Is the help free?", "fa-af": "آیا کمک مجانی است؟" }
+      ],
+      "tip": {
+        "nl": "Met DigiD log je in bij de overheid, bijvoorbeeld bij de Belastingdienst, de gemeente of je zorgverzekeraar. Hulp nodig? In veel bibliotheken is een Informatiepunt Digitale Overheid; de hulp is gratis. Je DigiD en je wachtwoord zijn alleen voor jou: geef ze nooit aan een ander, ook niet aan iemand die zegt dat hij je helpt.",
+        "en": "With DigiD you log in to government services, such as the Tax Administration, the municipality or your health insurer. Need help? Many libraries have a Digital Government Information Point; the help is free. Your DigiD and password are for you alone: never give them to anyone else, not even someone who says they're helping you.",
+        "fa-af": "با DigiD در خدمات حکومتی وارد می‌شوید، مثلاً ادارۀ مالیات، شاروالی یا شرکت بیمۀ صحی. کمک لازم دارید؟ در بسیاری از کتابخانه‌ها یک مرکز معلومات حکومت دیجیتال هست؛ کمک مجانی است. DigiD و رمز آن تنها برای خود شماست: هرگز آن را به کس دیگری ندهید، حتی به کسی که می‌گوید کمکتان می‌کند."
+      },
+      "knm": ["instanties-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-2-1",
+          "prompt": { "nl": "Waarvoor gebruik je DigiD?", "en": "What do you use DigiD for?", "fa-af": "DigiD را برای چه استفاده می‌کنید؟" },
+          "options": {
+            "nl": ["Om in te loggen bij de overheid.", "Om te betalen in de winkel.", "Om de trein te nemen."],
+            "en": ["To log in to government services.", "To pay in a shop.", "To take the train."],
+            "fa-af": ["برای وارد شدن به خدمات حکومتی.", "برای پرداختن پول در دکان.", "برای سوار شدن به قطار."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met DigiD laat je online zien wie je bent, bijvoorbeeld bij de Belastingdienst of de gemeente.", "en": "With DigiD you show online who you are, for example to the Tax Administration or the municipality.", "fa-af": "با DigiD آنلاین نشان می‌دهید که کی هستید، مثلاً نزد ادارۀ مالیات یا شاروالی." }
+        },
+        {
+          "id": "wegwijs-instanties-2-2",
+          "prompt": { "nl": "Iemand belt en vraagt je DigiD-wachtwoord om je te helpen. Wat doe je?", "en": "Someone calls and asks for your DigiD password to help you. What do you do?", "fa-af": "کسی زنگ می‌زند و برای کمک رمز DigiD شما را می‌خواهد. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Niet geven: je wachtwoord is geheim.", "Geven, want hij wil helpen.", "Alleen de helft geven."],
+            "en": ["Don't give it: your password is secret.", "Give it, because they want to help.", "Give only half."],
+            "fa-af": ["نمی‌دهم: رمزم مخفی است.", "می‌دهم، چون می‌خواهد کمک کند.", "تنها نیم آن را می‌دهم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Geef je wachtwoord nooit aan een ander. Ook de overheid vraagt er nooit om.", "en": "Never give your password to anyone. The government never asks for it either.", "fa-af": "رمز خود را هرگز به کس دیگری ندهید. حکومت هم هرگز آن را نمی‌خواهد." }
+        },
+        {
+          "id": "wegwijs-instanties-2-3",
+          "prompt": { "nl": "Waar kun je gratis hulp krijgen met DigiD?", "en": "Where can you get free help with DigiD?", "fa-af": "کجا می‌توانید در DigiD کمک مجانی بگیرید؟" },
+          "options": {
+            "nl": ["Bij het Informatiepunt Digitale Overheid in de bibliotheek.", "Bij de supermarkt.", "Bij de bushalte."],
+            "en": ["At the Digital Government Information Point in the library.", "At the supermarket.", "At the bus stop."],
+            "fa-af": ["در مرکز معلومات حکومت دیجیتال در کتابخانه.", "در سوپرمارکیت.", "در ایستگاه بس."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In veel bibliotheken helpt het Informatiepunt Digitale Overheid je gratis.", "en": "In many libraries the Digital Government Information Point helps you for free.", "fa-af": "در بسیاری از کتابخانه‌ها مرکز معلومات حکومت دیجیتال مجانی کمکتان می‌کند." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Aangifte doen bij de politie", "en": "Reporting to the police", "fa-af": "ثبت شکایت نزد پولیس" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt vertellen wat er is gebeurd, wanneer en waar.",
+        "en": "You can say what happened, when and where.",
+        "fa-af": "می‌توانید بگویید چه اتفاقی افتاد، چه وقت و کجا."
+      },
+      "picture": "police",
+      "speakers": [
+        { "nl": "Politieagent", "en": "Police officer", "fa-af": "مأمور پولیس" },
+        { "nl": "Bashir", "en": "Bashir", "fa-af": "بشیر" }
+      ],
+      "words": [
+        { "nl": "de politie", "en": "the police", "fa-af": "پولیس" },
+        { "nl": "aangifte doen", "en": "to file a report", "fa-af": "شکایت ثبت کردن" },
+        { "nl": "gestolen", "en": "stolen", "fa-af": "دزدیده شده" },
+        { "nl": "gebeuren", "en": "to happen", "fa-af": "اتفاق افتادن" },
+        { "nl": "de dader", "en": "the offender", "fa-af": "مجرم، کسی که کار را کرده" },
+        { "nl": "het bewijs", "en": "the proof", "fa-af": "ثبوت" },
+        { "nl": "het framenummer", "en": "the frame number", "fa-af": "نمبر بدنۀ بایسکل" },
+        { "nl": "de getuige", "en": "the witness", "fa-af": "شاهد" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Goedemiddag. Mijn fiets is gestolen. Ik wil aangifte doen.", "en": "Good afternoon. My bike has been stolen. I want to report it.", "fa-af": "روز بخیر. بایسکلم دزدیده شده. می‌خواهم شکایت ثبت کنم." } },
+        { "who": 0, "text": { "nl": "Vervelend. Wanneer is het gebeurd?", "en": "That's annoying. When did it happen?", "fa-af": "چه بد. چه وقت اتفاق افتاد؟" } },
+        { "who": 1, "text": { "nl": "Gisteravond, tussen zeven en negen uur.", "en": "Last night, between seven and nine.", "fa-af": "دیشب، بین ساعت هفت و نه." } },
+        { "who": 0, "text": { "nl": "Waar stond de fiets?", "en": "Where was the bike?", "fa-af": "بایسکل کجا بود؟" } },
+        { "who": 1, "text": { "nl": "Voor de sportschool in de Stationsstraat. Hij stond op slot.", "en": "In front of the gym in Stationsstraat. It was locked.", "fa-af": "پیش روی کلپ ورزشی در Stationsstraat. قفل بود." } },
+        { "who": 0, "text": { "nl": "Weet u het framenummer? Dat staat vaak op de bon.", "en": "Do you know the frame number? It's often on the receipt.", "fa-af": "آیا نمبر بدنۀ بایسکل را می‌دانید؟ اکثراً روی رسید نوشته شده." } },
+        { "who": 1, "text": { "nl": "Ja, ik heb een foto van de bon op mijn telefoon.", "en": "Yes, I have a photo of the receipt on my phone.", "fa-af": "بلی، عکس رسید را در تیلفونم دارم." } },
+        { "who": 0, "text": { "nl": "Heel goed. Ik schrijf alles op. U krijgt een kopie van de aangifte.", "en": "Very good. I'll write everything down. You'll get a copy of the report.", "fa-af": "خیلی خوب. همه چیز را می‌نویسم. یک کاپی شکایت را می‌گیرید." } }
+      ],
+      "phrases": [
+        { "nl": "Ik wil aangifte doen.", "en": "I want to file a report.", "fa-af": "می‌خواهم شکایت ثبت کنم." },
+        { "nl": "Het is gebeurd op … om … uur.", "en": "It happened on … at … o'clock.", "fa-af": "در … ساعت … اتفاق افتاد." },
+        { "nl": "Mijn … is gestolen.", "en": "My … has been stolen.", "fa-af": "… من دزدیده شده." },
+        { "nl": "Mag ik een kopie?", "en": "May I have a copy?", "fa-af": "آیا یک کاپی می‌گیرم؟" }
+      ],
+      "tip": {
+        "nl": "Is er iets gestolen of ben je slachtoffer van een misdrijf? Doe aangifte, op het politiebureau of voor sommige zaken online. Is er geen spoed, bel dan 0900-8844. Bij spoed, als iemand in gevaar is, bel je 112. De politie in Nederland helpt iedereen; je mag aangifte doen in je eigen taal met een tolk.",
+        "en": "Has something been stolen or are you the victim of a crime? File a report, at the police station or online for some cases. If it is not urgent, call 0900-8844. In an emergency, when someone is in danger, call 112. The police in the Netherlands help everyone; you may report in your own language with an interpreter.",
+        "fa-af": "چیزی دزدیده شده یا قربانی جرمی شده‌اید؟ شکایت ثبت کنید، در قوماندانی پولیس یا برای بعضی موارد آنلاین. اگر عاجل نیست، به 0900-8844 زنگ بزنید. در حالت عاجل، وقتی کسی در خطر است، به ۱۱۲ زنگ بزنید. پولیس در هالند به همه کمک می‌کند؛ می‌توانید با ترجمان به زبان خودتان شکایت ثبت کنید."
+      },
+      "knm": ["instanties-7"],
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-3-1",
+          "prompt": { "nl": "Je fiets is gestolen. Wat zeg je bij de politie?", "en": "Your bike has been stolen. What do you say at the police station?", "fa-af": "بایسکل شما دزدیده شده. نزد پولیس چه می‌گویید؟" },
+          "options": {
+            "nl": ["Ik wil aangifte doen. Mijn fiets is gestolen.", "Ik wil een fiets kopen.", "Ik wil mijn adres doorgeven."],
+            "en": ["Ik wil aangifte doen. Mijn fiets is gestolen. (I want to report it. My bike has been stolen.)", "Ik wil een fiets kopen. (I want to buy a bike.)", "Ik wil mijn adres doorgeven. (I want to give my address.)"],
+            "fa-af": ["Ik wil aangifte doen. Mijn fiets is gestolen. (می‌خواهم شکایت ثبت کنم. بایسکلم دزدیده شده.)", "Ik wil een fiets kopen. (می‌خواهم بایسکل بخرم.)", "Ik wil mijn adres doorgeven. (می‌خواهم آدرسم را اطلاع بدهم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Aangifte doen is de politie officieel vertellen wat er is gebeurd.", "en": "Aangifte doen is officially telling the police what happened.", "fa-af": "Aangifte doen یعنی به طور رسمی به پولیس گفتن که چه اتفاقی افتاده." }
+        },
+        {
+          "id": "wegwijs-instanties-3-2",
+          "prompt": { "nl": "Er is iets gestolen, maar niemand is in gevaar. Welk nummer bel je?", "en": "Something has been stolen, but nobody is in danger. Which number do you call?", "fa-af": "چیزی دزدیده شده، ولی کسی در خطر نیست. به کدام نمبر زنگ می‌زنید؟" },
+          "options": {
+            "nl": ["0900-8844", "112", "Het nummer van de huisarts."],
+            "en": ["0900-8844", "112", "The GP's number."],
+            "fa-af": ["0900-8844", "۱۱۲", "نمبر داکتر خانوادگی."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "0900-8844 is de politie zonder spoed. 112 is alleen als iemand in gevaar is.", "en": "0900-8844 is the police when it isn't urgent. 112 is only when someone is in danger.", "fa-af": "0900-8844 نمبر پولیس برای حالت غیرعاجل است. ۱۱۲ تنها وقتی است که کسی در خطر باشد." }
+        },
+        {
+          "id": "wegwijs-instanties-3-3",
+          "prompt": { "nl": "De agent vraagt: 'Wanneer is het gebeurd?' Wat zeg je?", "en": "The officer asks: 'Wanneer is het gebeurd?' What do you say?", "fa-af": "مأمور می‌پرسد: «Wanneer is het gebeurd?» چه می‌گویید؟" },
+          "options": {
+            "nl": ["Gisteravond om acht uur.", "In de Stationsstraat.", "Een blauwe fiets."],
+            "en": ["Gisteravond om acht uur. (Last night at eight.)", "In de Stationsstraat. (In Stationsstraat.)", "Een blauwe fiets. (A blue bike.)"],
+            "fa-af": ["Gisteravond om acht uur. (دیشب ساعت هشت.)", "In de Stationsstraat. (در Stationsstraat.)", "Een blauwe fiets. (یک بایسکل آبی.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Wanneer' vraagt naar de tijd. 'Waar' vraagt naar de plek.", "en": "'Wanneer' asks about the time. 'Waar' asks about the place.", "fa-af": "«Wanneer» دربارۀ وقت می‌پرسد. «Waar» دربارۀ جای." }
+        },
+        {
+          "id": "wegwijs-instanties-3-4",
+          "prompt": { "nl": "Je spreekt nog weinig Nederlands. Kun je toch aangifte doen?", "en": "You speak little Dutch yet. Can you still file a report?", "fa-af": "هنوز کم هالندی صحبت می‌کنید. آیا باز هم می‌توانید شکایت ثبت کنید؟" },
+          "options": {
+            "nl": ["Ja, met hulp van een tolk.", "Nee, alleen in het Nederlands.", "Nee, alleen Nederlanders kunnen aangifte doen."],
+            "en": ["Yes, with the help of an interpreter.", "No, only in Dutch.", "No, only Dutch people can file a report."],
+            "fa-af": ["بلی، با کمک ترجمان.", "نخیر، تنها به هالندی.", "نخیر، تنها هالندی‌ها می‌توانند شکایت ثبت کنند."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Iedereen kan aangifte doen. De politie kan een tolk regelen.", "en": "Everyone can file a report. The police can arrange an interpreter.", "fa-af": "همه می‌توانند شکایت ثبت کنند. پولیس می‌تواند ترجمان بگیرد." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Een rekening die je niet kunt betalen", "en": "A bill you can't pay", "fa-af": "بلی که نمی‌توانید بپردازید" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt bellen dat je een rekening niet op tijd kunt betalen en vragen om een betalingsregeling.",
+        "en": "You can call to say you can't pay a bill on time and ask for a payment plan.",
+        "fa-af": "می‌توانید زنگ بزنید که بلی را نمی‌توانید به وقتش بپردازید و پرداخت قسطی بخواهید."
+      },
+      "picture": "coins",
+      "speakers": [
+        { "nl": "Klantenservice", "en": "Customer service", "fa-af": "خدمات مشتریان" },
+        { "nl": "Farida", "en": "Farida", "fa-af": "فریده" }
+      ],
+      "words": [
+        { "nl": "de rekening", "en": "the bill", "fa-af": "بل، صورت‌حساب" },
+        { "nl": "de herinnering", "en": "the reminder", "fa-af": "یادآوری" },
+        { "nl": "de aanmaning", "en": "the payment demand", "fa-af": "اخطار پرداخت" },
+        { "nl": "de betalingsregeling", "en": "the payment plan", "fa-af": "پرداخت قسطی" },
+        { "nl": "in termijnen", "en": "in instalments", "fa-af": "به قسط" },
+        { "nl": "de schuld", "en": "the debt", "fa-af": "قرض" },
+        { "nl": "het klantnummer", "en": "the customer number", "fa-af": "نمبر مشتری" },
+        { "nl": "de schuldhulp", "en": "debt help", "fa-af": "کمک برای قرض" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Klantenservice, met Lisa. Wat is uw klantnummer?", "en": "Customer service, Lisa speaking. What is your customer number?", "fa-af": "خدمات مشتریان، لیزا صحبت می‌کند. نمبر مشتری شما چیست؟" } },
+        { "who": 1, "text": { "nl": "Mijn klantnummer is 40 31 77. Ik heb een herinnering gekregen.", "en": "My customer number is 40 31 77. I've had a reminder.", "fa-af": "نمبر مشتری من ۴۰ ۳۱ ۷۷ است. یک یادآوری گرفته‌ام." } },
+        { "who": 0, "text": { "nl": "Ik zie het. Het gaat om 180 euro.", "en": "I see it. It's for 180 euros.", "fa-af": "می‌بینم. موضوع ۱۸۰ یورو است." } },
+        { "who": 1, "text": { "nl": "Ik kan het nu niet in één keer betalen. Kan ik een betalingsregeling krijgen?", "en": "I can't pay it all at once right now. Can I get a payment plan?", "fa-af": "حالا نمی‌توانم یک‌جا بپردازم. آیا می‌توانم پرداخت قسطی بگیرم؟" } },
+        { "who": 0, "text": { "nl": "Dat kan. Wat kunt u per maand betalen?", "en": "That's possible. How much can you pay a month?", "fa-af": "ممکن است. ماهانه چقدر می‌توانید بپردازید؟" } },
+        { "who": 1, "text": { "nl": "Zestig euro per maand.", "en": "Sixty euros a month.", "fa-af": "ماهانه شصت یورو." } },
+        { "who": 0, "text": { "nl": "Goed. Dan betaalt u in drie termijnen. U krijgt de afspraak per e-mail.", "en": "Fine. Then you pay in three instalments. You'll get the agreement by e-mail.", "fa-af": "خوب. پس در سه قسط می‌پردازید. موافقت‌نامه را با ایمیل می‌گیرید." } },
+        { "who": 1, "text": { "nl": "Dank u wel. Dat is een hele opluchting.", "en": "Thank you. That's a great relief.", "fa-af": "تشکر. خیلی راحت شدم." } }
+      ],
+      "phrases": [
+        { "nl": "Ik kan deze rekening niet op tijd betalen.", "en": "I can't pay this bill on time.", "fa-af": "این بل را نمی‌توانم به وقتش بپردازم." },
+        { "nl": "Kan ik een betalingsregeling krijgen?", "en": "Can I get a payment plan?", "fa-af": "آیا می‌توانم پرداخت قسطی بگیرم؟" },
+        { "nl": "Ik kan … euro per maand betalen.", "en": "I can pay … euros a month.", "fa-af": "ماهانه … یورو می‌توانم بپردازم." },
+        { "nl": "Kunt u de afspraak opsturen?", "en": "Could you send the agreement?", "fa-af": "آیا می‌توانید موافقت‌نامه را بفرستید؟" }
+      ],
+      "tip": {
+        "nl": "Kun je een rekening niet betalen? Wacht niet, maar bel meteen. Bedrijven willen vaak een betalingsregeling maken. Wacht je te lang, dan komen er kosten bij. Heb je meer schulden? De gemeente helpt gratis met schuldhulp. Vraag het aan het sociaal wijkteam of kijk op de website van je gemeente.",
+        "en": "Can't pay a bill? Don't wait; call straight away. Companies are often willing to make a payment plan. If you wait too long, extra costs are added. Have more debts? The municipality helps for free with debt help. Ask the neighbourhood team or look on your municipality's website.",
+        "fa-af": "نمی‌توانید بلی را بپردازید؟ صبر نکنید، فوراً زنگ بزنید. شرکت‌ها اکثراً حاضر هستند پرداخت قسطی بدهند. اگر زیاد صبر کنید، هزینه‌های اضافی می‌آید. قرض‌های بیشتری دارید؟ شاروالی مجانی برای قرض کمک می‌کند. از تیم اجتماعی محله بپرسید یا به ویب‌سایت شاروالی خود نگاه کنید."
+      },
+      "knm": ["instanties-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-4-1",
+          "prompt": { "nl": "Je kunt een rekening niet op tijd betalen. Wat doe je?", "en": "You can't pay a bill on time. What do you do?", "fa-af": "نمی‌توانید بلی را به وقتش بپردازید. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Meteen bellen en om een betalingsregeling vragen.", "De brief weggooien.", "Wachten tot er een aanmaning komt."],
+            "en": ["Call straight away and ask for a payment plan.", "Throw the letter away.", "Wait until a payment demand comes."],
+            "fa-af": ["فوراً زنگ می‌زنم و پرداخت قسطی می‌خواهم.", "نامه را دور می‌اندازم.", "صبر می‌کنم تا اخطار پرداخت بیاید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Bel meteen. Wacht je, dan komen er extra kosten bij.", "en": "Call straight away. If you wait, extra costs are added.", "fa-af": "فوراً زنگ بزنید. اگر صبر کنید، هزینه‌های اضافی می‌آید." }
+        },
+        {
+          "id": "wegwijs-instanties-4-2",
+          "prompt": { "nl": "Wat is een betalingsregeling?", "en": "What is a payment plan?", "fa-af": "پرداخت قسطی چیست؟" },
+          "options": {
+            "nl": ["Je betaalt het bedrag in delen, bijvoorbeeld per maand.", "Je hoeft niet meer te betalen.", "Je betaalt het dubbele."],
+            "en": ["You pay the amount in parts, for example monthly.", "You no longer have to pay.", "You pay double."],
+            "fa-af": ["مبلغ را به چند بخش می‌پردازید، مثلاً ماهانه.", "دیگر لازم نیست بپردازید.", "دو برابر می‌پردازید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Bij een betalingsregeling betaal je in termijnen: elke maand een deel.", "en": "With a payment plan you pay in instalments: a part every month.", "fa-af": "در پرداخت قسطی به قسط می‌پردازید: هر ماه یک بخش." }
+        },
+        {
+          "id": "wegwijs-instanties-4-3",
+          "prompt": { "nl": "Je hebt veel schulden. Wie kan je gratis helpen?", "en": "You have many debts. Who can help you for free?", "fa-af": "قرض‌های زیادی دارید. چه کسی مجانی کمکتان می‌کند؟" },
+          "options": {
+            "nl": ["De schuldhulp van de gemeente.", "De supermarkt.", "De buschauffeur."],
+            "en": ["The municipality's debt help.", "The supermarket.", "The bus driver."],
+            "fa-af": ["کمک قرض شاروالی.", "سوپرمارکیت.", "دریور بس."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "De gemeente helpt gratis met schulden. Vraag het aan het sociaal wijkteam.", "en": "The municipality helps with debts for free. Ask the neighbourhood team.", "fa-af": "شاروالی مجانی در مورد قرض کمک می‌کند. از تیم اجتماعی محله بپرسید." }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "id": "boodschappen",
+  "n": 5,
+  "title": { "nl": "Boodschappen doen", "en": "Shopping", "fa-af": "خریداری" },
+  "lead": {
+    "nl": "In de supermarkt en op de markt: iets zoeken, betalen, vragen hoeveel iets kost en iets terugbrengen.",
+    "en": "At the supermarket and the market: finding something, paying, asking what something costs and taking something back.",
+    "fa-af": "در سوپرمارکیت و بازار: پیدا کردن چیزی، پرداختن پول، پرسیدن قیمت و پس بردن جنس."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "In de supermarkt", "en": "At the supermarket", "fa-af": "در سوپرمارکیت" },
+      "level": "A0",
+      "goal": {
+        "nl": "Je kunt vragen waar iets ligt en je begrijpt een kort antwoord.",
+        "en": "You can ask where something is and understand a short answer.",
+        "fa-af": "می‌توانید بپرسید چیزی کجاست و جواب کوتاه را بفهمید."
+      },
+      "picture": "shop",
+      "speakers": [
+        { "nl": "Medewerker", "en": "Shop assistant", "fa-af": "کارمند دکان" },
+        { "nl": "Fatima", "en": "Fatima", "fa-af": "فاطمه" }
+      ],
+      "words": [
+        { "nl": "de supermarkt", "en": "the supermarket", "fa-af": "سوپرمارکیت" },
+        { "nl": "het brood", "en": "the bread", "fa-af": "نان" },
+        { "nl": "de melk", "en": "the milk", "fa-af": "شیر" },
+        { "nl": "de rijst", "en": "the rice", "fa-af": "برنج" },
+        { "nl": "het vlees", "en": "the meat", "fa-af": "گوشت" },
+        { "nl": "het pad", "en": "the aisle", "fa-af": "راهرو (بین قفسه‌ها)" },
+        { "nl": "achterin", "en": "at the back", "fa-af": "در عقب" },
+        { "nl": "de aanbieding", "en": "the special offer", "fa-af": "تخفیف ویژه" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Pardon, waar is de rijst?", "en": "Excuse me, where is the rice?", "fa-af": "ببخشید، برنج کجاست؟" } },
+        { "who": 0, "text": { "nl": "In pad 4, links.", "en": "In aisle 4, on the left.", "fa-af": "در راهرو ۴، سمت چپ." } },
+        { "who": 1, "text": { "nl": "Dank u. En hebben jullie halal vlees?", "en": "Thank you. And do you have halal meat?", "fa-af": "تشکر. و آیا گوشت حلال دارید؟" } },
+        { "who": 0, "text": { "nl": "Ja, achterin bij het vlees. Er staat 'halal' op de verpakking.", "en": "Yes, at the back with the meat. It says 'halal' on the packet.", "fa-af": "بلی، در عقب نزد گوشت‌ها. روی بسته «halal» نوشته شده." } },
+        { "who": 1, "text": { "nl": "En de melk?", "en": "And the milk?", "fa-af": "و شیر؟" } },
+        { "who": 0, "text": { "nl": "Die staat in de koeling, naast de kaas.", "en": "That's in the fridge section, next to the cheese.", "fa-af": "در یخچال است، پهلوی پنیر." } },
+        { "who": 1, "text": { "nl": "Fijn. Dank u wel!", "en": "Great. Thank you!", "fa-af": "خوب است. تشکر!" } }
+      ],
+      "phrases": [
+        { "nl": "Pardon, waar is …?", "en": "Excuse me, where is …?", "fa-af": "ببخشید، … کجاست؟" },
+        { "nl": "Hebben jullie …?", "en": "Do you have …?", "fa-af": "آیا … دارید؟" },
+        { "nl": "Ik zoek …", "en": "I'm looking for …", "fa-af": "دنبال … می‌گردم." },
+        { "nl": "Is dit in de aanbieding?", "en": "Is this on offer?", "fa-af": "آیا این تخفیف دارد؟" }
+      ],
+      "tip": {
+        "nl": "Op elk product staat wat erin zit (de ingrediënten) en tot wanneer je het kunt eten: 'ten minste houdbaar tot' of 'te gebruiken tot'. Kijk ook naar de aanbiedingen in de folder of de app van de supermarkt: zo bespaar je geld. Neem je eigen tas mee; plastic tassen kosten geld.",
+        "en": "Every product shows what is in it (the ingredients) and until when you can eat it: 'ten minste houdbaar tot' (best before) or 'te gebruiken tot' (use by). Also check the offers in the supermarket's leaflet or app: that saves money. Bring your own bag; plastic bags cost money.",
+        "fa-af": "روی هر جنس نوشته شده که در آن چیست (مواد) و تا چه وقت می‌توانید آن را بخورید: «ten minste houdbaar tot» (بهتر است پیش از … مصرف شود) یا «te gebruiken tot» (تا … مصرف شود). به تخفیف‌های اعلان یا اپلیکیشن سوپرمارکیت هم نگاه کنید: این طور پول پس‌انداز می‌کنید. خریطۀ خود را با خود ببرید؛ خریطۀ پلاستیکی پول دارد."
+      },
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-1-1",
+          "prompt": { "nl": "Je zoekt brood. Wat vraag je?", "en": "You're looking for bread. What do you ask?", "fa-af": "دنبال نان می‌گردید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Pardon, waar is het brood?", "Pardon, wie is het brood?", "Pardon, hoe laat is het brood?"],
+            "en": ["Pardon, waar is het brood? (Excuse me, where is the bread?)", "Pardon, wie is het brood? (Excuse me, who is the bread?)", "Pardon, hoe laat is het brood? (Excuse me, what time is the bread?)"],
+            "fa-af": ["Pardon, waar is het brood? (ببخشید، نان کجاست؟)", "Pardon, wie is het brood? (ببخشید، نان کیست؟)", "Pardon, hoe laat is het brood? (ببخشید، نان چه ساعتی است؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Naar een plek vraag je met 'waar'.", "en": "You ask about a place with 'waar' (where).", "fa-af": "دربارۀ جای با «waar» (کجا) می‌پرسید." }
+        },
+        {
+          "id": "wegwijs-boodschappen-1-2",
+          "prompt": { "nl": "'In pad 4, links.' Waar ga je naartoe?", "en": "'In pad 4, links.' Where do you go?", "fa-af": "«In pad 4, links.» کجا می‌روید؟" },
+          "options": {
+            "nl": ["Naar het vierde pad, aan de linkerkant.", "Naar de kassa.", "Naar buiten."],
+            "en": ["To the fourth aisle, on the left.", "To the till.", "Outside."],
+            "fa-af": ["به راهروی چهارم، سمت چپ.", "به صندوق.", "به بیرون."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Pad 4 is het vierde pad; links is aan de linkerkant.", "en": "Pad 4 is the fourth aisle; links is on the left.", "fa-af": "Pad 4 راهروی چهارم است؛ links یعنی سمت چپ." }
+        },
+        {
+          "id": "wegwijs-boodschappen-1-3",
+          "prompt": { "nl": "Op een pak melk staat 'te gebruiken tot 12-03'. Wat betekent dat?", "en": "A carton of milk says 'te gebruiken tot 12-03'. What does that mean?", "fa-af": "روی قطی شیر نوشته شده «te gebruiken tot 12-03». یعنی چه؟" },
+          "options": {
+            "nl": ["Drink de melk uiterlijk op 12 maart.", "De melk is gemaakt op 12 maart.", "De melk kost 12 euro."],
+            "en": ["Drink the milk by 12 March at the latest.", "The milk was made on 12 March.", "The milk costs 12 euros."],
+            "fa-af": ["شیر را حداکثر تا ۱۲ مارچ بنوشید.", "شیر در ۱۲ مارچ ساخته شده.", "شیر ۱۲ یورو قیمت دارد."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Te gebruiken tot' is de laatste dag dat je het product veilig kunt eten of drinken.", "en": "'Te gebruiken tot' is the last day you can safely eat or drink the product.", "fa-af": "«Te gebruiken tot» آخرین روزی است که می‌توانید جنس را بدون خطر بخورید یا بنوشید." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Bij de kassa", "en": "At the till", "fa-af": "نزد صندوق" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt afrekenen en je begrijpt de vragen van de kassamedewerker.",
+        "en": "You can pay and understand the cashier's questions.",
+        "fa-af": "می‌توانید پول بپردازید و سؤال‌های صندوق‌دار را بفهمید."
+      },
+      "picture": "coins",
+      "speakers": [
+        { "nl": "Kassamedewerker", "en": "Cashier", "fa-af": "صندوق‌دار" },
+        { "nl": "Ahmad", "en": "Ahmad", "fa-af": "احمد" }
+      ],
+      "words": [
+        { "nl": "de kassa", "en": "the till, checkout", "fa-af": "صندوق" },
+        { "nl": "pinnen", "en": "to pay by card", "fa-af": "با کارت بانکی پرداختن" },
+        { "nl": "contant", "en": "in cash", "fa-af": "نقد" },
+        { "nl": "de bon, het bonnetje", "en": "the receipt", "fa-af": "رسید" },
+        { "nl": "de tas", "en": "the bag", "fa-af": "خریطه" },
+        { "nl": "de klantenkaart", "en": "the loyalty card", "fa-af": "کارت مشتری" },
+        { "nl": "de pincode", "en": "the PIN", "fa-af": "رمز کارت" },
+        { "nl": "het wisselgeld", "en": "the change", "fa-af": "پول باقی" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemiddag. Heeft u een klantenkaart?", "en": "Good afternoon. Do you have a loyalty card?", "fa-af": "روز بخیر. آیا کارت مشتری دارید؟" } },
+        { "who": 1, "text": { "nl": "Nee, die heb ik niet.", "en": "No, I don't.", "fa-af": "نخیر، ندارم." } },
+        { "who": 0, "text": { "nl": "Wilt u een tas?", "en": "Would you like a bag?", "fa-af": "خریطه می‌خواهید؟" } },
+        { "who": 1, "text": { "nl": "Nee, dank u. Ik heb mijn eigen tas.", "en": "No, thank you. I have my own bag.", "fa-af": "نخیر، تشکر. خریطۀ خودم را دارم." } },
+        { "who": 0, "text": { "nl": "Dat is dan 23 euro 45. Wilt u pinnen?", "en": "That'll be 23 euros 45. Would you like to pay by card?", "fa-af": "می‌شود ۲۳ یورو و ۴۵ سنت. با کارت می‌پردازید؟" } },
+        { "who": 1, "text": { "nl": "Ja. Moet ik mijn pincode intoetsen?", "en": "Yes. Do I need to type my PIN?", "fa-af": "بلی. آیا باید رمز کارت را وارد کنم؟" } },
+        { "who": 0, "text": { "nl": "Nee, u kunt de pas gewoon tegen het apparaat houden. Wilt u de bon?", "en": "No, you can just hold the card against the machine. Would you like the receipt?", "fa-af": "نخیر، فقط کارت را به دستگاه نزدیک کنید. رسید می‌خواهید؟" } },
+        { "who": 1, "text": { "nl": "Ja, graag. Dank u wel.", "en": "Yes, please. Thank you.", "fa-af": "بلی، لطفاً. تشکر." } },
+        { "who": 0, "text": { "nl": "Alstublieft. Fijne dag nog!", "en": "Here you are. Have a nice day!", "fa-af": "بفرمایید. روز خوبی داشته باشید!" } }
+      ],
+      "phrases": [
+        { "nl": "Mag ik pinnen?", "en": "Can I pay by card?", "fa-af": "می‌توانم با کارت بپردازم؟" },
+        { "nl": "Ik betaal contant.", "en": "I'll pay cash.", "fa-af": "نقد می‌پردازم." },
+        { "nl": "Mag ik de bon?", "en": "Can I have the receipt?", "fa-af": "رسید را می‌دهید؟" },
+        { "nl": "Nee, dank u.", "en": "No, thank you.", "fa-af": "نخیر، تشکر." }
+      ],
+      "tip": {
+        "nl": "In Nederland betalen de meeste mensen met de pinpas. Bewaar de bon: die heb je nodig als je iets wilt ruilen of terugbrengen. Lege flessen en blikjes kun je inleveren bij de supermarkt: dan krijg je statiegeld terug.",
+        "en": "In the Netherlands most people pay by debit card. Keep the receipt: you need it if you want to exchange or return something. You can hand in empty bottles and cans at the supermarket: you then get the deposit (statiegeld) back.",
+        "fa-af": "در هالند بیشتر مردم با کارت بانکی پول می‌پردازند. رسید را نگه دارید: اگر بخواهید چیزی را عوض یا پس کنید، به آن ضرورت دارید. بوتل‌ها و قوطی‌های خالی را می‌توانید به سوپرمارکیت تحویل دهید: آن وقت پول امانت (statiegeld) را پس می‌گیرید."
+      },
+      "knm": ["wonen-6"],
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-2-1",
+          "prompt": { "nl": "'Wilt u pinnen?' Wat vraagt de kassamedewerker?", "en": "'Wilt u pinnen?' What is the cashier asking?", "fa-af": "«Wilt u pinnen?» صندوق‌دار چه می‌پرسد؟" },
+          "options": {
+            "nl": ["Of je met je bankpas wilt betalen.", "Of je een tas wilt.", "Of je een klantenkaart hebt."],
+            "en": ["Whether you want to pay with your bank card.", "Whether you want a bag.", "Whether you have a loyalty card."],
+            "fa-af": ["آیا می‌خواهید با کارت بانکی بپردازید.", "آیا خریطه می‌خواهید.", "آیا کارت مشتری دارید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Pinnen is betalen met je bankpas.", "en": "Pinnen is paying with your bank card.", "fa-af": "Pinnen یعنی پرداختن با کارت بانکی." }
+        },
+        {
+          "id": "wegwijs-boodschappen-2-2",
+          "prompt": { "nl": "Je wilt geen tas. Wat zeg je?", "en": "You don't want a bag. What do you say?", "fa-af": "خریطه نمی‌خواهید. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Nee, dank u.", "Ja, graag.", "Alstublieft."],
+            "en": ["Nee, dank u. (No, thank you.)", "Ja, graag. (Yes, please.)", "Alstublieft. (Here you are.)"],
+            "fa-af": ["Nee, dank u. (نخیر، تشکر.)", "Ja, graag. (بلی، لطفاً.)", "Alstublieft. (بفرمایید.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Iets beleefd weigeren doe je met 'Nee, dank u.'", "en": "You politely refuse with 'Nee, dank u.'", "fa-af": "با «Nee, dank u.» مؤدبانه رد می‌کنید." }
+        },
+        {
+          "id": "wegwijs-boodschappen-2-3",
+          "prompt": { "nl": "Waarom bewaar je de bon?", "en": "Why do you keep the receipt?", "fa-af": "چرا رسید را نگه می‌دارید؟" },
+          "options": {
+            "nl": ["Om iets te kunnen ruilen of terugbrengen.", "Om er boodschappen op te schrijven.", "Omdat het verplicht is."],
+            "en": ["So you can exchange or return something.", "To write your shopping list on.", "Because it is compulsory."],
+            "fa-af": ["تا بتوانم چیزی را عوض یا پس کنم.", "تا لست خریداری را روی آن بنویسم.", "چون اجباری است."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met de bon laat je zien dat je iets in die winkel hebt gekocht.", "en": "The receipt shows that you bought something in that shop.", "fa-af": "رسید نشان می‌دهد که چیزی را از همان دکان خریده‌اید." }
+        },
+        {
+          "id": "wegwijs-boodschappen-2-4",
+          "prompt": { "nl": "Wat doe je met lege flessen en blikjes met statiegeld?", "en": "What do you do with empty bottles and cans with a deposit?", "fa-af": "با بوتل‌ها و قوطی‌های خالی که statiegeld دارند چه می‌کنید؟" },
+          "options": {
+            "nl": ["Inleveren bij de supermarkt.", "In de glasbak gooien.", "Bij het grof vuil zetten."],
+            "en": ["Hand them in at the supermarket.", "Throw them in the bottle bank.", "Put them out with the bulky waste."],
+            "fa-af": ["به سوپرمارکیت تحویل می‌دهم.", "در سطل شیشه می‌اندازم.", "کنار کثافات بزرگ می‌گذارم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Lever ze in bij de supermarkt. Dan krijg je je statiegeld terug.", "en": "Hand them in at the supermarket. You then get your deposit back.", "fa-af": "آن‌ها را به سوپرمارکیت تحویل دهید. آن وقت پول امانت خود را پس می‌گیرید." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Op de markt", "en": "At the market", "fa-af": "در بازار" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt vragen hoeveel iets kost en zeggen hoeveel je wilt.",
+        "en": "You can ask what something costs and say how much you want.",
+        "fa-af": "می‌توانید قیمت چیزی را بپرسید و بگویید چه مقدار می‌خواهید."
+      },
+      "picture": "shop",
+      "speakers": [
+        { "nl": "Marktkoopman", "en": "Market trader", "fa-af": "دکان‌دار بازار" },
+        { "nl": "Leila", "en": "Leila", "fa-af": "لیلا" }
+      ],
+      "words": [
+        { "nl": "de markt", "en": "the market", "fa-af": "بازار" },
+        { "nl": "de groente", "en": "the vegetables", "fa-af": "سبزی" },
+        { "nl": "het fruit", "en": "the fruit", "fa-af": "میوه" },
+        { "nl": "de kilo", "en": "the kilo", "fa-af": "کیلو" },
+        { "nl": "een halve kilo", "en": "half a kilo", "fa-af": "نیم کیلو" },
+        { "nl": "de appel", "en": "the apple", "fa-af": "سیب" },
+        { "nl": "de tomaat", "en": "the tomato", "fa-af": "رومی" },
+        { "nl": "vers", "en": "fresh", "fa-af": "تازه" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemorgen! Wat mag het zijn?", "en": "Good morning! What can I get you?", "fa-af": "صبح بخیر! چه می‌خواهید؟" } },
+        { "who": 1, "text": { "nl": "Hoeveel kosten de tomaten?", "en": "How much are the tomatoes?", "fa-af": "رومی‌ها چند است؟" } },
+        { "who": 0, "text": { "nl": "Twee euro per kilo. Ze zijn vandaag heel vers.", "en": "Two euros a kilo. They're very fresh today.", "fa-af": "کیلویی دو یورو. امروز خیلی تازه هستند." } },
+        { "who": 1, "text": { "nl": "Doet u maar een halve kilo.", "en": "I'll have half a kilo.", "fa-af": "نیم کیلو بدهید." } },
+        { "who": 0, "text": { "nl": "Anders nog iets?", "en": "Anything else?", "fa-af": "چیز دیگری؟" } },
+        { "who": 1, "text": { "nl": "Ja, een kilo appels, graag.", "en": "Yes, a kilo of apples, please.", "fa-af": "بلی، یک کیلو سیب، لطفاً." } },
+        { "who": 0, "text": { "nl": "Dat is samen drie euro vijftig.", "en": "That's three euros fifty altogether.", "fa-af": "روی هم سه یورو و پنجاه سنت می‌شود." } },
+        { "who": 1, "text": { "nl": "Alstublieft. Dank u wel!", "en": "Here you are. Thank you!", "fa-af": "بفرمایید. تشکر!" } }
+      ],
+      "phrases": [
+        { "nl": "Hoeveel kost …?", "en": "How much is …?", "fa-af": "… چند است؟" },
+        { "nl": "Doet u maar een kilo …", "en": "I'll have a kilo of …", "fa-af": "یک کیلو … بدهید." },
+        { "nl": "Dat is alles, dank u.", "en": "That's all, thank you.", "fa-af": "همین بس است، تشکر." },
+        { "nl": "Wat kost het samen?", "en": "What does it cost altogether?", "fa-af": "روی هم چند می‌شود؟" }
+      ],
+      "tip": {
+        "nl": "Op de markt is groente en fruit vaak goedkoper dan in de supermarkt, vooral aan het eind van de dag. Afdingen is in Nederland niet gebruikelijk; de prijs staat meestal op een bordje. Je kunt op de markt vaak ook pinnen.",
+        "en": "At the market vegetables and fruit are often cheaper than in the supermarket, especially at the end of the day. Haggling is not usual in the Netherlands; the price is usually on a sign. At the market you can often pay by card too.",
+        "fa-af": "در بازار سبزی و میوه اکثراً از سوپرمارکیت ارزان‌تر است، به خصوص در آخر روز. چانه زدن در هالند معمول نیست؛ قیمت معمولاً روی یک لوحه نوشته شده. در بازار هم اکثراً می‌توانید با کارت بپردازید."
+      },
+      "knm": ["omgangsvormen-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-3-1",
+          "prompt": { "nl": "Je wilt de prijs van de appels weten. Wat vraag je?", "en": "You want to know the price of the apples. What do you ask?", "fa-af": "می‌خواهید قیمت سیب‌ها را بدانید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Hoeveel kosten de appels?", "Waar zijn de appels?", "Wanneer zijn de appels?"],
+            "en": ["Hoeveel kosten de appels? (How much are the apples?)", "Waar zijn de appels? (Where are the apples?)", "Wanneer zijn de appels? (When are the apples?)"],
+            "fa-af": ["Hoeveel kosten de appels? (سیب‌ها چند است؟)", "Waar zijn de appels? (سیب‌ها کجاست؟)", "Wanneer zijn de appels? (سیب‌ها چه وقت است؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Naar een prijs vraag je met 'Hoeveel kost …?'", "en": "You ask a price with 'Hoeveel kost …?'", "fa-af": "قیمت را با «Hoeveel kost …?» می‌پرسید." }
+        },
+        {
+          "id": "wegwijs-boodschappen-3-2",
+          "prompt": { "nl": "'Anders nog iets?' Wat vraagt de koopman?", "en": "'Anders nog iets?' What is the trader asking?", "fa-af": "«Anders nog iets?» دکان‌دار چه می‌پرسد؟" },
+          "options": {
+            "nl": ["Of je nog iets anders wilt kopen.", "Of je anders wilt betalen.", "Of je terugkomt."],
+            "en": ["Whether you want to buy anything else.", "Whether you want to pay differently.", "Whether you'll come back."],
+            "fa-af": ["آیا چیز دیگری هم می‌خواهید بخرید.", "آیا می‌خواهید به طریقۀ دیگر بپردازید.", "آیا دوباره می‌آیید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Anders nog iets?' betekent: wilt u nog meer? Klaar? Zeg dan: 'Dat is alles.'", "en": "'Anders nog iets?' means: do you want more? Done? Then say: 'Dat is alles.'", "fa-af": "«Anders nog iets?» یعنی: چیز دیگری می‌خواهید؟ تمام شد؟ پس بگویید: «Dat is alles.»" }
+        },
+        {
+          "id": "wegwijs-boodschappen-3-3",
+          "prompt": { "nl": "Tomaten kosten twee euro per kilo. Wat kost een halve kilo?", "en": "Tomatoes cost two euros a kilo. What does half a kilo cost?", "fa-af": "رومی کیلویی دو یورو است. نیم کیلو چند می‌شود؟" },
+          "options": {
+            "nl": ["Eén euro.", "Twee euro.", "Vier euro."],
+            "en": ["One euro.", "Two euros.", "Four euros."],
+            "fa-af": ["یک یورو.", "دو یورو.", "چهار یورو."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een halve kilo is de helft van een kilo, dus de helft van twee euro: één euro.", "en": "Half a kilo is half of a kilo, so half of two euros: one euro.", "fa-af": "نیم کیلو نصف یک کیلو است، پس نصف دو یورو: یک یورو." }
+        },
+        {
+          "id": "wegwijs-boodschappen-3-4",
+          "prompt": { "nl": "Is afdingen (om een lagere prijs vragen) gewoon in Nederland?", "en": "Is haggling (asking for a lower price) normal in the Netherlands?", "fa-af": "آیا چانه زدن (خواستن قیمت کمتر) در هالند معمول است؟" },
+          "options": {
+            "nl": ["Nee, meestal betaal je de prijs op het bordje.", "Ja, altijd.", "Alleen in de supermarkt."],
+            "en": ["No, you usually pay the price on the sign.", "Yes, always.", "Only in the supermarket."],
+            "fa-af": ["نخیر، معمولاً قیمت روی لوحه را می‌پردازید.", "بلی، همیشه.", "تنها در سوپرمارکیت."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In Nederland staat de prijs vast. Afdingen is niet gebruikelijk.", "en": "In the Netherlands prices are fixed. Haggling is not usual.", "fa-af": "در هالند قیمت معین است. چانه زدن معمول نیست." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Iets terugbrengen", "en": "Returning something", "fa-af": "پس بردن جنس" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt uitleggen wat er mis is met iets dat je kocht, en vragen om ruilen of je geld terug.",
+        "en": "You can explain what is wrong with something you bought and ask to exchange it or get your money back.",
+        "fa-af": "می‌توانید توضیح دهید که جنس خریده‌شده چه مشکلی دارد و عوض کردن یا پس گرفتن پول را بخواهید."
+      },
+      "picture": "briefcase",
+      "speakers": [
+        { "nl": "Verkoper", "en": "Sales assistant", "fa-af": "فروشنده" },
+        { "nl": "Reza", "en": "Reza", "fa-af": "رضا" }
+      ],
+      "words": [
+        { "nl": "terugbrengen", "en": "to return, take back", "fa-af": "پس آوردن" },
+        { "nl": "ruilen", "en": "to exchange", "fa-af": "عوض کردن" },
+        { "nl": "het geld terug", "en": "a refund", "fa-af": "پس گرفتن پول" },
+        { "nl": "de garantie", "en": "the guarantee", "fa-af": "گرنتی، ضمانت" },
+        { "nl": "de waterkoker", "en": "the kettle", "fa-af": "چاینک برقی" },
+        { "nl": "de maat", "en": "the size", "fa-af": "سایز، اندازه" },
+        { "nl": "de verpakking", "en": "the packaging", "fa-af": "بسته‌بندی" },
+        { "nl": "de tegoedbon", "en": "the store credit voucher", "fa-af": "کوپن خرید" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Goedemiddag. Ik heb vorige week deze waterkoker gekocht. Hij doet het niet.", "en": "Good afternoon. I bought this kettle last week. It doesn't work.", "fa-af": "روز بخیر. هفتۀ گذشته این چاینک برقی را خریدم. کار نمی‌کند." } },
+        { "who": 0, "text": { "nl": "Wat vervelend. Heeft u de bon nog?", "en": "How annoying. Do you still have the receipt?", "fa-af": "چه بد. آیا هنوز رسید را دارید؟" } },
+        { "who": 1, "text": { "nl": "Ja, hier is de bon.", "en": "Yes, here is the receipt.", "fa-af": "بلی، این رسید است." } },
+        { "who": 0, "text": { "nl": "Wilt u hem ruilen voor een nieuwe, of wilt u uw geld terug?", "en": "Would you like to exchange it for a new one, or would you like your money back?", "fa-af": "می‌خواهید آن را با یک نو عوض کنید، یا پول خود را پس می‌خواهید؟" } },
+        { "who": 1, "text": { "nl": "Graag een nieuwe.", "en": "A new one, please.", "fa-af": "یک نو، لطفاً." } },
+        { "who": 0, "text": { "nl": "Prima. Ik pak er een voor u. Probeer hem thuis meteen even uit.", "en": "Fine. I'll get one for you. Try it out at home straight away.", "fa-af": "خوب. یکی برایتان می‌آورم. در خانه فوراً امتحانش کنید." } },
+        { "who": 1, "text": { "nl": "Dat doe ik. Bedankt voor uw hulp.", "en": "I will. Thanks for your help.", "fa-af": "این کار را می‌کنم. از کمک شما تشکر." } }
+      ],
+      "phrases": [
+        { "nl": "… doet het niet.", "en": "… doesn't work.", "fa-af": "… کار نمی‌کند." },
+        { "nl": "Kan ik dit ruilen?", "en": "Can I exchange this?", "fa-af": "آیا می‌توانم این را عوض کنم؟" },
+        { "nl": "Kan ik mijn geld terugkrijgen?", "en": "Can I get my money back?", "fa-af": "آیا می‌توانم پولم را پس بگیرم؟" },
+        { "nl": "Hier is de bon.", "en": "Here is the receipt.", "fa-af": "این رسید است." }
+      ],
+      "tip": {
+        "nl": "Is iets kapot of werkt het niet goed? Dan moet de winkel het maken, vervangen of je geld teruggeven: dat is je recht. Wil je iets ruilen dat níét kapot is, bijvoorbeeld kleren in een andere maat? Dat mag vaak, maar dan bepaalt de winkel de regels. Soms krijg je dan geen geld, maar een tegoedbon. Koop je online, dan mag je het meestal binnen 14 dagen terugsturen.",
+        "en": "Is something broken or not working properly? Then the shop must repair or replace it or give your money back: that is your right. Want to exchange something that is not broken, such as clothes in another size? That is often allowed, but then the shop sets the rules. Sometimes you then get a store credit voucher instead of money. If you buy online, you can usually send it back within 14 days.",
+        "fa-af": "چیزی خراب است یا درست کار نمی‌کند؟ پس دکان باید آن را ترمیم یا عوض کند یا پول شما را پس بدهد: این حق شماست. می‌خواهید چیزی را که خراب نیست عوض کنید، مثلاً لباس با سایز دیگر؟ اکثراً اجازه است، ولی قواعد را دکان تعیین می‌کند. گاهی به جای پول کوپن خرید می‌گیرید. اگر آنلاین بخرید، معمولاً می‌توانید آن را در ۱۴ روز پس بفرستید."
+      },
+      "knm": ["instanties-8"],
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-4-1",
+          "prompt": { "nl": "Je nieuwe telefoon doet het niet. Wat moet de winkel doen?", "en": "Your new phone doesn't work. What must the shop do?", "fa-af": "تیلفون نو شما کار نمی‌کند. دکان چه باید بکند؟" },
+          "options": {
+            "nl": ["Hem maken, vervangen of je geld teruggeven.", "Niets; je hebt hem al gekocht.", "Je een boete geven."],
+            "en": ["Repair it, replace it or give your money back.", "Nothing; you've already bought it.", "Give you a fine."],
+            "fa-af": ["آن را ترمیم یا عوض کند یا پولم را پس بدهد.", "هیچ؛ آن را خریده‌ام.", "مرا جریمه کند."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een product moet goed werken. Werkt het niet, dan heb je recht op reparatie, een nieuw product of je geld terug.", "en": "A product must work properly. If it doesn't, you are entitled to a repair, a new product or your money back.", "fa-af": "جنس باید درست کار کند. اگر کار نکند، حق ترمیم، جنس نو یا پس گرفتن پول را دارید." }
+        },
+        {
+          "id": "wegwijs-boodschappen-4-2",
+          "prompt": { "nl": "Wat neem je mee als je iets terugbrengt?", "en": "What do you take when you return something?", "fa-af": "وقتی چیزی را پس می‌برید، چه با خود می‌برید؟" },
+          "options": {
+            "nl": ["De bon.", "Je paspoort.", "Een brief van de gemeente."],
+            "en": ["The receipt.", "Your passport.", "A letter from the municipality."],
+            "fa-af": ["رسید.", "پاسپورت خود.", "نامه‌ای از شاروالی."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met de bon laat je zien waar en wanneer je het kocht.", "en": "The receipt shows where and when you bought it.", "fa-af": "رسید نشان می‌دهد که آن را کجا و چه وقت خریده‌اید." }
+        },
+        {
+          "id": "wegwijs-boodschappen-4-3",
+          "prompt": { "nl": "'Ik wil dit ruilen.' Wat wil je?", "en": "'Ik wil dit ruilen.' What do you want?", "fa-af": "«Ik wil dit ruilen.» چه می‌خواهید؟" },
+          "options": {
+            "nl": ["Een ander product in plaats van dit.", "Je geld terug.", "Het product repareren."],
+            "en": ["Another product instead of this one.", "Your money back.", "To repair the product."],
+            "fa-af": ["جنس دیگری به جای این.", "پس گرفتن پول.", "ترمیم جنس."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Ruilen: je geeft het product terug en krijgt een ander, bijvoorbeeld een andere maat.", "en": "Ruilen: you give the product back and get another one, such as another size.", "fa-af": "Ruilen: جنس را پس می‌دهید و جنس دیگری می‌گیرید، مثلاً سایز دیگر." }
+        },
+        {
+          "id": "wegwijs-boodschappen-4-4",
+          "prompt": { "nl": "Je kocht schoenen online. Ze passen niet. Wat kun je meestal doen?", "en": "You bought shoes online. They don't fit. What can you usually do?", "fa-af": "بوت را آنلاین خریدید. اندازۀ شما نیست. معمولاً چه کاری می‌توانید بکنید؟" },
+          "options": {
+            "nl": ["Ze binnen 14 dagen terugsturen.", "Niets.", "Ze bij de politie brengen."],
+            "en": ["Send them back within 14 days.", "Nothing.", "Take them to the police."],
+            "fa-af": ["آن‌ها را در ۱۴ روز پس بفرستم.", "هیچ.", "آن‌ها را به پولیس ببرم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Wat je online koopt, mag je meestal binnen 14 dagen terugsturen.", "en": "What you buy online you can usually send back within 14 days.", "fa-af": "چیزی را که آنلاین می‌خرید، معمولاً می‌توانید در ۱۴ روز پس بفرستید." }
+        }
+      ]
+    }
+  ]
+}

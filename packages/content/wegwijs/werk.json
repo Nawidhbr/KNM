@@ -1,0 +1,375 @@
+{
+  "id": "werk",
+  "n": 6,
+  "title": { "nl": "Werk", "en": "Work", "fa-af": "کار" },
+  "lead": {
+    "nl": "Je eerste werkdag, je ziek melden, een sollicitatiegesprek en vrij vragen.",
+    "en": "Your first day at work, calling in sick, a job interview and asking for time off.",
+    "fa-af": "روز اول کار، اطلاع دادن مریضی، مصاحبۀ کاری و خواستن رخصتی."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "Je eerste werkdag", "en": "Your first day at work", "fa-af": "روز اول کار" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt je voorstellen aan je collega's en vragen hoe iets werkt.",
+        "en": "You can introduce yourself to your colleagues and ask how something works.",
+        "fa-af": "می‌توانید خود را به همکاران معرفی کنید و بپرسید چیزی چطور کار می‌کند."
+      },
+      "picture": "people",
+      "speakers": [
+        { "nl": "Leidinggevende", "en": "Manager", "fa-af": "مسئول کار" },
+        { "nl": "Dawit", "en": "Dawit", "fa-af": "داویت" }
+      ],
+      "words": [
+        { "nl": "de collega", "en": "the colleague", "fa-af": "همکار" },
+        { "nl": "de leidinggevende", "en": "the manager, boss", "fa-af": "مسئول، آمر" },
+        { "nl": "de pauze", "en": "the break", "fa-af": "وقت استراحت" },
+        { "nl": "de kantine", "en": "the canteen", "fa-af": "غذاخوری محل کار" },
+        { "nl": "het rooster", "en": "the rota, schedule", "fa-af": "تقسیم اوقات کار" },
+        { "nl": "uitleggen", "en": "to explain", "fa-af": "توضیح دادن" },
+        { "nl": "de werkkleding", "en": "the work clothes", "fa-af": "لباس کار" },
+        { "nl": "beginnen", "en": "to start", "fa-af": "شروع کردن" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Goedemorgen, Dawit. Welkom! Ik ben Karin, je leidinggevende.", "en": "Good morning, Dawit. Welcome! I'm Karin, your manager.", "fa-af": "صبح بخیر، داویت. خوش آمدی! من کارین هستم، مسئول تو." } },
+        { "who": 1, "text": { "nl": "Goedemorgen. Fijn om hier te beginnen.", "en": "Good morning. Glad to be starting here.", "fa-af": "صبح بخیر. خوشحالم که این‌جا شروع می‌کنم." } },
+        { "who": 0, "text": { "nl": "Dit zijn je collega's, Mark en Sanne. Zij leggen je vandaag alles uit.", "en": "These are your colleagues, Mark and Sanne. They'll explain everything to you today.", "fa-af": "این‌ها همکارانت مارک و سانه هستند. امروز همه چیز را برایت توضیح می‌دهند." } },
+        { "who": 1, "text": { "nl": "Hallo, ik ben Dawit. Leuk jullie te ontmoeten.", "en": "Hello, I'm Dawit. Nice to meet you.", "fa-af": "سلام، من داویت هستم. از دیدن شما خوشحالم." } },
+        { "who": 0, "text": { "nl": "De pauze is om twaalf uur, in de kantine. Je werkkleding ligt in je kluisje.", "en": "The break is at twelve, in the canteen. Your work clothes are in your locker.", "fa-af": "وقت استراحت ساعت دوازده است، در غذاخوری. لباس کارت در الماری کوچکت است." } },
+        { "who": 1, "text": { "nl": "Waar kan ik mijn rooster zien?", "en": "Where can I see my rota?", "fa-af": "تقسیم اوقات کارم را کجا می‌توانم ببینم؟" } },
+        { "who": 0, "text": { "nl": "In de app. Mark laat het je zo zien.", "en": "In the app. Mark will show you in a moment.", "fa-af": "در اپلیکیشن. مارک چند لحظه بعد نشانت می‌دهد." } },
+        { "who": 1, "text": { "nl": "En als ik iets niet begrijp?", "en": "And if I don't understand something?", "fa-af": "و اگر چیزی را نفهمم؟" } },
+        { "who": 0, "text": { "nl": "Dan vraag je het gewoon. Dat vinden we goed.", "en": "Then just ask. We're glad when you do.", "fa-af": "پس فقط بپرس. ما این را خوب می‌دانیم." } }
+      ],
+      "phrases": [
+        { "nl": "Ik ben de nieuwe collega.", "en": "I'm the new colleague.", "fa-af": "من همکار نو هستم." },
+        { "nl": "Kun je laten zien hoe dit werkt?", "en": "Can you show me how this works?", "fa-af": "می‌توانی نشان بدهی این چطور کار می‌کند؟" },
+        { "nl": "Hoe laat is de pauze?", "en": "What time is the break?", "fa-af": "وقت استراحت چه ساعتی است؟" },
+        { "nl": "Kun je dat nog een keer uitleggen?", "en": "Could you explain that once more?", "fa-af": "می‌توانی آن را یک بار دیگر توضیح بدهی؟" }
+      ],
+      "tip": {
+        "nl": "Op veel Nederlandse werkplekken zeggen collega's 'je' en 'jij' tegen elkaar, ook tegen de baas. Vragen stellen wordt gewaardeerd: zo zie je dat je het goed wilt doen. Kom op tijd. Lees je arbeidscontract goed en bewaar het.",
+        "en": "In many Dutch workplaces colleagues say 'je' and 'jij' (informal you) to each other, even to the boss. Asking questions is appreciated: it shows you want to do things right. Be on time. Read your employment contract carefully and keep it.",
+        "fa-af": "در بسیاری از محل‌های کار هالندی همکاران یکدیگر را «je» و «jij» (تو) می‌گویند، حتی به آمر. سؤال کردن قدر می‌شود: این نشان می‌دهد که می‌خواهید کار را درست انجام دهید. به وقتش بیایید. قرارداد کار خود را خوب بخوانید و نگه دارید."
+      },
+      "knm": ["werk-en-inkomen-4", "omgangsvormen-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-werk-1-1",
+          "prompt": { "nl": "Je begint bij een nieuw bedrijf. Wat zeg je tegen je collega's?", "en": "You start at a new company. What do you say to your colleagues?", "fa-af": "در یک شرکت نو شروع می‌کنید. به همکاران چه می‌گویید؟" },
+          "options": {
+            "nl": ["Hallo, ik ben de nieuwe collega.", "Hallo, ik ben de baas.", "Hallo, ik ga naar huis."],
+            "en": ["Hallo, ik ben de nieuwe collega. (Hello, I'm the new colleague.)", "Hallo, ik ben de baas. (Hello, I'm the boss.)", "Hallo, ik ga naar huis. (Hello, I'm going home.)"],
+            "fa-af": ["Hallo, ik ben de nieuwe collega. (سلام، من همکار نو هستم.)", "Hallo, ik ben de baas. (سلام، من آمر هستم.)", "Hallo, ik ga naar huis. (سلام، به خانه می‌روم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je stelt je voor als de nieuwe collega.", "en": "You introduce yourself as the new colleague.", "fa-af": "خود را به عنوان همکار نو معرفی می‌کنید." }
+        },
+        {
+          "id": "wegwijs-werk-1-2",
+          "prompt": { "nl": "Je begrijpt de uitleg niet goed. Wat doe je?", "en": "You don't quite understand the explanation. What do you do?", "fa-af": "توضیح را خوب نمی‌فهمید. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Je vraagt: 'Kun je dat nog een keer uitleggen?'", "Je zegt niets en hoopt dat het goed gaat.", "Je gaat naar huis."],
+            "en": ["You ask: 'Could you explain that once more?'", "You say nothing and hope it goes well.", "You go home."],
+            "fa-af": ["می‌پرسم: «می‌توانی یک بار دیگر توضیح بدهی؟»", "هیچ نمی‌گویم و امیدوارم درست شود.", "به خانه می‌روم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vragen stellen is goed. Je collega's helpen je graag.", "en": "Asking questions is good. Your colleagues are happy to help.", "fa-af": "سؤال کردن خوب است. همکاران با خوشی کمکتان می‌کنند." }
+        },
+        {
+          "id": "wegwijs-werk-1-3",
+          "prompt": { "nl": "Wat is een rooster?", "en": "What is a rooster?", "fa-af": "rooster چیست؟" },
+          "options": {
+            "nl": ["Een lijst met de dagen en tijden dat je werkt.", "De kantine.", "Je werkkleding."],
+            "en": ["A list of the days and times you work.", "The canteen.", "Your work clothes."],
+            "fa-af": ["لستی از روزها و ساعت‌هایی که کار می‌کنید.", "غذاخوری.", "لباس کار."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Op het rooster staat wanneer je moet werken.", "en": "The rota shows when you have to work.", "fa-af": "در rooster نوشته شده که چه وقت باید کار کنید." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Je ziek melden", "en": "Calling in sick", "fa-af": "اطلاع دادن مریضی به کار" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt je werk bellen om te zeggen dat je ziek bent.",
+        "en": "You can call work to say that you are ill.",
+        "fa-af": "می‌توانید به کار زنگ بزنید و بگویید که مریض هستید."
+      },
+      "picture": "doctor",
+      "speakers": [
+        { "nl": "Leidinggevende", "en": "Manager", "fa-af": "مسئول کار" },
+        { "nl": "Parisa", "en": "Parisa", "fa-af": "پریسا" }
+      ],
+      "words": [
+        { "nl": "ziek", "en": "ill, sick", "fa-af": "مریض" },
+        { "nl": "je ziek melden", "en": "to call in sick", "fa-af": "مریضی را اطلاع دادن" },
+        { "nl": "beter melden", "en": "to report back as recovered", "fa-af": "اطلاع دادن صحت‌یابی" },
+        { "nl": "de koorts", "en": "the fever", "fa-af": "تب" },
+        { "nl": "de dienst", "en": "the shift", "fa-af": "نوبت کار" },
+        { "nl": "de bedrijfsarts", "en": "the company doctor", "fa-af": "داکتر محل کار" },
+        { "nl": "beterschap", "en": "get well soon", "fa-af": "صحت‌یاب شوید" },
+        { "nl": "op tijd", "en": "in time", "fa-af": "به وقتش" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Met Karin.", "en": "Karin speaking.", "fa-af": "کارین صحبت می‌کند." } },
+        { "who": 1, "text": { "nl": "Goedemorgen, met Parisa. Ik ben ziek. Ik kan vandaag niet komen werken.", "en": "Good morning, it's Parisa. I'm ill. I can't come to work today.", "fa-af": "صبح بخیر، پریسا هستم. مریض هستم. امروز نمی‌توانم سر کار بیایم." } },
+        { "who": 0, "text": { "nl": "Wat vervelend. Weet je al hoe lang het duurt?", "en": "That's a pity. Do you know yet how long it will last?", "fa-af": "چه بد. آیا می‌دانی چقدر طول می‌کشد؟" } },
+        { "who": 1, "text": { "nl": "Nee, ik weet het nog niet. Ik heb koorts.", "en": "No, I don't know yet. I have a fever.", "fa-af": "نخیر، هنوز نمی‌دانم. تب دارم." } },
+        { "who": 0, "text": { "nl": "Oké. Ik zoek iemand voor je dienst. Bel je me morgen even hoe het gaat?", "en": "OK. I'll find someone for your shift. Will you call me tomorrow to say how it's going?", "fa-af": "خوب. برای نوبت کارت کسی را پیدا می‌کنم. فردا زنگ می‌زنی که حالت چطور است؟" } },
+        { "who": 1, "text": { "nl": "Ja, dat doe ik.", "en": "Yes, I will.", "fa-af": "بلی، این کار را می‌کنم." } },
+        { "who": 0, "text": { "nl": "Beterschap, Parisa!", "en": "Get well soon, Parisa!", "fa-af": "صحت‌یاب شوی، پریسا!" } },
+        { "who": 1, "text": { "nl": "Dank je. Tot morgen.", "en": "Thank you. Speak tomorrow.", "fa-af": "تشکر. تا فردا." } }
+      ],
+      "phrases": [
+        { "nl": "Ik ben ziek. Ik kan vandaag niet komen.", "en": "I'm ill. I can't come in today.", "fa-af": "مریض هستم. امروز نمی‌توانم بیایم." },
+        { "nl": "Ik weet nog niet hoe lang het duurt.", "en": "I don't know yet how long it will take.", "fa-af": "هنوز نمی‌دانم چقدر طول می‌کشد." },
+        { "nl": "Ik bel morgen weer.", "en": "I'll call again tomorrow.", "fa-af": "فردا دوباره زنگ می‌زنم." },
+        { "nl": "Ik ben weer beter.", "en": "I'm better again.", "fa-af": "دوباره خوب شده‌ام." }
+      ],
+      "tip": {
+        "nl": "Ben je ziek? Bel je werkgever zo vroeg mogelijk, vóór je dienst begint. Een berichtje is vaak niet genoeg: kijk wat de regels zijn in je bedrijf. Je hoeft niet te vertellen wát je hebt. Ben je lang ziek, dan praat je met de bedrijfsarts. Ben je weer beter? Meld je dan beter.",
+        "en": "Ill? Call your employer as early as possible, before your shift starts. A text message is often not enough: check your company's rules. You don't have to say what illness you have. If you are ill for a long time, you talk with the company doctor. Better again? Then report that you have recovered.",
+        "fa-af": "مریض هستید؟ هرچه زودتر، پیش از شروع نوبت کار، به کارفرما زنگ بزنید. یک پیام اکثراً کافی نیست: ببینید قواعد شرکت شما چیست. لازم نیست بگویید چه مریضی دارید. اگر مدت زیادی مریض باشید، با داکتر محل کار صحبت می‌کنید. دوباره خوب شدید؟ پس صحت‌یابی خود را اطلاع دهید."
+      },
+      "knm": ["werk-en-inkomen-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-werk-2-1",
+          "prompt": { "nl": "Je bent ziek en je dienst begint om negen uur. Wanneer bel je?", "en": "You're ill and your shift starts at nine. When do you call?", "fa-af": "مریض هستید و نوبت کارتان ساعت نه شروع می‌شود. چه وقت زنگ می‌زنید؟" },
+          "options": {
+            "nl": ["Zo vroeg mogelijk, vóór negen uur.", "Om twaalf uur.", "De volgende dag."],
+            "en": ["As early as possible, before nine.", "At twelve.", "The next day."],
+            "fa-af": ["هرچه زودتر، پیش از ساعت نه.", "ساعت دوازده.", "روز بعد."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Meld je ziek vóór je dienst begint. Dan kan je werkgever iemand anders zoeken.", "en": "Call in sick before your shift starts. Then your employer can find someone else.", "fa-af": "پیش از شروع نوبت کار مریضی را اطلاع دهید. آن وقت کارفرما می‌تواند کس دیگری پیدا کند." }
+        },
+        {
+          "id": "wegwijs-werk-2-2",
+          "prompt": { "nl": "Moet je vertellen welke ziekte je hebt?", "en": "Do you have to say which illness you have?", "fa-af": "آیا باید بگویید چه مریضی دارید؟" },
+          "options": {
+            "nl": ["Nee, dat hoeft niet.", "Ja, altijd.", "Ja, en je moet een foto sturen."],
+            "en": ["No, you don't have to.", "Yes, always.", "Yes, and you must send a photo."],
+            "fa-af": ["نخیر، لازم نیست.", "بلی، همیشه.", "بلی، و باید عکس بفرستید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Je zegt dat je ziek bent en hoe lang het ongeveer duurt. Wat je hebt, hoef je niet te vertellen.", "en": "You say that you are ill and roughly how long it will take. You don't have to say what you have.", "fa-af": "می‌گویید که مریض هستید و تقریباً چقدر طول می‌کشد. لازم نیست بگویید چه مریضی دارید." }
+        },
+        {
+          "id": "wegwijs-werk-2-3",
+          "prompt": { "nl": "'Beterschap!' Wanneer zeg je dat?", "en": "'Beterschap!' When do you say that?", "fa-af": "«Beterschap!» را چه وقت می‌گویید؟" },
+          "options": {
+            "nl": ["Tegen iemand die ziek is.", "Op een verjaardag.", "Als iemand een nieuwe baan heeft."],
+            "en": ["To someone who is ill.", "On a birthday.", "When someone has a new job."],
+            "fa-af": ["به کسی که مریض است.", "در روز تولد.", "وقتی کسی کار نو پیدا کرده."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Beterschap betekent: ik hoop dat je snel beter wordt.", "en": "Beterschap means: I hope you get better soon.", "fa-af": "Beterschap یعنی: امیدوارم زود صحت‌یاب شوی." }
+        },
+        {
+          "id": "wegwijs-werk-2-4",
+          "prompt": { "nl": "Je bent weer gezond. Wat doe je?", "en": "You're healthy again. What do you do?", "fa-af": "دوباره صحت‌مند شده‌اید. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Je meldt je beter bij je werk.", "Je blijft thuis tot iemand belt.", "Je zegt niets en komt een week later."],
+            "en": ["You report back to work as recovered.", "You stay at home until someone calls.", "You say nothing and come in a week later."],
+            "fa-af": ["صحت‌یابی را به کار اطلاع می‌دهم.", "در خانه می‌مانم تا کسی زنگ بزند.", "هیچ نمی‌گویم و یک هفته بعد می‌آیم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Ben je beter, dan meld je je beter en ga je weer aan het werk.", "en": "When you are better, you report back and go back to work.", "fa-af": "وقتی خوب شدید، صحت‌یابی را اطلاع می‌دهید و دوباره سر کار می‌روید." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Een sollicitatiegesprek", "en": "A job interview", "fa-af": "مصاحبۀ کاری" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt vertellen wat je kunt en wat je eerder deed, en zelf een vraag stellen.",
+        "en": "You can say what you can do and what you did before, and ask a question yourself.",
+        "fa-af": "می‌توانید بگویید چه کارهایی بلد هستید و پیش از این چه کرده‌اید، و خودتان هم سؤالی بپرسید."
+      },
+      "picture": "briefcase",
+      "speakers": [
+        { "nl": "Werkgever", "en": "Employer", "fa-af": "کارفرما" },
+        { "nl": "Hassan", "en": "Hassan", "fa-af": "حسن" }
+      ],
+      "words": [
+        { "nl": "solliciteren", "en": "to apply (for a job)", "fa-af": "درخواست کار دادن" },
+        { "nl": "het gesprek", "en": "the interview, conversation", "fa-af": "گفت‌وگو، مصاحبه" },
+        { "nl": "de ervaring", "en": "the experience", "fa-af": "تجربه" },
+        { "nl": "de opleiding", "en": "the training, education", "fa-af": "آموزش، تحصیل" },
+        { "nl": "het cv", "en": "the CV", "fa-af": "سوانح کاری (CV)" },
+        { "nl": "de vacature", "en": "the vacancy", "fa-af": "بست خالی کاری" },
+        { "nl": "uren per week", "en": "hours a week", "fa-af": "ساعت در هفته" },
+        { "nl": "het salaris", "en": "the salary", "fa-af": "معاش" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Welkom, Hassan. Vertel eens iets over jezelf.", "en": "Welcome, Hassan. Tell me something about yourself.", "fa-af": "خوش آمدی، حسن. کمی دربارۀ خودت بگو." } },
+        { "who": 1, "text": { "nl": "Ik ben Hassan. Ik woon twee jaar in Nederland. In Syrië werkte ik als timmerman.", "en": "I'm Hassan. I've lived in the Netherlands for two years. In Syria I worked as a carpenter.", "fa-af": "من حسن هستم. دو سال است که در هالند زندگی می‌کنم. در سوریه نجار بودم." } },
+        { "who": 0, "text": { "nl": "Hoeveel jaar ervaring heb je?", "en": "How many years of experience do you have?", "fa-af": "چند سال تجربه داری؟" } },
+        { "who": 1, "text": { "nl": "Acht jaar. Ik maakte kasten, deuren en ramen.", "en": "Eight years. I made cupboards, doors and windows.", "fa-af": "هشت سال. الماری، دروازه و کلکین می‌ساختم." } },
+        { "who": 0, "text": { "nl": "Mooi. Waarom wil je hier werken?", "en": "Good. Why do you want to work here?", "fa-af": "خوب. چرا می‌خواهی این‌جا کار کنی؟" } },
+        { "who": 1, "text": { "nl": "Ik werk graag met hout. En ik wil mijn Nederlands verbeteren op het werk.", "en": "I like working with wood. And I want to improve my Dutch at work.", "fa-af": "کار با چوب را دوست دارم. و می‌خواهم در کار زبان هالندی‌ام را بهتر کنم." } },
+        { "who": 0, "text": { "nl": "Heb je zelf nog vragen?", "en": "Do you have any questions yourself?", "fa-af": "خودت سؤالی داری؟" } },
+        { "who": 1, "text": { "nl": "Ja. Hoeveel uur per week is de baan? En wanneer kan ik beginnen?", "en": "Yes. How many hours a week is the job? And when could I start?", "fa-af": "بلی. این کار چند ساعت در هفته است؟ و چه وقت می‌توانم شروع کنم؟" } },
+        { "who": 0, "text": { "nl": "Vier dagen per week. Ik bel je vrijdag of je de baan krijgt.", "en": "Four days a week. I'll call you on Friday to say whether you've got the job.", "fa-af": "چهار روز در هفته. روز جمعه زنگ می‌زنم که آیا کار را گرفتی یا نه." } }
+      ],
+      "phrases": [
+        { "nl": "Ik heb … jaar ervaring als …", "en": "I have … years' experience as …", "fa-af": "… سال تجربه به عنوان … دارم." },
+        { "nl": "Ik kan goed …", "en": "I'm good at …", "fa-af": "من … را خوب بلد هستم." },
+        { "nl": "Hoeveel uur per week is de baan?", "en": "How many hours a week is the job?", "fa-af": "این کار چند ساعت در هفته است؟" },
+        { "nl": "Wanneer hoor ik of ik de baan krijg?", "en": "When will I hear whether I get the job?", "fa-af": "چه وقت خبر می‌شوم که کار را گرفتم یا نه؟" }
+      ],
+      "tip": {
+        "nl": "Kom op tijd en neem je cv mee. Geef een hand en kijk de ander aan. Vertel eerlijk wat je kunt; ervaring uit je eigen land telt ook. Stel zelf ook een vraag: dat laat zien dat je interesse hebt. Hulp bij solliciteren krijg je bij de gemeente, het UWV of een vrijwilliger.",
+        "en": "Be on time and bring your CV. Shake hands and look the other person in the eye. Say honestly what you can do; experience from your own country counts too. Ask a question yourself: it shows you are interested. Help with applying is available from the municipality, UWV or a volunteer.",
+        "fa-af": "به وقتش بیایید و CV خود را با خود ببرید. دست بدهید و به طرف مقابل نگاه کنید. صادقانه بگویید چه بلد هستید؛ تجربه از کشور خودتان هم حساب می‌شود. خودتان هم سؤالی بپرسید: این نشان می‌دهد که علاقه دارید. کمک برای درخواست کار را از شاروالی، UWV یا یک رضاکار می‌گیرید."
+      },
+      "knm": ["werk-en-inkomen-1", "werk-en-inkomen-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-werk-3-1",
+          "prompt": { "nl": "'Vertel eens iets over jezelf.' Wat zeg je?", "en": "'Tell me something about yourself.' What do you say?", "fa-af": "«کمی دربارۀ خودت بگو.» چه می‌گویید؟" },
+          "options": {
+            "nl": ["Je naam, wat je eerder deed en wat je kunt.", "Alleen je adres.", "Hoeveel geld je wilt."],
+            "en": ["Your name, what you did before and what you can do.", "Only your address.", "How much money you want."],
+            "fa-af": ["نام، کارهای قبلی و آن‌چه بلد هستم.", "تنها آدرسم.", "چقدر پول می‌خواهم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vertel kort wie je bent, welke ervaring je hebt en wat je goed kunt.", "en": "Say briefly who you are, what experience you have and what you are good at.", "fa-af": "کوتاه بگویید کی هستید، چه تجربه‌ای دارید و چه چیزی را خوب بلد هستید." }
+        },
+        {
+          "id": "wegwijs-werk-3-2",
+          "prompt": { "nl": "Telt werkervaring uit je eigen land?", "en": "Does work experience from your own country count?", "fa-af": "آیا تجربۀ کاری از کشور خودتان حساب می‌شود؟" },
+          "options": {
+            "nl": ["Ja, vertel erover.", "Nee, nooit.", "Alleen als je een Nederlands diploma hebt."],
+            "en": ["Yes, talk about it.", "No, never.", "Only if you have a Dutch diploma."],
+            "fa-af": ["بلی، دربارۀ آن بگویید.", "نخیر، هرگز.", "تنها اگر دیپلوم هالندی داشته باشید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Ervaring uit je eigen land laat zien wat je kunt. Vertel erover.", "en": "Experience from your own country shows what you can do. Talk about it.", "fa-af": "تجربه از کشور خودتان نشان می‌دهد چه بلد هستید. دربارۀ آن بگویید." }
+        },
+        {
+          "id": "wegwijs-werk-3-3",
+          "prompt": { "nl": "'Heb je zelf nog vragen?' Wat is een goede reactie?", "en": "'Do you have any questions yourself?' What is a good reply?", "fa-af": "«خودت سؤالی داری؟» جواب خوب کدام است؟" },
+          "options": {
+            "nl": ["Hoeveel uur per week is de baan?", "Nee, ik wil naar huis.", "Waarom vraagt u dat?"],
+            "en": ["Hoeveel uur per week is de baan? (How many hours a week is the job?)", "Nee, ik wil naar huis. (No, I want to go home.)", "Waarom vraagt u dat? (Why do you ask that?)"],
+            "fa-af": ["Hoeveel uur per week is de baan? (این کار چند ساعت در هفته است؟)", "Nee, ik wil naar huis. (نخیر، می‌خواهم به خانه بروم.)", "Waarom vraagt u dat? (چرا این را می‌پرسید؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een vraag over het werk laat zien dat je interesse hebt.", "en": "A question about the work shows that you are interested.", "fa-af": "سؤالی دربارۀ کار نشان می‌دهد که علاقه دارید." }
+        },
+        {
+          "id": "wegwijs-werk-3-4",
+          "prompt": { "nl": "Wat neem je mee naar een sollicitatiegesprek?", "en": "What do you take to a job interview?", "fa-af": "به مصاحبۀ کاری چه با خود می‌برید؟" },
+          "options": {
+            "nl": ["Je cv.", "Je huurcontract.", "Je zorgpas."],
+            "en": ["Your CV.", "Your tenancy agreement.", "Your health insurance card."],
+            "fa-af": ["CV خود.", "قرارداد کرایۀ خانه.", "کارت بیمۀ صحی."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In je cv staan je opleiding en je werkervaring.", "en": "Your CV lists your education and work experience.", "fa-af": "در CV آموزش و تجربۀ کاری شما نوشته شده." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Vrij vragen", "en": "Asking for time off", "fa-af": "خواستن رخصتی" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt vragen of je een dag vrij kunt krijgen of je dienst kunt ruilen.",
+        "en": "You can ask whether you can have a day off or swap your shift.",
+        "fa-af": "می‌توانید بپرسید که آیا می‌توانید یک روز رخصتی بگیرید یا نوبت کار خود را عوض کنید."
+      },
+      "picture": "calendar",
+      "speakers": [
+        { "nl": "Leidinggevende", "en": "Manager", "fa-af": "مسئول کار" },
+        { "nl": "Amina", "en": "Amina", "fa-af": "امینه" }
+      ],
+      "words": [
+        { "nl": "vrij", "en": "free, off (work)", "fa-af": "آزاد، رخصت" },
+        { "nl": "de vrije dag", "en": "the day off", "fa-af": "روز رخصتی" },
+        { "nl": "de vakantie", "en": "the holiday", "fa-af": "رخصتی، تعطیلات" },
+        { "nl": "de vakantiedagen", "en": "the holiday days", "fa-af": "روزهای رخصتی" },
+        { "nl": "aanvragen", "en": "to request", "fa-af": "درخواست کردن" },
+        { "nl": "ruilen", "en": "to swap", "fa-af": "عوض کردن" },
+        { "nl": "het feest", "en": "the celebration, feast", "fa-af": "جشن، عید" },
+        { "nl": "goedkeuren", "en": "to approve", "fa-af": "تأیید کردن" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Karin, heb je even tijd? Ik wil iets vragen.", "en": "Karin, have you got a moment? I'd like to ask something.", "fa-af": "کارین، یک لحظه وقت داری؟ می‌خواهم چیزی بپرسم." } },
+        { "who": 0, "text": { "nl": "Natuurlijk. Zeg het maar.", "en": "Of course. Go ahead.", "fa-af": "البته. بگو." } },
+        { "who": 1, "text": { "nl": "Volgende maand is het Suikerfeest. Mag ik die dag vrij?", "en": "Next month it's Eid al-Fitr. May I have that day off?", "fa-af": "ماه آینده عید رمضان است. آیا آن روز می‌توانم رخصت باشم؟" } },
+        { "who": 0, "text": { "nl": "Welke datum is dat?", "en": "What date is that?", "fa-af": "تاریخ آن چیست؟" } },
+        { "who": 1, "text": { "nl": "Dat hangt af van de maan. Ik weet het een paar dagen van tevoren zeker. Ik wil er een vakantiedag voor opnemen.", "en": "That depends on the moon. I'll know for sure a few days before. I'd like to take a holiday day for it.", "fa-af": "این به ماه بستگی دارد. چند روز پیش به طور یقینی می‌دانم. می‌خواهم برای آن یک روز رخصتی بگیرم." } },
+        { "who": 0, "text": { "nl": "Dat kan, maar die dag werken er al weinig mensen. Kun je je dienst ruilen met een collega?", "en": "That's possible, but few people are working that day already. Could you swap your shift with a colleague?", "fa-af": "ممکن است، ولی آن روز کسان کمی کار می‌کنند. می‌توانی نوبت کارت را با یک همکار عوض کنی؟" } },
+        { "who": 1, "text": { "nl": "Ik vraag het aan Sanne. Zij wil volgende week een dag vrij.", "en": "I'll ask Sanne. She wants a day off next week.", "fa-af": "از سانه می‌پرسم. او هفتۀ آینده یک روز رخصتی می‌خواهد." } },
+        { "who": 0, "text": { "nl": "Goed idee. Vraag het dan ook aan in de app, dan keur ik het goed.", "en": "Good idea. Then also request it in the app, and I'll approve it.", "fa-af": "فکر خوبی است. پس در اپلیکیشن هم درخواست کن، من تأییدش می‌کنم." } }
+      ],
+      "phrases": [
+        { "nl": "Heb je even tijd?", "en": "Have you got a moment?", "fa-af": "یک لحظه وقت داری؟" },
+        { "nl": "Mag ik op … vrij?", "en": "May I have … off?", "fa-af": "آیا روز … می‌توانم رخصت باشم؟" },
+        { "nl": "Ik wil een vakantiedag opnemen.", "en": "I'd like to take a day of holiday.", "fa-af": "می‌خواهم یک روز رخصتی بگیرم." },
+        { "nl": "Wil jij met mij ruilen?", "en": "Would you swap with me?", "fa-af": "می‌خواهی با من عوض کنی؟" }
+      ],
+      "tip": {
+        "nl": "Vraag vrij ruim van tevoren, liefst een paar weken. Je hebt recht op vakantiedagen; in je contract of cao staat hoeveel. Wil je vrij voor een religieus feest? Vraag het op tijd aan. Je werkgever probeert daar rekening mee te houden, maar kan nee zeggen als het werk echt niet kan blijven liggen.",
+        "en": "Ask for time off well in advance, preferably a few weeks. You are entitled to holiday days; your contract or collective agreement (cao) says how many. Want time off for a religious holiday? Ask in good time. Your employer tries to take it into account, but can say no if the work really cannot wait.",
+        "fa-af": "درخواست رخصتی را زودتر بدهید، بهتر است چند هفته پیش. شما حق روزهای رخصتی دارید؛ تعداد آن در قرارداد یا cao (موافقت‌نامۀ دسته‌جمعی کار) نوشته شده. برای یک عید مذهبی رخصتی می‌خواهید؟ به وقتش درخواست کنید. کارفرما کوشش می‌کند آن را در نظر بگیرد، ولی اگر کار واقعاً نمی‌تواند بماند، می‌تواند نه بگوید."
+      },
+      "knm": ["werk-en-inkomen-4", "omgangsvormen-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-werk-4-1",
+          "prompt": { "nl": "Je wilt op 20 maart niet werken. Wat vraag je?", "en": "You don't want to work on 20 March. What do you ask?", "fa-af": "نمی‌خواهید روز ۲۰ مارچ کار کنید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Mag ik op 20 maart vrij?", "Mag ik op 20 maart werken?", "Waar is 20 maart?"],
+            "en": ["Mag ik op 20 maart vrij? (May I have 20 March off?)", "Mag ik op 20 maart werken? (May I work on 20 March?)", "Waar is 20 maart? (Where is 20 March?)"],
+            "fa-af": ["Mag ik op 20 maart vrij? (آیا روز ۲۰ مارچ می‌توانم رخصت باشم؟)", "Mag ik op 20 maart werken? (آیا روز ۲۰ مارچ می‌توانم کار کنم؟)", "Waar is 20 maart? (۲۰ مارچ کجاست؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vrij zijn betekent: niet werken.", "en": "Vrij zijn means not working.", "fa-af": "Vrij zijn یعنی کار نکردن." }
+        },
+        {
+          "id": "wegwijs-werk-4-2",
+          "prompt": { "nl": "Wanneer vraag je het beste vrij?", "en": "When is it best to ask for time off?", "fa-af": "بهتر است چه وقت درخواست رخصتی بدهید؟" },
+          "options": {
+            "nl": ["Een paar weken van tevoren.", "Op de dag zelf.", "Achteraf."],
+            "en": ["A few weeks in advance.", "On the day itself.", "Afterwards."],
+            "fa-af": ["چند هفته پیش.", "همان روز.", "بعد از آن."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vraag op tijd. Dan kan je werkgever het rooster nog aanpassen.", "en": "Ask in good time. Then your employer can still adjust the rota.", "fa-af": "به وقتش درخواست کنید. آن وقت کارفرما هنوز می‌تواند تقسیم اوقات را تغییر دهد." }
+        },
+        {
+          "id": "wegwijs-werk-4-3",
+          "prompt": { "nl": "'Kun je je dienst ruilen?' Wat betekent dat?", "en": "'Kun je je dienst ruilen?' What does that mean?", "fa-af": "«Kun je je dienst ruilen?» یعنی چه؟" },
+          "options": {
+            "nl": ["Een collega werkt jouw dienst en jij werkt een keer de zijne.", "Je stopt met werken.", "Je krijgt meer salaris."],
+            "en": ["A colleague works your shift and you work one of theirs.", "You stop working.", "You get a higher salary."],
+            "fa-af": ["یک همکار نوبت شما را کار می‌کند و شما یک بار نوبت او را.", "کار را ترک می‌کنید.", "معاش بیشتر می‌گیرید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Ruilen: jullie wisselen van dienst, zodat er toch genoeg mensen werken.", "en": "Ruilen: you swap shifts, so there are still enough people working.", "fa-af": "Ruilen: نوبت‌ها را با هم عوض می‌کنید تا باز هم کسان کافی کار کنند." }
+        },
+        {
+          "id": "wegwijs-werk-4-4",
+          "prompt": { "nl": "Waar staat hoeveel vakantiedagen je hebt?", "en": "Where does it say how many holiday days you have?", "fa-af": "تعداد روزهای رخصتی شما کجا نوشته شده؟" },
+          "options": {
+            "nl": ["In je arbeidscontract of de cao.", "Op je bankpas.", "In de brief van de huisarts."],
+            "en": ["In your employment contract or the collective agreement.", "On your bank card.", "In the GP's letter."],
+            "fa-af": ["در قرارداد کار یا cao.", "روی کارت بانکی.", "در نامۀ داکتر خانوادگی."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "In je contract of de cao staat hoeveel vakantiedagen je hebt.", "en": "Your contract or collective agreement says how many holiday days you have.", "fa-af": "در قرارداد یا cao نوشته شده که چند روز رخصتی دارید." }
+        }
+      ]
+    }
+  ]
+}

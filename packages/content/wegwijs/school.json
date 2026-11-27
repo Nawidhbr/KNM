@@ -1,0 +1,352 @@
+{
+  "id": "school",
+  "n": 7,
+  "title": { "nl": "School en kinderen", "en": "School and children", "fa-af": "مکتب و اطفال" },
+  "lead": {
+    "nl": "Je kind aanmelden, je kind ziek melden, een bericht van school begrijpen en praten met de leerkracht.",
+    "en": "Registering your child, calling your child in sick, understanding a message from school and talking with the teacher.",
+    "fa-af": "ثبت‌نام طفل، اطلاع دادن مریضی طفل، فهمیدن پیام مکتب و صحبت با معلم."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "Je kind aanmelden", "en": "Registering your child", "fa-af": "ثبت‌نام طفل در مکتب" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt vragen of je kind op een school kan komen en wat je daarvoor nodig hebt.",
+        "en": "You can ask whether your child can join a school and what you need for it.",
+        "fa-af": "می‌توانید بپرسید که آیا طفل شما می‌تواند به یک مکتب برود و برای آن چه لازم است."
+      },
+      "picture": "school",
+      "speakers": [
+        { "nl": "Directeur", "en": "Head teacher", "fa-af": "مدیر مکتب" },
+        { "nl": "Zainab", "en": "Zainab", "fa-af": "زینب" }
+      ],
+      "words": [
+        { "nl": "de basisschool", "en": "the primary school", "fa-af": "مکتب ابتدائیه" },
+        { "nl": "aanmelden", "en": "to register", "fa-af": "ثبت‌نام کردن" },
+        { "nl": "het formulier", "en": "the form", "fa-af": "فورم" },
+        { "nl": "de groep", "en": "the class (year)", "fa-af": "صنف" },
+        { "nl": "de leerkracht", "en": "the teacher", "fa-af": "معلم" },
+        { "nl": "rondkijken", "en": "to look around", "fa-af": "دیدن و گشتن" },
+        { "nl": "de leerplicht", "en": "compulsory education", "fa-af": "تعلیم اجباری" },
+        { "nl": "het burgerservicenummer (bsn)", "en": "the citizen service number (BSN)", "fa-af": "نمبر خدمات شهروندی (bsn)" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Goedemorgen. Mijn zoon is zes jaar. Kan hij op deze school komen?", "en": "Good morning. My son is six. Can he come to this school?", "fa-af": "صبح بخیر. پسرم شش ساله است. آیا می‌تواند به این مکتب بیاید؟" } },
+        { "who": 0, "text": { "nl": "Welkom! Ja, we hebben nog plaats in groep 3. Hoe heet hij?", "en": "Welcome! Yes, we still have room in year 3. What's his name?", "fa-af": "خوش آمدید! بلی، در صنف ۳ هنوز جای داریم. نامش چیست؟" } },
+        { "who": 1, "text": { "nl": "Hij heet Yasin. Hij spreekt nog weinig Nederlands.", "en": "His name is Yasin. He doesn't speak much Dutch yet.", "fa-af": "نامش یاسین است. هنوز کم هالندی صحبت می‌کند." } },
+        { "who": 0, "text": { "nl": "Dat is geen probleem. Hij krijgt extra hulp met de taal.", "en": "That's no problem. He'll get extra help with the language.", "fa-af": "مشکلی نیست. در زبان کمک اضافی می‌گیرد." } },
+        { "who": 1, "text": { "nl": "Wat heeft u van mij nodig?", "en": "What do you need from me?", "fa-af": "از من چه چیزی لازم دارید؟" } },
+        { "who": 0, "text": { "nl": "Vul dit formulier in. Ik heb ook zijn burgerservicenummer nodig.", "en": "Fill in this form. I also need his citizen service number.", "fa-af": "این فورم را پُر کنید. نمبر خدمات شهروندی او را هم لازم دارم." } },
+        { "who": 1, "text": { "nl": "Mogen we eerst even rondkijken?", "en": "May we look around first?", "fa-af": "آیا اول می‌توانیم کمی بگردیم و ببینیم؟" } },
+        { "who": 0, "text": { "nl": "Natuurlijk. Ik laat u de klas zien.", "en": "Of course. I'll show you the classroom.", "fa-af": "البته. صنف را به شما نشان می‌دهم." } }
+      ],
+      "phrases": [
+        { "nl": "Mijn kind is … jaar.", "en": "My child is … years old.", "fa-af": "طفلم … ساله است." },
+        { "nl": "Is er nog plaats?", "en": "Is there still room?", "fa-af": "آیا هنوز جای هست؟" },
+        { "nl": "Wat heeft u van mij nodig?", "en": "What do you need from me?", "fa-af": "از من چه چیزی لازم دارید؟" },
+        { "nl": "Mogen we rondkijken?", "en": "May we look around?", "fa-af": "آیا می‌توانیم بگردیم و ببینیم؟" }
+      ],
+      "tip": {
+        "nl": "Kinderen moeten naar school vanaf de eerste schooldag van de maand na hun vijfde verjaardag: dat is de leerplicht. De meeste kinderen gaan al vanaf vier jaar. Je mag zelf een school kiezen. Kijk eerst rond en vraag hoe de school helpt bij het leren van Nederlands.",
+        "en": "Children must go to school from the first school day of the month after their fifth birthday: that is compulsory education. Most children already go from the age of four. You may choose a school yourself. Look around first and ask how the school helps with learning Dutch.",
+        "fa-af": "اطفال باید از اولین روز مکتب در ماه بعد از پنج سالگی به مکتب بروند: این تعلیم اجباری است. بیشتر اطفال از چهار سالگی می‌روند. خودتان می‌توانید مکتب را انتخاب کنید. اول بگردید و ببینید و بپرسید مکتب چطور در آموختن هالندی کمک می‌کند."
+      },
+      "knm": ["onderwijs-en-opvoeding-1", "onderwijs-en-opvoeding-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-school-1-1",
+          "prompt": { "nl": "Je wilt weten of je dochter op de school kan komen. Wat vraag je?", "en": "You want to know whether your daughter can come to the school. What do you ask?", "fa-af": "می‌خواهید بدانید که آیا دخترتان می‌تواند به این مکتب بیاید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Is er nog plaats voor mijn dochter?", "Waar is mijn dochter?", "Hoe laat is mijn dochter?"],
+            "en": ["Is er nog plaats voor mijn dochter? (Is there still room for my daughter?)", "Waar is mijn dochter? (Where is my daughter?)", "Hoe laat is mijn dochter? (What time is my daughter?)"],
+            "fa-af": ["Is er nog plaats voor mijn dochter? (آیا هنوز برای دخترم جای هست؟)", "Waar is mijn dochter? (دخترم کجاست؟)", "Hoe laat is mijn dochter? (دخترم چه ساعتی است؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Is er nog plaats?' vraagt of de school nog een kind kan aannemen.", "en": "'Is er nog plaats?' asks whether the school can still take a child.", "fa-af": "«Is er nog plaats?» می‌پرسد که آیا مکتب هنوز می‌تواند طفلی را بپذیرد." }
+        },
+        {
+          "id": "wegwijs-school-1-2",
+          "prompt": { "nl": "Vanaf welke leeftijd moet een kind naar school?", "en": "From what age must a child go to school?", "fa-af": "طفل از چند سالگی باید به مکتب برود؟" },
+          "options": {
+            "nl": ["Vanaf vijf jaar.", "Vanaf acht jaar.", "Vanaf twaalf jaar."],
+            "en": ["From five.", "From eight.", "From twelve."],
+            "fa-af": ["از پنج سالگی.", "از هشت سالگی.", "از دوازده سالگی."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "De leerplicht begint bij vijf jaar. De meeste kinderen gaan al vanaf vier jaar naar school.", "en": "Compulsory education starts at five. Most children already go to school from four.", "fa-af": "تعلیم اجباری از پنج سالگی شروع می‌شود. بیشتر اطفال از چهار سالگی به مکتب می‌روند." }
+        },
+        {
+          "id": "wegwijs-school-1-3",
+          "prompt": { "nl": "Je kind spreekt nog weinig Nederlands. Mag het naar een gewone basisschool?", "en": "Your child speaks little Dutch yet. May they go to an ordinary primary school?", "fa-af": "طفل شما هنوز کم هالندی صحبت می‌کند. آیا می‌تواند به یک مکتب ابتدائیۀ عادی برود؟" },
+          "options": {
+            "nl": ["Ja, en vaak krijgt het extra hulp met de taal.", "Nee, eerst moet het Nederlands leren.", "Nee, nooit."],
+            "en": ["Yes, and they often get extra help with the language.", "No, they must learn Dutch first.", "No, never."],
+            "fa-af": ["بلی، و اکثراً در زبان کمک اضافی می‌گیرد.", "نخیر، اول باید هالندی بیاموزد.", "نخیر، هرگز."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Elk kind mag naar school. Scholen of taalklassen helpen bij het leren van Nederlands.", "en": "Every child may go to school. Schools or language classes help with learning Dutch.", "fa-af": "هر طفل می‌تواند به مکتب برود. مکتب‌ها یا صنف‌های زبان در آموختن هالندی کمک می‌کنند." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Je kind ziek melden", "en": "Calling your child in sick", "fa-af": "اطلاع دادن مریضی طفل" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt school bellen om te zeggen dat je kind ziek is.",
+        "en": "You can call the school to say that your child is ill.",
+        "fa-af": "می‌توانید به مکتب زنگ بزنید و بگویید که طفلتان مریض است."
+      },
+      "picture": "blocks",
+      "speakers": [
+        { "nl": "Administratie", "en": "School office", "fa-af": "دفتر مکتب" },
+        { "nl": "Halima", "en": "Halima", "fa-af": "حلیمه" }
+      ],
+      "words": [
+        { "nl": "ziek melden", "en": "to report sick", "fa-af": "مریضی را اطلاع دادن" },
+        { "nl": "de buikpijn", "en": "the stomach ache", "fa-af": "دل‌درد" },
+        { "nl": "thuisblijven", "en": "to stay at home", "fa-af": "در خانه ماندن" },
+        { "nl": "de klas", "en": "the class", "fa-af": "صنف" },
+        { "nl": "de juf, de meester", "en": "the (woman, man) teacher", "fa-af": "معلم (زن، مرد)" },
+        { "nl": "afwezig", "en": "absent", "fa-af": "غیرحاضر" },
+        { "nl": "voor half negen", "en": "before half past eight", "fa-af": "پیش از ساعت هشت و نیم" },
+        { "nl": "weer naar school", "en": "back to school", "fa-af": "دوباره به مکتب" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Basisschool De Regenboog, goedemorgen.", "en": "De Regenboog primary school, good morning.", "fa-af": "مکتب ابتدائیۀ د ریخنبوخ، صبح بخیر." } },
+        { "who": 1, "text": { "nl": "Goedemorgen, u spreekt met Halima, de moeder van Sara.", "en": "Good morning, this is Halima, Sara's mother.", "fa-af": "صبح بخیر، حلیمه هستم، مادر سارا." } },
+        { "who": 0, "text": { "nl": "Goedemorgen. In welke groep zit Sara?", "en": "Good morning. Which year is Sara in?", "fa-af": "صبح بخیر. سارا در کدام صنف است؟" } },
+        { "who": 1, "text": { "nl": "In groep 5, bij juf Anne. Sara is ziek. Ze heeft buikpijn.", "en": "Year 5, with Miss Anne. Sara is ill. She has a stomach ache.", "fa-af": "در صنف ۵، نزد معلم آنه. سارا مریض است. دل‌درد دارد." } },
+        { "who": 0, "text": { "nl": "Wat vervelend. Ik zeg het tegen juf Anne. Blijft ze vandaag thuis?", "en": "That's a pity. I'll tell Miss Anne. Is she staying home today?", "fa-af": "چه بد. به معلم آنه می‌گویم. آیا امروز در خانه می‌ماند؟" } },
+        { "who": 1, "text": { "nl": "Ja. Als ze beter is, komt ze morgen weer naar school.", "en": "Yes. If she's better, she'll come back to school tomorrow.", "fa-af": "بلی. اگر خوب شد، فردا دوباره به مکتب می‌آید." } },
+        { "who": 0, "text": { "nl": "Prima. Beterschap voor Sara!", "en": "Fine. Get well soon to Sara!", "fa-af": "خوب. سارا صحت‌یاب شود!" } },
+        { "who": 1, "text": { "nl": "Dank u wel. Dag!", "en": "Thank you. Bye!", "fa-af": "تشکر. خدا حافظ!" } }
+      ],
+      "phrases": [
+        { "nl": "U spreekt met …, de moeder (vader) van …", "en": "This is …, … 's mother (father).", "fa-af": "… هستم، مادر (پدر) …" },
+        { "nl": "Mijn kind zit in groep …", "en": "My child is in year …", "fa-af": "طفلم در صنف … است." },
+        { "nl": "… is ziek en blijft vandaag thuis.", "en": "… is ill and is staying home today.", "fa-af": "… مریض است و امروز در خانه می‌ماند." },
+        { "nl": "Morgen komt … weer naar school.", "en": "Tomorrow … will come back to school.", "fa-af": "فردا … دوباره به مکتب می‌آید." }
+      ],
+      "tip": {
+        "nl": "Meld je kind 's ochtends vóór schooltijd ziek: bellen of via de ouderapp van school. Doe je dat niet, dan belt school jou. Vakantie buiten de schoolvakanties mag niet; vrij voor een religieuze feestdag mag je wel aanvragen bij de directeur. Doe dat op tijd.",
+        "en": "Report your child sick in the morning before school starts: by phone or through the school's parent app. If you don't, the school will call you. Holidays outside the school holidays are not allowed; you may ask the head teacher for time off for a religious holiday. Do so in good time.",
+        "fa-af": "مریضی طفل را صبح پیش از شروع مکتب اطلاع دهید: با زنگ زدن یا از طریق اپلیکیشن والدین مکتب. اگر این کار را نکنید، مکتب به شما زنگ می‌زند. رفتن به رخصتی بیرون از رخصتی‌های مکتب اجازه نیست؛ ولی برای یک عید مذهبی می‌توانید از مدیر رخصتی بخواهید. این کار را به وقتش انجام دهید."
+      },
+      "knm": ["onderwijs-en-opvoeding-2", "onderwijs-en-opvoeding-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-school-2-1",
+          "prompt": { "nl": "Je dochter is ziek. Wanneer meld je haar ziek bij school?", "en": "Your daughter is ill. When do you report her sick to the school?", "fa-af": "دخترتان مریض است. چه وقت مریضی او را به مکتب اطلاع می‌دهید؟" },
+          "options": {
+            "nl": ["'s Ochtends, vóór schooltijd.", "'s Avonds.", "Niet; dat hoeft niet."],
+            "en": ["In the morning, before school starts.", "In the evening.", "Not at all; there's no need."],
+            "fa-af": ["صبح، پیش از شروع مکتب.", "شب.", "اطلاع نمی‌دهم؛ لازم نیست."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Meld je kind vóór schooltijd ziek, dan weet de leerkracht ervan.", "en": "Report your child sick before school starts, so the teacher knows.", "fa-af": "پیش از شروع مکتب مریضی طفل را اطلاع دهید تا معلم بداند." }
+        },
+        {
+          "id": "wegwijs-school-2-2",
+          "prompt": { "nl": "Wat zeg je als je school belt?", "en": "What do you say when you call the school?", "fa-af": "وقتی به مکتب زنگ می‌زنید، چه می‌گویید؟" },
+          "options": {
+            "nl": ["Je naam, de naam van je kind, de groep en dat het ziek is.", "Alleen 'hallo'.", "Je adres en je telefoonnummer."],
+            "en": ["Your name, your child's name, the class and that the child is ill.", "Just 'hello'.", "Your address and phone number."],
+            "fa-af": ["نام خودم، نام طفلم، صنف و این‌که مریض است.", "تنها «سلام».", "آدرس و نمبر تیلفونم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Zeg wie je bent, voor welk kind je belt, in welke groep het zit en wat er is.", "en": "Say who you are, which child you're calling about, which class and what's wrong.", "fa-af": "بگویید کی هستید، برای کدام طفل زنگ می‌زنید، در کدام صنف است و چه مشکلی دارد." }
+        },
+        {
+          "id": "wegwijs-school-2-3",
+          "prompt": { "nl": "Mag je met je kinderen op vakantie buiten de schoolvakanties?", "en": "May you go on holiday with your children outside the school holidays?", "fa-af": "آیا می‌توانید با اطفال خود بیرون از رخصتی‌های مکتب به رخصتی بروید؟" },
+          "options": {
+            "nl": ["Nee, dat mag niet.", "Ja, altijd.", "Ja, als je het niet zegt."],
+            "en": ["No, that is not allowed.", "Yes, always.", "Yes, if you don't tell anyone."],
+            "fa-af": ["نخیر، اجازه نیست.", "بلی، همیشه.", "بلی، اگر به کسی نگویید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Door de leerplicht mag je kind niet zomaar van school wegblijven. Vrij voor een religieuze feestdag kun je wel aanvragen.", "en": "Because of compulsory education your child may not just stay away from school. You can ask for time off for a religious holiday.", "fa-af": "به خاطر تعلیم اجباری طفل شما نمی‌تواند بی‌دلیل از مکتب غیرحاضر باشد. ولی برای یک عید مذهبی می‌توانید رخصتی بخواهید." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Een bericht van school", "en": "A message from school", "fa-af": "پیامی از مکتب" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je begrijpt een kort bericht van school en weet wat je moet doen.",
+        "en": "You understand a short message from school and know what you have to do.",
+        "fa-af": "پیام کوتاه مکتب را می‌فهمید و می‌دانید چه باید بکنید."
+      },
+      "picture": "letter",
+      "speakers": [
+        { "nl": "Omar", "en": "Omar", "fa-af": "عمر" },
+        { "nl": "Andere ouder", "en": "Another parent", "fa-af": "یکی از والدین دیگر" }
+      ],
+      "words": [
+        { "nl": "de ouderapp", "en": "the parent app", "fa-af": "اپلیکیشن والدین" },
+        { "nl": "het schoolreisje", "en": "the school trip", "fa-af": "سفر مکتب" },
+        { "nl": "de ouderbijdrage", "en": "the parents' contribution", "fa-af": "کمک پولی والدین" },
+        { "nl": "vrijwillig", "en": "voluntary", "fa-af": "داوطلبانه، اختیاری" },
+        { "nl": "de toestemming", "en": "the permission", "fa-af": "اجازه" },
+        { "nl": "het lunchpakket", "en": "the packed lunch", "fa-af": "غذای چاشت که با خود می‌برند" },
+        { "nl": "de studiedag", "en": "the staff training day (no school)", "fa-af": "روز آموزش معلمان (مکتب تعطیل است)" },
+        { "nl": "meenemen", "en": "to bring", "fa-af": "با خود آوردن" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Hoi. Ik kreeg een bericht in de ouderapp. Begrijp jij het?", "en": "Hi. I got a message in the parent app. Do you understand it?", "fa-af": "سلام. در اپلیکیشن والدین پیامی گرفتم. تو آن را می‌فهمی؟" } },
+        { "who": 1, "text": { "nl": "Laat eens zien. Op 14 juni gaat groep 4 op schoolreisje naar de dierentuin.", "en": "Let me see. On 14 June year 4 is going on a school trip to the zoo.", "fa-af": "نشان بده. در ۱۴ جون صنف ۴ به سفر مکتب به باغ وحش می‌رود." } },
+        { "who": 0, "text": { "nl": "Moet ik daarvoor betalen?", "en": "Do I have to pay for it?", "fa-af": "آیا باید برای آن پول بپردازم؟" } },
+        { "who": 1, "text": { "nl": "School vraagt 15 euro. Kun je dat niet betalen? Dan mag je kind toch mee.", "en": "The school asks for 15 euros. Can't you pay it? Your child may still go.", "fa-af": "مکتب ۱۵ یورو می‌خواهد. نمی‌توانی بپردازی؟ باز هم طفلت می‌تواند برود." } },
+        { "who": 0, "text": { "nl": "Wat moet hij meenemen?", "en": "What should he bring?", "fa-af": "چه چیزی باید با خود ببرد؟" } },
+        { "who": 1, "text": { "nl": "Een lunchpakket en iets te drinken. En je moet toestemming geven in de app.", "en": "A packed lunch and something to drink. And you have to give permission in the app.", "fa-af": "غذای چاشت و چیزی برای نوشیدن. و باید در اپلیکیشن اجازه بدهی." } },
+        { "who": 0, "text": { "nl": "En hier staat 'studiedag op vrijdag'. Wat is dat?", "en": "And here it says 'studiedag on Friday'. What's that?", "fa-af": "و این‌جا نوشته «studiedag روز جمعه». این چیست؟" } },
+        { "who": 1, "text": { "nl": "Dan zijn de kinderen vrij. De leerkrachten hebben een cursus.", "en": "Then the children are off. The teachers have a course.", "fa-af": "آن روز اطفال رخصت هستند. معلمان کورس دارند." } }
+      ],
+      "phrases": [
+        { "nl": "Begrijp jij dit bericht?", "en": "Do you understand this message?", "fa-af": "این پیام را می‌فهمی؟" },
+        { "nl": "Moet ik iets betalen?", "en": "Do I have to pay anything?", "fa-af": "آیا باید پولی بپردازم؟" },
+        { "nl": "Wat moet mijn kind meenemen?", "en": "What does my child need to bring?", "fa-af": "طفلم چه چیزی باید با خود ببرد؟" },
+        { "nl": "Is er die dag school?", "en": "Is there school that day?", "fa-af": "آیا آن روز مکتب است؟" }
+      ],
+      "tip": {
+        "nl": "Scholen sturen veel berichten via een app of e-mail. Lees ze elke week. De ouderbijdrage is vrijwillig: kun je niet betalen, dan mag je kind toch meedoen aan uitjes en feesten. Begrijp je een bericht niet? Vraag het aan de leerkracht of aan een andere ouder.",
+        "en": "Schools send many messages through an app or e-mail. Read them every week. The parents' contribution is voluntary: if you can't pay, your child may still take part in trips and parties. Don't understand a message? Ask the teacher or another parent.",
+        "fa-af": "مکتب‌ها پیام‌های زیادی از طریق اپلیکیشن یا ایمیل می‌فرستند. آن‌ها را هر هفته بخوانید. کمک پولی والدین اختیاری است: اگر نتوانید بپردازید، باز هم طفل شما می‌تواند در سفرها و جشن‌ها شرکت کند. پیامی را نمی‌فهمید؟ از معلم یا یکی از والدین دیگر بپرسید."
+      },
+      "knm": ["onderwijs-en-opvoeding-4", "onderwijs-en-opvoeding-6"],
+      "quiz": [
+        {
+          "id": "wegwijs-school-3-1",
+          "prompt": { "nl": "Je kunt de ouderbijdrage niet betalen. Mag je kind mee op schoolreisje?", "en": "You can't pay the parents' contribution. May your child go on the school trip?", "fa-af": "نمی‌توانید کمک پولی والدین را بپردازید. آیا طفلتان می‌تواند به سفر مکتب برود؟" },
+          "options": {
+            "nl": ["Ja, de ouderbijdrage is vrijwillig.", "Nee, dan blijft het thuis.", "Alleen als je later betaalt."],
+            "en": ["Yes, the contribution is voluntary.", "No, then they stay at home.", "Only if you pay later."],
+            "fa-af": ["بلی، کمک پولی والدین اختیاری است.", "نخیر، آن وقت در خانه می‌ماند.", "تنها اگر بعداً بپردازید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "De ouderbijdrage is vrijwillig. Een kind mag niet thuisblijven omdat de ouders niet betalen.", "en": "The contribution is voluntary. A child may not be left out because the parents don't pay.", "fa-af": "کمک پولی والدین اختیاری است. نباید طفلی به خاطر نپرداختن والدین کنار گذاشته شود." }
+        },
+        {
+          "id": "wegwijs-school-3-2",
+          "prompt": { "nl": "In het bericht staat: 'Vrijdag is een studiedag.' Wat betekent dat?", "en": "The message says: 'Vrijdag is een studiedag.' What does that mean?", "fa-af": "در پیام نوشته شده: «Vrijdag is een studiedag.» یعنی چه؟" },
+          "options": {
+            "nl": ["Er is vrijdag geen school voor de kinderen.", "De kinderen hebben vrijdag een toets.", "De kinderen moeten vrijdag langer blijven."],
+            "en": ["There is no school for the children on Friday.", "The children have a test on Friday.", "The children must stay longer on Friday."],
+            "fa-af": ["روز جمعه برای اطفال مکتب نیست.", "روز جمعه اطفال امتحان دارند.", "روز جمعه اطفال باید بیشتر بمانند."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Op een studiedag leren de leerkrachten; de kinderen zijn vrij.", "en": "On a studiedag the teachers are learning; the children are off.", "fa-af": "در studiedag معلمان آموزش می‌بینند؛ اطفال رخصت هستند." }
+        },
+        {
+          "id": "wegwijs-school-3-3",
+          "prompt": { "nl": "'Geef toestemming in de app.' Wat doe je?", "en": "'Give permission in the app.' What do you do?", "fa-af": "«در اپلیکیشن اجازه بدهید.» چه می‌کنید؟" },
+          "options": {
+            "nl": ["In de app aangeven dat je kind mee mag.", "Geld overmaken.", "De school bellen om te klagen."],
+            "en": ["Indicate in the app that your child may go.", "Transfer money.", "Call the school to complain."],
+            "fa-af": ["در اپلیکیشن نشان می‌دهم که طفلم اجازه دارد برود.", "پول انتقال می‌دهم.", "به مکتب زنگ می‌زنم تا شکایت کنم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Toestemming geven betekent: zeggen dat het goed is.", "en": "Toestemming geven means saying it's all right.", "fa-af": "Toestemming geven یعنی گفتن این‌که مشکلی نیست." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Een gesprek met de leerkracht", "en": "Talking with the teacher", "fa-af": "گفت‌وگو با معلم" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt vragen hoe het met je kind gaat op school en zelf iets vertellen.",
+        "en": "You can ask how your child is doing at school and tell something yourself.",
+        "fa-af": "می‌توانید بپرسید طفلتان در مکتب چطور است و خودتان هم چیزی بگویید."
+      },
+      "picture": "book",
+      "speakers": [
+        { "nl": "Leerkracht", "en": "Teacher", "fa-af": "معلم" },
+        { "nl": "Nasrin", "en": "Nasrin", "fa-af": "نسرین" }
+      ],
+      "words": [
+        { "nl": "het oudergesprek", "en": "the parent-teacher meeting", "fa-af": "جلسۀ والدین و معلم" },
+        { "nl": "het rapport", "en": "the school report", "fa-af": "کارنامه" },
+        { "nl": "lezen", "en": "to read", "fa-af": "خواندن" },
+        { "nl": "rekenen", "en": "arithmetic", "fa-af": "حساب" },
+        { "nl": "vooruitgaan", "en": "to make progress", "fa-af": "پیشرفت کردن" },
+        { "nl": "oefenen", "en": "to practise", "fa-af": "تمرین کردن" },
+        { "nl": "verlegen", "en": "shy", "fa-af": "خجالتی" },
+        { "nl": "de bibliotheek", "en": "the library", "fa-af": "کتابخانه" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Fijn dat u er bent. Ik wil vertellen hoe het met Ali gaat.", "en": "Good to see you. I want to tell you how Ali is doing.", "fa-af": "خوشحالم که آمدید. می‌خواهم بگویم علی چطور پیش می‌رود." } },
+        { "who": 1, "text": { "nl": "Graag. Hoe gaat het met hem?", "en": "Please. How is he doing?", "fa-af": "لطفاً. حالش چطور است؟" } },
+        { "who": 0, "text": { "nl": "Goed. Hij gaat vooruit met rekenen. Met lezen heeft hij nog wat moeite.", "en": "Well. He's making progress with arithmetic. He still has some trouble with reading.", "fa-af": "خوب. در حساب پیشرفت می‌کند. در خواندن هنوز کمی مشکل دارد." } },
+        { "who": 1, "text": { "nl": "Wat kan ik thuis doen?", "en": "What can I do at home?", "fa-af": "در خانه چه کاری می‌توانم بکنم؟" } },
+        { "who": 0, "text": { "nl": "Lees elke dag samen een kwartier. Boeken kunt u gratis lenen in de bibliotheek.", "en": "Read together for a quarter of an hour every day. You can borrow books for free at the library.", "fa-af": "هر روز یک ربع با هم بخوانید. کتاب‌ها را می‌توانید مجانی از کتابخانه بگیرید." } },
+        { "who": 1, "text": { "nl": "Ik lees zelf nog niet goed Nederlands.", "en": "I don't read Dutch well myself yet.", "fa-af": "خودم هنوز هالندی را خوب نمی‌خوانم." } },
+        { "who": 0, "text": { "nl": "Dat geeft niet. Lees dan in uw eigen taal. Dat helpt ook.", "en": "That doesn't matter. Then read in your own language. That helps too.", "fa-af": "مشکلی نیست. پس به زبان خودتان بخوانید. این هم کمک می‌کند." } },
+        { "who": 1, "text": { "nl": "Thuis is hij vrolijk, maar hij zegt dat hij op school verlegen is.", "en": "At home he's cheerful, but he says he's shy at school.", "fa-af": "در خانه خوش‌حال است، ولی می‌گوید در مکتب خجالتی است." } },
+        { "who": 0, "text": { "nl": "Goed dat u dat vertelt. Ik let erop en we spreken over een maand weer af.", "en": "Good that you tell me. I'll keep an eye on it and we'll meet again in a month.", "fa-af": "خوب شد که گفتید. به آن توجه می‌کنم و یک ماه بعد دوباره وقت می‌گذاریم." } }
+      ],
+      "phrases": [
+        { "nl": "Hoe gaat het met mijn kind?", "en": "How is my child doing?", "fa-af": "طفلم چطور پیش می‌رود؟" },
+        { "nl": "Wat kan ik thuis doen?", "en": "What can I do at home?", "fa-af": "در خانه چه کاری می‌توانم بکنم؟" },
+        { "nl": "Kunt u dat langzamer zeggen?", "en": "Could you say that more slowly?", "fa-af": "می‌توانید آن را آهسته‌تر بگویید؟" },
+        { "nl": "Ik wil graag iets vertellen over …", "en": "I'd like to tell you something about …", "fa-af": "می‌خواهم دربارۀ … چیزی بگویم." }
+      ],
+      "tip": {
+        "nl": "Scholen vinden het belangrijk dat ouders meedoen. Ga naar oudergesprekken, ook als je Nederlands nog niet goed is: je mag iemand meenemen die helpt met de taal, of vraag of de school een tolk kan regelen. Vertel ook zelf hoe het thuis gaat: dat helpt de leerkracht.",
+        "en": "Schools consider it important for parents to take part. Go to parent-teacher meetings, even if your Dutch isn't good yet: you may bring someone to help with the language, or ask whether the school can arrange an interpreter. Also say how things are at home: that helps the teacher.",
+        "fa-af": "برای مکتب‌ها مهم است که والدین سهم بگیرند. به جلسه‌های والدین بروید، حتی اگر هالندی شما هنوز خوب نیست: می‌توانید کسی را با خود ببرید که در زبان کمک کند، یا بپرسید آیا مکتب می‌تواند ترجمان بگیرد. خودتان هم بگویید که در خانه وضع چطور است: این به معلم کمک می‌کند."
+      },
+      "knm": ["onderwijs-en-opvoeding-4", "onderwijs-en-opvoeding-5"],
+      "quiz": [
+        {
+          "id": "wegwijs-school-4-1",
+          "prompt": { "nl": "Je spreekt nog weinig Nederlands. Moet je naar het oudergesprek?", "en": "You speak little Dutch yet. Should you go to the parent-teacher meeting?", "fa-af": "هنوز کم هالندی صحبت می‌کنید. آیا باید به جلسۀ والدین بروید؟" },
+          "options": {
+            "nl": ["Ja, en je mag iemand meenemen die helpt met de taal.", "Nee, dat is alleen voor Nederlanders.", "Nee, school vindt dat niet belangrijk."],
+            "en": ["Yes, and you may bring someone to help with the language.", "No, that's only for Dutch people.", "No, the school doesn't think it matters."],
+            "fa-af": ["بلی، و می‌توانم کسی را با خود ببرم که در زبان کمک کند.", "نخیر، این تنها برای هالندی‌هاست.", "نخیر، مکتب آن را مهم نمی‌داند."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Scholen willen graag met alle ouders praten. Neem iemand mee of vraag naar een tolk.", "en": "Schools want to talk with all parents. Bring someone or ask about an interpreter.", "fa-af": "مکتب‌ها می‌خواهند با همۀ والدین صحبت کنند. کسی را با خود ببرید یا دربارۀ ترجمان بپرسید." }
+        },
+        {
+          "id": "wegwijs-school-4-2",
+          "prompt": { "nl": "'Hij gaat vooruit met rekenen.' Wat betekent dat?", "en": "'Hij gaat vooruit met rekenen.' What does that mean?", "fa-af": "«Hij gaat vooruit met rekenen.» یعنی چه؟" },
+          "options": {
+            "nl": ["Hij wordt beter in rekenen.", "Hij vindt rekenen niet leuk.", "Hij heeft geen rekenen meer."],
+            "en": ["He's getting better at arithmetic.", "He doesn't like arithmetic.", "He no longer has arithmetic."],
+            "fa-af": ["در حساب بهتر می‌شود.", "حساب را دوست ندارد.", "دیگر درس حساب ندارد."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vooruitgaan betekent: beter worden.", "en": "Vooruitgaan means getting better.", "fa-af": "Vooruitgaan یعنی بهتر شدن." }
+        },
+        {
+          "id": "wegwijs-school-4-3",
+          "prompt": { "nl": "Je leest zelf nog niet goed Nederlands. Hoe help je je kind met lezen?", "en": "You don't read Dutch well yourself yet. How do you help your child with reading?", "fa-af": "خودتان هنوز هالندی را خوب نمی‌خوانید. چطور به طفلتان در خواندن کمک می‌کنید؟" },
+          "options": {
+            "nl": ["Samen lezen in je eigen taal.", "Niet lezen; dat doet school.", "Alleen tv kijken."],
+            "en": ["Read together in your own language.", "Don't read; school does that.", "Only watch TV."],
+            "fa-af": ["با هم به زبان خودمان می‌خوانیم.", "نمی‌خوانیم؛ این کار مکتب است.", "تنها تلویزیون می‌بینیم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Lezen in je eigen taal helpt ook: je kind leert zo begrijpen wat het leest.", "en": "Reading in your own language helps too: your child learns to understand what they read.", "fa-af": "خواندن به زبان خودتان هم کمک می‌کند: طفل شما می‌آموزد آن‌چه را می‌خواند بفهمد." }
+        },
+        {
+          "id": "wegwijs-school-4-4",
+          "prompt": { "nl": "De leerkracht praat te snel. Wat zeg je?", "en": "The teacher talks too fast. What do you say?", "fa-af": "معلم خیلی تیز صحبت می‌کند. چه می‌گویید؟" },
+          "options": {
+            "nl": ["Kunt u dat langzamer zeggen?", "Kunt u dat harder zeggen?", "Ik ga weg."],
+            "en": ["Kunt u dat langzamer zeggen? (Could you say that more slowly?)", "Kunt u dat harder zeggen? (Could you say that louder?)", "Ik ga weg. (I'm leaving.)"],
+            "fa-af": ["Kunt u dat langzamer zeggen? (می‌توانید آن را آهسته‌تر بگویید؟)", "Kunt u dat harder zeggen? (می‌توانید آن را بلندتر بگویید؟)", "Ik ga weg. (من می‌روم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Langzamer betekent: minder snel.", "en": "Langzamer means less fast.", "fa-af": "Langzamer یعنی آهسته‌تر." }
+        }
+      ]
+    }
+  ]
+}
