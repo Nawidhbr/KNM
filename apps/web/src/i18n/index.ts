@@ -35,21 +35,27 @@ export function fmt(s: string, vars: Record<string, string | number>): string {
   return s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
 }
 
-/** The locale for dates and numbers: Dari with the Gregorian calendar (the default for fa-AF is the solar Hijri one). */
-export const intlLocale = (locale: string) => (locale === "fa-af" ? "fa-AF-u-ca-gregory" : locale === "en" ? "en-GB" : locale === "nl" ? "nl-NL" : locale);
+/**
+ * The locale for dates and numbers: Dari and Arabic with the Gregorian calendar (the default for fa-AF is the solar
+ * Hijri one) and Arabic with the digits used in the content (0–9). Keep in step with scripts/practice.js and unlock.js.
+ */
+const INTL: Record<string, string> = { nl: "nl-NL", en: "en-GB", "fa-af": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn", ti: "ti-ER" };
+export const intlLocale = (locale: string) => INTL[locale] ?? locale;
+/** The value of a lang attribute for a locale code. */
+export const htmlLang = (locale: string) => (locale === "fa-af" ? "fa-AF" : locale);
 
 export const RTL = new Set(["ar", "fa-af", "ur", "fa"]);
 export const dirOf = (locale: string) => (RTL.has(locale) ? "rtl" : "ltr");
 
-/** Languages with pages: Dutch (the exam language and the source), English and Dari. More follow once their interface exists. */
-export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af"].filter((c) => c in byCode);
+/** Languages with pages: Dutch (the exam language and the source), English, Dari and Arabic. Tigrinya follows once checked. */
+export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar"].filter((c) => c in byCode);
 
 /**
  * Parts of the site whose content is not translated yet into a language: their pages there show the Dutch (marked
  * lang="nl"), put their canonical on the Dutch page, name no other languages and stay out of the sitemap (the filter
  * in astro.config.mjs). Remove a part once its content is translated.
  */
-export const UNTRANSLATED: Record<string, string[]> = { "fa-af": ["/topics/", "/news/", "/glossary/"] };
+export const UNTRANSLATED: Record<string, string[]> = { "fa-af": ["/topics/", "/news/", "/glossary/"], ar: ["/topics/", "/news/", "/glossary/"] };
 export const untranslated = (locale: string, path: string) => (UNTRANSLATED[locale] ?? []).some((p) => path.startsWith(p));
 /** Attributes for Dutch content shown on a page of another language (a missing translation). */
 export const dutchAttrs = (locale: string, translated: boolean) => (translated || locale === "nl" ? {} : { lang: "nl", dir: "ltr" as const });

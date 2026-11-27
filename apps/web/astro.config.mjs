@@ -14,8 +14,8 @@ export default defineConfig({
     sitemap({
       // The root only redirects; the offline page is a fallback; the buy and terms pages are not indexed.
       // Parts not yet translated into Dari show the Dutch there (UNTRANSLATED in src/i18n/index.ts): left out.
-      filter: (page) => page !== `${site}/` && !/\/(offline|unlock|terms|transfer)\/$/.test(page) && !/\/fa-af\/(topics|news|glossary)\//.test(page),
-      i18n: { defaultLocale: SITE.defaultLocale, locales: { nl: "nl", en: "en", "fa-af": "fa-AF" } },
+      filter: (page) => page !== `${site}/` && !/\/(offline|unlock|terms|transfer)\/$/.test(page) && !/\/(fa-af|ar)\/(topics|news|glossary)\//.test(page),
+      i18n: { defaultLocale: SITE.defaultLocale, locales: { nl: "nl", en: "en", "fa-af": "fa-AF", ar: "ar" } },
     }),
   ],
 });

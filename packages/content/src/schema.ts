@@ -16,16 +16,19 @@ export type Locale = (typeof LOCALES)[number];
 /**
  * Help translations: shown beside the Dutch on the Dutch pages (folded under each paragraph and question), for learners
  * who read Dutch with difficulty. They live apart from the lessons, in i18n/<code>/themes/<theme>.json (schema
- * HelpTheme), and are merged into the text fields when the bundle is written. Dari (fa-af: Afghan Persian) is the first.
+ * HelpTheme), and are merged into the text fields when the bundle is written. Dari (fa-af: Afghan Persian) was the first,
+ * then Arabic (ar) and Tigrinya (ti).
  */
-export const HELP_LANGS = ["fa-af"] as const;
+export const HELP_LANGS = ["fa-af", "ar", "ti"] as const;
 export type HelpLang = (typeof HELP_LANGS)[number];
 
 /** One string per language; Dutch is required. */
-export const Text = z.object({ nl: z.string().min(1), en: z.string().min(1).optional(), "fa-af": z.string().min(1).optional() });
+const str = z.string().min(1);
+const strs = z.array(z.string().min(1)).min(1);
+export const Text = z.object({ nl: str, en: str.optional(), "fa-af": str.optional(), ar: str.optional(), ti: str.optional() });
 export type Text = z.infer<typeof Text>;
 /** A list of strings per language (paragraphs, answer options). */
-export const TextList = z.object({ nl: z.array(z.string().min(1)).min(1), en: z.array(z.string().min(1)).min(1).optional(), "fa-af": z.array(z.string().min(1)).min(1).optional() });
+export const TextList = z.object({ nl: strs, en: strs.optional(), "fa-af": strs.optional(), ar: strs.optional(), ti: strs.optional() });
 export type TextList = z.infer<typeof TextList>;
 
 /** An eindterm code: theme.action (1.1) or theme.action.knowledge (1.1.2). */
@@ -169,6 +172,29 @@ export const WegwijsUnit = z.object({
   situations: z.array(Situation).min(1),
 });
 export type WegwijsUnit = z.infer<typeof WegwijsUnit>;
+
+/**
+ * The meanings of a Wegwijs unit in one more language, apart from the unit (i18n/<code>/wegwijs/<unit>.json), in the
+ * order of the unit: every list as long as the Dutch. Merged into the unit's text fields at validation, like HelpTheme.
+ */
+export const WegwijsTranslation = z.object({
+  unit: z.string().regex(/^[a-z-]+$/),
+  title: str,
+  lead: str,
+  checked: z.object({ by: str, date: Day }).optional(),
+  situations: z.array(z.object({
+    n: z.number().int().min(1),
+    title: str,
+    goal: str,
+    speakers: z.array(str).min(1),
+    words: z.array(str).min(1),
+    dialogue: z.array(str).min(1),
+    phrases: z.array(str).min(1),
+    tip: str,
+    quiz: z.array(z.object({ id: z.string().min(1), prompt: str, options: z.array(str).min(2), explanation: str })).min(1),
+  })).min(1),
+});
+export type WegwijsTranslation = z.infer<typeof WegwijsTranslation>;
 
 /** A page of the knowledge base: one subject from the eindtermen, explained for reading, not tested. */
 export const Topic = z.object({

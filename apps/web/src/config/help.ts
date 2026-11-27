@@ -4,7 +4,7 @@
  * head-settings.js). The exam has none, like the real one.
  *
  * - On the Dutch pages: a translation, for learners who read Dutch with difficulty (content:
- *   packages/content/i18n/<code>/themes/). Dari is the first.
+ *   packages/content/i18n/<code>/themes/): Dari and Arabic.
  * - On the pages of a translated language: the Dutch original, since the exam is in Dutch.
  */
 export interface Help {
@@ -22,6 +22,7 @@ export interface Help {
   noteDir: "ltr" | "rtl";
 }
 
+const AR_NOTE = "امتحان KNM باللغة الهولندية، لذا اقرأ النص الهولندي واستعمل الترجمة للفهم فقط.";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -31,6 +32,20 @@ export const HELP: Record<string, Help[]> = {
       note: `ترجمۀ کمکی به دری: زیر هر بخش، روی «دری» بزنید. این ترجمه هنوز بررسی نشده است. ${DARI_NOTE}`,
       noteChecked: `ترجمۀ کمکی به دری، بررسی شده توسط {by}. ${DARI_NOTE}`,
       noteLang: "fa-AF", noteDir: "rtl",
+    },
+    {
+      code: "ar", lang: "ar", dir: "rtl", name: "العربية", label: "Arabisch",
+      note: `ترجمة مساعدة إلى العربية: اضغط على «العربية» تحت كل جزء. هذه الترجمة لم تُراجَع بعد. ${AR_NOTE}`,
+      noteChecked: `ترجمة مساعدة إلى العربية، راجعها {by}. ${AR_NOTE}`,
+      noteLang: "ar", noteDir: "rtl",
+    },
+  ],
+  ar: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "الهولندية",
+      note: "النص الهولندي الأصلي: اضغط على «Nederlands» تحت كل جزء. امتحان KNM باللغة الهولندية، فتعلّم الكلمات الهولندية أيضًا.",
+      noteChecked: "",
+      noteLang: "ar", noteDir: "rtl",
     },
   ],
   "fa-af": [

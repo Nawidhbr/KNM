@@ -251,7 +251,7 @@
       btn.hidden = false;
     } else {
       const next = Math.min(...ids.map((id) => r[id].d).filter(Number.isFinite));
-      text.textContent = fill(smart.dataset.later, { date: new Date(next).toLocaleDateString(document.documentElement.lang === "fa-af" ? "fa-AF-u-ca-gregory" : document.documentElement.lang, { weekday: "long", day: "numeric", month: "long" }) });
+      text.textContent = fill(smart.dataset.later, { date: new Date(next).toLocaleDateString(({ "fa-af": "fa-AF-u-ca-gregory", "fa-AF": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn" })[document.documentElement.lang] ?? document.documentElement.lang, { weekday: "long", day: "numeric", month: "long" }) });
       btn.hidden = true;
     }
   };

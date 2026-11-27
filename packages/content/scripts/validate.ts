@@ -6,7 +6,7 @@
  */
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { Eindtermen, Glossary, HELP_LANGS, HelpTheme, LOCALES, News, Reviews, Theme, ThemeIndex, Topic, WegwijsUnit } from "../src/schema.ts";
+import { Eindtermen, Glossary, HELP_LANGS, HelpTheme, LOCALES, News, Reviews, Theme, ThemeIndex, Topic, WegwijsTranslation, WegwijsUnit } from "../src/schema.ts";
 import { RTL_LANGS, isolate } from "../src/bidi.ts";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -167,6 +167,42 @@ const wegwijs = (existsSync(wegwijsDir) ? readdirSync(wegwijsDir).filter((f) => 
   .map((f) => ({ f, u: parse(WegwijsUnit, read(`wegwijs/${f}`), `wegwijs/${f}`) }))
   .filter((x): x is { f: string; u: WegwijsUnit } => x.u !== null)
   .sort((a, b) => a.u.n - b.u.n);
+// Meanings in more languages, kept apart (i18n/<code>/wegwijs/<unit>.json): merged into the unit, lists as long as the Dutch.
+for (const code of HELP_LANGS) {
+  const dir = join(root, "i18n", code, "wegwijs");
+  if (!existsSync(dir)) continue;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+    const where = `i18n/${code}/wegwijs/${f}`;
+    const tr = parse(WegwijsTranslation, read(`i18n/${code}/wegwijs/${f}`), where);
+    if (!tr) continue;
+    const u = wegwijs.find((x) => x.u.id === tr.unit)?.u;
+    if (!u) { fail(where, `unit ${tr.unit} does not exist`); continue; }
+    if (`${tr.unit}.json` !== f) fail(where, `unit ${tr.unit} does not match the file name`);
+    const set = (field: Record<string, unknown>, v: unknown) => { field[code] = v; };
+    set(u.title, tr.title);
+    set(u.lead, tr.lead);
+    for (const ts of tr.situations) {
+      const sw = `${where} situation ${ts.n}`;
+      const s = u.situations.find((x) => x.n === ts.n);
+      if (!s) { fail(sw, "no such situation"); continue; }
+      const same = (name: string, a: unknown[], b: unknown[]) => { if (a.length !== b.length) fail(sw, `${name}: ${a.length}, the Dutch has ${b.length}`); return a.length === b.length; };
+      set(s.title, ts.title);
+      set(s.goal, ts.goal);
+      set(s.tip, ts.tip);
+      if (same("speakers", ts.speakers, s.speakers)) s.speakers.forEach((x, k) => set(x, ts.speakers[k]));
+      if (same("words", ts.words, s.words)) s.words.forEach((x, k) => set(x, ts.words[k]));
+      if (same("dialogue", ts.dialogue, s.dialogue)) s.dialogue.forEach((x, k) => set(x.text, ts.dialogue[k]));
+      if (same("phrases", ts.phrases, s.phrases)) s.phrases.forEach((x, k) => set(x, ts.phrases[k]));
+      for (const tq of ts.quiz) {
+        const q = s.quiz.find((x) => x.id === tq.id);
+        if (!q) { fail(sw, `question ${tq.id} is not in this situation`); continue; }
+        set(q.prompt, tq.prompt);
+        set(q.options, tq.options);
+        set(q.explanation, tq.explanation);
+      }
+    }
+  }
+}
 let situationCount = 0;
 wegwijs.forEach(({ f, u }, i) => {
   const where = `wegwijs/${f}`;

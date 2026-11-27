@@ -5,21 +5,22 @@ import { expect, test } from "@playwright/test";
 // reader turns it on, remembered for every page, also in review; never on the exam or the English pages.
 test("the Dari help translation is off until turned on, then folds open under each part", async ({ page }) => {
   await page.goto("/nl/study/werk-en-inkomen/1/");
-  const fold = page.locator(".primer-body details.help-tr").first();
+  const fold = page.locator('.primer-body details.help-tr[data-help-lang="fa-af"]').first();
   await expect(fold).toBeHidden();
-  const toggle = page.locator(".help-btn");
+  const toggle = page.locator('.help-btn[data-help-switch="fa-af"]');
   await toggle.click();
   await expect(toggle).toHaveAttribute("aria-pressed", "true");
-  await expect(page.locator(".help-note")).toBeVisible();
-  await expect(page.locator(".help-title")).toHaveAttribute("data-help-lang", "fa-af");
+  await expect(page.locator('.help-note[data-help-lang="fa-af"]')).toBeVisible();
+  await expect(page.locator('.help-note[data-help-lang="ar"]')).toBeHidden();
+  await expect(page.locator('.help-title[data-help-lang="fa-af"]')).toBeVisible();
   await expect(fold).toBeVisible();
   await expect(fold.locator(".help-text")).toBeHidden();
   await fold.locator("summary").click();
   await expect(fold.locator(".help-text")).toBeVisible();
   await expect(fold.locator(".help-text")).toHaveAttribute("dir", "rtl");
   // One fold per paragraph, and the question with its options.
-  expect(await page.locator(".primer-body details.help-tr").count()).toBe(await page.locator(".primer-body > p").count());
-  await expect(page.locator(".question").first().locator(".help-options li")).toHaveCount(3);
+  expect(await page.locator('.primer-body details.help-tr[data-help-lang="fa-af"]').count()).toBe(await page.locator(".primer-body > p").count());
+  await expect(page.locator(".question").first().locator('[data-help-lang="fa-af"] .help-options li')).toHaveCount(3);
 
   // Remembered on the next page, and the settings switch shows it.
   await page.goto("/nl/study/werk-en-inkomen/2/");
@@ -29,7 +30,7 @@ test("the Dari help translation is off until turned on, then folds open under ea
   await expect(sw).toHaveAttribute("aria-checked", "true");
   await sw.click();
   await expect(page.locator("html")).not.toHaveAttribute("data-help", /./);
-  await expect(page.locator(".help-btn")).toHaveAttribute("aria-pressed", "false");
+  await expect(page.locator('.help-btn[data-help-switch="fa-af"]')).toHaveAttribute("aria-pressed", "false");
 });
 
 test("a lesson with the help translation open has no accessibility violations", async ({ page }) => {
@@ -37,7 +38,7 @@ test("a lesson with the help translation open has no accessibility violations", 
     await page.emulateMedia({ colorScheme: scheme });
     await page.addInitScript(() => localStorage.setItem("help", "fa-af"));
     await page.goto("/nl/study/werk-en-inkomen/1/");
-    for (const s of await page.locator(".primer-body details.help-tr > summary").all()) await s.click();
+    for (const s of await page.locator('.primer-body details.help-tr[data-help-lang="fa-af"] > summary').all()) await s.click();
     const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
     expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).slice(0, 3).join(" | ")}`)).toEqual([]);
   }
@@ -52,7 +53,7 @@ test("review questions carry the help translation, the exam and English pages do
   await page.locator('input[name="lesson"][value="werk-en-inkomen-1"]').check();
   await page.locator("[data-start]").click();
   const q = page.locator(".tikrar-test .question").first();
-  const fold = q.locator(":scope > details.help-tr");
+  const fold = q.locator(':scope > details.help-tr[data-help-lang="fa-af"]');
   await expect(fold).toBeVisible();
   await fold.locator("summary").click();
   await expect(fold.locator(".help-options li")).toHaveCount(3);
@@ -82,8 +83,8 @@ test("the Dari pages are right to left, with the Dutch original folded under eac
   await expect(fold.locator(".help-text")).toContainText("vacature");
   // Turning Dutch on here leaves the Dari help on the Dutch pages as it was.
   await page.goto("/nl/study/werk-en-inkomen/1/");
-  await expect(page.locator(".help-btn")).toHaveAttribute("aria-pressed", "false");
-  await page.locator(".help-btn").click();
+  await expect(page.locator('.help-btn[data-help-switch="fa-af"]')).toHaveAttribute("aria-pressed", "false");
+  await page.locator('.help-btn[data-help-switch="fa-af"]').click();
   await page.goto("/fa-af/study/werk-en-inkomen/1/");
   await expect(page.locator(".help-btn")).toHaveAttribute("aria-pressed", "true");
   expect(await page.evaluate(() => localStorage.getItem("help"))).toBe("nl fa-af");
@@ -101,4 +102,18 @@ test("parts not translated into Dari show the Dutch, point to the Dutch page and
   const sitemap = await (await request.get("/sitemap-0.xml")).text();
   expect(sitemap).toContain("/fa-af/study/werk-en-inkomen/1/");
   expect(sitemap).not.toContain("/fa-af/topics/");
+});
+
+test("Arabic is a second help language: on its own, right to left, and both can be on", async ({ page }) => {
+  await page.goto("/nl/study/werk-en-inkomen/1/");
+  const ar = page.locator('.primer-body details.help-tr[data-help-lang="ar"]').first();
+  await expect(ar).toBeHidden();
+  await page.locator('.help-btn[data-help-switch="ar"]').click();
+  await expect(ar).toBeVisible();
+  await expect(page.locator('.primer-body details.help-tr[data-help-lang="fa-af"]').first()).toBeHidden();
+  await ar.locator("summary").click();
+  await expect(ar.locator(".help-text")).toHaveAttribute("dir", "rtl");
+  await expect(ar.locator(".help-text")).toHaveAttribute("lang", "ar");
+  await page.locator('.help-btn[data-help-switch="fa-af"]').click();
+  await expect(page.locator("html")).toHaveAttribute("data-help", "ar fa-af");
 });

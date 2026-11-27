@@ -1,5 +1,5 @@
 // Practising a Wegwijs conversation as a role play, on the reader's own device (nothing is recorded or sent).
-// The reader picks a role: the other speakers' lines are shown and spoken with a Dutch voice (when the browser has one),
+// The reader picks a role: the other speakers' lines are shown and played (the Dutch recordings of read-aloud.js),
 // and for each of the reader's own lines only the meaning is shown, so they say the Dutch aloud first and then reveal
 // it. "Together" is for two (or three) people on one phone: every line is someone's turn, passed on line by line.
 // The lines are read from the conversation on the page (.ww-dialogue .ww-line); interface text comes in data-vars.
@@ -17,18 +17,8 @@
   box.hidden = false;
   const stage = box.querySelector(".rp-stage");
   const roleBtns = [...box.querySelectorAll("[data-rp-role]")];
-  const synth = window.speechSynthesis;
-  const voice = () => synth?.getVoices().find((v) => v.lang.toLowerCase().replace("_", "-").startsWith("nl"));
-  const say = (text) => {
-    const v = voice();
-    if (!v || !window.SpeechSynthesisUtterance) return;
-    synth.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.voice = v;
-    u.lang = v.lang;
-    u.rate = 0.85;
-    synth.speak(u);
-  };
+  // Dutch from the recordings (window.__nlAudio, scripts/read-aloud.js, loaded before this one).
+  const say = (text) => window.__nlAudio?.play([text]);
   const fmt = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
   const el = (tag, cls, text) => {
     const e = document.createElement(tag);
@@ -47,7 +37,7 @@
   const mine = (l) => role === "all" || l.who === role;
 
   const stop = () => {
-    synth?.cancel();
+    window.__nlAudio?.stop();
     role = null;
     stage.hidden = true;
     stage.replaceChildren();
@@ -79,7 +69,7 @@
       actions.append(button(vars.reveal, "btn btn-red", () => { shown = true; render(); say(l.nl); }));
     } else {
       actions.append(button(step + 1 < lines.length ? vars.next : vars.finish, "btn btn-red", () => { step++; shown = false; render(); const n = lines[step]; if (n && !mine(n)) say(n.nl); }));
-      if (voice()) actions.append(button(vars.listen, "btn btn-outline", () => say(l.nl)));
+      if (window.__nlAudio) actions.append(button(vars.listen, "btn btn-outline", () => say(l.nl)));
     }
     actions.append(button(vars.stop, "btn btn-outline", stop));
     stage.replaceChildren(line, actions);
@@ -96,5 +86,5 @@
     if (!mine(lines[0])) say(lines[0].nl);
   };
   roleBtns.forEach((b) => b.addEventListener("click", () => start(b.dataset.rpRole === "all" ? "all" : Number(b.dataset.rpRole))));
-  addEventListener("pagehide", () => synth?.cancel());
+  addEventListener("pagehide", () => window.__nlAudio?.stop());
 })();

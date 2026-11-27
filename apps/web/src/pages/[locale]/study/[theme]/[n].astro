@@ -102,12 +102,12 @@ const helps = helpFor(locale).filter((h) => lesson.title[h.code]).map((h) => ({ 
 
     <section class="card primer-body">
       <h2>{L.theLesson}</h2>
-      {body.map((para, k) => <><p data-say-part set:html={gloss(para, locale)} /><Help text={lesson.body} index={k} locale={locale} /></>)}
+      {body.map((para, k) => <><p data-say-part data-say-text={para} set:html={gloss(para, locale)} /><Help text={lesson.body} index={k} locale={locale} /></>)}
     </section>
 
     <section class="card remember">
       <h2>{L.remember}</h2>
-      <p data-say-part set:html={gloss(tx(lesson.remember, locale), locale)} />
+      <p data-say-part data-say-text={tx(lesson.remember, locale)} set:html={gloss(tx(lesson.remember, locale), locale)} />
       <Help text={lesson.remember} locale={locale} />
     </section>
 
