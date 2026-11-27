@@ -24,8 +24,9 @@ test("on the Dutch pages the meaning is a help text, off until turned on", async
   await page.goto("/nl/wegwijs/eerste-stappen/1/");
   const meaning = page.locator('.ww-words .meaning[data-help-lang="fa-af"]').first();
   await expect(meaning).toBeHidden();
-  await page.locator(".help-btn").click();
+  await page.locator('.help-btn[data-help-switch="fa-af"]').click();
   await expect(meaning).toBeVisible();
+  await expect(page.locator('.ww-words .meaning[data-help-lang="ar"]').first()).toBeHidden();
   await expect(page.locator(".ww-words .meaning:not(.help-tr)")).toHaveCount(0);
 });
 
@@ -56,4 +57,13 @@ test("the role play hides your own lines until you reveal them", async ({ page }
   await box.locator('[data-rp-role="all"]').click();
   await expect(box.locator(".rp-nl")).toHaveClass(/rp-hidden/);
   await expect(box.locator(".rp-line .ww-who")).toContainText("turn");
+});
+
+test("an Arabic page shows the Dutch with its Arabic meaning, right to left", async ({ page }) => {
+  await page.goto("/ar/wegwijs/opvang/1/");
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect(page.locator(".ww-line .ww-nl").first()).toHaveAttribute("lang", "nl");
+  const m = page.locator(".ww-line .meaning").first();
+  await expect(m).toHaveAttribute("lang", "ar");
+  await expect(m).toContainText("بريد");
 });

@@ -41,7 +41,7 @@ test("a Dutch lesson and its questions play the Dutch recordings", async ({ page
   await page.locator(".term-quiz .question").first().locator(".say-btn").click();
   const prompt = (await page.locator(".term-quiz .q-prompt").first().innerText()).trim();
   await expect.poll(() => page.evaluate(() => (window as any).__played as string[])).toContain(file(prompt));
-  expect(await page.evaluate(() => (window as any).__played as string[])).toContain(file("A"));
+  await expect.poll(() => page.evaluate(() => (window as any).__played as string[])).toContain(file("A"));
 });
 
 test("questions built by a script get a button too", async ({ page }) => {
