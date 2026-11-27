@@ -300,6 +300,10 @@
     "/wegwijs/": {
       "title": "Everyday Dutch for newcomers: short conversations",
       "description": "Learn the Dutch you need every day: calling the GP, asking the way, the municipality, shops and school. Short conversations with words and a test."
+    },
+    "/organisations/": {
+      "title": "KNM and Dutch for newcomers: for COA and municipalities",
+      "description": "A free app for newcomers: KNM exam practice and everyday Dutch, with conversations to practise together. For COA, municipalities and language schools."
     }
   },
   "buy": {
@@ -501,9 +505,79 @@
       "A2": "A bit further (A2)"
     },
     "homeTitle": "Wegwijs: everyday Dutch",
-    "homeLead": "Beside the KNM: short conversations for the GP, the municipality, the shop and school, with the words and sentences you need.",
+    "homeLead": "Beside the KNM: short conversations for reception, the GP, the municipality, the shop and school. Practise them as a role play, alone or together.",
     "homeCta": "To Wegwijs",
     "start": "Start with situation 1",
-    "dutchTitle": "In Dutch:"
+    "dutchTitle": "In Dutch:",
+    "roleplay": {
+      "title": "Practise the conversation",
+      "intro": "Act out the conversation. Choose your role: the app says the other person's lines, you say your own lines aloud in Dutch. Only then do you see whether you got it right.",
+      "as": "I am {name}",
+      "together": "Practise together",
+      "togetherNote": "Practise together: two of you on one phone. Each takes a role and you pass the phone to each other.",
+      "yourTurn": "Your turn",
+      "turnOf": "{name}'s turn",
+      "sayIt": "Say the sentence aloud in Dutch. Then click to check.",
+      "reveal": "Show the sentence",
+      "next": "Next",
+      "finish": "Done",
+      "stop": "Stop",
+      "again": "Once more",
+      "done": "Well done! Now try it with the other role.",
+      "step": "Line {n} of {m}"
+    }
+  },
+  "orgs": {
+    "title": "For COA, municipalities and language schools",
+    "description": "A free app for newcomers: practice for the KNM exam and everyday Dutch. What residents get and what it brings your organisation.",
+    "lead": "An app for newcomers, free for the resident. First the KNM exam, because that is what they face first; beside it, everyday Dutch. Residents learn on their own and together, and your staff get time back.",
+    "partsTitle": "What residents get",
+    "parts": [
+      {
+        "title": "The KNM exam",
+        "text": "{themes} themes and {lessons} lessons following the exam's learning objectives, with tests, smart review and a practice exam."
+      },
+      {
+        "title": "Wegwijs: everyday Dutch",
+        "text": "{units} parts with {situations} situations: living in reception, the GP, school, work, the shop, the police and the municipality."
+      },
+      {
+        "title": "Practising conversations",
+        "text": "A role play with every conversation: the app plays the other person, the resident says their own lines aloud. Also for two people on one phone."
+      },
+      {
+        "title": "In their own language",
+        "text": "Everything in plain Dutch, with the translation beside it as help. English and Dari now; Arabic, Tigrinya and Turkish are in preparation."
+      }
+    ],
+    "gainsTitle": "What it brings your organisation",
+    "gains": [
+      "Less interpreter and staff time: residents practise on their own between group sessions.",
+      "Residents manage sooner on their own at the GP, at school and at the desk.",
+      "Works on a phone, and pages already opened also work without internet.",
+      "No account and no names: progress stays on the device and moves to another device with a link.",
+      "Every Dutch sentence can be heard; tested for accessibility (WCAG 2.1 AA)."
+    ],
+    "togetherTitle": "Learning together",
+    "together": "Learning works better together. Housemates practise conversations with each other, and a group leader can do a situation with the whole group: first listen together, then the role play in pairs.",
+    "nextTitle": "In preparation for organisations",
+    "next": [
+      "A QR code for each location, with which residents open everything",
+      "A part for staff: a session plan for each theme, a presentation mode for a projector or TV and an A4 to print",
+      "An anonymous monthly overview per location: how many lessons and tests were done, without data about persons"
+    ],
+    "howTitle": "How it works",
+    "how": "The app is free for residents. Organisations take a licence, so all their residents have everything open and they get the staff part and the overview. We are happy to start with a pilot at a few locations.",
+    "cta": "Ask for a pilot",
+    "draft": "All lessons are drafts until a qualified teacher has reviewed them. The app is not affiliated with DUO, COA or the government.",
+    "footer": "For organisations"
+  },
+  "share": {
+    "title": "Learn together",
+    "text": "Send the app to a housemate or friend. Practising together works better, and it's free.",
+    "button": "Send the app",
+    "whatsapp": "Via WhatsApp",
+    "copied": "Link copied",
+    "message": "Practise for the KNM exam for free and learn everyday Dutch:"
   }
 }

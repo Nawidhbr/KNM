@@ -13,6 +13,7 @@ import { lessonPath } from "../../../../lib/course";
 import { situationKey, situationPath, units, wegwijsPath } from "../../../../lib/wegwijs";
 import { breadcrumbs } from "../../../../lib/structured-data";
 import readAloudScript from "../../../../scripts/read-aloud.js?url";
+import roleplayScript from "../../../../scripts/roleplay.js?url";
 
 /**
  * One Wegwijs situation: what you can do after it, a short conversation in Dutch, the words, sentences to use, a tip
@@ -107,6 +108,17 @@ const mic = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path
       </div>
     </section>
 
+    <section class="card ww-roleplay" data-roleplay hidden>
+      <h2>{W.roleplay.title}</h2>
+      <p>{W.roleplay.intro}</p>
+      <p class="rp-roles">
+        {s.speakers.map((sp, k) => <button type="button" class="btn btn-outline" data-rp-role={k} aria-pressed="false">{fmt(W.roleplay.as, { name: tx(sp, locale) })}</button>)}
+        <button type="button" class="btn btn-outline" data-rp-role="all" aria-pressed="false">{W.roleplay.together}</button>
+      </p>
+      <p class="rp-note">{W.roleplay.togetherNote}</p>
+      <div class="rp-stage" aria-live="polite" hidden></div>
+    </section>
+
     <section class="card">
       <h2>{W.words}</h2>
       <ul class="ww-words">
@@ -158,4 +170,5 @@ const mic = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path
   </div>
 
   <script is:inline src={readAloudScript} data-vars={JSON.stringify(ui.say)}></script>
+  <script is:inline src={roleplayScript} data-vars={JSON.stringify({ ...W.roleplay, listen: ui.say.listen })}></script>
 </BaseLayout>

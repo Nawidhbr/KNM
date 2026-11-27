@@ -28,3 +28,32 @@ test("on the Dutch pages the meaning is a help text, off until turned on", async
   await expect(meaning).toBeVisible();
   await expect(page.locator(".ww-words .meaning:not(.help-tr)")).toHaveCount(0);
 });
+
+// The role play: the reader's own lines are hidden until they have said them and reveal them; the other speaker's
+// lines are shown. "Together" makes every line someone's turn.
+test("the role play hides your own lines until you reveal them", async ({ page }) => {
+  await page.goto("/en/wegwijs/eerste-stappen/1/");
+  const box = page.locator("[data-roleplay]");
+  await expect(box).toBeVisible();
+  const lines = page.locator(".ww-dialogue .ww-line");
+  const total = await lines.count();
+  const first = Number(await lines.first().getAttribute("data-who"));
+  const firstNl = (await lines.first().locator(".ww-nl").textContent())!.trim();
+  // Take the role of whoever speaks first: line 1 is yours, so it is hidden.
+  await box.locator(`[data-rp-role="${first}"]`).click();
+  await expect(box.locator(".rp-nl")).toHaveClass(/rp-hidden/);
+  await expect(box.locator(".rp-nl")).not.toHaveText(firstNl);
+  await box.getByRole("button", { name: "Show the sentence" }).click();
+  await expect(box.locator(".rp-nl")).toHaveText(firstNl);
+  // Walk to the end: reveal your lines, go on after each.
+  for (let i = 0; i < total; i++) {
+    const reveal = box.getByRole("button", { name: "Show the sentence" });
+    if (await reveal.count()) await reveal.click();
+    await box.getByRole("button", { name: i + 1 < total ? "Next" : "Done" }).click();
+  }
+  await expect(box.locator(".rp-done")).toBeVisible();
+  // Together: every line is a turn.
+  await box.locator('[data-rp-role="all"]').click();
+  await expect(box.locator(".rp-nl")).toHaveClass(/rp-hidden/);
+  await expect(box.locator(".rp-line .ww-who")).toContainText("turn");
+});

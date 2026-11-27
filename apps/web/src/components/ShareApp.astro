@@ -1,0 +1,27 @@
+---
+import { SITE_URL } from "../config/site";
+import { t } from "../i18n";
+import shareScript from "../scripts/share-app.js?url";
+
+/**
+ * "Learn together": send the app to a housemate or friend. The phone's own share sheet where there is one
+ * (navigator.share), otherwise a WhatsApp link and a button that copies the link. The link is the home page in the
+ * reader's language; nothing about the reader goes with it.
+ */
+interface Props { locale: string }
+const { locale } = Astro.props;
+const S = t(locale).share;
+const url = `${SITE_URL}/${locale}/`;
+const wa = `https://wa.me/?text=${encodeURIComponent(`${S.message} ${url}`)}`;
+---
+
+<section class="card share-app" aria-labelledby="share-title">
+  <h2 id="share-title">{S.title}</h2>
+  <p>{S.text}</p>
+  <p class="share-actions">
+    <button type="button" class="btn btn-red" data-share-app data-url={url} data-text={S.message} data-copied={S.copied}>{S.button}</button>
+    <a class="btn btn-outline" href={wa} target="_blank" rel="noopener">{S.whatsapp}</a>
+  </p>
+  <p class="share-status muted" role="status"></p>
+  <script is:inline src={shareScript}></script>
+</section>

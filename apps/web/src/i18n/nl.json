@@ -300,6 +300,10 @@
     "/wegwijs/": {
       "title": "Nederlands voor elke dag: oefenen voor nieuwkomers",
       "description": "Leer het Nederlands dat je elke dag nodig hebt: de huisarts bellen, de weg vragen, de gemeente, de winkel en school. Korte gesprekken met woorden en een toets."
+    },
+    "/organisations/": {
+      "title": "KNM en Nederlands voor nieuwkomers: voor COA en gemeenten",
+      "description": "Gratis app voor nieuwkomers: KNM-examen oefenen en Nederlands voor elke dag, met gesprekken om samen te oefenen. Voor COA, gemeenten en taalscholen."
     }
   },
   "buy": {
@@ -501,9 +505,79 @@
       "A2": "Iets verder (A2)"
     },
     "homeTitle": "Wegwijs: Nederlands voor elke dag",
-    "homeLead": "Naast de KNM: korte gesprekken voor de huisarts, de gemeente, de winkel en de school, met de woorden en zinnen die je nodig hebt.",
+    "homeLead": "Naast de KNM: korte gesprekken voor de opvang, de huisarts, de gemeente, de winkel en de school. Oefen ze als rollenspel, alleen of samen.",
     "homeCta": "Naar Wegwijs",
     "start": "Begin met situatie 1",
-    "dutchTitle": "In het Nederlands:"
+    "dutchTitle": "In het Nederlands:",
+    "roleplay": {
+      "title": "Oefen het gesprek",
+      "intro": "Speel het gesprek na. Kies je rol: de app zegt de zinnen van de ander, jij zegt je eigen zinnen hardop. Pas daarna zie je of je het goed had.",
+      "as": "Ik ben {name}",
+      "together": "Samen oefenen",
+      "togetherNote": "Samen oefenen: met z'n tweeën op één telefoon. Ieder neemt een rol en jullie geven de telefoon aan elkaar door.",
+      "yourTurn": "Jouw beurt",
+      "turnOf": "Beurt van {name}",
+      "sayIt": "Zeg de zin hardop in het Nederlands. Klik daarna om te kijken.",
+      "reveal": "Laat de zin zien",
+      "next": "Verder",
+      "finish": "Klaar",
+      "stop": "Stoppen",
+      "again": "Nog een keer",
+      "done": "Goed gedaan! Probeer het nu ook met de andere rol.",
+      "step": "Zin {n} van {m}"
+    }
+  },
+  "orgs": {
+    "title": "Voor COA, gemeenten en taalscholen",
+    "description": "Een gratis app voor nieuwkomers: oefenen voor het KNM-examen en Nederlands voor elke dag. Wat bewoners krijgen en wat het uw organisatie oplevert.",
+    "lead": "Een app voor nieuwkomers, gratis voor de bewoner. Eerst het KNM-examen, want dat komt als eerste op hen af; daarnaast Nederlands voor elke dag. Bewoners leren zelf en samen, en uw begeleiders krijgen tijd terug.",
+    "partsTitle": "Wat bewoners krijgen",
+    "parts": [
+      {
+        "title": "Het KNM-examen",
+        "text": "{themes} thema's en {lessons} lessen langs de eindtermen, met toetsen, slim herhalen en een oefenexamen."
+      },
+      {
+        "title": "Wegwijs: Nederlands voor elke dag",
+        "text": "{units} delen met {situations} situaties: het leven in de opvang, de huisarts, school, werk, de winkel, de politie en de gemeente."
+      },
+      {
+        "title": "Gesprekken oefenen",
+        "text": "Een rollenspel bij elk gesprek: de app speelt de ander, de bewoner zegt zijn eigen zinnen hardop. Ook met z'n tweeën op één telefoon."
+      },
+      {
+        "title": "In de eigen taal",
+        "text": "Alles in eenvoudig Nederlands, met de vertaling erbij als hulp. Nu Engels en Dari; Arabisch, Tigrinya en Turks zijn in voorbereiding."
+      }
+    ],
+    "gainsTitle": "Wat het uw organisatie oplevert",
+    "gains": [
+      "Minder tolk- en begeleiderstijd: bewoners oefenen zelf tussen de groepsbijeenkomsten.",
+      "Bewoners redden zich sneller zelf bij de huisarts, op school en aan de balie.",
+      "Werkt op de telefoon, en pagina's die al geopend zijn werken ook zonder internet.",
+      "Geen account en geen namen: de voortgang blijft op het toestel en gaat met een link mee naar een ander toestel.",
+      "Elke Nederlandse zin is te beluisteren; getest op toegankelijkheid (WCAG 2.1 AA)."
+    ],
+    "togetherTitle": "Samen leren",
+    "together": "Leren gaat beter samen. Huisgenoten oefenen gesprekken met elkaar, en een begeleider kan een situatie met de hele groep doen: eerst samen luisteren, dan in tweetallen het rollenspel.",
+    "nextTitle": "In voorbereiding voor organisaties",
+    "next": [
+      "Een eigen QR-code per locatie, waarmee bewoners alles openzetten",
+      "Een begeleidersdeel: per thema een draaiboek, een presentatiestand voor beamer of tv en een A4 om te printen",
+      "Een anoniem maandoverzicht per locatie: hoeveel lessen en toetsen er zijn gedaan, zonder gegevens over personen"
+    ],
+    "howTitle": "Hoe het werkt",
+    "how": "De app is gratis voor bewoners. Organisaties nemen een licentie, zodat al hun bewoners alles open hebben en zij het begeleidersdeel en het overzicht krijgen. We beginnen graag met een proef op een paar locaties.",
+    "cta": "Vraag een proef aan",
+    "draft": "Alle lessen zijn concepten tot een bevoegde docent ze heeft nagekeken. De app is niet verbonden aan DUO, het COA of de overheid.",
+    "footer": "Voor organisaties"
+  },
+  "share": {
+    "title": "Leer samen",
+    "text": "Stuur de app naar een huisgenoot of vriend. Samen oefenen gaat beter, en het is gratis.",
+    "button": "Stuur de app door",
+    "whatsapp": "Via WhatsApp",
+    "copied": "Link gekopieerd",
+    "message": "Oefen gratis voor het KNM-examen en leer Nederlands voor elke dag:"
   }
 }

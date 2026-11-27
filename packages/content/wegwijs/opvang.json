@@ -1,0 +1,342 @@
+{
+  "id": "opvang",
+  "n": 2,
+  "title": { "nl": "In de opvang", "en": "Living in reception", "fa-af": "در کمپ (مرکز پذیرش)" },
+  "lead": {
+    "nl": "Aan de balie van het COA, een probleem melden, samenwonen met huisgenoten en het eerste gesprek bij de gemeente.",
+    "en": "At the COA desk, reporting a problem, living with housemates and the first meeting at the municipality.",
+    "fa-af": "نزد کلکین COA، اطلاع دادن یک مشکل، زندگی با هم‌خانه‌ها و اولین گفت‌وگو در شاروالی."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": { "nl": "Aan de balie van het COA", "en": "At the COA desk", "fa-af": "نزد کلکین COA" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt aan de balie vragen naar post en een afspraak maken met je begeleider.",
+        "en": "You can ask at the desk about post and make an appointment with your caseworker.",
+        "fa-af": "می‌توانید در کلکین دربارۀ نامه‌ها بپرسید و با مسئول رهنمایی خود وقت بگیرید."
+      },
+      "picture": "letter",
+      "speakers": [
+        { "nl": "COA-medewerker", "en": "COA staff", "fa-af": "کارمند COA" },
+        { "nl": "Ahmad", "en": "Ahmad", "fa-af": "احمد" }
+      ],
+      "words": [
+        { "nl": "de balie", "en": "the desk", "fa-af": "کلکین، میز پذیرش" },
+        { "nl": "de post", "en": "the post, mail", "fa-af": "نامه‌ها، پُست" },
+        { "nl": "de medewerker", "en": "the staff member", "fa-af": "کارمند" },
+        { "nl": "de begeleider", "en": "the caseworker, counsellor", "fa-af": "مسئول رهنمایی" },
+        { "nl": "het gesprek", "en": "the conversation, meeting", "fa-af": "گفت‌وگو، ملاقات" },
+        { "nl": "de tolk", "en": "the interpreter", "fa-af": "ترجمان" },
+        { "nl": "het pasje", "en": "the (ID) card", "fa-af": "کارت" },
+        { "nl": "morgenochtend", "en": "tomorrow morning", "fa-af": "فردا صبح" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Goedemorgen. Is er post voor mij?", "en": "Good morning. Is there any post for me?", "fa-af": "صبح بخیر. آیا برای من نامه آمده؟" } },
+        { "who": 0, "text": { "nl": "Goedemorgen. Wat is uw naam, en mag ik uw pasje zien?", "en": "Good morning. What's your name, and may I see your card?", "fa-af": "صبح بخیر. نام شما چیست، و می‌توانم کارت شما را ببینم؟" } },
+        { "who": 1, "text": { "nl": "Ahmad Karimi. Alstublieft.", "en": "Ahmad Karimi. Here you are.", "fa-af": "احمد کریمی. بفرمایید." } },
+        { "who": 0, "text": { "nl": "Ja, er is een brief voor u. Hier tekenen, alstublieft.", "en": "Yes, there's a letter for you. Please sign here.", "fa-af": "بلی، یک نامه برای شما هست. لطفاً این‌جا امضا کنید." } },
+        { "who": 1, "text": { "nl": "Dank u. Ik wil ook graag met mijn begeleider praten.", "en": "Thank you. I'd also like to talk with my caseworker.", "fa-af": "تشکر. می‌خواهم با مسئول رهنمایی خود هم صحبت کنم." } },
+        { "who": 0, "text": { "nl": "Waar gaat het over?", "en": "What is it about?", "fa-af": "موضوع چیست؟" } },
+        { "who": 1, "text": { "nl": "Over school voor mijn kinderen. Kan er een tolk bij zijn?", "en": "About school for my children. Can an interpreter be there?", "fa-af": "دربارۀ مکتب اطفالم. آیا ترجمان هم می‌تواند باشد؟" } },
+        { "who": 0, "text": { "nl": "Ik maak een afspraak voor morgenochtend om tien uur, met een tolk.", "en": "I'll make an appointment for tomorrow morning at ten, with an interpreter.", "fa-af": "برای فردا صبح ساعت ده وقت می‌گذارم، با ترجمان." } },
+        { "who": 1, "text": { "nl": "Fijn, dank u wel.", "en": "Great, thank you.", "fa-af": "خوب است، تشکر." } }
+      ],
+      "phrases": [
+        { "nl": "Is er post voor mij?", "en": "Is there any post for me?", "fa-af": "آیا برای من نامه آمده؟" },
+        { "nl": "Ik wil graag met mijn begeleider praten.", "en": "I'd like to talk with my caseworker.", "fa-af": "می‌خواهم با مسئول رهنمایی خود صحبت کنم." },
+        { "nl": "Het gaat over …", "en": "It's about …", "fa-af": "دربارۀ … است." },
+        { "nl": "Kan er een tolk bij zijn?", "en": "Can an interpreter be there?", "fa-af": "آیا ترجمان هم می‌تواند باشد؟" }
+      ],
+      "tip": {
+        "nl": "De medewerkers van het COA helpen je met het wonen op de locatie: post, afspraken, je kamer, school voor je kinderen en de weg naar de dokter. Lees je post goed en bewaar hem. Voor vragen over je asielprocedure ga je naar VluchtelingenWerk of je advocaat, niet naar de balie.",
+        "en": "COA staff help you with living at the location: post, appointments, your room, school for your children and finding a doctor. Read your post carefully and keep it. For questions about your asylum procedure, go to VluchtelingenWerk or your lawyer, not to the desk.",
+        "fa-af": "کارمندان COA در زندگی در کمپ کمکتان می‌کنند: نامه‌ها، وقت‌ها، اتاق شما، مکتب اطفال و راه رسیدن به داکتر. نامه‌های خود را خوب بخوانید و نگه دارید. برای سؤال‌های دربارۀ پروسۀ پناهندگی به VluchtelingenWerk یا وکیل خود مراجعه کنید، نه به کلکین."
+      },
+      "knm": ["instanties-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-1-1",
+          "prompt": { "nl": "Je wilt weten of er een brief voor je is. Wat vraag je aan de balie?", "en": "You want to know whether there's a letter for you. What do you ask at the desk?", "fa-af": "می‌خواهید بدانید که آیا برایتان نامه آمده. در کلکین چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Is er post voor mij?", "Waar is de balie?", "Hoe laat is het?"],
+            "en": ["Is er post voor mij? (Is there any post for me?)", "Waar is de balie? (Where is the desk?)", "Hoe laat is het? (What time is it?)"],
+            "fa-af": ["Is er post voor mij? (آیا برای من نامه آمده؟)", "Waar is de balie? (کلکین کجاست؟)", "Hoe laat is het? (ساعت چند است؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Post betekent brieven. 'Is er post voor mij?' is de vraag aan de balie.", "en": "Post means letters. 'Is er post voor mij?' is what you ask at the desk.", "fa-af": "Post یعنی نامه‌ها. «Is er post voor mij?» سؤالی است که در کلکین می‌پرسید." }
+        },
+        {
+          "id": "wegwijs-opvang-1-2",
+          "prompt": { "nl": "Je begrijpt het gesprek met je begeleider niet goed. Wat vraag je?", "en": "You don't understand the meeting with your caseworker well. What do you ask?", "fa-af": "گفت‌وگو با مسئول رهنمایی را خوب نمی‌فهمید. چه می‌پرسید؟" },
+          "options": {
+            "nl": ["Kan er een tolk bij zijn?", "Kan ik een fiets krijgen?", "Is er post voor mij?"],
+            "en": ["Kan er een tolk bij zijn? (Can an interpreter be there?)", "Kan ik een fiets krijgen? (Can I get a bike?)", "Is er post voor mij? (Is there any post for me?)"],
+            "fa-af": ["Kan er een tolk bij zijn? (آیا ترجمان هم می‌تواند باشد؟)", "Kan ik een fiets krijgen? (آیا می‌توانم بایسکل بگیرم؟)", "Is er post voor mij? (آیا برای من نامه آمده؟)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Een tolk vertaalt het gesprek. Vraag het als je bij een belangrijk gesprek iets niet begrijpt.", "en": "An interpreter translates the conversation. Ask for one when you don't understand something in an important meeting.", "fa-af": "ترجمان گفت‌وگو را ترجمه می‌کند. اگر در یک گفت‌وگوی مهم چیزی را نمی‌فهمید، ترجمان بخواهید." }
+        },
+        {
+          "id": "wegwijs-opvang-1-3",
+          "prompt": { "nl": "Je hebt een vraag over je asielprocedure. Waar ga je naartoe?", "en": "You have a question about your asylum procedure. Where do you go?", "fa-af": "سؤالی دربارۀ پروسۀ پناهندگی خود دارید. کجا می‌روید؟" },
+          "options": {
+            "nl": ["Naar VluchtelingenWerk of je advocaat.", "Naar de supermarkt.", "Naar de huisgenoten."],
+            "en": ["To VluchtelingenWerk or your lawyer.", "To the supermarket.", "To your housemates."],
+            "fa-af": ["به VluchtelingenWerk یا وکیل خود.", "به سوپرمارکیت.", "به هم‌خانه‌ها."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Het COA helpt met wonen op de locatie. Voor je procedure helpen VluchtelingenWerk en je advocaat.", "en": "COA helps with living at the location. For your procedure, VluchtelingenWerk and your lawyer help.", "fa-af": "COA در زندگی در کمپ کمک می‌کند. برای پروسۀ شما VluchtelingenWerk و وکیل شما کمک می‌کنند." }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": { "nl": "Een probleem melden op de locatie", "en": "Reporting a problem at the location", "fa-af": "اطلاع دادن مشکل در کمپ" },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt zeggen wat er kapot is in je kamer of unit, en waar.",
+        "en": "You can say what is broken in your room or unit, and where.",
+        "fa-af": "می‌توانید بگویید در اتاق یا واحد شما چه چیزی خراب است و کجا."
+      },
+      "picture": "plug",
+      "speakers": [
+        { "nl": "COA-medewerker", "en": "COA staff", "fa-af": "کارمند COA" },
+        { "nl": "Mehret", "en": "Mehret", "fa-af": "مهرت" }
+      ],
+      "words": [
+        { "nl": "de kamer", "en": "the room", "fa-af": "اتاق" },
+        { "nl": "de unit", "en": "the unit (living unit)", "fa-af": "واحد مسکونی" },
+        { "nl": "de douche", "en": "the shower", "fa-af": "شاور، حمام" },
+        { "nl": "het toilet", "en": "the toilet", "fa-af": "تشناب" },
+        { "nl": "de kraan", "en": "the tap", "fa-af": "شیر آب" },
+        { "nl": "warm water", "en": "hot water", "fa-af": "آب گرم" },
+        { "nl": "melden", "en": "to report", "fa-af": "اطلاع دادن" },
+        { "nl": "de klusjesman", "en": "the handyman", "fa-af": "مستری" }
+      ],
+      "dialogue": [
+        { "who": 1, "text": { "nl": "Hallo. In onze unit is er geen warm water.", "en": "Hello. There's no hot water in our unit.", "fa-af": "سلام. در واحد ما آب گرم نیست." } },
+        { "who": 0, "text": { "nl": "Welke unit is dat?", "en": "Which unit is that?", "fa-af": "کدام واحد است؟" } },
+        { "who": 1, "text": { "nl": "Unit 12, kamer 3. De douche is koud, en de kraan in de keuken ook.", "en": "Unit 12, room 3. The shower is cold, and so is the kitchen tap.", "fa-af": "واحد ۱۲، اتاق ۳. شاور سرد است، و شیر آب آشپزخانه هم." } },
+        { "who": 0, "text": { "nl": "Sinds wanneer?", "en": "Since when?", "fa-af": "از چه وقت؟" } },
+        { "who": 1, "text": { "nl": "Sinds gisteren.", "en": "Since yesterday.", "fa-af": "از دیروز." } },
+        { "who": 0, "text": { "nl": "Ik schrijf het op. De klusjesman komt vandaag nog kijken.", "en": "I'll write it down. The handyman will come and look today.", "fa-af": "یادداشت می‌کنم. مستری همین امروز برای دیدن می‌آید." } },
+        { "who": 1, "text": { "nl": "Moet ik thuis zijn?", "en": "Do I need to be in?", "fa-af": "آیا باید در اتاق باشم؟" } },
+        { "who": 0, "text": { "nl": "Nee, hij heeft een sleutel. Hij klopt eerst aan.", "en": "No, he has a key. He'll knock first.", "fa-af": "نخیر، کلید دارد. اول دروازه را می‌زند." } }
+      ],
+      "phrases": [
+        { "nl": "In onze unit is … kapot.", "en": "… is broken in our unit.", "fa-af": "در واحد ما … خراب است." },
+        { "nl": "Er is geen warm water.", "en": "There's no hot water.", "fa-af": "آب گرم نیست." },
+        { "nl": "Unit …, kamer …", "en": "Unit …, room …", "fa-af": "واحد …، اتاق …" },
+        { "nl": "Wanneer wordt het gemaakt?", "en": "When will it be fixed?", "fa-af": "چه وقت ترمیم می‌شود؟" }
+      ],
+      "tip": {
+        "nl": "Is er iets kapot op je kamer of in je unit? Meld het bij de balie of zoals de locatie het vraagt, en zeg precies waar: het nummer van je unit en je kamer. Probeer het niet zelf te maken, zeker niet bij stroom of gas. Ruikt het naar gas of is er brand? Ga naar buiten en bel 112.",
+        "en": "Is something broken in your room or unit? Report it at the desk or in the way your location asks, and say exactly where: the number of your unit and room. Don't try to fix it yourself, certainly not with electricity or gas. Smell gas or is there a fire? Go outside and call 112.",
+        "fa-af": "در اتاق یا واحد شما چیزی خراب است؟ آن را در کلکین یا به طریقه‌ای که کمپ می‌خواهد اطلاع دهید، و دقیق بگویید کجا: نمبر واحد و اتاق خود. کوشش نکنید خودتان آن را ترمیم کنید، به خصوص برق یا گاز را. بوی گاز می‌آید یا آتش‌سوزی است؟ بیرون بروید و به ۱۱۲ زنگ بزنید."
+      },
+      "knm": ["wonen-2", "gezondheid-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-2-1",
+          "prompt": { "nl": "De douche in je unit is koud. Wat zeg je aan de balie?", "en": "The shower in your unit is cold. What do you say at the desk?", "fa-af": "شاور واحد شما سرد است. در کلکین چه می‌گویید؟" },
+          "options": {
+            "nl": ["In onze unit is er geen warm water.", "Ik wil een nieuwe kamer.", "Ik ga douchen."],
+            "en": ["In onze unit is er geen warm water. (There's no hot water in our unit.)", "Ik wil een nieuwe kamer. (I want a new room.)", "Ik ga douchen. (I'm going to shower.)"],
+            "fa-af": ["In onze unit is er geen warm water. (در واحد ما آب گرم نیست.)", "Ik wil een nieuwe kamer. (اتاق نو می‌خواهم.)", "Ik ga douchen. (می‌روم شاور بگیرم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Zeg wat er mis is: 'Er is geen warm water.'", "en": "Say what is wrong: 'Er is geen warm water.'", "fa-af": "بگویید چه مشکلی است: «Er is geen warm water.»" }
+        },
+        {
+          "id": "wegwijs-opvang-2-2",
+          "prompt": { "nl": "Wat zeg je erbij als je iets meldt?", "en": "What do you add when you report something?", "fa-af": "وقتی چیزی را اطلاع می‌دهید، چه چیزی را هم می‌گویید؟" },
+          "options": {
+            "nl": ["Het nummer van je unit en je kamer.", "Je geboortedatum.", "Hoe oud de douche is."],
+            "en": ["The number of your unit and room.", "Your date of birth.", "How old the shower is."],
+            "fa-af": ["نمبر واحد و اتاق خود.", "تاریخ تولد خود.", "شاور چند ساله است."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met het nummer van je unit en kamer weet de klusjesman waar hij moet zijn.", "en": "With your unit and room number the handyman knows where to go.", "fa-af": "با نمبر واحد و اتاق، مستری می‌داند کجا برود." }
+        },
+        {
+          "id": "wegwijs-opvang-2-3",
+          "prompt": { "nl": "Het ruikt naar gas in de keuken. Wat doe je?", "en": "It smells of gas in the kitchen. What do you do?", "fa-af": "در آشپزخانه بوی گاز می‌آید. چه می‌کنید؟" },
+          "options": {
+            "nl": ["Naar buiten gaan en 112 bellen.", "Het zelf maken.", "Morgen naar de balie gaan."],
+            "en": ["Go outside and call 112.", "Fix it yourself.", "Go to the desk tomorrow."],
+            "fa-af": ["بیرون می‌روم و به ۱۱۲ زنگ می‌زنم.", "خودم آن را ترمیم می‌کنم.", "فردا به کلکین می‌روم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Gas is gevaarlijk. Ga naar buiten en bel 112.", "en": "Gas is dangerous. Go outside and call 112.", "fa-af": "گاز خطرناک است. بیرون بروید و به ۱۱۲ زنگ بزنید." }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": { "nl": "Samenwonen met huisgenoten", "en": "Living with housemates", "fa-af": "زندگی با هم‌خانه‌ها" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt afspraken maken met je huisgenoten over schoonmaken, de keuken en rust.",
+        "en": "You can make agreements with your housemates about cleaning, the kitchen and quiet.",
+        "fa-af": "می‌توانید با هم‌خانه‌های خود دربارۀ پاک‌کاری، آشپزخانه و آرامش توافق کنید."
+      },
+      "picture": "people",
+      "speakers": [
+        { "nl": "Hana", "en": "Hana", "fa-af": "هانا" },
+        { "nl": "Mariam", "en": "Mariam", "fa-af": "مریم" }
+      ],
+      "words": [
+        { "nl": "de huisgenoot", "en": "the housemate", "fa-af": "هم‌خانه" },
+        { "nl": "schoonmaken", "en": "to clean", "fa-af": "پاک کردن" },
+        { "nl": "het schoonmaakrooster", "en": "the cleaning rota", "fa-af": "تقسیم اوقات پاک‌کاری" },
+        { "nl": "de keuken", "en": "the kitchen", "fa-af": "آشپزخانه" },
+        { "nl": "de afwas", "en": "the washing-up", "fa-af": "ظرف‌شویی" },
+        { "nl": "de beurt", "en": "the turn", "fa-af": "نوبت" },
+        { "nl": "rustig", "en": "quiet", "fa-af": "آرام" },
+        { "nl": "de huisregels", "en": "the house rules", "fa-af": "قواعد خانه" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Mariam, heb je even? Ik wil iets afspreken over de keuken.", "en": "Mariam, have you got a moment? I'd like to agree something about the kitchen.", "fa-af": "مریم، یک لحظه وقت داری؟ می‌خواهم دربارۀ آشپزخانه چیزی را توافق کنیم." } },
+        { "who": 1, "text": { "nl": "Natuurlijk. Wat is er?", "en": "Of course. What is it?", "fa-af": "البته. چه شده؟" } },
+        { "who": 0, "text": { "nl": "De afwas blijft vaak staan. Zullen we een schoonmaakrooster maken?", "en": "The washing-up is often left. Shall we make a cleaning rota?", "fa-af": "ظرف‌ها اکثراً نشسته می‌ماند. یک تقسیم اوقات پاک‌کاری بسازیم؟" } },
+        { "who": 1, "text": { "nl": "Goed idee. Ik doe de keuken op maandag en donderdag.", "en": "Good idea. I'll do the kitchen on Monday and Thursday.", "fa-af": "فکر خوبی است. من روزهای دوشنبه و پنجشنبه آشپزخانه را پاک می‌کنم." } },
+        { "who": 0, "text": { "nl": "Dan doe ik dinsdag en vrijdag. En de badkamer om de beurt?", "en": "Then I'll do Tuesday and Friday. And the bathroom taking turns?", "fa-af": "پس من سه‌شنبه و جمعه. و حمام به نوبت؟" } },
+        { "who": 1, "text": { "nl": "Prima. Nog één ding: kun je 's avonds na tien uur wat zachter bellen? Mijn kinderen slapen dan.", "en": "Fine. One more thing: could you talk more quietly on the phone after ten at night? My children are asleep then.", "fa-af": "خوب. یک چیز دیگر: می‌توانی شب پس از ساعت ده آهسته‌تر تیلفون کنی؟ اطفالم آن وقت خواب هستند." } },
+        { "who": 0, "text": { "nl": "O, sorry. Dat wist ik niet. Ik let erop.", "en": "Oh, sorry. I didn't know. I'll be careful.", "fa-af": "اوه، ببخشید. نمی‌دانستم. دقت می‌کنم." } },
+        { "who": 1, "text": { "nl": "Dank je. We hangen het rooster op in de keuken.", "en": "Thank you. We'll put the rota up in the kitchen.", "fa-af": "تشکر. تقسیم اوقات را در آشپزخانه آویزان می‌کنیم." } }
+      ],
+      "phrases": [
+        { "nl": "Heb je even? Ik wil iets afspreken.", "en": "Have you got a moment? I'd like to agree something.", "fa-af": "یک لحظه وقت داری؟ می‌خواهم چیزی را توافق کنیم." },
+        { "nl": "Zullen we een rooster maken?", "en": "Shall we make a rota?", "fa-af": "یک تقسیم اوقات بسازیم؟" },
+        { "nl": "Kun je wat zachter doen?", "en": "Could you be a bit quieter?", "fa-af": "می‌توانی کمی آهسته‌تر باشی؟" },
+        { "nl": "Sorry, dat wist ik niet.", "en": "Sorry, I didn't know.", "fa-af": "ببخشید، نمی‌دانستم." }
+      ],
+      "tip": {
+        "nl": "Op een locatie woon je dicht op elkaar, vaak met mensen uit andere landen. Elke locatie heeft huisregels, bijvoorbeeld over rust in de nacht en schoonmaken. Zit iets je dwars? Zeg het rustig en direct, zoals in Nederland gebruikelijk is. Komen jullie er samen niet uit, vraag dan een COA-medewerker om te helpen.",
+        "en": "At a location you live close together, often with people from other countries. Every location has house rules, for example about quiet at night and cleaning. Something bothering you? Say it calmly and directly, as is usual in the Netherlands. If you can't sort it out together, ask a COA staff member to help.",
+        "fa-af": "در کمپ نزدیک هم زندگی می‌کنید، اکثراً با کسانی از کشورهای دیگر. هر کمپ قواعد خانه دارد، مثلاً دربارۀ آرامش در شب و پاک‌کاری. چیزی ناراحتتان می‌کند؟ آرام و مستقیم بگویید، همان طور که در هالند معمول است. اگر با هم به نتیجه نرسیدید، از یک کارمند COA کمک بخواهید."
+      },
+      "knm": ["omgangsvormen-1", "omgangsvormen-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-3-1",
+          "prompt": { "nl": "De afwas blijft steeds staan. Wat stel je voor?", "en": "The washing-up keeps getting left. What do you suggest?", "fa-af": "ظرف‌ها همیشه نشسته می‌ماند. چه پیشنهاد می‌کنید؟" },
+          "options": {
+            "nl": ["Zullen we een schoonmaakrooster maken?", "Ik ga nooit meer koken.", "Ik zeg niets."],
+            "en": ["Zullen we een schoonmaakrooster maken? (Shall we make a cleaning rota?)", "Ik ga nooit meer koken. (I'll never cook again.)", "Ik zeg niets. (I say nothing.)"],
+            "fa-af": ["Zullen we een schoonmaakrooster maken? (یک تقسیم اوقات پاک‌کاری بسازیم؟)", "Ik ga nooit meer koken. (دیگر هرگز آشپزی نمی‌کنم.)", "Ik zeg niets. (هیچ نمی‌گویم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met een rooster weet iedereen wanneer hij aan de beurt is.", "en": "With a rota everyone knows when it's their turn.", "fa-af": "با تقسیم اوقات هر کس می‌داند چه وقت نوبتش است." }
+        },
+        {
+          "id": "wegwijs-opvang-3-2",
+          "prompt": { "nl": "'De badkamer om de beurt.' Wat betekent dat?", "en": "'De badkamer om de beurt.' What does that mean?", "fa-af": "«De badkamer om de beurt.» یعنی چه؟" },
+          "options": {
+            "nl": ["Eerst maakt de een schoon, daarna de ander.", "Niemand maakt de badkamer schoon.", "Jullie maken hem altijd samen schoon."],
+            "en": ["First one cleans, then the other.", "Nobody cleans the bathroom.", "You always clean it together."],
+            "fa-af": ["اول یکی پاک می‌کند، بعد دیگری.", "هیچ کس حمام را پاک نمی‌کند.", "همیشه با هم پاکش می‌کنید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Om de beurt: de een na de ander.", "en": "Om de beurt: one after the other.", "fa-af": "Om de beurt یعنی یکی پس از دیگری." }
+        },
+        {
+          "id": "wegwijs-opvang-3-3",
+          "prompt": { "nl": "Je huisgenoot is 's nachts luidruchtig. Wat doe je eerst?", "en": "Your housemate is noisy at night. What do you do first?", "fa-af": "هم‌خانۀ شما شب‌ها سر و صدا می‌کند. اول چه می‌کنید؟" },
+          "options": {
+            "nl": ["Het rustig tegen hem of haar zeggen.", "Zijn spullen weggooien.", "Meteen de politie bellen."],
+            "en": ["Tell them calmly.", "Throw their things away.", "Call the police straight away."],
+            "fa-af": ["آرام به او می‌گویم.", "وسایلش را دور می‌اندازم.", "فوراً به پولیس زنگ می‌زنم."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Zeg het eerst rustig en direct. Lukt het samen niet, vraag dan een COA-medewerker.", "en": "First say it calmly and directly. If that doesn't work, ask a COA staff member.", "fa-af": "اول آرام و مستقیم بگویید. اگر با هم نشد، از یک کارمند COA بخواهید." }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": { "nl": "Het eerste gesprek bij de gemeente", "en": "The first meeting at the municipality", "fa-af": "اولین گفت‌وگو در شاروالی" },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt vertellen wat je eerder deed en wat je wilt, zodat de gemeente met je een plan kan maken.",
+        "en": "You can say what you did before and what you want, so the municipality can make a plan with you.",
+        "fa-af": "می‌توانید بگویید پیش از این چه کرده‌اید و چه می‌خواهید، تا شاروالی با شما یک پلان بسازد."
+      },
+      "picture": "townhall",
+      "speakers": [
+        { "nl": "Klantmanager", "en": "Caseworker (municipality)", "fa-af": "مسئول پرونده در شاروالی" },
+        { "nl": "Yonas", "en": "Yonas", "fa-af": "یوناس" }
+      ],
+      "words": [
+        { "nl": "de klantmanager", "en": "the caseworker (municipality)", "fa-af": "مسئول پرونده" },
+        { "nl": "de inburgering", "en": "civic integration", "fa-af": "پروسۀ ادغام (inburgering)" },
+        { "nl": "het plan", "en": "the plan", "fa-af": "پلان" },
+        { "nl": "de opleiding", "en": "the education, training", "fa-af": "تحصیل، آموزش" },
+        { "nl": "het diploma", "en": "the diploma", "fa-af": "دیپلوم، سند تحصیلی" },
+        { "nl": "het beroep", "en": "the profession", "fa-af": "مسلک" },
+        { "nl": "de taalschool", "en": "the language school", "fa-af": "مکتب زبان" },
+        { "nl": "het doel", "en": "the goal", "fa-af": "هدف" }
+      ],
+      "dialogue": [
+        { "who": 0, "text": { "nl": "Welkom, Yonas. Vandaag maken we kennis. Daarna maken we samen een plan voor je inburgering.", "en": "Welcome, Yonas. Today we get to know each other. Then we'll make a plan for your integration together.", "fa-af": "خوش آمدی، یوناس. امروز با هم آشنا می‌شویم. بعد با هم برای inburgering تو یک پلان می‌سازیم." } },
+        { "who": 1, "text": { "nl": "Dank u. Ik wil graag snel Nederlands leren.", "en": "Thank you. I'd like to learn Dutch quickly.", "fa-af": "تشکر. می‌خواهم زود هالندی بیاموزم." } },
+        { "who": 0, "text": { "nl": "Mooi. Welke opleiding heb je gedaan?", "en": "Good. What education have you had?", "fa-af": "خوب. چه تحصیلی کرده‌ای؟" } },
+        { "who": 1, "text": { "nl": "Ik heb in Eritrea twee jaar techniek gestudeerd. Mijn diploma heb ik bij me.", "en": "I studied engineering for two years in Eritrea. I have my diploma with me.", "fa-af": "در اریتریا دو سال تخنیک خواندم. دیپلومم را با خود دارم." } },
+        { "who": 0, "text": { "nl": "Heel goed. Wat wil je later doen?", "en": "Very good. What do you want to do later?", "fa-af": "خیلی خوب. بعداً چه کاری می‌خواهی بکنی؟" } },
+        { "who": 1, "text": { "nl": "Ik wil elektricien worden. En ik wil eerst werken naast de taalschool.", "en": "I want to become an electrician. And first I'd like to work alongside language school.", "fa-af": "می‌خواهم برق‌کار شوم. و اول می‌خواهم در کنار مکتب زبان کار کنم." } },
+        { "who": 0, "text": { "nl": "Dat schrijf ik in je plan. Ik kijk ook of je diploma in Nederland erkend kan worden.", "en": "I'll put that in your plan. I'll also check whether your diploma can be recognised in the Netherlands.", "fa-af": "این را در پلان تو می‌نویسم. این را هم بررسی می‌کنم که آیا دیپلومت در هالند به رسمیت شناخته می‌شود." } },
+        { "who": 1, "text": { "nl": "Wanneer hoor ik meer?", "en": "When will I hear more?", "fa-af": "چه وقت خبر بیشتری می‌گیرم؟" } },
+        { "who": 0, "text": { "nl": "Over twee weken. Je krijgt het plan thuis, en we bespreken het samen.", "en": "In two weeks. You'll get the plan at home, and we'll discuss it together.", "fa-af": "دو هفته بعد. پلان را در خانه می‌گیری و با هم درباره‌اش صحبت می‌کنیم." } }
+      ],
+      "phrases": [
+        { "nl": "Ik heb … gestudeerd.", "en": "I studied …", "fa-af": "من … خوانده‌ام." },
+        { "nl": "Ik heb gewerkt als …", "en": "I worked as …", "fa-af": "به عنوان … کار کرده‌ام." },
+        { "nl": "Ik wil graag … worden.", "en": "I'd like to become …", "fa-af": "می‌خواهم … شوم." },
+        { "nl": "Wanneer hoor ik meer?", "en": "When will I hear more?", "fa-af": "چه وقت خبر بیشتری می‌گیرم؟" }
+      ],
+      "tip": {
+        "nl": "Heb je een verblijfsvergunning en ga je in een gemeente wonen? Dan maakt de gemeente samen met jou een plan voor je inburgering, je werk of je opleiding. Neem je diploma's en papieren van werk mee, ook uit je eigen land. Vertel wat je kunt en wat je wilt: dan past het plan beter bij jou.",
+        "en": "Do you have a residence permit and are you going to live in a municipality? Then the municipality makes a plan with you for your integration, work or education. Bring your diplomas and papers from work, including from your own country. Say what you can do and what you want: then the plan fits you better.",
+        "fa-af": "اجازۀ اقامت دارید و در یک شاروالی زندگی خواهید کرد؟ پس شاروالی با شما برای inburgering، کار یا تحصیل شما یک پلان می‌سازد. دیپلوم‌ها و اسناد کاری خود را با خود ببرید، از کشور خودتان هم. بگویید چه بلد هستید و چه می‌خواهید: آن وقت پلان بهتر به شما می‌خورد."
+      },
+      "knm": ["werk-en-inkomen-2", "instanties-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-4-1",
+          "prompt": { "nl": "De klantmanager vraagt: 'Welke opleiding heb je gedaan?' Wat zeg je?", "en": "The caseworker asks: 'What education have you had?' What do you say?", "fa-af": "مسئول پرونده می‌پرسد: «چه تحصیلی کرده‌ای؟» چه می‌گویید؟" },
+          "options": {
+            "nl": ["Ik heb twee jaar techniek gestudeerd.", "Ik woon in unit 12.", "Ik heb geen post."],
+            "en": ["Ik heb twee jaar techniek gestudeerd. (I studied engineering for two years.)", "Ik woon in unit 12. (I live in unit 12.)", "Ik heb geen post. (I have no post.)"],
+            "fa-af": ["Ik heb twee jaar techniek gestudeerd. (دو سال تخنیک خوانده‌ام.)", "Ik woon in unit 12. (در واحد ۱۲ زندگی می‌کنم.)", "Ik heb geen post. (نامه ندارم.)"]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Vertel wat je hebt gestudeerd en hoe lang.", "en": "Say what you studied and for how long.", "fa-af": "بگویید چه خوانده‌اید و چه مدت." }
+        },
+        {
+          "id": "wegwijs-opvang-4-2",
+          "prompt": { "nl": "Wat neem je mee naar het gesprek bij de gemeente?", "en": "What do you take to the meeting at the municipality?", "fa-af": "به گفت‌وگو در شاروالی چه با خود می‌برید؟" },
+          "options": {
+            "nl": ["Je diploma's en papieren van werk.", "Niets.", "Alleen je telefoon."],
+            "en": ["Your diplomas and papers from work.", "Nothing.", "Only your phone."],
+            "fa-af": ["دیپلوم‌ها و اسناد کاری خود.", "هیچ چیز.", "تنها تیلفون خود."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "Met je diploma's en papieren kan de gemeente beter zien wat je kunt.", "en": "With your diplomas and papers the municipality can see better what you can do.", "fa-af": "با دیپلوم‌ها و اسناد، شاروالی بهتر می‌بیند که شما چه بلد هستید." }
+        },
+        {
+          "id": "wegwijs-opvang-4-3",
+          "prompt": { "nl": "'Ik wil graag elektricien worden.' Wat vertel je daarmee?", "en": "'Ik wil graag elektricien worden.' What are you saying?", "fa-af": "«Ik wil graag elektricien worden.» با این چه می‌گویید؟" },
+          "options": {
+            "nl": ["Welk werk je later wilt doen.", "Dat je stroom nodig hebt.", "Waar je woont."],
+            "en": ["What work you want to do later.", "That you need electricity.", "Where you live."],
+            "fa-af": ["بعداً چه کاری می‌خواهید بکنید.", "این‌که برق لازم دارید.", "کجا زندگی می‌کنید."]
+          },
+          "answer": 0,
+          "explanation": { "nl": "'Ik wil … worden' zegt welk beroep je wilt. Dat helpt bij je plan.", "en": "'Ik wil … worden' says which profession you want. That helps with your plan.", "fa-af": "«Ik wil … worden» می‌گوید چه مسلکی می‌خواهید. این به پلان شما کمک می‌کند." }
+        }
+      ]
+    }
+  ]
+}

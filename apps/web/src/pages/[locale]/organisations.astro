@@ -1,0 +1,80 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ShareApp from "../../components/ShareApp.astro";
+import { fmt, localePaths, t } from "../../i18n";
+import { themes } from "../../lib/course";
+import { units } from "../../lib/wegwijs";
+import { breadcrumbs } from "../../lib/structured-data";
+
+/**
+ * For organisations (COA, municipalities, language schools): what residents get (the KNM first, Wegwijs beside it,
+ * conversation practice, their own language), what it brings the organisation, learning together, what is being
+ * prepared for organisations and how it works (free for residents, a licence for the organisation). The counts come
+ * from the content, so they stay true. Only what exists is stated as existing; what is planned says so.
+ */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const O = ui.orgs;
+const counts = {
+  themes: themes().length,
+  lessons: themes().reduce((n, x) => n + x.lessons.length, 0),
+  units: units().length,
+  situations: units().reduce((n, u) => n + u.situations.length, 0),
+};
+const parts = O.parts as { title: string; text: string }[];
+---
+
+<BaseLayout
+  title={O.title}
+  description={O.description}
+  path="/organisations/"
+  locale={locale}
+  jsonLd={[breadcrumbs([{ name: ui.nav.home, path: `/${locale}/` }, { name: O.footer, path: `/${locale}/organisations/` }])]}
+>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / {O.footer}</p>
+  <header class="study-head">
+    <p class="eyebrow">{O.footer}</p>
+    <h1>{O.title}</h1>
+    <p class="lead">{O.lead}</p>
+    <div class="hero-actions">
+      <a class="btn btn-red" href={`/${locale}/contact/?topic=school`}>{O.cta}</a>
+    </div>
+  </header>
+
+  <section aria-labelledby="parts-title">
+    <h2 id="parts-title">{O.partsTitle}</h2>
+    <ol class="org-parts">
+      {parts.map((p, i) => (
+        <li class="card">
+          <span class="tile-wrap" aria-hidden="true"><span class={i === 0 ? "tile tile-current" : "tile tile-filled"}><span>{i + 1}</span></span></span>
+          <span><strong>{p.title}</strong><span class="org-part-text">{fmt(p.text, counts)}</span></span>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="gains-title">
+    <h2 id="gains-title">{O.gainsTitle}</h2>
+    <ul class="org-list">{(O.gains as string[]).map((g) => <li>{g}</li>)}</ul>
+  </section>
+
+  <section class="card" aria-labelledby="together-title">
+    <h2 id="together-title">{O.togetherTitle}</h2>
+    <p>{O.together}</p>
+  </section>
+
+  <section class="card" aria-labelledby="next-title">
+    <h2 id="next-title">{O.nextTitle}</h2>
+    <ul class="org-list">{(O.next as string[]).map((g) => <li>{g}</li>)}</ul>
+  </section>
+
+  <section class="card card-current" aria-labelledby="how-title">
+    <h2 id="how-title">{O.howTitle}</h2>
+    <p>{O.how}</p>
+    <p><a class="btn btn-red" href={`/${locale}/contact/?topic=school`}>{O.cta}</a></p>
+    <p class="muted u-m0">{O.draft}</p>
+  </section>
+
+  <ShareApp locale={locale} />
+</BaseLayout>

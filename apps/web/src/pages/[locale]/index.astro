@@ -5,6 +5,7 @@ import { dutchAttrs, fmt, intlLocale, localePaths, t } from "../../i18n";
 import { getNews, getThemeIndex, getTopics, has, tx } from "@knm/content";
 import { lessonPath, themePath, themes } from "../../lib/course";
 import { organization, website } from "../../lib/structured-data";
+import ShareApp from "../../components/ShareApp.astro";
 
 /** The home page: what the site is, the way into the study portal, the eight themes, the knowledge base and what is changing. */
 export const getStaticPaths = localePaths;
@@ -78,6 +79,8 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
     <p>{ui.wegwijs.homeLead}</p>
     <p class="practice-more"><a class="btn btn-outline" href={`/${locale}/wegwijs/`}>{ui.wegwijs.homeCta}</a></p>
   </section>
+
+  <ShareApp locale={locale} />
 
   <div class="split-2">
     <section aria-labelledby="topics-title">

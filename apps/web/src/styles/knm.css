@@ -226,3 +226,26 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .ww-phrases li { padding-block: 6px; border-block-end: 1px solid var(--line); }
 .ww-phrases li:last-child { border-block-end: 0; }
 .ww-path .ww-level-chip { margin-inline-start: 4px; font-size: 0.72rem; }
+/* Wegwijs role play (scripts/roleplay.js) */
+.ww-roleplay[hidden], .rp-stage[hidden] { display: none; }
+.rp-roles { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.rp-roles .btn[aria-pressed="true"] { background: var(--red-fill); color: var(--on-red); border-color: var(--red-fill); }
+.rp-note { margin: 8px 0 0; color: var(--muted); font-size: 0.95rem; }
+.rp-stage { margin-top: 16px; padding-top: 14px; border-block-start: 1.5px solid var(--line); }
+.rp-line { padding-block: 10px; padding-inline: 14px; border-inline-start: 4px solid var(--blue); background: var(--primary-soft); }
+.rp-line[data-who="1"] { border-inline-start-color: var(--red-fill); }
+.rp-line[data-who="2"] { border-inline-start-color: var(--ink); }
+.rp-step { margin: 0 0 4px; font-size: 0.85rem; color: var(--muted); }
+.rp-line .ww-who { margin: 0; }
+.rp-nl { margin: 4px 0 0; font-size: 1.25rem; font-weight: 700; text-align: start; }
+.rp-nl.rp-hidden { color: var(--muted); letter-spacing: 0.2em; }
+.rp-say { margin: 8px 0 0; font-size: 0.95rem; }
+.rp-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.rp-done { margin: 0; font-weight: 700; }
+/* For organisations (pages/[locale]/organisations.astro) and "send the app" (components/ShareApp.astro) */
+.org-parts { list-style: none; margin: 0 0 18px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.org-parts li { display: flex; gap: 12px; align-items: flex-start; margin: 0; }
+.org-part-text { display: block; margin-top: 4px; color: var(--muted); }
+.org-list { margin: 0; padding-inline-start: 1.2em; display: grid; gap: 6px; }
+.share-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.share-status:empty { display: none; }
