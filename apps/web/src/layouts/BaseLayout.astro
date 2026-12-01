@@ -43,6 +43,7 @@ import { studyData } from "../lib/study-data";
 import swRegisterScript from "../scripts/sw-register.js?url";
 import settingsMenuScript from "../scripts/settings-menu.js?url";
 import installScript from "../scripts/install.js?url";
+import licenceRefreshScript from "../scripts/licence-refresh.js?url";
 
 interface Props {
   title: string;
@@ -221,6 +222,7 @@ const tabs = studyHere
     {ANALYTICS && <script is:inline defer src="/_vercel/insights/script.js"></script>}
     <script is:inline src={settingsMenuScript}></script>
     <script is:inline src={installScript}></script>
+    <script is:inline src={licenceRefreshScript}></script>
     <SearchHighlight />
   </body>
 </html>

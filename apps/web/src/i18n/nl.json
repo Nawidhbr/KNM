@@ -216,6 +216,7 @@
       "Het Nederlands wordt voorgelezen met opnames die op onze site staan. Andere talen leest je eigen browser of apparaat voor; wij sturen daarvoor niets door. Sommige browsers gebruiken voor hun stemmen wel een online dienst van de maker van de browser.",
       "Op de live site tellen we bezoeken zonder cookies (Vercel Web Analytics), en een paar stappen: een toets of oefenexamen afgerond (gehaald of niet), een betaling gestart of gelukt. Daarbij bewaren we niets waarmee we jou kunnen herkennen.",
       "Gaat er iets mis in een script op een pagina, dan sturen we een korte foutmelding naar onze server: de pagina, de melding, de versie van de site en de naam van je browser. Niets over jou.",
+      "Open je de app via de QR-code van een locatie (bijvoorbeeld een azc), dan bewaart je browser de code en de naam van die locatie, zodat alles open blijft. Eens per week vraagt je browser onze server of de licentie van die locatie nog loopt; daarbij gaat alleen die code mee. We tellen hoe vaak de code van een locatie wordt geopend, zonder iets over jou.",
       "Als je het contactformulier gebruikt, gaat je bericht per e-mail naar ons. Het wordt niet op de site bewaard."
     ],
     "payments": [
@@ -349,7 +350,8 @@
     "tryFree": "Probeer thema 1 gratis",
     "tag": "Met toegang",
     "bannerTitle": "Alle thema's voor €{price}",
-    "bannerBody": "Thema 1 is gratis. Voor de andere thema's betaal je één keer €{price} en oefen je een jaar lang."
+    "bannerBody": "Thema 1 is gratis. Voor de andere thema's betaal je één keer €{price} en oefen je een jaar lang.",
+    "licence": "Je hebt alles al open via {name}."
   },
   "terms": {
     "title": "Voorwaarden",
@@ -560,9 +562,14 @@
     ],
     "togetherTitle": "Samen leren",
     "together": "Leren gaat beter samen. Huisgenoten oefenen gesprekken met elkaar, en een begeleider kan een situatie met de hele groep doen: eerst samen luisteren, dan in tweetallen het rollenspel.",
+    "accessTitle": "Zo krijgen bewoners toegang",
+    "access": [
+      "Elke locatie krijgt een eigen QR-code, op een A4-poster om op te hangen, met de uitleg in het Nederlands, Engels, Dari en Arabisch.",
+      "Bewoners scannen de code met hun telefoon, kiezen hun taal en hebben meteen alles open: geen account, geen naam, geen e-mailadres.",
+      "Zolang de licentie loopt, blijft alles open. De app controleert dat elke week vanzelf, en per locatie zien we hoe vaak de code is geopend."
+    ],
     "nextTitle": "In voorbereiding voor organisaties",
     "next": [
-      "Een eigen QR-code per locatie, waarmee bewoners alles openzetten",
       "Een begeleidersdeel: per thema een draaiboek, een presentatiestand voor beamer of tv en een A4 om te printen",
       "Een anoniem maandoverzicht per locatie: hoeveel lessen en toetsen er zijn gedaan, zonder gegevens over personen"
     ],
@@ -579,5 +586,31 @@
     "whatsapp": "Via WhatsApp",
     "copied": "Link gekopieerd",
     "message": "Oefen gratis voor het KNM-examen en leer Nederlands voor elke dag:"
+  },
+  "start": {
+    "title": "Welkom",
+    "description": "Begin met oefenen voor het KNM-examen en met Nederlands voor elke dag.",
+    "lead": "Oefen gratis voor het KNM-examen en leer Nederlands voor elke dag. Kies je taal en begin.",
+    "checking": "De code wordt gecontroleerd…",
+    "welcome": "Welkom! Via {name} heb je alles open.",
+    "renews": "Zolang {name} meedoet, blijft alles open. Je hoeft niets te doen, en je hebt geen account nodig.",
+    "invalid": "Deze code klopt niet. Scan de QR-code nog een keer, of vraag het aan een medewerker.",
+    "unknown": "Deze locatie doet (nog) niet mee. Vraag het aan een medewerker. Thema 1 en het eerste deel van Wegwijs zijn altijd gratis.",
+    "expired": "Deze locatie doet niet meer mee. Thema 1 en het eerste deel van Wegwijs blijven gratis.",
+    "error": "Dat lukte nu niet. Controleer je internet en scan de code nog een keer.",
+    "languageTitle": "Kies je taal",
+    "languageNote": "De lessen zijn in eenvoudig Nederlands, met een vertaling als hulp. Het examen is in het Nederlands.",
+    "knmTitle": "Oefenen voor het KNM-examen",
+    "knmText": "Acht thema's met korte lessen en toetsen, en een oefenexamen.",
+    "wegwijsTitle": "Wegwijs: Nederlands voor elke dag",
+    "wegwijsText": "Korte gesprekken voor de opvang, de huisarts, de gemeente, de winkel en school.",
+    "installTitle": "Zet de app op je telefoon",
+    "installText": "Dan open je hem met één tik, en lessen die je al hebt geopend werken ook zonder internet."
+  },
+  "poster": {
+    "title": "Gratis oefenen voor het KNM-examen",
+    "lead": "En Nederlands leren voor elke dag. Op je telefoon, in je eigen taal.",
+    "scan": "Scan de code met de camera van je telefoon",
+    "place": "Voor bewoners van {name}"
   }
 }

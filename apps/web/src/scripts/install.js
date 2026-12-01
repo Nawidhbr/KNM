@@ -1,26 +1,29 @@
 // Loaded by BaseLayout.astro (moved out of the page so browsers cache it; see CLAUDE.md).
 // Install as an app (settings menu): the browser's own prompt where there is one, else a short how-to.
 (() => {
-  const box = document.querySelector(".install");
-  if (!box) return;
+  // The settings menu has one; the start page (pages/[locale]/start.astro) has another.
+  const boxes = [...document.querySelectorAll(".install")];
+  if (!boxes.length) return;
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
   if (standalone) return;
-  box.hidden = false;
   let deferred = null;
   addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferred = e; });
-  addEventListener("appinstalled", () => { box.hidden = true; });
-  const help = box.querySelector(".install-help");
-  box.querySelector("[data-install]").addEventListener("click", async () => {
-    if (deferred) {
-      deferred.prompt();
-      await deferred.userChoice.catch(() => {});
-      deferred = null;
-      return;
-    }
-    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    help.textContent = ios ? help.dataset.ios : help.dataset.other;
-    help.hidden = false;
-  });
+  addEventListener("appinstalled", () => { for (const box of boxes) box.hidden = true; });
+  for (const box of boxes) {
+    box.hidden = false;
+    const help = box.querySelector(".install-help");
+    box.querySelector("[data-install]").addEventListener("click", async () => {
+      if (deferred) {
+        deferred.prompt();
+        await deferred.userChoice.catch(() => {});
+        deferred = null;
+        return;
+      }
+      const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      help.textContent = ios ? help.dataset.ios : help.dataset.other;
+      help.hidden = false;
+    });
+  }
 })();
 
 // Pop-ups: word explanations (buttons .gloss) and the lock on lessons not yet open.

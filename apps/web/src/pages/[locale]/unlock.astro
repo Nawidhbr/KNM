@@ -18,7 +18,7 @@ const B = ui.buy;
 const price = Number(OFFER.price).toLocaleString(locale === "en" ? "en-GB" : "nl-NL", { minimumFractionDigits: 2 });
 const on = PAYMENTS && companyComplete();
 const texts = Object.fromEntries(
-  ["checking", "redirecting", "pending", "pendingLong", "failed", "refunded", "invalid", "missing", "error", "done", "already"].map((k) => [k, fmt((B as any)[k], { email: SITE.email })]),
+  ["checking", "redirecting", "pending", "pendingLong", "failed", "refunded", "invalid", "missing", "error", "done", "already", "licence"].map((k) => [k, fmt((B as any)[k], { email: SITE.email })]),
 );
 ---
 

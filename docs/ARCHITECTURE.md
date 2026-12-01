@@ -30,6 +30,18 @@ A purchase is a Mollie payment. Its access code is the payment id with an HMAC s
 code proves it was issued here, and Mollie says whether the payment is paid and not refunded. So the site keeps no
 customer data; Mollie keeps the payment, which is also the bookkeeping record.
 
+## Licences per location without a database
+
+Organisations (COA, municipalities, language schools) pay for a licence; their residents use everything for free.
+Each location is one entry in `api/_licences.js` (id, organisation, name, from, until). Its QR code opens
+`/<locale>/start/?l=<id>.<sig>`, where sig is an HMAC of the id with `ACCESS_SECRET` (`api/_licence.js`), so codes
+cannot be guessed. `/api/redeem` checks the signature and the list and answers with at most 30 days of access, never
+beyond the licence's last day. The start page keeps it in the browser as `licence` ({ code, until, loc, name,
+checked }); `head-study.js` counts it like bought access; `licence-refresh.js` asks again once a week, so a licence
+that ends stops within about a month. Nothing about the resident is sent or kept; the only count is the Web Analytics
+event "Licence opened" with the location's id. `npm run licence -- <id>` makes the link, the QR code and the A4
+poster (see docs/DEPLOY.md).
+
 ## Checks
 
 `npm run check` = unit tests (`apps/web/test`), content validation, build, `scripts/check-site.mjs` (links, titles,

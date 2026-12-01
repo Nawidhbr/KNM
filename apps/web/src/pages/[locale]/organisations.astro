@@ -9,7 +9,7 @@ import { breadcrumbs } from "../../lib/structured-data";
 /**
  * For organisations (COA, municipalities, language schools): what residents get (the KNM first, Wegwijs beside it,
  * conversation practice, their own language), what it brings the organisation, learning together, what is being
- * prepared for organisations and how it works (free for residents, a licence for the organisation). The counts come
+ * prepared for organisations, how residents get access (a QR code per location, api/_licence.js) and how it works (free for residents, a licence for the organisation). The counts come
  * from the content, so they stay true. Only what exists is stated as existing; what is planned says so.
  */
 export const getStaticPaths = localePaths;
@@ -62,6 +62,18 @@ const parts = O.parts as { title: string; text: string }[];
   <section class="card" aria-labelledby="together-title">
     <h2 id="together-title">{O.togetherTitle}</h2>
     <p>{O.together}</p>
+  </section>
+
+  <section aria-labelledby="access-title">
+    <h2 id="access-title">{O.accessTitle}</h2>
+    <ol class="org-parts org-steps">
+      {(O.access as string[]).map((text, i) => (
+        <li class="card">
+          <span class="tile-wrap" aria-hidden="true"><span class="tile tile-filled"><span>{i + 1}</span></span></span>
+          <span class="org-part-text">{text}</span>
+        </li>
+      ))}
+    </ol>
   </section>
 
   <section class="card" aria-labelledby="next-title">

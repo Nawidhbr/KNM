@@ -1,0 +1,70 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { LIVE_LOCALES, localePaths, t } from "../../i18n";
+import { SITE } from "../../config/site";
+import startScript from "../../scripts/start.js?url";
+
+/**
+ * Where a location's QR code leads (/<locale>/start/?l=<code>, the code from api/_licence.js): the code is checked
+ * with /api/redeem, the licence is kept in this browser as `licence` ({ code, until, loc, name, checked }) and every
+ * page then carries data-access (head-study.js). The page welcomes the resident by the location's name, offers the
+ * languages and the two ways in (the KNM, Wegwijs) and installing the app. Without a code it is a plain start page,
+ * which also shows a licence kept earlier, so the language buttons (to /<code>/start/) need no code.
+ * Not indexed and not in the sitemap.
+ */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const S = ui.start;
+const langs = SITE.languages.filter((l) => LIVE_LOCALES.includes(l.code));
+const texts = Object.fromEntries(["checking", "welcome", "renews", "invalid", "unknown", "expired", "error"].map((k) => [k, (S as any)[k]]));
+---
+
+<BaseLayout title={S.title} description={S.description} path="/start/" locale={locale} noindex>
+  <div class="start" data-start data-vars={JSON.stringify({ texts })}>
+    <header class="study-head">
+      <p class="eyebrow">{ui.home.kicker}</p>
+      <h1>{S.title}</h1>
+      <p class="lead">{S.lead}</p>
+    </header>
+
+    <p class="unlock-status" data-status role="status" aria-live="polite" hidden></p>
+    <section class="card card-current start-welcome" data-welcome hidden>
+      <p class="start-welcome-text" data-welcome-text></p>
+      <p class="u-m0" data-renews></p>
+    </section>
+
+    <section class="start-lang" aria-labelledby="lang-title">
+      <h2 id="lang-title">{S.languageTitle}</h2>
+      <ul class="start-langs">
+        {langs.map((l) => (
+          <li>
+            <a class="btn btn-outline" href={`/${l.code}/start/`} hreflang={l.code} aria-current={l.code === locale ? "true" : undefined}>
+              <span lang={l.code} dir={l.dir}>{l.name}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="muted">{S.languageNote}</p>
+    </section>
+
+    <div class="start-choices">
+      <a class="card start-choice" href={`/${locale}/study/`}>
+        <strong>{S.knmTitle} <span class="arr" aria-hidden="true">→</span></strong>
+        <span>{S.knmText}</span>
+      </a>
+      <a class="card start-choice" href={`/${locale}/wegwijs/`}>
+        <strong>{S.wegwijsTitle} <span class="arr" aria-hidden="true">→</span></strong>
+        <span>{S.wegwijsText}</span>
+      </a>
+    </div>
+
+    <section class="card install start-install" aria-labelledby="install-title" hidden>
+      <h2 id="install-title">{S.installTitle}</h2>
+      <p>{S.installText}</p>
+      <button type="button" class="btn btn-red install-btn" data-install>{ui.header.install}</button>
+      <p class="muted install-help" hidden data-ios={ui.header.installIos} data-other={ui.header.installOther}></p>
+    </section>
+  </div>
+  <script is:inline src={startScript}></script>
+</BaseLayout>

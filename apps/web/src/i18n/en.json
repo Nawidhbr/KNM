@@ -216,6 +216,7 @@
       "Dutch is read aloud from recordings on our own site. Other languages are read by your own browser or device; we send nothing for that. Some browsers do use an online service of the browser's maker for their voices.",
       "On the live site we count visits without cookies (Vercel Web Analytics), and a few steps: a test or practice exam finished (passed or not), a payment started or completed. Nothing is kept that could identify you.",
       "If a script on a page goes wrong, a short error report is sent to our server: the page, the message, the site version and your browser's name. Nothing about you.",
+      "If you open the app through a location's QR code (for example a reception centre), your browser keeps that location's code and name, so that everything stays open. Once a week your browser asks our server whether the location's licence is still running; only that code is sent. We count how often a location's code is opened, without anything about you.",
       "If you use the contact form, your message is emailed to us. It is not stored on the site."
     ],
     "payments": [
@@ -349,7 +350,8 @@
     "tryFree": "Try theme 1 for free",
     "tag": "With access",
     "bannerTitle": "Every theme for €{price}",
-    "bannerBody": "Theme 1 is free. For the other themes you pay €{price} once and practise for a year."
+    "bannerBody": "Theme 1 is free. For the other themes you pay €{price} once and practise for a year.",
+    "licence": "You already have everything open through {name}."
   },
   "terms": {
     "title": "Terms",
@@ -560,9 +562,14 @@
     ],
     "togetherTitle": "Learning together",
     "together": "Learning works better together. Housemates practise conversations with each other, and a group leader can do a situation with the whole group: first listen together, then the role play in pairs.",
+    "accessTitle": "How residents get access",
+    "access": [
+      "Every location gets its own QR code, on an A4 poster to put up, with the explanation in Dutch, English, Dari and Arabic.",
+      "Residents scan the code with their phone, choose their language and have everything open straight away: no account, no name, no email address.",
+      "As long as the licence runs, everything stays open. The app checks this by itself every week, and per location we see how often the code was opened."
+    ],
     "nextTitle": "In preparation for organisations",
     "next": [
-      "A QR code for each location, with which residents open everything",
       "A part for staff: a session plan for each theme, a presentation mode for a projector or TV and an A4 to print",
       "An anonymous monthly overview per location: how many lessons and tests were done, without data about persons"
     ],
@@ -579,5 +586,31 @@
     "whatsapp": "Via WhatsApp",
     "copied": "Link copied",
     "message": "Practise for the KNM exam for free and learn everyday Dutch:"
+  },
+  "start": {
+    "title": "Welcome",
+    "description": "Start practising for the KNM exam and everyday Dutch.",
+    "lead": "Practise for the KNM exam for free and learn everyday Dutch. Choose your language and start.",
+    "checking": "Checking the code…",
+    "welcome": "Welcome! Through {name} you have everything open.",
+    "renews": "As long as {name} takes part, everything stays open. You don't need to do anything, and you don't need an account.",
+    "invalid": "This code is not right. Scan the QR code again, or ask a member of staff.",
+    "unknown": "This location does not take part (yet). Ask a member of staff. Theme 1 and the first part of Wegwijs are always free.",
+    "expired": "This location no longer takes part. Theme 1 and the first part of Wegwijs stay free.",
+    "error": "That didn't work just now. Check your internet connection and scan the code again.",
+    "languageTitle": "Choose your language",
+    "languageNote": "The lessons are in simple Dutch, with a translation to help. The exam is in Dutch.",
+    "knmTitle": "Practise for the KNM exam",
+    "knmText": "Eight themes with short lessons and tests, and a practice exam.",
+    "wegwijsTitle": "Wegwijs: everyday Dutch",
+    "wegwijsText": "Short conversations for reception, the GP, the municipality, the shop and school.",
+    "installTitle": "Put the app on your phone",
+    "installText": "Then you open it with one tap, and lessons you have already opened also work without internet."
+  },
+  "poster": {
+    "title": "Practise for the KNM exam for free",
+    "lead": "And learn everyday Dutch. On your phone, in your own language.",
+    "scan": "Scan the code with your phone's camera",
+    "place": "For residents of {name}"
   }
 }

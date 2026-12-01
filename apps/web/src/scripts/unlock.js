@@ -70,8 +70,17 @@
 
   const fromLink = new URLSearchParams(location.search).get("code");
   const have = read();
+  // A location's licence (the start page, `licence`) opens everything too: no need to buy.
+  const licence = (() => {
+    try {
+      return JSON.parse(localStorage.getItem("licence") || "null");
+    } catch {
+      return null;
+    }
+  })();
   if (fromLink) redeem(fromLink);
   else if (have && Number.isFinite(have.until) && have.until > Date.now()) showDone(texts.already.replace("{date}", date(have.until)));
+  else if (licence && typeof licence.code === "string" && Number.isFinite(licence.until) && licence.until > Date.now()) showDone(texts.licence.replace("{name}", licence.name || ""));
 
   $("[data-code-form]").addEventListener("submit", (e) => {
     e.preventDefault();

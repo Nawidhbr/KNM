@@ -19,7 +19,8 @@
     window.__q = (x) => (["ar", "fa-af"].includes(root.lang) ? `«${x}»` : `“${x}”`);
     // Paid access: data-access on every page once bought (hides the offers); data-paywall on the pages of a theme that
     // needs access while there is none (shows the offer instead of the lesson).
-    const access = window.__progress.hasAccess(read("access", null), Date.now());
+    // Access is bought (`access`, the buy page) or given by a location's licence (`licence`, the start page).
+    const access = window.__progress.hasAccess(read("access", null), Date.now()) || window.__progress.hasAccess(read("licence", null), Date.now());
     if (access) root.dataset.access = "";
     const theme = location.pathname.match(/\/study\/([a-z-]+)\/(?:\d+\/)?$/);
     if (theme && paid.includes(theme[1]) && !access) root.dataset.paywall = "";

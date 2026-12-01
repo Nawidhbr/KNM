@@ -62,3 +62,17 @@ A prepared language whose translation a speaker still has to check can be shown 
    `packages/content/i18n/ti/` and `apps/web/src/i18n/ti.json`; a checked file gets its `checked` date.
 4. Going live: add `ti` to `LIVE_LOCALES` (`src/i18n/index.ts`), to the locales of the sitemap and the filter in
    `astro.config.mjs`, and remove `PREVIEW_LOCALES` from Vercel.
+
+## A location with a licence (QR code and poster)
+
+1. Add the location to `api/_licences.js`: an `id` (lower case, hyphens; it is printed in the QR code, so never change
+   it), the organisation, the name residents know, and the licence period. Commit and push: the list is part of the
+   deployed `/api/redeem`.
+2. Make the poster with the production secret: `ACCESS_SECRET=<the value in Vercel> npm run licence -- <id>`. It
+   writes `out/licences/<id>/` (not committed): `poster.pdf` (A4, to print), `poster.png`, `qr.svg`, `qr.png` and
+   `link.txt`. Scan the printed QR code once to check it opens the welcome with the location's name.
+3. To end a licence, set `until` to its last day and push; residents' access stops within about a month. To extend
+   it, change `until`; nothing needs to be printed again.
+
+`ACCESS_SECRET` must be set in Vercel for licences to work, also while selling is off (`PAYMENTS`). The `demo`
+location is for showing organisations what residents see.

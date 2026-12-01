@@ -252,6 +252,18 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .org-parts { list-style: none; margin: 0 0 18px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
 .org-parts li { display: flex; gap: 12px; align-items: flex-start; margin: 0; }
 .org-part-text { display: block; margin-top: 4px; color: var(--muted); }
+.org-steps .org-part-text { margin-top: 0; color: var(--ink); }
 .org-list { margin: 0; padding-inline-start: 1.2em; display: grid; gap: 6px; }
 .share-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
 .share-status:empty { display: none; }
+
+/* The start page, where a location's QR code leads (pages/[locale]/start.astro). */
+.start-welcome-text { font-family: var(--font-head); font-weight: 800; font-size: 1.25rem; margin: 0 0 6px; }
+.start-langs { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.start-langs a[aria-current="true"] { background: var(--red-fill); border-color: var(--red-fill); color: var(--on-red); }
+.start-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; margin: 18px 0; }
+.start-choice { display: flex; flex-direction: column; gap: 4px; color: var(--ink); text-decoration: none; }
+.start-choice strong { font-family: var(--font-head); font-size: 1.15rem; }
+.start-choice > span { color: var(--muted); }
+.start-choice:hover { border-color: var(--ink); }
+.start-install .install-btn { width: auto; }
