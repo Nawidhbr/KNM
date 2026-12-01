@@ -1,0 +1,107 @@
+{
+  "unit": "eerste-stappen",
+  "title": "ቀዳሞት ስጉምትታት",
+  "lead": "ርእስኹም ምልላይ፡ ከም ዘይተረድኣኩም ምባል፡ መገዲ ምሕታትን ቈጸራ ምሓዝን።",
+  "situations": [
+    {
+      "n": 1,
+      "title": "ርእስኹም ምልላይ",
+      "goal": "ስምኩም፡ ካበይ ከም ዝመጻእኩምን ክንደይ ግዜ ኣብዚ ከም ዝነበርኩምን ክትብሉ ትኽእሉ።",
+      "speakers": ["ኣማኻሪት", "ሰሚራ"],
+      "words": ["ስም", "ምስማይ", "ካብ … ምምጻእ", "ምንባር (ኣብ ሓደ ቦታ)", "ሃገር", "ቋንቋ", "ምዝራብ", "ቁሩብ"],
+      "dialogue": [
+        "ደሓን ሓዲርኪ። ኣነ ፔትራ እየ። ሽምኪ መን እዩ?",
+        "ደሓን ሓዲርኪ። ሽመይ ሰሚራ እዩ።",
+        "ካበይ ኢኺ ሰሚራ?",
+        "ካብ ሶርያ እየ።",
+        "ኣብ ሆላንድ ክንደይ ግዜ ነቢርኪ?",
+        "ኣብዚ ሰለስተ ወርሒ ነቢረ።",
+        "እንቋዕ ብደሓን መጻእኪ! ቁሩብ ሆላንድኛ ትዛረቢ ዲኺ?",
+        "ቁሩብ። መዓልታዊ እመሃር እየ።"
+      ],
+      "phrases": ["ሽመይ … እዩ", "ካብ … እየ", "ኣብ … እነብር", "ቁሩብ ሆላንድኛ እዛረብ።"],
+      "tip": "ክትላለዩ ከለኹም ብዙሓት ሰባት ቀዳማይ ስሞም ይብሉን ኢድ ይጨባበጡን። ኩሉ ሰብ ከምኡ ኣይገብርን፡ ርእስኹም ኣድኒንኩም ሰላም ምባል እውን ይኣክል። ንዘይትፈልጥዎ ሰብ፡ ከም ሓኪም ወይ ሰራሕተኛ ምምሕዳር ከተማ፡ 'u' (ንስኹም ብኣኽብሮት) ትብሉ። ንጎረባብትን ብጾት ስራሕን ብዙሕ ግዜ 'je' ትብሉ።",
+      "quiz": [
+        { "id": "wegwijs-eerste-stappen-1-1", "prompt": "ሓደ ሰብ ይሓተኩም፡ 'Hoe heet je?' (ሽምካ መን እዩ?) እንታይ ትብሉ?", "options": ["Ik heet Samira. (ሽመይ ሰሚራ እዩ።)", "Ik kom uit Syrië. (ካብ ሶርያ እየ።)", "Ik woon in Zwolle. (ኣብ ዝቮለ እነብር።)"], "explanation": "'Hoe heet je?' ብዛዕባ ስምኩም እዩ። 'Ik heet …' ትብሉ።" },
+        { "id": "wegwijs-eerste-stappen-1-2", "prompt": "ሓደ ሰብ ይሓተኩም፡ 'Waar kom je vandaan?' (ካበይ ኢኻ?) ጽቡቕ መልሲ እንታይ እዩ?", "options": ["Ik kom uit Eritrea. (ካብ ኤርትራ እየ።)", "Ik heet Yonas. (ሽመይ ዮናስ እዩ።)", "Het gaat goed. (ደሓን እየ።)"], "explanation": "'Waar kom je vandaan?' ብዛዕባ ሃገርኩም እዩ። 'Ik kom uit …' ትብሉ።" },
+        { "id": "wegwijs-eerste-stappen-1-3", "prompt": "ገና ብዙሕ ሆላንድኛ ኣይትዛረቡን። እንታይ ትብሉ?", "options": ["Ik spreek een beetje Nederlands. (ቁሩብ ሆላንድኛ እዛረብ።)", "Ik woon een beetje Nederlands. (ጌጋ ግሲ፡ 'ምንባር')", "Ik kom een beetje Nederlands. (ጌጋ ግሲ፡ 'ምምጻእ')"], "explanation": "ቋንቋ ትዛረቡ (spreken)፡ 'Ik spreek een beetje Nederlands.'" },
+        { "id": "wegwijs-eerste-stappen-1-4", "prompt": "ንቐዳማይ ግዜ ንሓኪም ትርእይዎ። እንታይ ትብሉ?", "options": ["Goedemorgen, dokter. Hoe gaat het met u? (ደሓን ሓዲርኩም ዶክተር። ከመይ ኣለኹም? – ብኣኽብሮት)", "Hoi! Hoe gaat het met jou? (ሰላም! ከመይ ኣለኻ? – ብልሙድ)", "Hé, jij daar! (ሄይ፡ ንስኻ!)"], "explanation": "ንዘይትፈልጥዎ ሰብ፡ ከም ሓኪም፡ ብዙሕ ግዜ 'u' ትብሉ።" }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "ኣይተረድኣንን",
+      "goal": "ከም ዘይተረድኣኩም ክትብሉን ሓደ ሰብ ክደግሞ፡ ቀስ ኢሉ ክዛረብ ወይ ክጽሕፎ ክትሓቱን ትኽእሉ።",
+      "speakers": ["ሰራሕተኛ", "ዮናስ"],
+      "words": ["ምርዳእ", "ምድጋም", "ቀስ ኢሉ", "ትርጉም ምሃብ", "ቃል", "ምጽሓፍ", "በጃኹም፤ ሓዙ", "የቐንየለይ"],
+      "dialogue": [
+        "ደሓን ውዒልኩም። መንነት ወረቐትኩም ሒዝኩም ዲኹም?",
+        "ይቕሬታ፡ ኣይተረድኣንን። ክትደግምዎ ትኽእሉ ዶ?",
+        "ብሓቂ። መንነት ወረቐትኩም ኣሎ ዶ?",
+        "ቁሩብ ቀስ ኢልኩም ክትዛረቡ ትኽእሉ ዶ፡ በጃኹም?",
+        "እወ። ካርድኩም። ሰነድ መንበሪኹም።",
+        "ኣ፡ እወ። ሓዙ። 'identiteitsbewijs' እንታይ ማለት እዩ?",
+        "ስእልኹምን ስምኩምን ዘለዎ ካርድ ወይ ፓስፖርት እዩ።",
+        "የቐንየለይ!"
+      ],
+      "phrases": ["ይቕሬታ፡ ኣይተረድኣንን።", "ክትደግምዎ ትኽእሉ ዶ?", "ቁሩብ ቀስ ኢልኩም ክትዛረቡ ትኽእሉ ዶ?", "… እንታይ ማለት እዩ?", "ክትጽሕፍዎ ትኽእሉ ዶ?"],
+      "tip": "ሓደ ሰብ ገለ ነገር ክደግሞ ምሕታት ንቡር እዩ። ኣብ ሓኪም ስድራ፡ ምምሕዳር ከተማን ካልኦት ትካላትን እቲ ዝርርብ ክትከታተልዎ እንተ ዘይከኣልኩም ተርጓማይ ክትሓቱ ትኽእሉ። ቈጸራ ክትሕዙ ከለኹም ሕተትዎ።",
+      "quiz": [
+        { "id": "wegwijs-eerste-stappen-2-1", "prompt": "እታ ሰራሕተኛ ኣዝያ ቀልጢፋ ትዛረብ። እንታይ ትብሉ?", "options": ["Kunt u wat langzamer praten? (ቀስ ኢልኩም ክትዛረቡ ትኽእሉ ዶ?)", "Kunt u wat sneller praten? (ቀልጢፍኩም ክትዛረቡ ትኽእሉ ዶ?)", "Ik praat langzaam. (ኣነ ቀስ ኢለ እዛረብ።)"], "explanation": "ሓደ ሰብ ኣዝዩ ቀልጢፉ እንተ ተዛሪቡ፡ 'Kunt u wat langzamer praten?' ትሓቱ።" },
+        { "id": "wegwijs-eerste-stappen-2-2", "prompt": "ቃል 'afspraak' ኣይትፈልጥዎን። እንታይ ትሓቱ?", "options": ["Wat betekent 'afspraak'? ('afspraak' እንታይ ማለት እዩ?)", "Waar is 'afspraak'? ('afspraak' ኣበይ ኣሎ?)", "Hoe heet 'afspraak'? ('afspraak' መን ይበሃል?)"], "explanation": "ሓደ ቃል እንታይ ማለት ምዃኑ ብ'Wat betekent …?' ትሓቱ።" },
+        { "id": "wegwijs-eerste-stappen-2-3", "prompt": "ነቲ ሕቶ ጽቡቕ ኣይሰማዕኩምዎን። እንታይ ትብሉ?", "options": ["Kunt u dat herhalen? (ክትደግምዎ ትኽእሉ ዶ?)", "Dank u wel, tot ziens. (የቐንየለይ፡ ደሓን ኩኑ።)", "Ik kom uit Eritrea. (ካብ ኤርትራ እየ።)"], "explanation": "ብ'Kunt u dat herhalen?' ሓደ ሰብ ዳግማይ ክብሎ ትሓቱ።" },
+        { "id": "wegwijs-eerste-stappen-2-4", "prompt": "ሓደ ኣድራሻ ክትርስዕዎ ኣይትደልዩን። እንታይ ትሓቱ?", "options": ["Kunt u het opschrijven? (ክትጽሕፍዎ ትኽእሉ ዶ?)", "Kunt u langzamer lopen? (ቀስ ኢልኩም ክትከዱ ትኽእሉ ዶ?)", "Mag ik het vergeten? (ክርስዖ ይፍቀደለይ ዶ?)"], "explanation": "'Kunt u het opschrijven?' ሽዑ እቲ ኣድራሻ ኣብ ወረቐት ኣለኩም።" }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "መገዲ ምሕታት",
+      "goal": "ሓደ ነገር ኣበይ ከም ዘሎ ክትሓቱን መምርሒ መገዲ ክትርድኡን ትኽእሉ፡ ትኽ ኢልካ፡ ጸጋም፡ የማን።",
+      "speakers": ["ኣሕመድ", "ሓላፊ መገዲ"],
+      "words": ["ትኽ ኢልካ", "ናብ ጸጋም", "ናብ የማን", "መብራህቲ ትራፊክ", "ጎደና", "ርሑቕ", "ቀረባ", "ብእግሪ ምኻድ"],
+      "dialogue": [
+        "ይቕሬታ፡ ሓንቲ ነገር ክሓተኩም ይኽእል ዶ? ቤት ምምሕዳር ከተማ ኣበይ ኣሎ?",
+        "ቤት ምምሕዳር ከተማ? ካብዚ ትኽ ኢልኩም ኪዱ።",
+        "ትኽ ኢለ። ድሕሪኡኸ?",
+        "ኣብ መብራህቲ ትራፊክ ናብ ጸጋም ትጥውዩ። ሽዑ ኣብ የማን ትርእይዎ።",
+        "ርሑቕ ድዩ?",
+        "ኣይፋል፡ ቀረባ እዩ። ሓሙሽተ ደቒቕ ብእግሪ።",
+        "የቐንየለይ!",
+        "ብሓጎስ።"
+      ],
+      "phrases": ["ይቕሬታ፡ … ኣበይ ኣሎ?", "ርሑቕ ድዩ?", "ብእግሪ ክንደይ ይወስድ?", "ኣብ ካርታ ከተርእዩኒ ትኽእሉ ዶ?"],
+      "tip": "ብተሌፎንኩም ብካርታ መገዲ ክትረኽቡ ትኽእሉ። ብኣውቶቡስ ወይ ባቡር ትኸዱ ዶ? ሽዑ መደብ ጉዕዞ ከም 9292 ተጠቐሙ። መዓስ ከም እትብገሱን ኣበይ ከም እትቕይሩን የርእየኩም።",
+      "quiz": [
+        { "id": "wegwijs-eerste-stappen-3-1", "prompt": "ሓደ ሰብ 'Ga rechtdoor.' ይብል። እንታይ ትገብሩ?", "options": ["Je loopt rechtdoor. (ትኽ ኢልኩም ትኸዱ።)", "Je gaat naar links. (ናብ ጸጋም ትኸዱ።)", "Je gaat terug. (ንድሕሪት ትምለሱ።)"], "explanation": "Rechtdoor ማለት ናብ ጸጋም ወይ የማን ዘይኮነስ ትኽ ኢልካ ማለት እዩ።" },
+        { "id": "wegwijs-eerste-stappen-3-2", "prompt": "መደበር ባቡር ትደልዩ። እንታይ ትሓቱ?", "options": ["Pardon, waar is het station? (ይቕሬታ፡ መደበር ባቡር ኣበይ ኣሎ?)", "Pardon, wie is het station? (ይቕሬታ፡ መደበር ባቡር መን እዩ?)", "Pardon, hoe heet het station? (ይቕሬታ፡ መደበር ባቡር መን ይበሃል?)"], "explanation": "ብዛዕባ ቦታ ብ'waar' (ኣበይ) ትሓቱ፡ 'Waar is het station?'" },
+        { "id": "wegwijs-eerste-stappen-3-3", "prompt": "'Het is dichtbij.' እንታይ ማለት እዩ?", "options": ["Het is niet ver. (ርሑቕ ኣይኮነን።)", "Het is heel ver. (ኣዝዩ ርሑቕ እዩ።)", "Het is dicht. (ዕጹው እዩ።)"], "explanation": "Dichtbij ተጻራሪ ver (ርሑቕ) እዩ። ኣስተውዕሉ፡ 'dicht' ካልእ ማለት እዩ፡ ዕጹው።" },
+        { "id": "wegwijs-eerste-stappen-3-4", "prompt": "ክንደይ ግዜ ብእግሪ ክትከዱ ከም ዘለኩም ክትፈልጡ ትደልዩ። እንታይ ትሓቱ?", "options": ["Hoe lang is het lopen? (ብእግሪ ክንደይ ይወስድ?)", "Hoe oud is het? (ክንደይ ዕድሚኡ እዩ?)", "Hoe laat is het? (ሰዓት ክንደይ እዩ?)"], "explanation": "'Hoe lang is het lopen?' መልሱ ንኣብነት፡ 'Vijf minuten.' (ሓሙሽተ ደቒቕ)" }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "ቈጸራ ምሓዝ",
+      "goal": "መዓልትን ሰዓትን ክትሰማምዑን ክትመጹ እንተ ኽኢልኩም ክትብሉን ትኽእሉ።",
+      "speakers": ["ሰራሕተኛ", "ሊና"],
+      "words": ["ቈጸራ", "መዓልቲ", "ግዜ", "ሰዓት", "ንግሆ", "ድሕሪ ቐትሪ", "ምምጻእ (ንምብጻሕ)", "ምስራዝ"],
+      "dialogue": [
+        "መዓስ ክትመጹ ትኽእሉ?",
+        "ሰሉስ ወይ ሓሙስ ክመጽእ እኽእል።",
+        "ሓሙስ ሰዓት ዓሰርተ። ይከኣል ድዩ?",
+        "ሰዓት ዓሰርተ ትምህርቲ ኣለኒ። ሰዓት ክልተ እውን ይከኣል ዶ?",
+        "እወ፡ ሓሙስ ሰዓት ክልተ ጽቡቕ እዩ።",
+        "ስለዚ ሓሙስ፡ ሰዓት ክልተ ድሕሪ ቐትሪ።",
+        "ልክዕ። ክሳብ ሓሙስ!",
+        "ክሳብ ሓሙስ። የቐንየለይ።"
+      ],
+      "phrases": ["ኣብ … ክመጽእ እኽእል", "ሰዓት … እውን ይከኣል ዶ?", "እዚ ኣይምችኣንን።", "ቈጸራይ ክሰርዞ እደሊ።"],
+      "tip": "ኣብ ሆላንድ ኣስታት ኩሉ ግዜ ቅድም ቈጸራ ትሕዙ፡ ብሰዓቱ ድማ ትመጹ። ክትመጹ ኣይትኽእሉን ዶ? ብዝተኻእለ ቀልጢፍኩም ሰርዝዎ፡ ንኣብነት ብተሌፎን።",
+      "quiz": [
+        { "id": "wegwijs-eerste-stappen-4-1", "prompt": "እታ ሰራሕተኛ ትሓትት፡ 'ሓሙስ ሰዓት ዓሰርተ። ይከኣል ድዩ?' ሰዓት ዓሰርተ ኣይትኽእሉን። እንታይ ትብሉ?", "options": ["Dat komt niet goed uit. Kan het ook om twee uur? (እዚ ኣይምችኣንን። ሰዓት ክልተ ይከኣል ዶ?)", "Ja, tien uur is goed. (እወ፡ ሰዓት ዓሰርተ ጽቡቕ እዩ።)", "Ik heet Lina. (ሽመይ ሊና እዩ።)"], "explanation": "ከም ዘይምችኣኩም ትብሉን ካልእ ሰዓት ተቕርቡን።" },
+        { "id": "wegwijs-eerste-stappen-4-2", "prompt": "'twee uur 's middags' ሰዓት ክንደይ እዩ?", "options": ["14.00 (ሰዓት ክልተ ድሕሪ ቐትሪ)", "02.00 ለይቲ (ሰዓት ክልተ ለይቲ)", "12.00 (ፍርቂ መዓልቲ)"], "explanation": "'s Middags ድሕሪ ፍርቂ መዓልቲ እዩ። ሰዓት ክልተ ድሕሪ ቐትሪ 14.00 እዩ።" },
+        { "id": "wegwijs-eerste-stappen-4-3", "prompt": "ሓሚምኩም ናብ ቈጸራኹም ክትከዱ ኣይትኽእሉን። እንታይ ትገብሩ?", "options": ["Ik bel en zeg de afspraak af. (ደዊለ ነቲ ቈጸራ እሰርዞ።)", "Ik ga niet en zeg niets. (ኣይከይድን ዋላ ሓንቲ ድማ ኣይብልን።)", "Ik kom een week later zonder afspraak. (ድሕሪ ሰሙን ብዘይ ቈጸራ እመጽእ።)"], "explanation": "ክትመጽዎ ዘይትኽእሉ ቈጸራ ኩሉ ግዜ ሰርዝዎ፡ ብዝተኻእለ ቀልጢፍኩም።" },
+        { "id": "wegwijs-eerste-stappen-4-4", "prompt": "ድሕሪ ሰሉስ (dinsdag) ኣየናይ መዓልቲ ይመጽእ?", "options": ["Woensdag (ረቡዕ)", "Maandag (ሰኑይ)", "Vrijdag (ዓርቢ)"], "explanation": "መዓልታት፡ maandag፡ dinsdag፡ woensdag፡ donderdag፡ vrijdag፡ zaterdag፡ zondag (ሰኑይ ክሳብ ሰንበት)።" }
+      ]
+    }
+  ]
+}
