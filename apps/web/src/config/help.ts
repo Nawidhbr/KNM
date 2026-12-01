@@ -1,10 +1,12 @@
+import { LIVE_LOCALES } from "../i18n";
+
 /**
  * Help texts beside the lesson, folded under each paragraph and question, turned on by the reader (lesson button or
  * settings switch; localStorage `help` holds the codes turned on, set on <html> as data-help before paint by
  * head-settings.js). The exam has none, like the real one.
  *
  * - On the Dutch pages: a translation, for learners who read Dutch with difficulty (content:
- *   packages/content/i18n/<code>/themes/): Dari and Arabic.
+ *   packages/content/i18n/<code>/themes/): Dari and Arabic, and Tigrinya once its pages are built (live, or for review).
  * - On the pages of a translated language: the Dutch original, since the exam is in Dutch.
  */
 export interface Help {
@@ -23,6 +25,7 @@ export interface Help {
 }
 
 const AR_NOTE = "امتحان KNM باللغة الهولندية، لذا اقرأ النص الهولندي واستعمل الترجمة للفهم فقط.";
+const TI_NOTE = "ፈተና KNM ብሆላንድኛ እዩ፡ ስለዚ ነቲ ሆላንድኛ ጽሑፍ ኣንብቡ፡ ነቲ ትርጉም ንምርዳእ ጥራይ ተጠቐሙሉ።";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -38,6 +41,20 @@ export const HELP: Record<string, Help[]> = {
       note: `ترجمة مساعدة إلى العربية: اضغط على «العربية» تحت كل جزء. هذه الترجمة لم تُراجَع بعد. ${AR_NOTE}`,
       noteChecked: `ترجمة مساعدة إلى العربية، راجعها {by}. ${AR_NOTE}`,
       noteLang: "ar", noteDir: "rtl",
+    },
+    {
+      code: "ti", lang: "ti", dir: "ltr", name: "ትግርኛ", label: "Tigrinya",
+      note: `ሓገዝ ትርጉም ብትግርኛ፡ ኣብ ትሕቲ ነፍሲ ወከፍ ክፋል «ትግርኛ» ጠውቑ። እዚ ትርጉም ገና ኣይተራእየን። ${TI_NOTE}`,
+      noteChecked: `ሓገዝ ትርጉም ብትግርኛ፡ ብ{by} ተራእዩ። ${TI_NOTE}`,
+      noteLang: "ti", noteDir: "ltr",
+    },
+  ],
+  ti: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "ሆላንድኛ",
+      note: "እቲ መበቆላዊ ሆላንድኛ ጽሑፍ፡ ኣብ ትሕቲ ነፍሲ ወከፍ ክፋል «Nederlands» ጠውቑ። ፈተና KNM ብሆላንድኛ እዩ፡ ስለዚ ሆላንድኛ ቃላት እውን ተመሃሩ።",
+      noteChecked: "",
+      noteLang: "ti", noteDir: "ltr",
     },
   ],
   ar: [
@@ -58,5 +75,9 @@ export const HELP: Record<string, Help[]> = {
   ],
 };
 
-/** The help languages shown on a page of this locale. */
-export const helpFor = (locale: string): readonly Help[] => HELP[locale] ?? [];
+/**
+ * The help languages shown on a page of this locale: a translation only while that language has pages (LIVE_LOCALES,
+ * which includes a language built for review), so a prepared but unchecked one never shows on the public site.
+ */
+export const helpFor = (locale: string): readonly Help[] =>
+  LIVE_LOCALES.includes(locale) ? (HELP[locale] ?? []).filter((h) => h.code === "nl" || LIVE_LOCALES.includes(h.code)) : [];

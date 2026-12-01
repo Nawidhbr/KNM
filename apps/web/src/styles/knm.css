@@ -177,6 +177,7 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .help-tr > summary:hover { border-color: var(--ink); }
 .help-tr > summary:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .help-tr [lang="fa-AF"], .help-tr [lang="ar"] { font-family: "Vazirmatn", "Noto Naskh Arabic", Tahoma, sans-serif; }
+.help-tr [lang="ti"] { font-family: "Noto Sans Ethiopic", sans-serif; }
 .help-text { margin-top: 8px; padding-inline-start: 12px; border-inline-start: 3px solid var(--blue); font-size: 1.05rem; line-height: 1.95; }
 .help-text p { margin: 0 0 6px; }
 .help-text p:last-child { margin-bottom: 0; }
@@ -185,13 +186,16 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .help-key { font-family: var(--font-head); font-weight: 800; font-size: 0.85rem; }
 .help-open .help-text { margin-top: 4px; border-inline-start: 0; padding: 0; font-size: 1.1rem; font-weight: 700; }
 .titles .help-tr { margin: 0; }
-.help-note { margin: 0 0 16px; padding: 10px 14px; border: 1.5px solid var(--blue); background: var(--surface); font-family: "Vazirmatn", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.9; }
+.help-note { margin: 0 0 16px; padding: 10px 14px; border: 1.5px solid var(--blue); background: var(--surface); font-family: "Atkinson Hyperlegible", "Vazirmatn", "Noto Sans Ethiopic", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.9; }
 .say-btn svg.help-icon { fill: none; stroke: currentColor; stroke-width: 2; }
 .help-btn { margin-inline-end: 8px; }
 .say-row .help-btn { margin-bottom: 6px; }
 
 /* Dari pages: Vazirmatn for the Arabic script (loaded only for those letters), the Latin letters as everywhere. */
-:root { --font-body: "Atkinson Hyperlegible", "Vazirmatn", system-ui, sans-serif; }
+/* Tigrinya: Noto Sans Ethiopic for the Ge'ez script, also loaded only for those letters (styles/ethiopic.css). */
+:root { --font-body: "Atkinson Hyperlegible", "Vazirmatn", "Noto Sans Ethiopic", system-ui, sans-serif; }
+:lang(ti) { line-height: 1.75; }
+:lang(ti) :is(h1, h2, h3) { line-height: 1.35; }
 :lang(fa) { line-height: 1.85; }
 :lang(fa) :is(h1, h2, h3) { line-height: 1.5; }
 

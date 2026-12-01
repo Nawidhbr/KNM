@@ -1,5 +1,6 @@
 import nl from "./nl.json";
 import { RTL_LANGS, isolateAll } from "@knm/content";
+import { PREVIEW_LOCALES } from "../config/site";
 
 /** The interface text of one language, with Dutch filling any key the translation lacks. */
 export type UI = typeof nl;
@@ -47,15 +48,25 @@ export const htmlLang = (locale: string) => (locale === "fa-af" ? "fa-AF" : loca
 export const RTL = new Set(["ar", "fa-af", "ur", "fa"]);
 export const dirOf = (locale: string) => (RTL.has(locale) ? "rtl" : "ltr");
 
-/** Languages with pages: Dutch (the exam language and the source), English, Dari and Arabic. Tigrinya follows once checked. */
-export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar"].filter((c) => c in byCode);
+/**
+ * Languages with pages: Dutch (the exam language and the source), English, Dari and Arabic. Tigrinya follows once a
+ * speaker has checked it; until then it can be built for review only (PREVIEW_LOCALES in config/site.ts).
+ */
+export const PREVIEW = new Set(PREVIEW_LOCALES.filter((c) => c in byCode));
+export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar", ...PREVIEW].filter((c) => c in byCode);
+/** Locales whose pages may be indexed and named as alternates (not those built for review only). */
+export const PUBLIC_LOCALES: string[] = LIVE_LOCALES.filter((c) => !PREVIEW.has(c));
 
 /**
  * Parts of the site whose content is not translated yet into a language: their pages there show the Dutch (marked
  * lang="nl"), put their canonical on the Dutch page, name no other languages and stay out of the sitemap (the filter
  * in astro.config.mjs). Remove a part once its content is translated.
  */
-export const UNTRANSLATED: Record<string, string[]> = { "fa-af": ["/topics/", "/news/", "/glossary/"], ar: ["/topics/", "/news/", "/glossary/"] };
+export const UNTRANSLATED: Record<string, string[]> = {
+  "fa-af": ["/topics/", "/news/", "/glossary/"],
+  ar: ["/topics/", "/news/", "/glossary/"],
+  ti: ["/topics/", "/news/", "/glossary/"],
+};
 export const untranslated = (locale: string, path: string) => (UNTRANSLATED[locale] ?? []).some((p) => path.startsWith(p));
 /** Attributes for Dutch content shown on a page of another language (a missing translation). */
 export const dutchAttrs = (locale: string, translated: boolean) => (translated || locale === "nl" ? {} : { lang: "nl", dir: "ltr" as const });

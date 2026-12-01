@@ -36,6 +36,7 @@ effect only in a new build).
 | `MOLLIE_API_KEY` | `test_…` to try buying, `live_…` to sell. | Phase 3. |
 | `ACCESS_SECRET` | Signs the access codes. Never change it after the first sale. | Phase 3. |
 | `PAYMENTS` | `on` shows the offer and locks themes 2–8 for readers without access. Needs the business details in `apps/web/src/config/company.js`. | Last, after a test purchase. |
+| `PREVIEW_LOCALES` | `ti` builds the Tigrinya pages for review: linked in the language menu, never indexed, not in the sitemap, and the Tigrinya help on the Dutch pages. **Preview environment only**, never Production. | While a speaker checks the Tigrinya. |
 
 ## Launch checklist
 
@@ -48,3 +49,16 @@ effect only in a new build).
    Mollie website profile for nederlands.app with iDEAL on; `MOLLIE_API_KEY` (test), `ACCESS_SECRET`, `PAYMENTS=on`
    on a preview first; one whole purchase tried (pay, return, mail, the link on a second device, a refund
    revoking access); then the live key in Production.
+
+## A language for review (Tigrinya)
+
+A prepared language whose translation a speaker still has to check can be shown on a preview deployment only:
+
+1. In Vercel, Settings → Environment Variables: `PREVIEW_LOCALES` = `ti`, for the **Preview** environment only.
+2. Push a branch (for example `review/ti`) or redeploy a preview; its address (…vercel.app) shows `/ti/` and the
+   Tigrinya help on the Dutch pages. Vercel's preview protection may ask the reviewer to log in: switch it off for
+   that deployment or share a link with access.
+3. The reviewer sends corrections through the contact form (it names the page). Corrections go into
+   `packages/content/i18n/ti/` and `apps/web/src/i18n/ti.json`; a checked file gets its `checked` date.
+4. Going live: add `ti` to `LIVE_LOCALES` (`src/i18n/index.ts`), to the locales of the sitemap and the filter in
+   `astro.config.mjs`, and remove `PREVIEW_LOCALES` from Vercel.

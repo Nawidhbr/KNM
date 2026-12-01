@@ -1,6 +1,6 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
-import { SITE } from "./src/config/site.ts";
+import { SITE, PREVIEW_LOCALES } from "./src/config/site.ts";
 
 const site = (process.env.SITE_URL ?? "https://www.nederlands.app").replace(/\/+$/, "");
 
@@ -14,7 +14,9 @@ export default defineConfig({
     sitemap({
       // The root only redirects; the offline page is a fallback; the buy and terms pages are not indexed.
       // Parts not yet translated into Dari show the Dutch there (UNTRANSLATED in src/i18n/index.ts): left out.
-      filter: (page) => page !== `${site}/` && !/\/(offline|unlock|terms|transfer)\/$/.test(page) && !/\/(fa-af|ar)\/(topics|news|glossary)\//.test(page),
+      filter: (page) => page !== `${site}/` && !/\/(offline|unlock|terms|transfer)\/$/.test(page) && !/\/(fa-af|ar)\/(topics|news|glossary)\//.test(page)
+        // Languages built for review only (PREVIEW_LOCALES) are never in the sitemap.
+        && !PREVIEW_LOCALES.some((l) => page.startsWith(`${site}/${l}/`)),
       i18n: { defaultLocale: SITE.defaultLocale, locales: { nl: "nl", en: "en", "fa-af": "fa-AF", ar: "ar" } },
     }),
   ],
