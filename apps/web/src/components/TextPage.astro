@@ -1,0 +1,32 @@
+---
+import { SITE } from "../config/site";
+import { dutchAttrs, fmt, untranslated } from "../i18n";
+
+/**
+ * A page of plain text from the dictionary: a lead, sections with a heading and paragraphs, and a closing line.
+ * Where the page is not translated into the reader's language (UNTRANSLATED in i18n/index.ts), the Dutch it falls
+ * back to is marked lang="nl" dir="ltr".
+ */
+interface Props {
+  locale: string;
+  path: string;
+  title: string;
+  lead: string;
+  sections: { h: string; p: string[] }[];
+  updated?: string;
+}
+const { locale, path, title, lead, sections, updated } = Astro.props;
+const vars = { email: SITE.email, site: SITE.name };
+---
+
+<article class="text-page" {...dutchAttrs(locale, !untranslated(locale, path))}>
+  <h1>{title}</h1>
+  <p class="lead">{fmt(lead, vars)}</p>
+  {sections.map((s) => (
+    <section>
+      <h2>{s.h}</h2>
+      {s.p.length > 1 ? <ul class="org-list">{s.p.map((x) => <li>{fmt(x, vars)}</li>)}</ul> : <p>{fmt(s.p[0], vars)}</p>}
+    </section>
+  ))}
+  {updated && <p class="muted">{updated}</p>}
+</article>

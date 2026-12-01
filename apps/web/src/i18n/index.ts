@@ -57,15 +57,18 @@ export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar", ...PREVIEW].fi
 /** Locales whose pages may be indexed and named as alternates (not those built for review only). */
 export const PUBLIC_LOCALES: string[] = LIVE_LOCALES.filter((c) => !PREVIEW.has(c));
 
+// Pages for organisations and the accessibility statement are in Dutch and English only for now.
+const ORG_DOCS = ["/organisations/privacy/", "/organisations/sheet/", "/accessibility/"];
+
 /**
  * Parts of the site whose content is not translated yet into a language: their pages there show the Dutch (marked
  * lang="nl"), put their canonical on the Dutch page, name no other languages and stay out of the sitemap (the filter
  * in astro.config.mjs). Remove a part once its content is translated.
  */
 export const UNTRANSLATED: Record<string, string[]> = {
-  "fa-af": ["/topics/", "/news/", "/glossary/"],
-  ar: ["/topics/", "/news/", "/glossary/"],
-  ti: ["/topics/", "/news/", "/glossary/"],
+  "fa-af": ["/topics/", "/news/", "/glossary/", ...ORG_DOCS],
+  ar: ["/topics/", "/news/", "/glossary/", ...ORG_DOCS],
+  ti: ["/topics/", "/news/", "/glossary/", ...ORG_DOCS],
 };
 export const untranslated = (locale: string, path: string) => (UNTRANSLATED[locale] ?? []).some((p) => path.startsWith(p));
 /** Attributes for Dutch content shown on a page of another language (a missing translation). */

@@ -1,0 +1,16 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TextPage from "../../components/TextPage.astro";
+import { dutchAttrs, localePaths, t, untranslated } from "../../i18n";
+
+/** The accessibility statement: what is done (and tested in e2e/a11y.spec.ts), what is not good yet, how to report. */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const A = ui.a11y;
+---
+
+<BaseLayout title={A.title} description={A.description} path="/accessibility/" locale={locale}>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <span {...dutchAttrs(locale, !untranslated(locale, "/accessibility/"))}>{A.title}</span></p>
+  <TextPage locale={locale} path="/accessibility/" title={A.title} lead={A.lead} sections={A.sections} updated={A.updated} />
+</BaseLayout>

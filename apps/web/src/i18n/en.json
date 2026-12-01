@@ -35,7 +35,8 @@
   "footer": {
     "draft": "This site is in development. All lessons and pages are drafts still to be reviewed by a qualified teacher. The site is not affiliated with DUO or the government.",
     "privacy": "Privacy",
-    "terms": "Terms"
+    "terms": "Terms",
+    "accessibility": "Accessibility"
   },
   "search": {
     "placeholder": "Search a topic, lesson or word",
@@ -568,6 +569,12 @@
       "Residents scan the code with their phone, choose their language and have everything open straight away: no account, no name, no email address.",
       "As long as the licence runs, everything stays open. The app checks this by itself every week, and per location we see how often the code was opened."
     ],
+    "docsTitle": "To read and pass on",
+    "docs": {
+      "sheet": "Product sheet (A4, to print)",
+      "privacy": "Privacy and data for organisations",
+      "a11y": "Accessibility"
+    },
     "nextTitle": "In preparation for organisations",
     "next": [
       "A part for staff: a session plan for each theme, a presentation mode for a projector or TV and an A4 to print",
@@ -612,5 +619,101 @@
     "lead": "And learn everyday Dutch. On your phone, in your own language.",
     "scan": "Scan the code with your phone's camera",
     "place": "For residents of {name}"
+  },
+  "orgPrivacy": {
+    "title": "Privacy and data for organisations",
+    "description": "What data the KNM app processes when your residents use it: no accounts, no names, and progress stays on their own device.",
+    "lead": "For privacy officers and data protection officers of COA, municipalities and language schools. In short: residents create no account and give no name or email address. Their progress is kept only on their own device.",
+    "sections": [
+      {
+        "h": "What residents enter",
+        "p": [
+          "Nothing that identifies them. Learning needs no account, name, email address or phone number. Test answers and progress are kept in the device's browser (localStorage) and are not sent to us."
+        ]
+      },
+      {
+        "h": "What our server receives",
+        "p": [
+          "When a location's QR code is opened, and once a week after that: only that location's code, to check whether the licence is still running.",
+          "When a script goes wrong: the page, the error message, the site version and the browser's name. No IP address or other detail of the resident.",
+          "Only when someone uses the contact form: the name, email address and message they type in themselves. It is emailed to us and not stored on the site.",
+          "As with any website, our hosting provider processes technical data of requests, such as the IP address, to deliver and secure the site. We do not keep it ourselves."
+        ]
+      },
+      {
+        "h": "What we count",
+        "p": [
+          "Visits and a few steps (a test or practice exam finished, a location's code opened), without cookies, with Vercel Web Analytics. According to Vercel, visitors are not stored but recognised by a hash of the request that expires after 24 hours; we see only totals. Per location we see how often the code was opened, not by whom."
+        ]
+      },
+      {
+        "h": "Services we use",
+        "p": [
+          "Vercel (Vercel Inc., United States): hosting and the visitor count. The pages come from Vercel's worldwide network; our server functions run in Frankfurt (Germany).",
+          "Resend (United States): only for email, from the contact form and, when selling is on, the confirmation of a purchase. The email is sent from the EU (Ireland); Resend keeps account data and logs in the United States.",
+          "Mollie (Netherlands): only when someone buys access themselves. Mollie then processes the payment."
+        ]
+      },
+      {
+        "h": "Roles under the GDPR",
+        "p": [
+          "AQLI is responsible for the little data the app itself processes (above). Your organisation gives us no data about residents and receives none from us: the overview per location contains only numbers. We therefore expect that no data processing agreement is needed between your organisation and us. Do put this to your data protection officer; we are glad to answer questions and help with a DPIA."
+        ]
+      },
+      {
+        "h": "Rights and questions",
+        "p": [
+          "Because we keep nothing that identifies a resident, we usually cannot look up or delete anything about anyone. A resident erases their own progress by clearing the site's data in their browser. Questions about privacy: {email}."
+        ]
+      }
+    ],
+    "updated": "Updated on 1 December 2026."
+  },
+  "a11y": {
+    "title": "Accessibility",
+    "description": "How accessible the KNM app is, how we test it and what does not work well yet.",
+    "lead": "Everyone should be able to use the app, including people with low vision, people who use a screen reader and people who read little Dutch yet. We aim for WCAG 2.1 level AA.",
+    "sections": [
+      {
+        "h": "What we do",
+        "p": [
+          "With every change, an automated test (axe) checks the main pages against WCAG 2.1 A and AA, in light and dark theme: contrast, names of buttons and links, headings, forms and language.",
+          "Every page is tested on a narrow phone and on a computer, without scrolling sideways.",
+          "Every text has the right language and direction (also Dari and Arabic, right to left), so a screen reader pronounces it properly.",
+          "Every Dutch sentence can be heard, with recordings of a Dutch voice. The lessons are in simple Dutch, with a help translation.",
+          "The typeface is Atkinson Hyperlegible, made to be easy to read for people with low vision. There is a dark theme.",
+          "The drawings with the lessons are decoration; a screen reader skips them, as the text beside them says the same."
+        ]
+      },
+      {
+        "h": "What is not good yet",
+        "p": [
+          "The app has not yet been audited by an independent expert. So we do not yet claim that it fully meets WCAG 2.1 AA.",
+          "Reading aloud in languages other than Dutch depends on the voices on the device; not every device has them.",
+          "The translations are drafts and not all checked by native speakers yet. The knowledge base, news and word list are not translated yet and are shown in Dutch."
+        ]
+      },
+      {
+        "h": "Report a problem",
+        "p": [
+          "Is there something you cannot use? Let us know through the contact form or {email}. Name the page and what went wrong. We answer within five working days."
+        ]
+      }
+    ],
+    "updated": "This statement was drawn up on 1 December 2026 and is updated after every major change."
+  },
+  "sheet": {
+    "title": "Product sheet",
+    "description": "One page about the KNM app for COA, municipalities and language schools, to print or pass on.",
+    "headline": "KNM and Dutch for newcomers",
+    "sub": "Free for residents, paid for by the organisation with a licence per location.",
+    "print": "Print or save as PDF",
+    "privacy": "No account, no names, no email addresses. Progress stays on the device; per location we only count how often the code was opened.",
+    "privacyTitle": "Privacy",
+    "languagesTitle": "Languages",
+    "languages": "Simple Dutch, with a help translation in English, Dari and Arabic. Tigrinya and Turkish are in preparation.",
+    "contactTitle": "Want to know more or run a pilot?",
+    "contact": "Email {email} or visit {site}.",
+    "owner": "A product of AQLI."
   }
 }

@@ -31,7 +31,7 @@ effect only in a new build).
 | `INDEXING` | `on` lets search engines index the site. | Decided: on. |
 | `SITE_URL` | The canonical address. | Only to move the site. |
 | `ANALYTICS` | `off` turns Vercel Web Analytics off. | Normally unset. |
-| `RESEND_API_KEY` | Sends mail: the contact form and the access link. Resend must have `nederlands.app` verified. | Before launch. |
+| `RESEND_API_KEY` | Sends mail: the contact form and the access link. Resend must have `nederlands.app` verified, added with the region **Ireland (eu-west-1)**: the privacy page for organisations says mail is sent from the EU. | Before launch. |
 | `CONTACT_FROM`, `CONTACT_TO`, `MAIL_FROM` | Sender and receiver of those mails (defaults: contact@ and info@nederlands.app). | Normally unset. |
 | `MOLLIE_API_KEY` | `test_…` to try buying, `live_…` to sell. | Phase 3. |
 | `ACCESS_SECRET` | Signs the access codes. Never change it after the first sale. | Phase 3. |
@@ -76,3 +76,9 @@ A prepared language whose translation a speaker still has to check can be shown 
 
 `ACCESS_SECRET` must be set in Vercel for licences to work, also while selling is off (`PAYMENTS`). The `demo`
 location is for showing organisations what residents see.
+
+## Where things run
+
+`vercel.json` sets `"regions": ["fra1"]`: the functions in `api/` run in Frankfurt (one region is allowed on every
+plan); the pages come from Vercel's CDN. The privacy page for organisations (`orgPrivacy` in the dictionaries) says
+so, and names Vercel, Resend (EU sending region) and Mollie; keep it in step when a service or region changes.

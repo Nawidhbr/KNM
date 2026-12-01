@@ -14,7 +14,8 @@
     "check": "npm test && npm run build && node scripts/check-site.mjs apps/web/dist && playwright test",
     "test:e2e": "playwright test",
     "coverage": "npm run validate -w @knm/content && npm run coverage -w @knm/content --",
-    "licence": "node scripts/licence.mjs"
+    "licence": "node scripts/licence.mjs",
+    "productblad": "node scripts/productblad.mjs"
   },
   "engines": {
     "node": ">=22"

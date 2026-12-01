@@ -1,0 +1,66 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { SITE, SITE_URL } from "../../../config/site";
+import { dutchAttrs, fmt, localePaths, t, untranslated } from "../../../i18n";
+import { themes } from "../../../lib/course";
+import { units } from "../../../lib/wegwijs";
+import printScript from "../../../scripts/print.js?url";
+
+/**
+ * The product sheet for organisations: one A4 page (print CSS in knm.css, `.sheet`) to print, save as PDF or pass
+ * on, built from the organisations page's texts (`orgs`) and `sheet`, with the counts taken from the content, so it
+ * stays true. `npm run productblad` saves it as a PDF (scripts/productblad.mjs).
+ */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const O = ui.orgs;
+const S = ui.sheet;
+const counts = {
+  themes: themes().length,
+  lessons: themes().reduce((n, x) => n + x.lessons.length, 0),
+  units: units().length,
+  situations: units().reduce((n, u) => n + u.situations.length, 0),
+};
+const host = new URL(SITE_URL).host.replace(/^www\./, "");
+const own = !untranslated(locale, "/organisations/sheet/");
+---
+
+<BaseLayout title={S.title} description={S.description} path="/organisations/sheet/" locale={locale}>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/organisations/`}>{O.footer}</a> / <span {...dutchAttrs(locale, own)}>{S.title}</span></p>
+  <p class="sheet-actions"><button type="button" class="btn btn-red" data-print {...dutchAttrs(locale, own)}>{S.print}</button></p>
+  <article class="sheet" {...dutchAttrs(locale, own)}>
+    <div class="sheet-band" aria-hidden="true"></div>
+    <header class="sheet-head">
+      <img src="/favicon.svg" alt="" width="40" height="40" />
+      <p class="eyebrow">{SITE.name} · {O.footer}</p>
+    </header>
+    <h1>{S.headline}</h1>
+    <p class="sheet-sub">{S.sub}</p>
+
+    <h2>{O.partsTitle}</h2>
+    <ul class="sheet-parts">
+      {(O.parts as { title: string; text: string }[]).map((p) => (
+        <li><strong>{p.title}</strong> {fmt(p.text, counts)}</li>
+      ))}
+    </ul>
+
+    <h2>{O.accessTitle}</h2>
+    <ol class="sheet-steps">{(O.access as string[]).map((x) => <li>{x}</li>)}</ol>
+
+    <h2>{O.gainsTitle}</h2>
+    <ul class="sheet-gains">{(O.gains as string[]).map((x) => <li>{x}</li>)}</ul>
+
+    <div class="sheet-two">
+      <section><h2>{S.privacyTitle}</h2><p>{S.privacy}</p></section>
+      <section><h2>{S.languagesTitle}</h2><p>{S.languages}</p></section>
+    </div>
+
+    <section class="sheet-contact">
+      <h2>{S.contactTitle}</h2>
+      <p>{fmt(S.contact, { email: SITE.email, site: `${host}/${locale}/organisations/` })}</p>
+    </section>
+    <p class="sheet-foot">{S.owner} {O.draft}</p>
+  </article>
+  <script is:inline src={printScript}></script>
+</BaseLayout>

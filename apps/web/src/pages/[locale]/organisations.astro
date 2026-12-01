@@ -76,6 +76,15 @@ const parts = O.parts as { title: string; text: string }[];
     </ol>
   </section>
 
+  <section class="card" aria-labelledby="docs-title">
+    <h2 id="docs-title">{O.docsTitle}</h2>
+    <ul class="org-list">
+      <li><a href={`/${locale}/organisations/sheet/`}>{O.docs.sheet}</a></li>
+      <li><a href={`/${locale}/organisations/privacy/`}>{O.docs.privacy}</a></li>
+      <li><a href={`/${locale}/accessibility/`}>{O.docs.a11y}</a></li>
+    </ul>
+  </section>
+
   <section class="card" aria-labelledby="next-title">
     <h2 id="next-title">{O.nextTitle}</h2>
     <ul class="org-list">{(O.next as string[]).map((g) => <li>{g}</li>)}</ul>

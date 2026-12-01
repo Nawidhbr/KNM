@@ -267,3 +267,40 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .start-choice > span { color: var(--muted); }
 .start-choice:hover { border-color: var(--ink); }
 .start-install .install-btn { width: auto; }
+
+/* Plain text pages (components/TextPage.astro): the accessibility statement, privacy for organisations. */
+.text-page { max-width: 46rem; }
+.text-page h2 { margin-top: 28px; }
+
+/* The product sheet (pages/[locale]/organisations/sheet.astro): one A4 page, on screen like paper. */
+.sheet-actions { margin: 0 0 16px; }
+.sheet { max-width: 210mm; padding: 0 12mm 10mm; border: 1px solid var(--line); background: var(--surface); font-size: 0.95rem; line-height: 1.45; }
+.sheet-band { height: 10px; margin: 0 -12mm 14px; background: var(--band); border-block: 2px solid var(--ink); }
+.sheet-head { display: flex; align-items: center; gap: 10px; }
+.sheet-head .eyebrow { margin: 0; }
+.sheet h1 { font-size: 1.9rem; margin: 10px 0 4px; }
+.sheet h2 { font-size: 1.05rem; margin: 14px 0 6px; padding-top: 6px; border-top: 2px solid var(--ink); }
+.sheet-sub { font-size: 1.1rem; margin: 0 0 6px; }
+.sheet ul, .sheet ol { margin: 0; padding-inline-start: 1.2em; }
+.sheet li { margin: 0 0 3px; }
+.sheet-parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 4px 18px; }
+.sheet-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 0 18px; }
+.sheet-two p { margin: 0; }
+.sheet-contact { margin-top: 12px; padding: 4px 12px 10px; background: var(--red-fill); color: var(--on-red); }
+.sheet-contact h2 { border-top: 0; }
+.sheet-contact p { margin: 0; font-weight: 700; }
+.sheet-foot { margin: 10px 0 0; font-size: 0.8rem; color: var(--muted); }
+
+@media print {
+  @page { size: A4; margin: 0; }
+  .site-header, .site-footer, .tabbar, .crumbs, .sheet-actions, #gloss-pop { display: none !important; }
+  html, body { background: #fff !important; color: #0e0e0e !important; }
+  main, .wrap { max-width: none; padding: 0 !important; margin: 0 !important; }
+  .sheet { border: 0; max-width: none; padding: 0 16mm 10mm; font-size: 10.8pt; line-height: 1.5; background: #fff; }
+  .sheet h1 { font-size: 26pt; margin-top: 14px; }
+  .sheet h2 { font-size: 13pt; margin-top: 16px; }
+  .sheet-sub { font-size: 13pt; }
+  .sheet li { margin-bottom: 4px; }
+  .sheet-band { margin: 0 -16mm 14mm; height: 5mm; }
+  .sheet-band, .sheet-contact { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

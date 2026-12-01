@@ -21,8 +21,9 @@ describe("the Tigrinya interface", () => {
     Object.entries(d).flatMap(([k, v]) => (v && typeof v === "object" ? flat(v, `${p}${k}.`) : [[`${p}${k}`, String(v)]]));
   const en = Object.fromEntries(flat(JSON.parse(readFileSync("src/i18n/en.json", "utf8"))));
   const ti = Object.fromEntries(flat(JSON.parse(readFileSync("src/i18n/ti.json", "utf8"))));
-  // The search titles of parts shown in Dutch on Tigrinya pages (UNTRANSLATED) are left out on purpose.
-  const untranslated = /^seo\.\/(topics|news|glossary)\//;
+  // Parts shown in Dutch on Tigrinya pages (UNTRANSLATED: their search titles, the pages for organisations and the
+  // accessibility statement) are left out on purpose.
+  const untranslated = /^(seo\.\/(topics|news|glossary)\/|orgPrivacy\.|a11y\.|sheet\.)/;
 
   it("has every key of the English one, and no others", () => {
     expect(existsSync("src/i18n/ti.json")).toBe(true);

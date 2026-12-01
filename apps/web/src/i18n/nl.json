@@ -35,7 +35,8 @@
   "footer": {
     "draft": "Deze site is in ontwikkeling. Alle lessen en pagina's zijn concepten die nog door een bevoegde docent worden nagekeken. De site is niet verbonden aan DUO of de overheid.",
     "privacy": "Privacy",
-    "terms": "Voorwaarden"
+    "terms": "Voorwaarden",
+    "accessibility": "Toegankelijkheid"
   },
   "search": {
     "placeholder": "Zoek een onderwerp, les of woord",
@@ -568,6 +569,12 @@
       "Bewoners scannen de code met hun telefoon, kiezen hun taal en hebben meteen alles open: geen account, geen naam, geen e-mailadres.",
       "Zolang de licentie loopt, blijft alles open. De app controleert dat elke week vanzelf, en per locatie zien we hoe vaak de code is geopend."
     ],
+    "docsTitle": "Om te lezen en door te sturen",
+    "docs": {
+      "sheet": "Productblad (A4, om te printen)",
+      "privacy": "Privacy en gegevens voor organisaties",
+      "a11y": "Toegankelijkheid"
+    },
     "nextTitle": "In voorbereiding voor organisaties",
     "next": [
       "Een begeleidersdeel: per thema een draaiboek, een presentatiestand voor beamer of tv en een A4 om te printen",
@@ -612,5 +619,101 @@
     "lead": "En Nederlands leren voor elke dag. Op je telefoon, in je eigen taal.",
     "scan": "Scan de code met de camera van je telefoon",
     "place": "Voor bewoners van {name}"
+  },
+  "orgPrivacy": {
+    "title": "Privacy en gegevens voor organisaties",
+    "description": "Welke gegevens de KNM-app verwerkt als uw bewoners hem gebruiken: geen accounts, geen namen, en de voortgang blijft op het eigen toestel.",
+    "lead": "Voor privacy officers en functionarissen gegevensbescherming van het COA, gemeenten en taalscholen. In het kort: bewoners maken geen account en geven geen naam of e-mailadres op. Hun voortgang staat alleen op hun eigen toestel.",
+    "sections": [
+      {
+        "h": "Wat bewoners invoeren",
+        "p": [
+          "Niets waarmee ze te herkennen zijn. Om te leren is geen account, naam, e-mailadres of telefoonnummer nodig. Antwoorden op toetsen en de voortgang worden in de browser van het toestel bewaard (localStorage) en niet naar ons gestuurd."
+        ]
+      },
+      {
+        "h": "Wat onze server ontvangt",
+        "p": [
+          "Bij het openen van de QR-code van een locatie, en daarna eens per week: alleen de code van die locatie, om te controleren of de licentie nog loopt.",
+          "Bij een fout in een script: de pagina, de foutmelding, de versie van de site en de naam van de browser. Geen IP-adres of andere gegevens van de bewoner.",
+          "Alleen als iemand het contactformulier gebruikt: de naam, het e-mailadres en het bericht dat hij zelf invult. Dat gaat per e-mail naar ons en wordt niet op de site bewaard.",
+          "Zoals bij elke website verwerkt onze hostingpartij technische gegevens van verzoeken, zoals het IP-adres, om de site te kunnen leveren en te beveiligen. Wij bewaren die niet zelf."
+        ]
+      },
+      {
+        "h": "Wat we tellen",
+        "p": [
+          "Bezoeken en een paar stappen (een toets of oefenexamen afgerond, de code van een locatie geopend), zonder cookies, met Vercel Web Analytics. Volgens Vercel worden bezoekers daarbij niet opgeslagen, maar herkend aan een hash van het verzoek die na 24 uur vervalt; wij zien alleen totalen. Per locatie zien we hoe vaak de code is geopend, niet door wie."
+        ]
+      },
+      {
+        "h": "Diensten die we gebruiken",
+        "p": [
+          "Vercel (Vercel Inc., Verenigde Staten): de hosting en de bezoekerstelling. De pagina's komen uit het wereldwijde netwerk van Vercel; onze serverfuncties draaien in Frankfurt (Duitsland).",
+          "Resend (Verenigde Staten): alleen voor e-mail, van het contactformulier en, als verkoop aanstaat, de bevestiging van een aankoop. De e-mail wordt vanuit de EU (Ierland) verstuurd; Resend bewaart accountgegevens en logs in de Verenigde Staten.",
+          "Mollie (Nederland): alleen als iemand zelf toegang koopt. Mollie verwerkt dan de betaling."
+        ]
+      },
+      {
+        "h": "Rollen onder de AVG",
+        "p": [
+          "AQLI is verantwoordelijk voor de weinige gegevens die de app zelf verwerkt (hierboven). Uw organisatie geeft ons geen gegevens van bewoners en krijgt die ook niet van ons: het overzicht per locatie bevat alleen aantallen. Daarom verwachten wij dat er tussen uw organisatie en ons geen verwerkersovereenkomst nodig is. Leg dit gerust voor aan uw functionaris gegevensbescherming; we beantwoorden vragen graag en denken mee over een DPIA."
+        ]
+      },
+      {
+        "h": "Rechten en vragen",
+        "p": [
+          "Omdat we niets bewaren waarmee we een bewoner kunnen herkennen, kunnen we meestal ook niets van iemand opzoeken of verwijderen. Een bewoner wist zijn voortgang zelf, door de gegevens van de site in zijn browser te wissen. Vragen over privacy: {email}."
+        ]
+      }
+    ],
+    "updated": "Bijgewerkt op 1 december 2026."
+  },
+  "a11y": {
+    "title": "Toegankelijkheid",
+    "description": "Hoe toegankelijk de KNM-app is, hoe we dat testen en wat nog niet goed werkt.",
+    "lead": "Iedereen moet de app kunnen gebruiken, ook wie slecht ziet, een schermlezer gebruikt of nog weinig Nederlands leest. We streven naar WCAG 2.1 niveau AA.",
+    "sections": [
+      {
+        "h": "Wat we doen",
+        "p": [
+          "Bij elke wijziging controleert een automatische test (axe) de belangrijkste pagina's op de eisen van WCAG 2.1 A en AA, in licht en donker thema: contrast, namen van knoppen en links, koppen, formulieren en taal.",
+          "Elke pagina is getest op een smalle telefoon en op de computer, zonder dat je opzij hoeft te scrollen.",
+          "Elke tekst heeft de juiste taal en schrijfrichting (ook Dari en Arabisch, van rechts naar links), zodat een schermlezer hem goed uitspreekt.",
+          "Elke Nederlandse zin is te beluisteren, met opnames van een Nederlandse stem. De lessen zijn in eenvoudig Nederlands, met een hulpvertaling.",
+          "De letter is Atkinson Hyperlegible, gemaakt om goed leesbaar te zijn voor mensen die slecht zien. Er is een donker thema.",
+          "De tekeningen bij de lessen zijn versiering; een schermlezer slaat ze over, want de tekst ernaast zegt hetzelfde."
+        ]
+      },
+      {
+        "h": "Wat nog niet goed is",
+        "p": [
+          "De app is nog niet onderzocht door een onafhankelijke deskundige. We zeggen daarom nog niet dat hij volledig aan WCAG 2.1 AA voldoet.",
+          "Het voorlezen in andere talen dan het Nederlands hangt af van de stemmen op het toestel; niet elk toestel heeft die.",
+          "De vertalingen zijn concepten en nog niet allemaal nagekeken door moedertaalsprekers. De kennisbank, het nieuws en de woordenlijst zijn nog niet vertaald en staan dan in het Nederlands."
+        ]
+      },
+      {
+        "h": "Een probleem melden",
+        "p": [
+          "Kun je iets niet gebruiken? Laat het ons weten via het contactformulier of {email}. Noem de pagina en wat er misging. We antwoorden binnen vijf werkdagen."
+        ]
+      }
+    ],
+    "updated": "Deze verklaring is opgesteld op 1 december 2026 en wordt bijgewerkt na elke grote wijziging."
+  },
+  "sheet": {
+    "title": "Productblad",
+    "description": "Eén pagina over de KNM-app voor het COA, gemeenten en taalscholen, om te printen of door te sturen.",
+    "headline": "KNM en Nederlands voor nieuwkomers",
+    "sub": "Gratis voor bewoners, betaald door de organisatie met een licentie per locatie.",
+    "print": "Printen of opslaan als pdf",
+    "privacy": "Geen account, geen namen, geen e-mailadressen. De voortgang blijft op het toestel; per locatie tellen we alleen hoe vaak de code is geopend.",
+    "privacyTitle": "Privacy",
+    "languagesTitle": "Talen",
+    "languages": "Eenvoudig Nederlands, met een hulpvertaling in het Engels, Dari en Arabisch. Tigrinya en Turks zijn in voorbereiding.",
+    "contactTitle": "Meer weten of een proef?",
+    "contact": "Mail {email} of kijk op {site}.",
+    "owner": "Een product van AQLI."
   }
 }

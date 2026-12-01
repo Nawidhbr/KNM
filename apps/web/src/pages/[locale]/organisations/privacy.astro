@@ -1,0 +1,20 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import TextPage from "../../../components/TextPage.astro";
+import { dutchAttrs, localePaths, t, untranslated } from "../../../i18n";
+
+/**
+ * Privacy and data for organisations (privacy officers of COA, municipalities, language schools): what the app
+ * processes, what is counted, the services used, the roles under the GDPR. Keep in step with the privacy page,
+ * api/ and vercel.json (functions in fra1).
+ */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const P = ui.orgPrivacy;
+---
+
+<BaseLayout title={P.title} description={P.description} path="/organisations/privacy/" locale={locale}>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/organisations/`}>{ui.orgs.footer}</a> / <span {...dutchAttrs(locale, !untranslated(locale, "/organisations/privacy/"))}>{P.title}</span></p>
+  <TextPage locale={locale} path="/organisations/privacy/" title={P.title} lead={P.lead} sections={P.sections} updated={P.updated} />
+</BaseLayout>
