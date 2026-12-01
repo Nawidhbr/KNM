@@ -28,6 +28,8 @@
     if (unit && paidW.includes(unit[1]) && !access) root.dataset.paywall = "";
     // The practice exam draws on every theme, so it needs access too while selling is on.
     if (/\/exam\/$/.test(location.pathname) && paid.length && !access) root.dataset.paywall = "";
+    // So does the staff part (session plans and presentations for group sessions), which comes with a licence.
+    if (/\/staff\//.test(location.pathname) && paid.length && !access) root.dataset.paywall = "";
     // Smart review: every answer to a question (lesson test, review, exam) is passed here; wrong ones come back later.
     window.__review = (id, ok) => {
       try {

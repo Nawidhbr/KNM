@@ -1,0 +1,54 @@
+---
+import BaseLayout from "../../../../../layouts/BaseLayout.astro";
+import StaffLock from "../../../../../components/StaffLock.astro";
+import { tx, txl } from "@knm/content";
+import { LIVE_LOCALES, dutchAttrs, fmt, t, untranslated } from "../../../../../i18n";
+import { themes } from "../../../../../lib/course";
+import printScript from "../../../../../scripts/print.js?url";
+
+/** The session plan of a KNM theme: preparation, the steps per lesson, each lesson (situation, remember, the questions with the right answer) and the closing. Printable (print CSS in knm.css). */
+export function getStaticPaths() {
+  return LIVE_LOCALES.flatMap((locale) => themes().map((th) => ({ params: { locale, theme: th.id }, props: { th } })));
+}
+const { locale } = Astro.params as { locale: string };
+const { th } = Astro.props;
+const ui = t(locale);
+const S = ui.staff;
+const own = !untranslated(locale, "/staff/");
+const cl = own ? locale : "nl";
+const title = tx(th.title, cl);
+const letters = "ABCDEF";
+---
+
+<BaseLayout title={`${S.plan}: ${title}`} description={S.description} path={`/staff/knm/${th.id}/`} locale={locale} noindex>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/staff/`} {...dutchAttrs(locale, own)}>{S.title}</a> / <span {...dutchAttrs(locale, own)}>{title}</span></p>
+  <StaffLock locale={locale} />
+  <article class="lockable staff-plan" {...dutchAttrs(locale, own)}>
+    <p class="eyebrow">{S.plan} · {fmt(ui.study.themeLabel, { n: th.n })}</p>
+    <h1>{title}</h1>
+    <p class="lead">{fmt(S.planLead, { min: th.lessons.length * 14 + 10 })}</p>
+    <p class="sheet-actions">
+      <a class="btn btn-red" href={`/${locale}/staff/knm/${th.id}/present/`}>{S.present}</a>
+      <button type="button" class="btn btn-outline" data-print>{S.print}</button>
+    </p>
+    <section><h2>{S.prepTitle}</h2><ul class="org-list">{(S.prep as string[]).map((x) => <li>{x}</li>)}</ul></section>
+    <section><h2>{S.stepsTitle}</h2><ol class="org-list">{(S.steps as string[]).map((x) => <li>{x}</li>)}</ol></section>
+    {th.lessons.map((l) => (
+      <section class="staff-lesson">
+        <h2>{fmt(ui.lesson.of, { n: l.n, m: th.lessons.length })}: {tx(l.title, cl)}</h2>
+        <p><strong>{ui.lesson.situation}.</strong> {tx(l.situation, cl)}</p>
+        <p class="muted">{S.discuss}</p>
+        <p><strong>{ui.lesson.remember}.</strong> {tx(l.remember, cl)}</p>
+        <p class="u-m0"><strong>{S.questions}</strong></p>
+        <ol class="staff-questions">
+          {l.quiz.map((q) => (
+            <li>{tx(q.prompt, cl)} <span class="muted">{fmt(S.answer, { a: `${letters[q.answer]}. ${txl(q.options, cl)[q.answer]}` })}</span></li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    <section><h2>{S.closeTitle}</h2><ul class="org-list">{(S.close as string[]).map((x) => <li>{x}</li>)}</ul></section>
+    <p class="muted">{ui.orgs.draft}</p>
+  </article>
+  <script is:inline src={printScript}></script>
+</BaseLayout>

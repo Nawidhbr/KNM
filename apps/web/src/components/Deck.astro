@@ -1,0 +1,131 @@
+---
+import type { Text } from "@knm/content";
+import Picture from "./Picture.astro";
+import { LIVE_LOCALES, dirOf, htmlLang, t } from "../i18n";
+import deckScript from "../scripts/deck.js?url";
+import readAloudScript from "../scripts/read-aloud.js?url";
+
+/**
+ * A presentation for a projector or TV (the staff part): slides in Dutch, large, one at a time (scripts/deck.js:
+ * arrows, space, F for full screen, A to reveal an answer). Every Dutch text that has a recording can be heard
+ * (.say-mini, scripts/read-aloud.js). Under the Dutch a translation can be shown, in one of the languages with
+ * pages (the choice is kept in this browser as `deck-tr`).
+ */
+export type Slide =
+  | { kind: "title"; kicker: string; title: string; text?: Text; picture?: string }
+  | { kind: "text"; label: string; text: Text; picture?: string; say?: boolean; big?: boolean }
+  | { kind: "question"; label: string; prompt: Text; options: Record<string, string[] | undefined>; answer: number; explanation: Text }
+  | { kind: "words"; label: string; items: Text[] }
+  | { kind: "dialogue"; label: string; speakers: Text[]; lines: { who: number; text: Text }[] }
+  | { kind: "list"; label: string; items: Text[]; say?: boolean };
+
+interface Props { locale: string; slides: Slide[] }
+const { locale, slides } = Astro.props;
+const ui = t(locale);
+const S = ui.staff;
+const langs = LIVE_LOCALES.filter((c) => c !== "nl");
+const names: Record<string, string> = { en: "English", "fa-af": "دری", ar: "العربية", ti: "ትግርኛ", tr: "Türkçe" };
+const mic = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none"/></svg>';
+const clean = (s: string) => s.replace(/…/g, "").trim();
+const letters = "ABCDEF";
+---
+
+<div class="deck" data-deck data-vars={JSON.stringify({ slide: S.slide })}>
+  <div class="deck-bar">
+    <button type="button" class="btn btn-outline" data-deck-prev>{S.prev}</button>
+    <p class="deck-pos" data-deck-pos aria-live="polite"></p>
+    <button type="button" class="btn btn-red" data-deck-next>{S.next}</button>
+    <label class="deck-tr">
+      <span>{S.trLabel}</span>
+      <select data-deck-tr>
+        <option value="">{S.trNone}</option>
+        {langs.map((c) => <option value={c} lang={htmlLang(c)}>{names[c] ?? c}</option>)}
+      </select>
+    </label>
+    <button type="button" class="btn btn-outline" data-deck-full>{S.full}</button>
+  </div>
+
+  <div class="deck-slides" lang="nl" dir="ltr">
+    {slides.map((s, i) => (
+      <section class={`slide slide-${s.kind}`} data-slide hidden={i > 0} aria-roledescription="slide">
+        {s.kind === "title" ? (
+          <>
+            <p class="slide-kicker">{s.kicker}</p>
+            <p class="slide-title" role="heading" aria-level="2">{s.title}</p>
+            {s.picture && <Picture id={s.picture} class="slide-pic" />}
+            {s.text && <p class="slide-text">{s.text.nl}</p>}
+            {s.text && langs.map((c) => s.text?.[c as "nl"] && <p class="tr" data-tr-lang={c} lang={htmlLang(c)} dir={dirOf(c)}>{s.text[c as "nl"]}</p>)}
+          </>
+        ) : (
+          <p class="slide-label">{s.label}</p>
+        )}
+        {s.kind === "text" && (
+          <div class={s.picture ? "slide-with-pic" : ""}>
+            {s.picture && <Picture id={s.picture} class="slide-pic" />}
+            <div>
+              <p class={s.big ? "slide-text slide-big" : "slide-text"}>
+                {s.text.nl}
+                {s.say && <button type="button" class="say-mini" data-say="nl" data-say-text={s.text.nl} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button>}
+              </p>
+              {langs.map((c) => s.text[c as "nl"] && <p class="tr" data-tr-lang={c} lang={htmlLang(c)} dir={dirOf(c)}>{s.text[c as "nl"]}</p>)}
+            </div>
+          </div>
+        )}
+        {s.kind === "question" && (
+          <div class="slide-q" data-q data-answer={s.answer}>
+            <p class="slide-text">
+              {s.prompt.nl}
+              <button type="button" class="say-mini" data-say="nl" data-say-text={s.prompt.nl} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button>
+            </p>
+            {langs.map((c) => s.prompt[c as "nl"] && <p class="tr" data-tr-lang={c} lang={htmlLang(c)} dir={dirOf(c)}>{s.prompt[c as "nl"]}</p>)}
+            <ol class="slide-options">
+              {(s.options.nl ?? []).map((o, k) => (
+                <li data-option={k}>
+                  <span class="slide-key">{letters[k]}</span>
+                  <span>
+                    {o}
+                    <button type="button" class="say-mini" data-say="nl" data-say-text={o} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button>
+                    {langs.map((c) => s.options[c]?.[k] && <span class="tr" data-tr-lang={c} lang={htmlLang(c)} dir={dirOf(c)}>{s.options[c]![k]}</span>)}
+                  </span>
+                </li>
+              ))}
+            </ol>
+            <button type="button" class="btn btn-outline" data-reveal>{S.reveal}</button>
+            <div class="slide-expl" data-expl hidden>
+              <p>{s.explanation.nl}</p>
+              {langs.map((c) => s.explanation[c as "nl"] && <p class="tr" data-tr-lang={c} lang={htmlLang(c)} dir={dirOf(c)}>{s.explanation[c as "nl"]}</p>)}
+            </div>
+          </div>
+        )}
+        {(s.kind === "words" || s.kind === "list") && (
+          <ul class={s.kind === "words" ? "slide-words" : "slide-list"}>
+            {s.items.map((w) => (
+              <li>
+                <strong>{w.nl}</strong>
+                {(s.kind === "words" || s.say) && <button type="button" class="say-mini" data-say="nl" data-say-text={clean(w.nl)} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button>}
+                {langs.map((c) => w[c as "nl"] && <span class="tr" data-tr-lang={c} lang={htmlLang(c)} dir={dirOf(c)}>{w[c as "nl"]}</span>)}
+              </li>
+            ))}
+          </ul>
+        )}
+        {s.kind === "dialogue" && (
+          <ol class="slide-dialogue">
+            {s.lines.map((l) => (
+              <li data-who={l.who}>
+                <span class="slide-who">{s.speakers[l.who]?.nl}</span>
+                <span>
+                  {l.text.nl}
+                  <button type="button" class="say-mini" data-say="nl" data-say-text={l.text.nl} aria-label={ui.say.listen} hidden><Fragment set:html={mic} /></button>
+                  {langs.map((c) => l.text[c as "nl"] && <span class="tr" data-tr-lang={c} lang={htmlLang(c)} dir={dirOf(c)}>{l.text[c as "nl"]}</span>)}
+                </span>
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+    ))}
+  </div>
+  <p class="muted deck-keys">{S.keys}</p>
+</div>
+<script is:inline src={readAloudScript} data-vars={JSON.stringify(ui.say)}></script>
+<script is:inline src={deckScript}></script>

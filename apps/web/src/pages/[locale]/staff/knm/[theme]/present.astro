@@ -1,0 +1,38 @@
+---
+import BaseLayout from "../../../../../layouts/BaseLayout.astro";
+import StaffLock from "../../../../../components/StaffLock.astro";
+import Deck, { type Slide } from "../../../../../components/Deck.astro";
+import { tx } from "@knm/content";
+import { LIVE_LOCALES, dutchAttrs, fmt, t, untranslated } from "../../../../../i18n";
+import { themes } from "../../../../../lib/course";
+
+/** The presentation of a KNM theme, in Dutch: per lesson the situation (with its drawing), the explanation one paragraph per slide, the questions (answer on demand) and the remember line. */
+export function getStaticPaths() {
+  return LIVE_LOCALES.flatMap((locale) => themes().map((th) => ({ params: { locale, theme: th.id }, props: { th } })));
+}
+const { locale } = Astro.params as { locale: string };
+const { th } = Astro.props;
+const ui = t(locale);
+const S = ui.staff;
+const own = !untranslated(locale, "/staff/");
+const nl = t("nl");
+const slides: Slide[] = [{ kind: "title", kicker: `KNM · ${fmt(nl.study.themeLabel, { n: th.n })}`, title: th.title.nl, text: th.lead }];
+for (const l of th.lessons) {
+  const of = fmt(nl.lesson.of, { n: l.n, m: th.lessons.length });
+  slides.push({ kind: "title", kicker: of, title: l.title.nl, picture: l.picture });
+  slides.push({ kind: "text", label: `${of} · ${nl.lesson.situation}`, text: l.situation, picture: l.picture, say: true });
+  l.body.nl.forEach((p, i) => {
+    const text = Object.fromEntries(Object.entries(l.body).map(([c, list]) => [c, (list as string[] | undefined)?.[i]]).filter(([, v]) => v)) as typeof l.situation;
+    slides.push({ kind: "text", label: `${of} · ${nl.staff.explain} ${i + 1}/${l.body.nl.length}`, text, say: true });
+  });
+  l.quiz.forEach((q, i) => slides.push({ kind: "question", label: `${of} · ${nl.staff.questions} ${i + 1}/${l.quiz.length}`, prompt: q.prompt, options: q.options as Record<string, string[] | undefined>, answer: q.answer, explanation: q.explanation }));
+  slides.push({ kind: "text", label: `${of} · ${nl.lesson.remember}`, text: l.remember, say: true, big: true });
+}
+---
+
+<BaseLayout title={`${S.present}: ${tx(th.title, own ? locale : "nl")}`} description={S.description} path={`/staff/knm/${th.id}/present/`} locale={locale} noindex wide>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/staff/`} {...dutchAttrs(locale, own)}>{S.title}</a> / <a href={`/${locale}/staff/knm/${th.id}/`} {...dutchAttrs(locale, own)}>{tx(th.title, own ? locale : "nl")}</a></p>
+  <h1 class="sr-only" {...dutchAttrs(locale, own)}>{S.present}: {tx(th.title, own ? locale : "nl")}</h1>
+  <StaffLock locale={locale} />
+  <div class="lockable" {...dutchAttrs(locale, own)}><Deck locale={locale} slides={slides} /></div>
+</BaseLayout>

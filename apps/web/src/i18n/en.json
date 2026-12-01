@@ -551,6 +551,10 @@
       {
         "title": "In their own language",
         "text": "Everything in plain Dutch, with the translation beside it as help. English, Dari and Arabic now; Tigrinya and Turkish are in preparation."
+      },
+      {
+        "title": "For staff",
+        "text": "Per theme and per part a session plan to print and a presentation for a projector or TV, with the Dutch voice and a translation underneath."
       }
     ],
     "gainsTitle": "What it brings your organisation",
@@ -571,13 +575,13 @@
     ],
     "docsTitle": "To read and pass on",
     "docs": {
+      "staff": "For staff: session plans and presentations",
       "sheet": "Product sheet (A4, to print)",
       "privacy": "Privacy and data for organisations",
       "a11y": "Accessibility"
     },
     "nextTitle": "In preparation for organisations",
     "next": [
-      "A part for staff: a session plan for each theme, a presentation mode for a projector or TV and an A4 to print",
       "An anonymous monthly overview per location: how many lessons and tests were done, without data about persons"
     ],
     "howTitle": "How it works",
@@ -715,5 +719,64 @@
     "contactTitle": "Want to know more or run a pilot?",
     "contact": "Email {email} or visit {site}.",
     "owner": "A product of AQLI."
+  },
+  "staff": {
+    "title": "For staff",
+    "description": "Session plans and presentations for group sessions on the KNM exam and Wegwijs: per theme and per part, for a projector or TV and to print.",
+    "lead": "A session on a KNM theme or a Wegwijs part, without preparation: the session plan says what to do and for how long, the presentation puts the Dutch large on the projector or TV, with the voice and, if you like, a translation underneath.",
+    "howTitle": "How to run a session",
+    "how": [
+      "Choose a theme or part and open the session plan. Print it if you like.",
+      "Put the presentation on the projector or TV. The arrow keys move on; F makes it full screen.",
+      "Put up your location's QR poster, so that everyone can carry on in the app afterwards."
+    ],
+    "themesTitle": "KNM exam: per theme",
+    "wegwijsTitle": "Wegwijs: per part",
+    "plan": "Session plan",
+    "present": "Presentation",
+    "print": "Print",
+    "lessons": "{n} lessons",
+    "situations": "{n} situations",
+    "planLead": "A session of about {min} minutes. You can also do one lesson or situation at a time.",
+    "prepTitle": "Preparation",
+    "prep": [
+      "Set up the presentation on the projector or TV.",
+      "Put up your location's QR poster, so that everyone has the app on their phone.",
+      "Choose in the presentation whether to show a translation under the Dutch."
+    ],
+    "stepsTitle": "Per lesson",
+    "steps": [
+      "Situation (3 minutes): play the situation and ask: what would you do?",
+      "Explanation (5 minutes): discuss the lesson. Write difficult words on the board.",
+      "Questions (5 minutes): show the questions. Everyone chooses A, B or C with their fingers; then show the answer and the explanation.",
+      "Remember (1 minute): read the remember line aloud together."
+    ],
+    "wwStepsTitle": "Per situation",
+    "wwSteps": [
+      "Words (5 minutes): play each word and say it together.",
+      "Conversation (5 minutes): listen to the conversation together; then two participants read it aloud.",
+      "Role play (10 minutes): in pairs, on one phone with 'Practise together', or the group against the group leader.",
+      "Questions (5 minutes): the questions together, with A, B or C.",
+      "Good to know (2 minutes): discuss the tip."
+    ],
+    "closeTitle": "Closing",
+    "close": [
+      "Afterwards everyone does the lesson or situation themselves in the app.",
+      "Agree who practises together: housemates can test each other and do the role play together."
+    ],
+    "discuss": "To discuss: what would you do? Has this happened to you?",
+    "questions": "Questions",
+    "answer": "Right answer: {a}",
+    "prev": "Previous",
+    "next": "Next",
+    "full": "Full screen",
+    "reveal": "Show the answer",
+    "trLabel": "Translation underneath",
+    "trNone": "None",
+    "keys": "Arrows or space: next slide. F: full screen. A: show the answer.",
+    "explain": "Explanation",
+    "slide": "Slide {n} of {m}",
+    "lockBody": "The staff part comes with your location's licence. Ask about it on the page for organisations.",
+    "lockCta": "For organisations"
   }
 }

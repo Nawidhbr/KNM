@@ -23,7 +23,7 @@ describe("the Tigrinya interface", () => {
   const ti = Object.fromEntries(flat(JSON.parse(readFileSync("src/i18n/ti.json", "utf8"))));
   // Parts shown in Dutch on Tigrinya pages (UNTRANSLATED: their search titles, the pages for organisations and the
   // accessibility statement) are left out on purpose.
-  const untranslated = /^(seo\.\/(topics|news|glossary)\/|orgPrivacy\.|a11y\.|sheet\.)/;
+  const untranslated = /^(seo\.\/(topics|news|glossary)\/|orgPrivacy\.|a11y\.|sheet\.|staff\.)/;
 
   it("has every key of the English one, and no others", () => {
     expect(existsSync("src/i18n/ti.json")).toBe(true);

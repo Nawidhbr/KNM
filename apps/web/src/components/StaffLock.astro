@@ -1,0 +1,17 @@
+---
+import { selling } from "../lib/offer";
+import { t } from "../i18n";
+
+/** While selling is on, the staff part needs access (a location's licence or a purchase), like themes 2–8: data-paywall (head-study.js) shows this instead of the `.lockable` content. */
+interface Props { locale: string }
+const { locale } = Astro.props;
+const ui = t(locale);
+---
+
+{selling() && (
+  <section class="card paywall-note">
+    <p class="eyebrow"><span class="lock-glyph" aria-hidden="true"></span>{ui.buy.lockTitle}</p>
+    <p>{ui.staff.lockBody}</p>
+    <p class="paywall-actions"><a class="btn btn-red" href={`/${locale}/organisations/`}>{ui.staff.lockCta}</a></p>
+  </section>
+)}

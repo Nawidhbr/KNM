@@ -57,8 +57,8 @@ export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar", ...PREVIEW].fi
 /** Locales whose pages may be indexed and named as alternates (not those built for review only). */
 export const PUBLIC_LOCALES: string[] = LIVE_LOCALES.filter((c) => !PREVIEW.has(c));
 
-// Pages for organisations and the accessibility statement are in Dutch and English only for now.
-const ORG_DOCS = ["/organisations/privacy/", "/organisations/sheet/", "/accessibility/"];
+// Pages for organisations, the staff part and the accessibility statement are in Dutch and English only for now.
+const ORG_DOCS = ["/organisations/privacy/", "/organisations/sheet/", "/accessibility/", "/staff/"];
 
 /**
  * Parts of the site whose content is not translated yet into a language: their pages there show the Dutch (marked

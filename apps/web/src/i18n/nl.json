@@ -551,6 +551,10 @@
       {
         "title": "In de eigen taal",
         "text": "Alles in eenvoudig Nederlands, met de vertaling erbij als hulp. Nu Engels, Dari en Arabisch; Tigrinya en Turks zijn in voorbereiding."
+      },
+      {
+        "title": "Voor begeleiders",
+        "text": "Per thema en per deel een draaiboek om te printen en een presentatie voor beamer of tv, met de Nederlandse stem en een vertaling eronder."
       }
     ],
     "gainsTitle": "Wat het uw organisatie oplevert",
@@ -571,13 +575,13 @@
     ],
     "docsTitle": "Om te lezen en door te sturen",
     "docs": {
+      "staff": "Voor begeleiders: draaiboeken en presentaties",
       "sheet": "Productblad (A4, om te printen)",
       "privacy": "Privacy en gegevens voor organisaties",
       "a11y": "Toegankelijkheid"
     },
     "nextTitle": "In voorbereiding voor organisaties",
     "next": [
-      "Een begeleidersdeel: per thema een draaiboek, een presentatiestand voor beamer of tv en een A4 om te printen",
       "Een anoniem maandoverzicht per locatie: hoeveel lessen en toetsen er zijn gedaan, zonder gegevens over personen"
     ],
     "howTitle": "Hoe het werkt",
@@ -715,5 +719,64 @@
     "contactTitle": "Meer weten of een proef?",
     "contact": "Mail {email} of kijk op {site}.",
     "owner": "Een product van AQLI."
+  },
+  "staff": {
+    "title": "Voor begeleiders",
+    "description": "Draaiboeken en presentaties voor groepsbijeenkomsten over het KNM-examen en Wegwijs: per thema en per deel, voor beamer of tv en om te printen.",
+    "lead": "Een bijeenkomst over een KNM-thema of een Wegwijs-deel, zonder voorbereiding: het draaiboek zegt wat je doet en hoe lang, de presentatie zet het Nederlands groot op de beamer of tv, met de stem erbij en desgewenst een vertaling eronder.",
+    "howTitle": "Zo geef je een bijeenkomst",
+    "how": [
+      "Kies een thema of deel en open het draaiboek. Print het als je wilt.",
+      "Zet de presentatie op de beamer of tv. Met de pijltjestoetsen ga je verder; F zet hem op het volledige scherm.",
+      "Hang de QR-poster van je locatie op, zodat iedereen daarna zelf verder kan in de app."
+    ],
+    "themesTitle": "KNM-examen: per thema",
+    "wegwijsTitle": "Wegwijs: per deel",
+    "plan": "Draaiboek",
+    "present": "Presentatie",
+    "print": "Printen",
+    "lessons": "{n} lessen",
+    "situations": "{n} situaties",
+    "planLead": "Een bijeenkomst van ongeveer {min} minuten. Je kunt ook één les of situatie per keer doen.",
+    "prepTitle": "Voorbereiding",
+    "prep": [
+      "Zet de presentatie klaar op de beamer of tv.",
+      "Hang de QR-poster van je locatie op, zodat iedereen de app op zijn telefoon heeft.",
+      "Kies in de presentatie of je een vertaling onder het Nederlands wilt tonen."
+    ],
+    "stepsTitle": "Per les",
+    "steps": [
+      "Situatie (3 minuten): laat de situatie horen en vraag: wat zou jij doen?",
+      "Uitleg (5 minuten): bespreek de les. Schrijf moeilijke woorden op het bord.",
+      "Vragen (5 minuten): toon de vragen. Iedereen kiest A, B of C met zijn vingers; toon dan het antwoord en de uitleg.",
+      "Onthoud (1 minuut): lees de onthoud-zin samen hardop."
+    ],
+    "wwStepsTitle": "Per situatie",
+    "wwSteps": [
+      "Woorden (5 minuten): laat elk woord horen en zeg het samen na.",
+      "Gesprek (5 minuten): luister samen naar het gesprek; daarna lezen twee deelnemers het voor.",
+      "Rollenspel (10 minuten): in tweetallen, op één telefoon met 'Samen oefenen', of de groep tegen de begeleider.",
+      "Vragen (5 minuten): samen de vragen, met A, B of C.",
+      "Goed om te weten (2 minuten): bespreek de tip."
+    ],
+    "closeTitle": "Afsluiting",
+    "close": [
+      "Iedereen maakt de les of situatie daarna zelf in de app.",
+      "Spreek af wie samen oefent: huisgenoten kunnen elkaar overhoren en samen het rollenspel doen."
+    ],
+    "discuss": "Om te bespreken: wat zou jij doen? Heb je dit zelf meegemaakt?",
+    "questions": "Vragen",
+    "answer": "Goed antwoord: {a}",
+    "prev": "Vorige",
+    "next": "Volgende",
+    "full": "Volledig scherm",
+    "reveal": "Toon het antwoord",
+    "trLabel": "Vertaling eronder",
+    "trNone": "Geen",
+    "keys": "Pijltjes of spatie: volgende dia. F: volledig scherm. A: antwoord tonen.",
+    "explain": "Uitleg",
+    "slide": "Dia {n} van {m}",
+    "lockBody": "Het begeleidersdeel hoort bij de licentie van uw locatie. Vraag ernaar via de pagina voor organisaties.",
+    "lockCta": "Voor organisaties"
   }
 }

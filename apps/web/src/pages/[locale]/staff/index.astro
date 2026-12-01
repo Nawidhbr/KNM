@@ -1,0 +1,59 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import StaffLock from "../../../components/StaffLock.astro";
+import { tx } from "@knm/content";
+import { dutchAttrs, fmt, localePaths, t, untranslated } from "../../../i18n";
+import { themes } from "../../../lib/course";
+import { units } from "../../../lib/wegwijs";
+
+/**
+ * The staff part (for group sessions at COA locations, municipalities, language schools): per KNM theme and per
+ * Wegwijs part a session plan (to print) and a presentation (components/Deck.astro). Not indexed. Dutch and English;
+ * the other languages show the Dutch (UNTRANSLATED). While selling is on it needs access (StaffLock).
+ */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const S = ui.staff;
+const own = !untranslated(locale, "/staff/");
+const cl = own ? locale : "nl";
+---
+
+<BaseLayout title={S.title} description={S.description} path="/staff/" locale={locale} noindex>
+  <p class="crumbs"><a href={`/${locale}/`}>{ui.nav.home}</a> / <a href={`/${locale}/organisations/`}>{ui.orgs.footer}</a> / <span {...dutchAttrs(locale, own)}>{S.title}</span></p>
+  <StaffLock locale={locale} />
+  <div class="lockable staff" {...dutchAttrs(locale, own)}>
+    <header class="study-head">
+      <h1>{S.title}</h1>
+      <p class="lead">{S.lead}</p>
+    </header>
+    <section class="card">
+      <h2>{S.howTitle}</h2>
+      <ol class="org-list">{(S.how as string[]).map((x) => <li>{x}</li>)}</ol>
+    </section>
+    <h2>{S.themesTitle}</h2>
+    <ul class="staff-list">
+      {themes().map((th) => (
+        <li class="card">
+          <p class="u-m0"><strong>{th.n}. {tx(th.title, cl)}</strong> <span class="muted">{fmt(S.lessons, { n: th.lessons.length })}</span></p>
+          <p class="staff-links u-m0">
+            <a class="btn btn-outline" href={`/${locale}/staff/knm/${th.id}/`}>{S.plan}</a>
+            <a class="btn btn-red" href={`/${locale}/staff/knm/${th.id}/present/`}>{S.present}</a>
+          </p>
+        </li>
+      ))}
+    </ul>
+    <h2>{S.wegwijsTitle}</h2>
+    <ul class="staff-list">
+      {units().map((u) => (
+        <li class="card">
+          <p class="u-m0"><strong>{u.n}. {tx(u.title, cl)}</strong> <span class="muted">{fmt(S.situations, { n: u.situations.length })}</span></p>
+          <p class="staff-links u-m0">
+            <a class="btn btn-outline" href={`/${locale}/staff/wegwijs/${u.id}/`}>{S.plan}</a>
+            <a class="btn btn-red" href={`/${locale}/staff/wegwijs/${u.id}/present/`}>{S.present}</a>
+          </p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>
