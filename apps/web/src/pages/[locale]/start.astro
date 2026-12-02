@@ -64,6 +64,7 @@ const texts = Object.fromEntries(["checking", "welcome", "renews", "invalid", "u
       <p>{S.installText}</p>
       <button type="button" class="btn btn-red install-btn" data-install>{ui.header.install}</button>
       <p class="muted install-help" hidden data-ios={ui.header.installIos} data-other={ui.header.installOther}></p>
+      <p class="u-m0"><a href={`/${locale}/download/`}>{ui.download.menu} <span class="arr" aria-hidden="true">→</span></a></p>
     </section>
   </div>
   <script is:inline src={startScript}></script>

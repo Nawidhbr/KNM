@@ -778,5 +778,25 @@
     "slide": "Dia {n} van {m}",
     "lockBody": "Het begeleidersdeel hoort bij de licentie van uw locatie. Vraag ernaar via de pagina voor organisaties.",
     "lockCta": "Voor organisaties"
+  },
+  "download": {
+    "title": "Alles op je telefoon",
+    "description": "Zet alle lessen en Wegwijs op je telefoon, dan werken ze ook zonder internet.",
+    "lead": "Zet alle lessen en Wegwijs op je telefoon. Dan werken ze ook zonder internet, bijvoorbeeld als de wifi in de opvang slecht is. Doe dit als je wifi hebt.",
+    "pages": "Lessen en Wegwijs: {n} van {m} pagina's",
+    "audio": "Geluid: {n} van {m} opnames",
+    "withAudio": "Ook het geluid ({size})",
+    "start": "Downloaden",
+    "busyPages": "Lessen… {n} van {m}",
+    "busyAudio": "Geluid… {n} van {m}",
+    "progress": "Voortgang",
+    "done": "Klaar! Alles staat op je telefoon.",
+    "doneNoAudio": "Klaar! De lessen staan op je telefoon. Het geluid werkt alleen met internet.",
+    "failed": "Niet alles is gelukt. Probeer het nog een keer; wat al binnen is, blijft bewaard.",
+    "offline": "Je hebt nu geen internet. Probeer het opnieuw als je wifi hebt.",
+    "unsupported": "Deze browser kan de lessen niet bewaren. Open de site in Chrome, Safari of Edge.",
+    "waiting": "Even geduld, de app wordt klaargezet. Laad de pagina opnieuw als dit lang duurt.",
+    "iphone": "Op een iPhone of iPad blijft alles alleen bewaard als je de app op je beginscherm zet.",
+    "menu": "Alles downloaden"
   }
 }

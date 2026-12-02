@@ -1,0 +1,38 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { localePaths, t } from "../../i18n";
+import { audioFiles } from "../../lib/audio-list";
+import downloadScript from "../../scripts/download.js?url";
+
+/**
+ * Everything on the phone: asks the service worker (pages/sw.js.ts) to save every page of this language now, and if
+ * chosen the Dutch recordings (lib/audio-list.ts, /<locale>/audio.json), with progress and what is saved already.
+ * Not indexed.
+ */
+export const getStaticPaths = localePaths;
+const { locale } = Astro.params as { locale: string };
+const ui = t(locale);
+const D = ui.download;
+const mb = (audioFiles(locale).bytes / 1e6).toFixed(0);
+---
+
+<BaseLayout title={D.title} description={D.description} path="/download/" locale={locale} noindex>
+  <div class="download" data-download data-vars={JSON.stringify({ locale, texts: D })}>
+    <header class="study-head">
+      <h1>{D.title}</h1>
+      <p class="lead">{D.lead}</p>
+    </header>
+    <section class="card">
+      <ul class="download-status">
+        <li data-st-pages></li>
+        <li data-st-audio></li>
+      </ul>
+      <label class="download-audio"><input type="checkbox" data-with-audio checked /> {D.withAudio.replace("{size}", `\u2066${mb} MB\u2069`)}</label>
+      <p><button type="button" class="btn btn-red" data-start disabled>{D.start}</button></p>
+      <progress data-progress max="1" value="0" aria-label={D.progress} hidden></progress>
+      <p class="unlock-status" data-msg role="status" aria-live="polite" hidden></p>
+    </section>
+    <p class="muted" data-iphone hidden>{D.iphone}</p>
+  </div>
+  <script is:inline src={downloadScript}></script>
+</BaseLayout>

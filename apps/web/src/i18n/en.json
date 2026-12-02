@@ -778,5 +778,25 @@
     "slide": "Slide {n} of {m}",
     "lockBody": "The staff part comes with your location's licence. Ask about it on the page for organisations.",
     "lockCta": "For organisations"
+  },
+  "download": {
+    "title": "Everything on your phone",
+    "description": "Put all lessons and Wegwijs on your phone, so they also work without internet.",
+    "lead": "Put all lessons and Wegwijs on your phone. Then they also work without internet, for example when the wifi at the reception centre is poor. Do this while you have wifi.",
+    "pages": "Lessons and Wegwijs: {n} of {m} pages",
+    "audio": "Sound: {n} of {m} recordings",
+    "withAudio": "The sound too ({size})",
+    "start": "Download",
+    "busyPages": "Lessons… {n} of {m}",
+    "busyAudio": "Sound… {n} of {m}",
+    "progress": "Progress",
+    "done": "Done! Everything is on your phone.",
+    "doneNoAudio": "Done! The lessons are on your phone. The sound only works with internet.",
+    "failed": "Not everything worked. Try again; what is already in stays saved.",
+    "offline": "You have no internet now. Try again when you have wifi.",
+    "unsupported": "This browser cannot keep the lessons. Open the site in Chrome, Safari or Edge.",
+    "waiting": "One moment, the app is being prepared. Reload the page if this takes long.",
+    "iphone": "On an iPhone or iPad everything is only kept if you put the app on your home screen.",
+    "menu": "Download everything"
   }
 }
