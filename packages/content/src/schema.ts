@@ -211,6 +211,20 @@ export const Topic = z.object({
 });
 export type Topic = z.infer<typeof Topic>;
 
+/**
+ * A page of the knowledge base in one more language (i18n/<code>/topics/<slug>.json): the same sections, each with as
+ * many paragraphs as the Dutch. Merged into the page's text fields at validation, like HelpTheme; a draft until a
+ * speaker of the language has checked it (`checked`).
+ */
+export const TopicTranslation = z.object({
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  title: str,
+  summary: str,
+  checked: z.object({ by: str, date: Day }).optional(),
+  sections: z.array(z.object({ heading: str, paragraphs: strs })).min(1),
+});
+export type TopicTranslation = z.infer<typeof TopicTranslation>;
+
 /** A word explanation for the pop-ups: the forms as they occur in the text, a plain word or short explanation. */
 export const GlossaryEntry = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
@@ -234,6 +248,10 @@ export const NewsItem = z.object({
 });
 export type NewsItem = z.infer<typeof NewsItem>;
 export const News = z.object({ items: z.array(NewsItem) });
+
+/** The news in one more language (i18n/<code>/news.json): per item, by its id, the headline and the gist. */
+export const NewsTranslation = z.object({ items: z.array(z.object({ id: z.string().regex(/^[a-z0-9-]+$/), headline: str, gist: str })) });
+export type NewsTranslation = z.infer<typeof NewsTranslation>;
 
 /** Reviews given by a qualified teacher: key "<theme>-<n>" for a lesson or "topic:<slug>" for a page. */
 export const Reviews = z.record(z.string(), z.object({ by: z.string().min(1), date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) }));

@@ -66,8 +66,8 @@ const ORG_DOCS = ["/organisations/privacy/", "/organisations/sheet/", "/accessib
  * in astro.config.mjs). Remove a part once its content is translated.
  */
 export const UNTRANSLATED: Record<string, string[]> = {
-  "fa-af": ["/topics/", "/news/", "/glossary/", ...ORG_DOCS],
-  ar: ["/topics/", "/news/", "/glossary/", ...ORG_DOCS],
+  "fa-af": ["/glossary/", ...ORG_DOCS],
+  ar: ["/glossary/", ...ORG_DOCS],
   ti: ["/topics/", "/news/", "/glossary/", ...ORG_DOCS],
 };
 export const untranslated = (locale: string, path: string) => (UNTRANSLATED[locale] ?? []).some((p) => path.startsWith(p));

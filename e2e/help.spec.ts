@@ -91,17 +91,35 @@ test("the Dari pages are right to left, with the Dutch original folded under eac
 });
 
 test("parts not translated into Dari show the Dutch, point to the Dutch page and stay out of the sitemap", async ({ page, request }) => {
-  await page.goto("/fa-af/topics/digid/");
-  await expect(page.locator("h1")).toHaveAttribute("lang", "nl");
-  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/nl\/topics\/digid\/$/);
+  await page.goto("/fa-af/glossary/");
+  await expect(page.locator(".word-list")).toHaveAttribute("lang", "nl");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/nl\/glossary\/$/);
   await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
-  await page.goto("/nl/topics/digid/");
+  await page.goto("/nl/glossary/");
   await expect(page.locator('link[rel="alternate"][hreflang="fa-af"]')).toHaveCount(0);
   await page.goto("/nl/study/werk-en-inkomen/1/");
   await expect(page.locator('link[rel="alternate"][hreflang="fa-af"]')).toHaveCount(1);
   const sitemap = await (await request.get("/sitemap-0.xml")).text();
   expect(sitemap).toContain("/fa-af/study/werk-en-inkomen/1/");
-  expect(sitemap).not.toContain("/fa-af/topics/");
+  expect(sitemap).not.toContain("/fa-af/glossary/");
+});
+
+test("the knowledge base and the news are translated into Dari and Arabic: their own pages, right to left", async ({ page, request }) => {
+  for (const [code, word] of [["fa-af", "هویت دیجیتال"], ["ar", "هويتك الرقمية"]]) {
+    await page.goto(`/${code}/topics/digid/`);
+    await expect(page.locator("h1")).not.toHaveAttribute("lang", "nl");
+    await expect(page.locator(".topic-body")).toContainText(word);
+    await expect(page.locator(".topic-body")).not.toHaveAttribute("dir", "ltr");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", new RegExp(`/${code}/topics/digid/$`));
+    await expect(page.locator('link[rel="alternate"][hreflang="nl"]')).toHaveCount(1);
+    await page.goto(`/${code}/news/`);
+    await expect(page.locator(".news-list h2").first()).not.toHaveAttribute("lang", "nl");
+  }
+  await page.goto("/nl/topics/digid/");
+  await expect(page.locator('link[rel="alternate"][hreflang="ar"]')).toHaveCount(1);
+  const sitemap = await (await request.get("/sitemap-0.xml")).text();
+  expect(sitemap).toContain("/fa-af/topics/digid/");
+  expect(sitemap).toContain("/ar/news/");
 });
 
 test("Arabic is a second help language: on its own, right to left, and both can be on", async ({ page }) => {

@@ -6,7 +6,7 @@
  */
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { Eindtermen, Glossary, HELP_LANGS, HelpTheme, LOCALES, News, Reviews, Theme, ThemeIndex, Topic, WegwijsTranslation, WegwijsUnit } from "../src/schema.ts";
+import { Eindtermen, Glossary, HELP_LANGS, HelpTheme, LOCALES, News, NewsTranslation, Reviews, Theme, ThemeIndex, Topic, TopicTranslation, WegwijsTranslation, WegwijsUnit } from "../src/schema.ts";
 import { RTL_LANGS, isolate } from "../src/bidi.ts";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -82,6 +82,29 @@ for (const { f, t } of topics) {
   if (`${t.slug}.json` !== f) fail(`topics/${f}`, `slug ${t.slug} does not match the file name`);
   if (t.theme && !themeIds.has(t.theme)) fail(`topics/${f}`, `theme ${t.theme} is not in themes/index.json`);
   for (const c of t.eindtermen) if (!knownCode(c)) fail(`topics/${f}`, `${c} is not in the eindtermen`);
+}
+// The knowledge base in more languages (i18n/<code>/topics/<slug>.json): merged into the page, as many sections and
+// paragraphs as the Dutch; right-to-left texts get their isolates (src/bidi.ts).
+const topicCount: Record<string, number> = {};
+for (const code of HELP_LANGS) {
+  const dir = join(root, "i18n", code, "topics");
+  if (!existsSync(dir)) continue;
+  const iso = RTL_LANGS.includes(code) ? isolate : (s: string) => s;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+    const where = `i18n/${code}/topics/${f}`;
+    const tr = parse(TopicTranslation, read(where), where);
+    if (!tr) continue;
+    const t = topics.find((x) => x.t.slug === tr.slug)?.t;
+    if (!t) { fail(where, `page ${tr.slug} does not exist`); continue; }
+    if (`${tr.slug}.json` !== f) fail(where, `slug ${tr.slug} does not match the file name`);
+    if (tr.sections.length !== t.sections.length) { fail(where, `${tr.sections.length} section(s), the Dutch has ${t.sections.length}`); continue; }
+    const bad = tr.sections.findIndex((s, k) => s.paragraphs.length !== t.sections[k].paragraphs.nl.length);
+    if (bad >= 0) { fail(where, `section ${bad + 1}: ${tr.sections[bad].paragraphs.length} paragraph(s), the Dutch has ${t.sections[bad].paragraphs.nl.length}`); continue; }
+    t.title[code] = iso(tr.title);
+    t.summary[code] = iso(tr.summary);
+    tr.sections.forEach((s, k) => { t.sections[k].heading[code] = iso(s.heading); t.sections[k].paragraphs[code] = s.paragraphs.map(iso); });
+    topicCount[code] = (topicCount[code] ?? 0) + 1;
+  }
 }
 
 // Word explanations, per language.
@@ -234,6 +257,19 @@ wegwijs.forEach(({ f, u }, i) => {
 });
 
 const news = parse(News, read("news.json"), "news.json");
+// The news in more languages (i18n/<code>/news.json), merged by id.
+for (const code of HELP_LANGS) {
+  const where = `i18n/${code}/news.json`;
+  if (!news || !existsSync(join(root, where))) continue;
+  const tr = parse(NewsTranslation, read(where), where);
+  const iso = RTL_LANGS.includes(code) ? isolate : (s: string) => s;
+  for (const ti of tr?.items ?? []) {
+    const n = news.items.find((x) => x.id === ti.id);
+    if (!n) { fail(where, `item ${ti.id} is not in news.json`); continue; }
+    n.headline[code] = iso(ti.headline);
+    n.gist[code] = iso(ti.gist);
+  }
+}
 const reviews = parse(Reviews, read("reviews.json"), "reviews.json") ?? {};
 for (const k of Object.keys(reviews)) {
   const ok = k.startsWith("topic:") ? topicSlugs.has(k.slice(6)) : lessonKeys.has(k);
@@ -274,3 +310,4 @@ const covered = coverage.filter((c) => c.questions > 0).length;
 console.log(`Content OK: ${themes.length} course(s), ${lessonCount} lessons, ${questionIds.size} questions, ${topics.length} topics; ${covered} of ${coverage.length} eindtermen tested.`);
 if (wegwijs.length) console.log(`Wegwijs: ${wegwijs.length} unit(s), ${situationCount} situations.`);
 for (const [code, c] of Object.entries(helpCount)) if (c.lessons) console.log(`Help translation ${code}: ${c.lessons} of ${lessonCount} lessons (${c.checked} checked).`);
+for (const [code, n] of Object.entries(topicCount)) console.log(`Knowledge base ${code}: ${n} of ${topics.length} pages.`);
