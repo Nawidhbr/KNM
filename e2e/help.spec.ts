@@ -91,17 +91,32 @@ test("the Dari pages are right to left, with the Dutch original folded under eac
 });
 
 test("parts not translated into Dari show the Dutch, point to the Dutch page and stay out of the sitemap", async ({ page, request }) => {
-  await page.goto("/fa-af/glossary/");
-  await expect(page.locator(".word-list")).toHaveAttribute("lang", "nl");
-  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/nl\/glossary\/$/);
+  await page.goto("/fa-af/organisations/privacy/");
+  await expect(page.locator(".text-page")).toHaveAttribute("lang", "nl");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/nl\/organisations\/privacy\/$/);
   await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
-  await page.goto("/nl/glossary/");
+  await page.goto("/nl/organisations/privacy/");
   await expect(page.locator('link[rel="alternate"][hreflang="fa-af"]')).toHaveCount(0);
   await page.goto("/nl/study/werk-en-inkomen/1/");
   await expect(page.locator('link[rel="alternate"][hreflang="fa-af"]')).toHaveCount(1);
   const sitemap = await (await request.get("/sitemap-0.xml")).text();
   expect(sitemap).toContain("/fa-af/study/werk-en-inkomen/1/");
-  expect(sitemap).not.toContain("/fa-af/glossary/");
+  expect(sitemap).not.toContain("/fa-af/organisations/privacy/");
+});
+
+test("the word list in Dari and Arabic: the Dutch words of the exam, explained in the language, and their pop-ups", async ({ page, request }) => {
+  for (const [code, word] of [["fa-af", "کمک مالی اضافی"], ["ar", "البدل"]]) {
+    await page.goto(`/${code}/glossary/`);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", new RegExp(`/${code}/glossary/$`));
+    const toeslag = page.locator("#toeslag");
+    await expect(toeslag.locator('dt bdi[lang="nl"]')).toHaveText("toeslag");
+    await expect(toeslag.locator("dd")).toContainText(word);
+    await page.goto(`/${code}/topics/toeslagen/`);
+    await page.locator("button.gloss", { hasText: "kinderbijslag" }).click();
+    await expect(page.locator("#gloss-plain")).toContainText(code === "ar" ? "إعانة الأطفال" : "پول اطفال");
+  }
+  const sitemap = await (await request.get("/sitemap-0.xml")).text();
+  expect(sitemap).toContain("/ar/glossary/");
 });
 
 test("the knowledge base and the news are translated into Dari and Arabic: their own pages, right to left", async ({ page, request }) => {

@@ -10,7 +10,11 @@ const ui = t(locale);
 const G = ui.glossary;
 // A language without its own word list shows the Dutch one (the words of the exam), marked as Dutch.
 const own = getGlossary(locale).entries.length > 0;
-const words = [...getGlossary(own ? locale : "nl").entries].sort((a, b) => a.forms[0].localeCompare(b.forms[0], locale, { sensitivity: "base" }));
+const list = getGlossary(own ? locale : "nl");
+// Dari and Arabic explain the Dutch words of the exam: the words stay Dutch (formsLang), the explanation is theirs.
+const wordLang = list.formsLang ?? (own ? locale : "nl");
+const wordAttrs = wordLang !== locale ? { lang: wordLang } : {};
+const words = [...list.entries].sort((a, b) => a.forms[0].localeCompare(b.forms[0], wordLang, { sensitivity: "base" }));
 ---
 
 <BaseLayout title={G.title} description={G.description} path="/glossary/" locale={locale}>
@@ -20,7 +24,7 @@ const words = [...getGlossary(own ? locale : "nl").entries].sort((a, b) => a.for
   <dl class="word-list" {...dutchAttrs(locale, own)}>
     {words.map((w) => (
       <div id={w.id}>
-        <dt>{w.forms[0]}</dt>
+        <dt><bdi {...(own ? wordAttrs : {})}>{w.forms[0]}</bdi></dt>
         <dd>{w.plain}{w.topic && <> · <a href={`/${locale}/topics/${w.topic}/`}>{G.topicLink}</a></>}</dd>
       </div>
     ))}

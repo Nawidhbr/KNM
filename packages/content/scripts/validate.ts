@@ -6,7 +6,7 @@
  */
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { Eindtermen, Glossary, HELP_LANGS, HelpTheme, LOCALES, News, NewsTranslation, Reviews, Theme, ThemeIndex, Topic, TopicTranslation, WegwijsTranslation, WegwijsUnit } from "../src/schema.ts";
+import { Eindtermen, Glossary, GlossaryTranslation, HELP_LANGS, HelpTheme, LOCALES, News, NewsTranslation, Reviews, Theme, ThemeIndex, Topic, TopicTranslation, WegwijsTranslation, WegwijsUnit } from "../src/schema.ts";
 import { RTL_LANGS, isolate } from "../src/bidi.ts";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -121,6 +121,27 @@ for (const loc of LOCALES) {
     if (e.topic && !topicSlugs.has(e.topic)) fail(p, `${e.id}: topic ${e.topic} does not exist`);
   }
   glossary[loc] = g;
+}
+// The Dutch word list explained in more languages (i18n/<code>/glossary.json): complete, the words kept in Dutch.
+for (const code of HELP_LANGS) {
+  const where = `i18n/${code}/glossary.json`;
+  const nlg = glossary.nl as Glossary | undefined;
+  if (!nlg || !existsSync(join(root, where))) continue;
+  const tr = parse(GlossaryTranslation, read(where), where);
+  if (!tr) continue;
+  const iso = RTL_LANGS.includes(code) ? isolate : (s: string) => s;
+  const byId = new Map(tr.entries.map((e) => [e.id, e]));
+  for (const e of tr.entries) if (!nlg.entries.some((x) => x.id === e.id)) fail(where, `${e.id} is not in glossary/nl.json`);
+  const missing = nlg.entries.filter((e) => !byId.has(e.id)).map((e) => e.id);
+  if (missing.length) fail(where, `no explanation for ${missing.join(", ")}`);
+  glossary[code] = {
+    formsLang: "nl",
+    entries: nlg.entries.map((e) => {
+      const t = byId.get(e.id);
+      const { note: _, ...rest } = e;
+      return { ...rest, plain: iso(t?.plain ?? e.plain), ...(t?.note ? { note: iso(t.note) } : {}) };
+    }),
+  };
 }
 
 // Help translations (i18n/<code>/themes/<theme>.json): every lesson and question must exist, and a translated lesson
@@ -311,3 +332,4 @@ console.log(`Content OK: ${themes.length} course(s), ${lessonCount} lessons, ${q
 if (wegwijs.length) console.log(`Wegwijs: ${wegwijs.length} unit(s), ${situationCount} situations.`);
 for (const [code, c] of Object.entries(helpCount)) if (c.lessons) console.log(`Help translation ${code}: ${c.lessons} of ${lessonCount} lessons (${c.checked} checked).`);
 for (const [code, n] of Object.entries(topicCount)) console.log(`Knowledge base ${code}: ${n} of ${topics.length} pages.`);
+for (const code of HELP_LANGS) { const g = glossary[code] as Glossary | undefined; if (g?.formsLang) console.log(`Word list ${code}: ${g.entries.length} Dutch words explained.`); }

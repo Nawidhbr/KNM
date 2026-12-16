@@ -235,8 +235,19 @@ export const GlossaryEntry = z.object({
   topic: z.string().optional(),
 });
 export type GlossaryEntry = z.infer<typeof GlossaryEntry>;
-export const Glossary = z.object({ entries: z.array(GlossaryEntry) });
+/** `formsLang`: the language of the forms where it is not the list's own (the Dutch exam words, explained in Dari). */
+export const Glossary = z.object({ formsLang: z.string().optional(), entries: z.array(GlossaryEntry) });
 export type Glossary = z.infer<typeof Glossary>;
+/**
+ * The Dutch word list explained in one more language (i18n/<code>/glossary.json): per Dutch word, by its id, the
+ * explanation in that language. The words stay Dutch (the exam is in Dutch), so in the lessons of that language the
+ * Dutch words in brackets open the explanation. Every word of the Dutch list has one; a draft until checked.
+ */
+export const GlossaryTranslation = z.object({
+  checked: z.object({ by: str, date: Day }).optional(),
+  entries: z.array(z.object({ id: z.string().regex(/^[a-z0-9-]+$/), plain: str, note: str.optional() })),
+});
+export type GlossaryTranslation = z.infer<typeof GlossaryTranslation>;
 
 /** "What is changing": changes in the rules of inburgering and the exam, each with its official source. */
 export const NewsItem = z.object({

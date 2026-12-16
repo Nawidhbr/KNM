@@ -32,7 +32,7 @@ export const getTopics = (): Topic[] => topicData as Topic[];
 export const getTopic = (slug: string): Topic | undefined => getTopics().find((t) => t.slug === slug);
 
 /** The word explanations of one language (empty when it has none). */
-export const getGlossary = (locale: string): { entries: GlossaryEntry[] } => (glossaryData as Record<string, { entries: GlossaryEntry[] }>)[locale] ?? { entries: [] };
+export const getGlossary = (locale: string): { formsLang?: string; entries: GlossaryEntry[] } => (glossaryData as Record<string, { formsLang?: string; entries: GlossaryEntry[] }>)[locale] ?? { entries: [] };
 
 /** What is changing, newest first. */
 export const getNews = (): NewsItem[] => newsData as NewsItem[];
