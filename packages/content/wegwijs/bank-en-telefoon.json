@@ -1,0 +1,1088 @@
+{
+  "id": "bank-en-telefoon",
+  "n": 10,
+  "title": {
+    "nl": "Bank en telefoon",
+    "en": "Bank and phone",
+    "fa-af": "بانک و تلیفون"
+  },
+  "lead": {
+    "nl": "Een bankrekening openen, je pas laten blokkeren, nepberichten herkennen en een telefoonabonnement kiezen.",
+    "en": "Opening a bank account, blocking your card, recognising fake messages and choosing a phone plan.",
+    "fa-af": "باز کردن حساب بانکی، مسدود کردن کارت، شناختن پیام‌های جعلی و انتخاب اشتراک تلیفون."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": {
+        "nl": "Een bankrekening openen",
+        "en": "Opening a bank account",
+        "fa-af": "باز کردن حساب بانکی"
+      },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt een bankrekening openen en vragen wat je daarvoor nodig hebt.",
+        "en": "You can open a bank account and ask what you need for it.",
+        "fa-af": "می‌توانید یک حساب بانکی باز کنید و بپرسید برای آن به چه چیزی نیاز دارید."
+      },
+      "picture": "idcard",
+      "speakers": [
+        {
+          "nl": "Medewerker bank",
+          "en": "Bank employee",
+          "fa-af": "کارمند بانک"
+        },
+        {
+          "nl": "Ahmad",
+          "en": "Ahmad",
+          "fa-af": "احمد"
+        }
+      ],
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "the bank",
+          "fa-af": "بانک"
+        },
+        {
+          "nl": "de bankrekening",
+          "en": "the bank account",
+          "fa-af": "حساب بانکی"
+        },
+        {
+          "nl": "de bankpas",
+          "en": "the bank card",
+          "fa-af": "کارت بانکی"
+        },
+        {
+          "nl": "de pincode",
+          "en": "the PIN",
+          "fa-af": "رمز کارت (پین‌کود)"
+        },
+        {
+          "nl": "het identiteitsbewijs",
+          "en": "the proof of identity",
+          "fa-af": "سند هویت"
+        },
+        {
+          "nl": "het burgerservicenummer (BSN)",
+          "en": "the citizen service number (BSN)",
+          "fa-af": "شمارۀ خدمات شهروندی (BSN)"
+        },
+        {
+          "nl": "geheim",
+          "en": "secret",
+          "fa-af": "مخفی"
+        },
+        {
+          "nl": "per maand",
+          "en": "per month",
+          "fa-af": "در هر ماه"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 1,
+          "text": {
+            "nl": "Goedemiddag. Ik wil graag een bankrekening openen.",
+            "en": "Good afternoon. I'd like to open a bank account.",
+            "fa-af": "روز بخیر. می‌خواهم یک حساب بانکی باز کنم."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Goedemiddag. Dat kan. Heeft u een identiteitsbewijs bij u?",
+            "en": "Good afternoon. That's possible. Do you have proof of identity with you?",
+            "fa-af": "روز بخیر. ممکن است. سند هویت با خود دارید؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Ja, hier is mijn verblijfsdocument.",
+            "en": "Yes, here is my residence document.",
+            "fa-af": "بلی، این سند اقامت من است."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Dank u. Wat is uw burgerservicenummer?",
+            "en": "Thank you. What is your citizen service number?",
+            "fa-af": "تشکر. شمارۀ خدمات شهروندی شما چند است؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Dat staat op deze brief van de gemeente.",
+            "en": "It's on this letter from the municipality.",
+            "fa-af": "روی این نامۀ شاروالی نوشته شده است."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Prima. U krijgt uw bankpas over een paar dagen thuis. De pincode komt in een aparte brief.",
+            "en": "Fine. You'll get your bank card at home in a few days. The PIN comes in a separate letter.",
+            "fa-af": "خوب. کارت بانکی شما چند روز بعد به خانه می‌آید. رمز کارت در یک نامۀ جداگانه می‌آید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Moet ik iets betalen?",
+            "en": "Do I have to pay anything?",
+            "fa-af": "آیا باید چیزی بپردازم؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Voor de rekening betaalt u een klein bedrag per maand.",
+            "en": "For the account you pay a small amount per month.",
+            "fa-af": "برای حساب، هر ماه مبلغ کمی می‌پردازید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "En wat doe ik met de pincode?",
+            "en": "And what do I do with the PIN?",
+            "fa-af": "و با رمز کارت چه کنم؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Onthoud hem goed. Uw pincode is geheim: vertel hem aan niemand.",
+            "en": "Remember it well. Your PIN is secret: tell it to no one.",
+            "fa-af": "آن را خوب به یاد بسپارید. رمز کارت شما مخفی است: آن را به هیچ کس نگویید."
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Ik wil een bankrekening openen.",
+          "en": "I want to open a bank account.",
+          "fa-af": "می‌خواهم یک حساب بانکی باز کنم."
+        },
+        {
+          "nl": "Wat moet ik meenemen?",
+          "en": "What do I need to bring?",
+          "fa-af": "چه چیزی باید با خود بیاورم؟"
+        },
+        {
+          "nl": "Wat kost dat per maand?",
+          "en": "What does that cost per month?",
+          "fa-af": "این در هر ماه چند است؟"
+        },
+        {
+          "nl": "Kunt u dat langzaam herhalen?",
+          "en": "Could you repeat that slowly?",
+          "fa-af": "می‌توانید آن را آهسته تکرار کنید؟"
+        }
+      ],
+      "tip": {
+        "nl": "Voor loon, een uitkering of toeslagen heb je een Nederlandse bankrekening nodig. Neem een geldig identiteitsbewijs mee, bijvoorbeeld je verblijfsdocument, en je burgerservicenummer (BSN). Iedereen die rechtmatig in Nederland woont, heeft recht op een eenvoudige betaalrekening: de basisbetaalrekening. Je pincode is geheim: schrijf hem niet op je pas en geef hem aan niemand.",
+        "en": "For wages, benefits or allowances you need a Dutch bank account. Bring valid proof of identity, such as your residence document, and your citizen service number (BSN). Everyone who lives in the Netherlands lawfully has the right to a simple payment account: the basic payment account. Your PIN is secret: don't write it on your card and never give it to anyone.",
+        "fa-af": "برای معاش، کمک‌هزینه یا کمک‌های مالی اضافی (toeslagen) به یک حساب بانکی هالندی نیاز دارید. یک سند هویت معتبر، مثلاً سند اقامت، و شمارۀ خدمات شهروندی (BSN) خود را با خود ببرید. هر کسی که به‌طور قانونی در هالند زندگی می‌کند، حق یک حساب پرداخت ساده را دارد: حساب پرداخت پایه (basisbetaalrekening). رمز کارت شما مخفی است: آن را روی کارت ننویسید و به هیچ کس ندهید."
+      },
+      "knm": ["instanties-5", "instanties-6"],
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-1-1",
+          "prompt": {
+            "nl": "Wat neem je mee als je een bankrekening opent?",
+            "en": "What do you bring when you open a bank account?",
+            "fa-af": "وقتی حساب بانکی باز می‌کنید، چه چیزی با خود می‌برید؟"
+          },
+          "options": {
+            "nl": [
+              "Een geldig identiteitsbewijs.",
+              "Je diploma.",
+              "Een foto van je huis."
+            ],
+            "en": [
+              "Valid proof of identity.",
+              "Your diploma.",
+              "A photo of your house."
+            ],
+            "fa-af": ["یک سند هویت معتبر.", "دیپلوم خود.", "عکسی از خانۀ خود."]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "De bank wil zien wie je bent. Neem ook je BSN mee.",
+            "en": "The bank wants to see who you are. Bring your BSN too.",
+            "fa-af": "بانک می‌خواهد ببیند شما کی هستید. شمارۀ BSN خود را هم ببرید."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-2",
+          "prompt": {
+            "nl": "De medewerker vraagt: \"Wat is uw burgerservicenummer?\" Wat zeg je?",
+            "en": "The employee asks: \"What is your citizen service number?\" What do you say?",
+            "fa-af": "کارمند می‌پرسد: «شمارۀ خدمات شهروندی شما چند است؟» چه می‌گویید؟"
+          },
+          "options": {
+            "nl": [
+              "Dat staat op deze brief.",
+              "Ik woon in Utrecht.",
+              "Mijn pincode is 1234."
+            ],
+            "en": [
+              "Dat staat op deze brief. (It's on this letter.)",
+              "Ik woon in Utrecht. (I live in Utrecht.)",
+              "Mijn pincode is 1234. (My PIN is 1234.)"
+            ],
+            "fa-af": [
+              "Dat staat op deze brief. (روی این نامه نوشته شده است.)",
+              "Ik woon in Utrecht. (در اوترخت زندگی می‌کنم.)",
+              "Mijn pincode is 1234. (رمز کارت من ۱۲۳۴ است.)"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Je BSN staat bijvoorbeeld op je verblijfsdocument of op een brief van de gemeente. Je pincode zeg je nooit.",
+            "en": "Your BSN is on your residence document or on a letter from the municipality, for example. You never say your PIN.",
+            "fa-af": "شمارۀ BSN شما مثلاً روی سند اقامت یا روی نامه‌ای از شاروالی است. رمز کارت را هرگز نمی‌گویید."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-3",
+          "prompt": {
+            "nl": "Wie mag je pincode weten?",
+            "en": "Who may know your PIN?",
+            "fa-af": "چه کسی می‌تواند رمز کارت شما را بداند؟"
+          },
+          "options": {
+            "nl": ["Alleen jij.", "De medewerker van de bank.", "Je buren."],
+            "en": ["Only you.", "The bank employee.", "Your neighbours."],
+            "fa-af": ["تنها خود شما.", "کارمند بانک.", "همسایه‌های شما."]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Je pincode is geheim. Ook de bank vraagt er nooit om.",
+            "en": "Your PIN is secret. The bank never asks for it either.",
+            "fa-af": "رمز کارت شما مخفی است. بانک هم هرگز آن را نمی‌خواهد."
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": {
+        "nl": "Je bankpas is kwijt",
+        "en": "Your bank card is lost",
+        "fa-af": "کارت بانکی شما گم شده است"
+      },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt je bank bellen en zeggen dat je pas kwijt is.",
+        "en": "You can call your bank and say that your card is lost.",
+        "fa-af": "می‌توانید به بانک خود زنگ بزنید و بگویید که کارتتان گم شده است."
+      },
+      "picture": "lock",
+      "speakers": [
+        {
+          "nl": "Medewerker bank",
+          "en": "Bank employee",
+          "fa-af": "کارمند بانک"
+        },
+        {
+          "nl": "Samira",
+          "en": "Samira",
+          "fa-af": "سمیرا"
+        }
+      ],
+      "words": [
+        {
+          "nl": "kwijt",
+          "en": "lost",
+          "fa-af": "گم"
+        },
+        {
+          "nl": "blokkeren",
+          "en": "to block",
+          "fa-af": "مسدود کردن"
+        },
+        {
+          "nl": "gestolen",
+          "en": "stolen",
+          "fa-af": "دزدیده شده"
+        },
+        {
+          "nl": "verloren",
+          "en": "lost (dropped somewhere)",
+          "fa-af": "گم کرده"
+        },
+        {
+          "nl": "de geboortedatum",
+          "en": "the date of birth",
+          "fa-af": "تاریخ تولد"
+        },
+        {
+          "nl": "de nieuwe pas",
+          "en": "the new card",
+          "fa-af": "کارت نو"
+        },
+        {
+          "nl": "meteen",
+          "en": "right away",
+          "fa-af": "فوراً"
+        },
+        {
+          "nl": "de betaling",
+          "en": "the payment",
+          "fa-af": "پرداخت"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 0,
+          "text": {
+            "nl": "Goedemorgen, u spreekt met de bank. Waarmee kan ik u helpen?",
+            "en": "Good morning, this is the bank. How can I help you?",
+            "fa-af": "صبح بخیر، اینجا بانک است. چطور می‌توانم کمکتان کنم؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Goedemorgen. Mijn bankpas is kwijt.",
+            "en": "Good morning. My bank card is lost.",
+            "fa-af": "صبح بخیر. کارت بانکی من گم شده است."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Dat is vervelend. Dan blokkeren we uw pas meteen. Wat is uw naam en uw geboortedatum?",
+            "en": "That's annoying. Then we'll block your card right away. What is your name and your date of birth?",
+            "fa-af": "متأسفم. پس کارت شما را فوراً مسدود می‌کنیم. نام و تاریخ تولد شما چیست؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Samira Haddad. Ik ben geboren op 10 mei 1990.",
+            "en": "Samira Haddad. I was born on 10 May 1990.",
+            "fa-af": "سمیرا حداد. در ۱۰ می ۱۹۹۰ به دنیا آمده‌ام."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Dank u. Uw pas is nu geblokkeerd. Niemand kan er nog mee betalen.",
+            "en": "Thank you. Your card is now blocked. No one can pay with it any more.",
+            "fa-af": "تشکر. کارت شما اکنون مسدود است. دیگر هیچ کس نمی‌تواند با آن پرداخت کند."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Krijg ik een nieuwe pas?",
+            "en": "Will I get a new card?",
+            "fa-af": "آیا کارت نو می‌گیرم؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Ja, die komt over een paar dagen met de post. Is uw pas gestolen?",
+            "en": "Yes, it'll come by post in a few days. Was your card stolen?",
+            "fa-af": "بلی، چند روز بعد با پست می‌آید. آیا کارت شما دزدیده شده است؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Nee, ik denk dat ik hem verloren heb.",
+            "en": "No, I think I lost it.",
+            "fa-af": "نخیر، فکر می‌کنم آن را گم کرده‌ام."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Kijkt u wel in de app of er betalingen zijn die u niet kent.",
+            "en": "Do check in the app whether there are payments you don't recognise.",
+            "fa-af": "ولی در اپلیکیشن ببینید که آیا پرداخت‌هایی هست که آن‌ها را نمی‌شناسید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Dat doe ik. Dank u wel.",
+            "en": "I'll do that. Thank you.",
+            "fa-af": "این کار را می‌کنم. تشکر."
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Mijn bankpas is kwijt.",
+          "en": "My bank card is lost.",
+          "fa-af": "کارت بانکی من گم شده است."
+        },
+        {
+          "nl": "Wilt u mijn pas blokkeren?",
+          "en": "Would you block my card?",
+          "fa-af": "لطفاً کارتم را مسدود کنید."
+        },
+        {
+          "nl": "Mijn pas is gestolen.",
+          "en": "My card has been stolen.",
+          "fa-af": "کارتم دزدیده شده است."
+        },
+        {
+          "nl": "Wanneer krijg ik een nieuwe pas?",
+          "en": "When will I get a new card?",
+          "fa-af": "چه وقت کارت نو می‌گیرم؟"
+        }
+      ],
+      "tip": {
+        "nl": "Is je bankpas kwijt of gestolen? Laat hem meteen blokkeren: in de app van je bank of door je bank te bellen. Het telefoonnummer staat op de website van je bank. Is je pas gestolen, doe dan ook aangifte bij de politie. Kijk daarna of er betalingen zijn die je niet zelf hebt gedaan, en meld die bij je bank.",
+        "en": "Is your bank card lost or stolen? Have it blocked right away: in your bank's app or by calling your bank. The phone number is on your bank's website. If your card was stolen, also report it to the police. Then check for payments you didn't make yourself, and report them to your bank.",
+        "fa-af": "کارت بانکی شما گم یا دزدیده شده است؟ آن را فوراً مسدود کنید: در اپلیکیشن بانک یا با زنگ زدن به بانک. شمارۀ تلیفون در ویب‌سایت بانک شما است. اگر کارت دزدیده شده، نزد پولیس هم شکایت (aangifte) ثبت کنید. بعد ببینید آیا پرداخت‌هایی هست که خودتان انجام نداده‌اید، و آن‌ها را به بانک اطلاع دهید."
+      },
+      "knm": ["instanties-7"],
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-2-1",
+          "prompt": {
+            "nl": "Je bankpas is kwijt. Wat doe je eerst?",
+            "en": "Your bank card is lost. What do you do first?",
+            "fa-af": "کارت بانکی شما گم شده است. اول چه می‌کنید؟"
+          },
+          "options": {
+            "nl": [
+              "Ik laat mijn pas meteen blokkeren.",
+              "Ik wacht een week.",
+              "Ik koop een nieuwe portemonnee."
+            ],
+            "en": [
+              "I have my card blocked right away.",
+              "I wait a week.",
+              "I buy a new wallet."
+            ],
+            "fa-af": [
+              "کارتم را فوراً مسدود می‌کنم.",
+              "یک هفته صبر می‌کنم.",
+              "یک بکس پول نو می‌خرم."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Laat je pas meteen blokkeren. Dan kan niemand anders ermee betalen.",
+            "en": "Have your card blocked right away. Then no one else can pay with it.",
+            "fa-af": "کارت را فوراً مسدود کنید. آن وقت هیچ کس دیگری نمی‌تواند با آن پرداخت کند."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-2",
+          "prompt": {
+            "nl": "Je belt de bank. Wat zeg je?",
+            "en": "You call the bank. What do you say?",
+            "fa-af": "به بانک زنگ می‌زنید. چه می‌گویید؟"
+          },
+          "options": {
+            "nl": [
+              "Mijn bankpas is kwijt.",
+              "Mijn bankpas is mooi.",
+              "Ik wil een pas kopen."
+            ],
+            "en": [
+              "Mijn bankpas is kwijt. (My bank card is lost.)",
+              "Mijn bankpas is mooi. (My bank card is nice.)",
+              "Ik wil een pas kopen. (I want to buy a card.)"
+            ],
+            "fa-af": [
+              "Mijn bankpas is kwijt. (کارت بانکی من گم شده است.)",
+              "Mijn bankpas is mooi. (کارت بانکی من قشنگ است.)",
+              "Ik wil een pas kopen. (می‌خواهم یک کارت بخرم.)"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "\"Kwijt\" betekent dat je iets niet meer hebt en niet kunt vinden.",
+            "en": "\"Kwijt\" means you no longer have something and can't find it.",
+            "fa-af": "«kwijt» یعنی چیزی را دیگر ندارید و نمی‌توانید پیدا کنید."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-3",
+          "prompt": {
+            "nl": "Je pas is gestolen. Waar doe je ook aangifte?",
+            "en": "Your card was stolen. Where do you also report it?",
+            "fa-af": "کارت شما دزدیده شده است. نزد چه کسی هم شکایت ثبت می‌کنید؟"
+          },
+          "options": {
+            "nl": ["Bij de politie.", "Bij de huisarts.", "Bij de supermarkt."],
+            "en": ["At the police.", "At the GP.", "At the supermarket."],
+            "fa-af": ["نزد پولیس.", "نزد داکتر خانوادگی.", "در سوپرمارکیت."]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Diefstal meld je bij de politie. Je pas laat je blokkeren bij de bank.",
+            "en": "You report theft to the police. You have your card blocked by the bank.",
+            "fa-af": "دزدی را به پولیس اطلاع می‌دهید. کارت را از راه بانک مسدود می‌کنید."
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": {
+        "nl": "Een vreemd bericht",
+        "en": "A strange message",
+        "fa-af": "یک پیام عجیب"
+      },
+      "level": "A2",
+      "goal": {
+        "nl": "Je herkent een nepbericht van \"de bank\" of van \"je kind\" en je weet wat je doet.",
+        "en": "You recognise a fake message from \"the bank\" or from \"your child\" and you know what to do.",
+        "fa-af": "یک پیام جعلی از طرف «بانک» یا «فرزندتان» را می‌شناسید و می‌دانید چه کنید."
+      },
+      "picture": "speech",
+      "speakers": [
+        {
+          "nl": "Buurvrouw Ellen",
+          "en": "Ellen, the neighbour",
+          "fa-af": "الن، همسایه"
+        },
+        {
+          "nl": "Yonas",
+          "en": "Yonas",
+          "fa-af": "یوناس"
+        }
+      ],
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "the message",
+          "fa-af": "پیام"
+        },
+        {
+          "nl": "de sms",
+          "en": "the text message",
+          "fa-af": "پیام کوتاه (SMS)"
+        },
+        {
+          "nl": "de link",
+          "en": "the link",
+          "fa-af": "لینک"
+        },
+        {
+          "nl": "klikken",
+          "en": "to click",
+          "fa-af": "کلیک کردن"
+        },
+        {
+          "nl": "nep",
+          "en": "fake",
+          "fa-af": "جعلی"
+        },
+        {
+          "nl": "de oplichter",
+          "en": "the scammer",
+          "fa-af": "کلاهبردار"
+        },
+        {
+          "nl": "de inlogcode",
+          "en": "the login code",
+          "fa-af": "کد ورود"
+        },
+        {
+          "nl": "verwijderen",
+          "en": "to delete",
+          "fa-af": "پاک کردن"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 1,
+          "text": {
+            "nl": "Ellen, mag ik je iets vragen? Ik kreeg een sms van mijn bank.",
+            "en": "Ellen, can I ask you something? I got a text from my bank.",
+            "fa-af": "الن، می‌توانم چیزی بپرسم؟ از بانکم یک پیام کوتاه گرفتم."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Wat staat erin?",
+            "en": "What does it say?",
+            "fa-af": "در آن چه نوشته است؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Mijn pas is verlopen. Ik moet op een link klikken en mijn inlogcode geven.",
+            "en": "My card has expired. I have to click on a link and give my login code.",
+            "fa-af": "کارتم تاریخش گذشته است. باید روی یک لینک کلیک کنم و کد ورودم را بدهم."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Niet doen! Dat is waarschijnlijk nep. Een bank vraagt nooit om je codes.",
+            "en": "Don't! That's probably fake. A bank never asks for your codes.",
+            "fa-af": "این کار را نکنید! احتمالاً جعلی است. بانک هرگز کدهای شما را نمی‌خواهد."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Maar er staat dat het vandaag nog moet.",
+            "en": "But it says it has to be done today.",
+            "fa-af": "ولی نوشته که باید همین امروز انجام شود."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Oplichters willen dat je je haast. Bel zelf je bank, op het nummer van de website.",
+            "en": "Scammers want you to hurry. Call your bank yourself, on the number from the website.",
+            "fa-af": "کلاهبرداران می‌خواهند که شما عجله کنید. خودتان به بانک زنگ بزنید، به شمارۀ ویب‌سایت."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "En de link?",
+            "en": "And the link?",
+            "fa-af": "و لینک؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Klik er niet op. Verwijder het bericht.",
+            "en": "Don't click on it. Delete the message.",
+            "fa-af": "روی آن کلیک نکنید. پیام را پاک کنید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Gisteren kreeg ik ook een app: \"Hoi pap, dit is mijn nieuwe nummer. Kun je geld sturen?\"",
+            "en": "Yesterday I also got a WhatsApp: \"Hi dad, this is my new number. Can you send money?\"",
+            "fa-af": "دیروز یک پیام واتس‌اپ هم گرفتم: «سلام پدر، این شمارۀ نو من است. می‌توانی پول بفرستی؟»"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Pas ook daarmee op. Bel je kind op het oude nummer en vraag of het klopt.",
+            "en": "Be careful with that too. Call your child on the old number and ask if it's true.",
+            "fa-af": "با آن هم محتاط باشید. به فرزندتان به شمارۀ قدیمی زنگ بزنید و بپرسید که آیا درست است."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Goed dat ik het vroeg. Dank je wel!",
+            "en": "Good thing I asked. Thank you!",
+            "fa-af": "خوب شد که پرسیدم. تشکر!"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Is dit bericht echt?",
+          "en": "Is this message real?",
+          "fa-af": "آیا این پیام واقعی است؟"
+        },
+        {
+          "nl": "Ik klik niet op de link.",
+          "en": "I'm not clicking on the link.",
+          "fa-af": "روی لینک کلیک نمی‌کنم."
+        },
+        {
+          "nl": "Ik bel zelf mijn bank.",
+          "en": "I'll call my bank myself.",
+          "fa-af": "خودم به بانکم زنگ می‌زنم."
+        },
+        {
+          "nl": "Ik geef mijn codes aan niemand.",
+          "en": "I give my codes to no one.",
+          "fa-af": "کدهایم را به هیچ کس نمی‌دهم."
+        }
+      ],
+      "tip": {
+        "nl": "Oplichters sturen berichten die lijken op een bericht van je bank, de overheid of een familielid. Een bank vraagt nooit om je pincode of inlogcodes en vraagt nooit om geld over te maken naar een \"veilige rekening\". Klik niet op links in zulke berichten. Twijfel je? Bel zelf je bank, op het nummer van de website of van je pas. Ben je opgelicht? Bel meteen je bank en doe aangifte bij de politie.",
+        "en": "Scammers send messages that look like a message from your bank, the government or a family member. A bank never asks for your PIN or login codes and never asks you to transfer money to a \"safe account\". Don't click on links in such messages. In doubt? Call your bank yourself, on the number from the website or your card. Have you been scammed? Call your bank right away and report it to the police.",
+        "fa-af": "کلاهبرداران پیام‌هایی می‌فرستند که شبیه پیام بانک، دولت یا یکی از اعضای فامیل است. بانک هرگز رمز کارت یا کدهای ورود شما را نمی‌خواهد و هرگز نمی‌خواهد که پول را به یک «حساب امن» انتقال دهید. روی لینک‌های چنین پیام‌هایی کلیک نکنید. شک دارید؟ خودتان به بانک زنگ بزنید، به شمارۀ ویب‌سایت یا شمارۀ روی کارت. فریب خورده‌اید؟ فوراً به بانک زنگ بزنید و نزد پولیس شکایت (aangifte) ثبت کنید."
+      },
+      "knm": ["instanties-1", "instanties-7"],
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-3-1",
+          "prompt": {
+            "nl": "Je krijgt een sms van \"de bank\": klik op de link en geef je inlogcode. Wat doe je?",
+            "en": "You get a text from \"the bank\": click the link and give your login code. What do you do?",
+            "fa-af": "از طرف «بانک» پیامی می‌گیرید: روی لینک کلیک کنید و کد ورود را بدهید. چه می‌کنید؟"
+          },
+          "options": {
+            "nl": [
+              "Niet klikken en zelf de bank bellen.",
+              "Snel klikken, want het moet vandaag.",
+              "De code sturen."
+            ],
+            "en": [
+              "Not click, and call the bank myself.",
+              "Click quickly, because it has to be today.",
+              "Send the code."
+            ],
+            "fa-af": [
+              "کلیک نمی‌کنم و خودم به بانک زنگ می‌زنم.",
+              "زود کلیک می‌کنم، چون باید امروز باشد.",
+              "کد را می‌فرستم."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Een bank vraagt nooit om je codes via een sms, mail of app. Bel bij twijfel zelf je bank.",
+            "en": "A bank never asks for your codes by text, mail or app. In doubt, call your bank yourself.",
+            "fa-af": "بانک هرگز کدهای شما را از راه پیام کوتاه، ایمیل یا اپلیکیشن نمی‌خواهد. اگر شک دارید، خودتان به بانک زنگ بزنید."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-2",
+          "prompt": {
+            "nl": "Wanneer vraagt een bank om je pincode?",
+            "en": "When does a bank ask for your PIN?",
+            "fa-af": "بانک چه وقت رمز کارت شما را می‌خواهد؟"
+          },
+          "options": {
+            "nl": ["Nooit.", "Altijd via sms.", "Als het haast heeft."],
+            "en": ["Never.", "Always by text.", "When it's urgent."],
+            "fa-af": ["هرگز.", "همیشه از راه پیام کوتاه.", "وقتی عجله باشد."]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Je pincode is alleen voor jou. Wie erom vraagt, is een oplichter.",
+            "en": "Your PIN is for you alone. Whoever asks for it is a scammer.",
+            "fa-af": "رمز کارت تنها برای خود شماست. هر کس آن را بخواهد، کلاهبردار است."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-3",
+          "prompt": {
+            "nl": "Je krijgt een app: \"Hoi mam, dit is mijn nieuwe nummer. Kun je geld sturen?\" Wat doe je?",
+            "en": "You get a WhatsApp: \"Hi mum, this is my new number. Can you send money?\" What do you do?",
+            "fa-af": "یک پیام واتس‌اپ می‌گیرید: «سلام مادر، این شمارۀ نو من است. می‌توانی پول بفرستی؟» چه می‌کنید؟"
+          },
+          "options": {
+            "nl": [
+              "Mijn kind bellen op het oude nummer.",
+              "Meteen geld sturen.",
+              "Mijn pincode sturen."
+            ],
+            "en": [
+              "Call my child on the old number.",
+              "Send money right away.",
+              "Send my PIN."
+            ],
+            "fa-af": [
+              "به فرزندم به شمارۀ قدیمی زنگ می‌زنم.",
+              "فوراً پول می‌فرستم.",
+              "رمز کارتم را می‌فرستم."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Oplichters doen zich voor als familie. Bel je kind op het nummer dat je kent en vraag of het klopt.",
+            "en": "Scammers pretend to be family. Call your child on the number you know and ask if it's true.",
+            "fa-af": "کلاهبرداران خود را فامیل نشان می‌دهند. به فرزندتان به شمارۀ آشنا زنگ بزنید و بپرسید که آیا درست است."
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": {
+        "nl": "Een telefoonabonnement",
+        "en": "A phone plan",
+        "fa-af": "اشتراک تلیفون"
+      },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt in een winkel vragen naar een simkaart of abonnement en begrijpen wat je betaalt.",
+        "en": "You can ask about a SIM card or plan in a shop and understand what you pay.",
+        "fa-af": "می‌توانید در یک دکان دربارۀ سیم‌کارت یا اشتراک بپرسید و بفهمید که چه می‌پردازید."
+      },
+      "picture": "shop",
+      "speakers": [
+        {
+          "nl": "Verkoper",
+          "en": "Shop assistant",
+          "fa-af": "فروشنده"
+        },
+        {
+          "nl": "Farida",
+          "en": "Farida",
+          "fa-af": "فریده"
+        }
+      ],
+      "words": [
+        {
+          "nl": "de simkaart",
+          "en": "the SIM card",
+          "fa-af": "سیم‌کارت"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "the subscription, the plan",
+          "fa-af": "اشتراک"
+        },
+        {
+          "nl": "prepaid",
+          "en": "prepaid",
+          "fa-af": "پیش‌پرداخت (prepaid)"
+        },
+        {
+          "nl": "het beltegoed",
+          "en": "the credit",
+          "fa-af": "کریدیت تلیفون"
+        },
+        {
+          "nl": "het contract",
+          "en": "the contract",
+          "fa-af": "قرارداد"
+        },
+        {
+          "nl": "opzeggen",
+          "en": "to cancel",
+          "fa-af": "لغو کردن"
+        },
+        {
+          "nl": "nadenken",
+          "en": "to think it over",
+          "fa-af": "فکر کردن"
+        },
+        {
+          "nl": "ondertekenen",
+          "en": "to sign",
+          "fa-af": "امضا کردن"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 0,
+          "text": {
+            "nl": "Hallo, kan ik u helpen?",
+            "en": "Hello, can I help you?",
+            "fa-af": "سلام، می‌توانم کمکتان کنم؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Ja, ik zoek een simkaart voor mijn telefoon.",
+            "en": "Yes, I'm looking for a SIM card for my phone.",
+            "fa-af": "بلی، برای تلیفونم یک سیم‌کارت می‌خواهم."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Wilt u prepaid of een abonnement?",
+            "en": "Do you want prepaid or a plan?",
+            "fa-af": "پیش‌پرداخت می‌خواهید یا اشتراک؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Wat is het verschil?",
+            "en": "What's the difference?",
+            "fa-af": "فرق آن چیست؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Met prepaid betaalt u vooraf beltegoed. Met een abonnement betaalt u elke maand.",
+            "en": "With prepaid you pay for credit in advance. With a plan you pay every month.",
+            "fa-af": "با پیش‌پرداخت، کریدیت را از پیش می‌پردازید. با اشتراک هر ماه پرداخت می‌کنید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Hoeveel kost een abonnement?",
+            "en": "How much does a plan cost?",
+            "fa-af": "اشتراک چند است؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Dit abonnement kost twaalf euro per maand. Het contract duurt een jaar.",
+            "en": "This plan costs twelve euros a month. The contract lasts a year.",
+            "fa-af": "این اشتراک ماهانه دوازده یورو است. قرارداد یک سال طول می‌کشد."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Wat heeft u van mij nodig?",
+            "en": "What do you need from me?",
+            "fa-af": "از من چه چیزی لازم دارید؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Uw identiteitsbewijs en uw bankrekening. Het geld gaat elke maand automatisch van uw rekening.",
+            "en": "Your proof of identity and your bank account. The money comes off your account automatically every month.",
+            "fa-af": "سند هویت و حساب بانکی شما. پول هر ماه به‌طور خودکار از حساب شما کم می‌شود."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Mag ik eerst nadenken?",
+            "en": "May I think it over first?",
+            "fa-af": "اجازه است اول فکر کنم؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Natuurlijk. Neemt u deze folder mee.",
+            "en": "Of course. Take this leaflet with you.",
+            "fa-af": "البته. این بروشور را با خود ببرید."
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Ik zoek een simkaart.",
+          "en": "I'm looking for a SIM card.",
+          "fa-af": "یک سیم‌کارت می‌خواهم."
+        },
+        {
+          "nl": "Wat kost het per maand?",
+          "en": "What does it cost per month?",
+          "fa-af": "ماهانه چند است؟"
+        },
+        {
+          "nl": "Hoe lang duurt het contract?",
+          "en": "How long does the contract last?",
+          "fa-af": "قرارداد چقدر طول می‌کشد؟"
+        },
+        {
+          "nl": "Ik wil eerst nadenken.",
+          "en": "I want to think it over first.",
+          "fa-af": "می‌خواهم اول فکر کنم."
+        }
+      ],
+      "tip": {
+        "nl": "Met prepaid betaal je vooraf en zit je nergens aan vast. Voor een abonnement heb je meestal een identiteitsbewijs en een Nederlandse bankrekening nodig. Let op wat je per maand betaalt en hoe lang het contract duurt. Na de eerste contractperiode kun je een abonnement per maand opzeggen. Onderteken niets wat je niet begrijpt: je mag altijd eerst nadenken.",
+        "en": "With prepaid you pay in advance and you're not tied to anything. For a plan you usually need proof of identity and a Dutch bank account. Check what you pay per month and how long the contract lasts. After the first contract period you can cancel a plan with a month's notice. Don't sign anything you don't understand: you may always think it over first.",
+        "fa-af": "با پیش‌پرداخت، پول را از پیش می‌پردازید و به هیچ چیزی بسته نیستید. برای اشتراک معمولاً به سند هویت و حساب بانکی هالندی نیاز دارید. توجه کنید که ماهانه چقدر می‌پردازید و قرارداد چقدر طول می‌کشد. پس از دورۀ اول قرارداد، می‌توانید اشتراک را با یک ماه اطلاع قبلی لغو کنید. چیزی را که نمی‌فهمید امضا نکنید: همیشه اجازه دارید اول فکر کنید."
+      },
+      "knm": ["wonen-4"],
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-4-1",
+          "prompt": {
+            "nl": "Wat is prepaid?",
+            "en": "What is prepaid?",
+            "fa-af": "پیش‌پرداخت (prepaid) چیست؟"
+          },
+          "options": {
+            "nl": [
+              "Je betaalt vooraf beltegoed.",
+              "Je betaalt elke maand, een jaar lang.",
+              "Bellen is gratis."
+            ],
+            "en": [
+              "You pay for credit in advance.",
+              "You pay every month, for a year.",
+              "Calling is free."
+            ],
+            "fa-af": [
+              "کریدیت را از پیش می‌پردازید.",
+              "یک سال تمام هر ماه می‌پردازید.",
+              "زنگ زدن مجانی است."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Met prepaid koop je eerst beltegoed. Is het op, dan koop je nieuw.",
+            "en": "With prepaid you buy credit first. When it's used up, you buy more.",
+            "fa-af": "با پیش‌پرداخت اول کریدیت می‌خرید. وقتی تمام شد، دوباره می‌خرید."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-2",
+          "prompt": {
+            "nl": "Wat vraag je in de winkel over het abonnement?",
+            "en": "What do you ask in the shop about the plan?",
+            "fa-af": "در دکان دربارۀ اشتراک چه می‌پرسید؟"
+          },
+          "options": {
+            "nl": [
+              "Hoe lang duurt het contract?",
+              "Hoe lang duurt de film?",
+              "Hoe laat is het?"
+            ],
+            "en": [
+              "Hoe lang duurt het contract? (How long does the contract last?)",
+              "Hoe lang duurt de film? (How long is the film?)",
+              "Hoe laat is het? (What time is it?)"
+            ],
+            "fa-af": [
+              "Hoe lang duurt het contract? (قرارداد چقدر طول می‌کشد؟)",
+              "Hoe lang duurt de film? (فلم چقدر طول می‌کشد؟)",
+              "Hoe laat is het? (ساعت چند است؟)"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Vraag altijd wat je per maand betaalt en hoe lang het contract duurt.",
+            "en": "Always ask what you pay per month and how long the contract lasts.",
+            "fa-af": "همیشه بپرسید ماهانه چقدر می‌پردازید و قرارداد چقدر طول می‌کشد."
+          }
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-3",
+          "prompt": {
+            "nl": "De verkoper wil dat je meteen tekent, maar je begrijpt het contract niet. Wat doe je?",
+            "en": "The shop assistant wants you to sign right away, but you don't understand the contract. What do you do?",
+            "fa-af": "فروشنده می‌خواهد فوراً امضا کنید، ولی قرارداد را نمی‌فهمید. چه می‌کنید؟"
+          },
+          "options": {
+            "nl": [
+              "Ik zeg dat ik eerst wil nadenken.",
+              "Ik teken toch.",
+              "Ik geef mijn pincode."
+            ],
+            "en": [
+              "I say I want to think it over first.",
+              "I sign anyway.",
+              "I give my PIN."
+            ],
+            "fa-af": [
+              "می‌گویم که می‌خواهم اول فکر کنم.",
+              "باز هم امضا می‌کنم.",
+              "رمز کارتم را می‌دهم."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Onderteken niets wat je niet begrijpt. Neem het contract mee en vraag iemand om hulp.",
+            "en": "Don't sign anything you don't understand. Take the contract with you and ask someone for help.",
+            "fa-af": "چیزی را که نمی‌فهمید امضا نکنید. قرارداد را با خود ببرید و از کسی کمک بخواهید."
+          }
+        }
+      ]
+    }
+  ]
+}
