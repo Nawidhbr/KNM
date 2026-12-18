@@ -1,0 +1,403 @@
+{
+  "theme": "instanties",
+  "title": "Kurumlar",
+  "lead": "DigiD, belediye, vergi ve devlet katkıları, polis, hukuki yardım ve sigortalar.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Devletle dijital işler",
+      "situation": "Ahmed bir mektup alıyor: belediyede bir işi halletmesi gerekiyor. Mektupta bunun çevrimiçi, DigiD ile yapılabileceği yazıyor.",
+      "body": [
+        "Hollanda'da devletle iletişim genellikle dijitaldir. İşlerinizi örneğin belediyede, Vergi Dairesinde (Belastingdienst) ve UWV'de çevrimiçi hallederseniz. Randevuyu da çoğu zaman çevrimiçi alırsınız. Devletten gelen posta, MijnOverheid'in Berichtenbox (mesaj kutusu) bölümüne gelebilir.",
+        "Giriş yapmak için DigiD'nizi kullanırsınız. Bununla kim olduğunuzu gösterirsiniz. DigiD giriş bilgilerinizi asla başka birine vermeyin. Biri size yardım etmek mi istiyor? O zaman o kişiyi yetkilendirebilirsiniz (machtigen); o kişi kendi DigiD'siyle giriş yapar.",
+        "Vatandaşlık hizmet numaranız (burgerservicenummer, BSN), devletteki kişisel numaranızdır. Ona dikkat edin. Kimlik belgenizin bir kopyasını öylece vermeyin. Yine de vermeniz mi gerekiyor? O zaman kopyadaki BSN'nizi okunmaz hâle getirin.",
+        "Dijital olarak iyi beceremiyor musunuz? Çoğu zaman kütüphanede bulunan Dijital Devlet Bilgi Noktasında (Informatiepunt Digitale Overheid) ücretsiz yardım alırsınız. DigiHulplijn'i de ücretsiz arayabilirsiniz."
+      ],
+      "remember": "Devletle iletişim genellikle dijitaldir, DigiD ile. Giriş bilgilerinizi asla paylaşmayın ve Dijital Devlet Bilgi Noktasından yardım isteyin.",
+      "quiz": [
+        {
+          "id": "instanties-1-1",
+          "prompt": "Hollanda'da devletle iletişim genellikle nasıl olur?",
+          "options": ["Dijital olarak, örneğin bir web sitesi aracılığıyla.", "Yalnızca gazete aracılığıyla.", "Yalnızca gidip görüşerek."],
+          "explanation": "Devlet kurumlarından bilgi ve onlarla iletişim genellikle dijitaldir."
+        },
+        {
+          "id": "instanties-1-2",
+          "prompt": "DigiD'yi ne için kullanırsınız?",
+          "options": ["Mağazada ödeme yapmak için.", "Çevrimiçi olarak kim olduğunuzu göstermek için, örneğin devlette.", "Telefon etmek için."],
+          "explanation": "DigiD'nizle internette bir iş hallederken kim olduğunuzu gösterirsiniz, örneğin devlette veya sağlık hizmetlerinde."
+        },
+        {
+          "id": "instanties-1-3",
+          "prompt": "Bir komşunuz çevrimiçi bir formda size yardım etmek istiyor. DigiD şifrenizi soruyor. Ne yaparsınız?",
+          "options": ["Şifrenizi vermezsiniz; ama onu yetkilendirebilirsiniz.", "Ona şifrenizi verirsiniz.", "Şifreyi kapıya yazarsınız."],
+          "explanation": "DigiD giriş bilgilerinizi vermeniz gerekmez. Size yardım eden kişi DigiD Machtigen ile kendi DigiD'siyle giriş yapar."
+        },
+        {
+          "id": "instanties-1-4",
+          "prompt": "Bir şirket kimlik kartınızın bir kopyasını istiyor. Yine de vermeniz gerekiyorsa ne yaparsınız?",
+          "options": ["Kopyadaki BSN'nizi okunmaz hâle getirirsiniz.", "Asıl kimlik kartınızı verirsiniz.", "Üzerine PIN kodunuzu yazarsınız."],
+          "explanation": "Güvenli bir kopya yapın: vatandaşlık hizmet numaranızı okunmaz hâle getirin ve üzerine kopyanın kimin için olduğunu ve tarihi yazın."
+        },
+        {
+          "id": "instanties-1-5",
+          "prompt": "Ahmed belediyede çevrimiçi bir işi halletmeyi zor buluyor. Nereden ücretsiz yardım alabilir?",
+          "options": ["Bir bankadan, ücret karşılığında.", "Hiçbir yerden.", "Dijital Devlet Bilgi Noktasından, örneğin kütüphanede."],
+          "explanation": "Dijital Devlet Bilgi Noktası, örneğin belediyelerin, UWV'nin ve Vergi Dairesinin dijital hizmetlerini kullanmanıza yardım eder."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Para, sağlık ve çocuk yetiştirmede yardım",
+      "situation": "Sara boşandı ve iki çocuğuyla yalnız yaşıyor. Ay sonunda alışveriş için para kalmıyor. Oğlu okulda sık sık sinirli.",
+      "body": [
+        "Devletin yanında size yardım edebilecek birçok kuruluş vardır. Nibud, para ve ev bütçeniz hakkında bağımsız bilgi ve pratik ipuçları verir.",
+        "Yemek için paranız yok mu? Gıda bankası (voedselbank) ihtiyacı olan insanlara ücretsiz yiyecek verir. Borçlarınız mı var? O zaman borç danışmanlığı (schuldhulpverlening) için belediyeye başvurabilirsiniz.",
+        "GGD, bir bölgedeki herkesin sağlığıyla ilgilenir, örneğin aşılar ve okul doktoruyla. Çocuğunuzun yetiştirilmesi veya davranışı hakkında sorularınız mı var? O zaman Gençlik ve Aile Merkezine (Centrum voor Jeugd en Gezin, CJG) veya sosyal mahalle ekibine (wijkteam) gidin. Onlar gençlik yardımı da ayarlayabilir.",
+        "Sosyal hizmet uzmanları, refah kuruluşları ve sosyal danışmanlar da para, kurallar ve formlarla ilgili sorularda yardım eder. Hukuki sorular için Hukuki Danışma Bürosu (Juridisch Loket) vardır."
+      ],
+      "remember": "Yalnız değilsiniz: Nibud, gıda bankası, GGD, mahalle ekibi, sosyal hizmet ve Hukuki Danışma Bürosu yardım edebilir.",
+      "quiz": [
+        {
+          "id": "instanties-2-1",
+          "prompt": "Sara parasını daha iyi yönetmeyi öğrenmek istiyor. Hangi kuruluş bu konuda bağımsız ipuçları verir?",
+          "options": ["Nibud.", "IND.", "RDW."],
+          "explanation": "Nibud, ev bütçeleri hakkında araştırma yapar ve bilgi ve pratik tavsiyeler verir."
+        },
+        {
+          "id": "instanties-2-2",
+          "prompt": "Sara'nın yemek için parası kalmadı. Ona ücretsiz yiyecekle kim yardım edebilir?",
+          "options": ["Vergi Dairesi.", "Gıda bankası.", "Aile hekimi."],
+          "explanation": "Gıda bankası, ek yardıma ihtiyacı olan insanlara sağlıklı ve ücretsiz yiyecek verir."
+        },
+        {
+          "id": "instanties-2-3",
+          "prompt": "Sara oğlunun davranışından endişeleniyor. Nereye başvurabilir?",
+          "options": ["Süpermarkete.", "Notere.", "Gençlik ve Aile Merkezine veya sosyal mahalle ekibine."],
+          "explanation": "CJG'ye ve sosyal mahalle ekibine çocuk yetiştirme, davranış ve gelişimle ilgili sorularla her zaman başvurabilirsiniz."
+        },
+        {
+          "id": "instanties-2-4",
+          "prompt": "GGD ne içindir?",
+          "options": ["Bir bölgedeki herkesin sağlığı için.", "Vergi toplamak için.", "Sürücü kursu vermek için."],
+          "explanation": "GGD'ler halk sağlığı için çalışır: bir bölgedeki bütün insanların sağlığı için."
+        },
+        {
+          "id": "instanties-2-5",
+          "prompt": "Sara'nın bir devlet katkısı için form doldururken yardıma ihtiyacı var. Nereye başvurabilir?",
+          "options": ["Yalnızca bir avukata.", "Refah kuruluşları ve sosyal danışmanlar gibi sosyal hizmet sağlayıcılarına.", "Polise."],
+          "explanation": "Devlet katkılarıyla ilgili yardım için refah kuruluşları, sosyal danışmanlar ve mahalle ekipleri gibi yakınınızdaki bir yardım noktasına başvurabilirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Belediye: bilgileriniz ve belediye vergileri",
+      "situation": "Yasmin ve Daan birlikte yaşamaya başlıyor. Başka bir şehre taşınıyorlar. Bir ay sonra belediyeden bir vergi bildirimi alıyorlar.",
+      "body": [
+        "Belediye bilgilerinizi Kişiler Temel Kaydında (Basisregistratie Personen, BRP) tutar. Ailenizde veya hanenizde bir şey mi değişiyor? O zaman bunu bildirirsiniz. Örneğin bir doğum, evlilik, birlikte yaşama, boşanma, ölüm, taşınma veya yurt dışına gitme.",
+        "Bir taşınmayı, yaşayacağınız belediyeye taşındıktan en geç 5 gün sonra bildirirsiniz. Bir doğumu, çocuğun doğduğu belediyeye 3 iş günü içinde bildirirsiniz. Evli değil misiniz ve kayıtlı partner de değil misiniz? O zaman baba veya partner çocuğu belediyede tanır.",
+        "Dikkat: hanenizdeki bir değişiklik bir ödeneği veya devlet katkısını etkileyebilir. Bu yüzden bunu oraya da zamanında bildirin.",
+        "Belediye ayrıca emlak vergisi (onroerendezaakbelasting, ozb), park vergisi ve köpek vergisi gibi vergiler de alır. Bunun yanında çöp ücreti (afvalstoffenheffing) ve kanalizasyon ücreti gibi ücretler ödersiniz. Tutarlar belediyeden belediyeye farklıdır."
+      ],
+      "remember": "Hanenizdeki değişiklikleri belediyeye (BRP) bildirin. Belediye, çöp ücreti gibi kendi vergilerini alır.",
+      "quiz": [
+        {
+          "id": "instanties-3-1",
+          "prompt": "Yasmin başka bir şehre taşınıyor. Bunu yeni belediyeye ne zaman bildirir?",
+          "options": ["Taşındıktan en geç 5 gün sonra.", "Bir yıl içinde.", "Gerek yok."],
+          "explanation": "Taşınmanızı, yaşayacağınız belediyeye taşınmadan en geç 5 gün sonra bildirin."
+        },
+        {
+          "id": "instanties-3-2",
+          "prompt": "Bir bebek doğdu. Doğumu nereye bildirirsiniz?",
+          "options": ["Hastaneye.", "Çocuğun doğduğu belediyeye.", "Vergi Dairesine."],
+          "explanation": "Doğumu, çocuğun doğduğu belediyeye 3 iş günü içinde bildirirsiniz."
+        },
+        {
+          "id": "instanties-3-3",
+          "prompt": "Yasmin bir ödenek alıyor ve Daan ile birlikte yaşamaya başlıyor. Bunu ödenek kurumuna da neden bildirmesi gerekir?",
+          "options": ["Çünkü o zaman bir parti alır.", "Gerek yok.", "Çünkü bu ödeneğini etkileyebilir."],
+          "explanation": "Hane yapısındaki değişiklikler ödenekleri etkileyebilir."
+        },
+        {
+          "id": "instanties-3-4",
+          "prompt": "Belediye hangi vergiyi alır?",
+          "options": ["Gelir vergisini.", "Emlak vergisini (ozb).", "KDV'yi."],
+          "explanation": "Emlak vergisi (ozb), park vergisi ve köpek vergisi, belediye vergilerine örnektir."
+        },
+        {
+          "id": "instanties-3-5",
+          "prompt": "Çöp ücretini (afvalstoffenheffing) ne için ödersiniz?",
+          "options": ["Belediyenin çöpleri toplaması ve işlemesi için.", "Sağlık sigortanız için.", "Toplu taşıma için."],
+          "explanation": "Çöp ücreti bir belediye ücretidir. Belediye bu parayı çöp masrafları için kullanır."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Belgeler, oturum ve vatandaşlığa geçiş",
+      "situation": "Abebe beş yıldan fazla bir süredir Hollanda'da yaşıyor. Hollanda vatandaşı olmak istiyor. Ayrıca sürücü sınavını da yeni geçti.",
+      "body": [
+        "Pasaport veya kimlik kartını kayıtlı olduğunuz belediyeden istersiniz. Bunu şahsen yapmanız gerekir. Hollanda vatandaşlığınız yok ama oturum izniniz (verblijfsvergunning) mi var? O zaman belirli şartlarla yine belediyeden bir yabancılar pasaportu alabilirsiniz.",
+        "Sürücü sınavını geçtiniz mi? O zaman ehliyetinizi belediyeden istersiniz. Ancak ehliyeti teslim aldıktan sonra araba kullanabilirsiniz.",
+        "Oturum izni için IND'ye (Göç ve Vatandaşlık Dairesi) gidersiniz. Farklı türde oturum izinleri vardır, örneğin eşinizin yanında yaşamak, çalışmak veya okumak için. Hangisine ihtiyacınız olduğu durumunuza bağlıdır.",
+        "5 yıl veya daha uzun süredir Hollanda'da yasal olarak mı yaşıyorsunuz? O zaman belediyenizden vatandaşlığa geçiş (naturalisatie) isteyebilirsiniz. Hollanda vatandaşı mı oluyorsunuz? O zaman 18 yaşından itibaren genellikle diğer vatandaşlığınızdan vazgeçmeniz gerekir. İstisnalar vardır."
+      ],
+      "remember": "Pasaport, kimlik kartı ve ehliyeti belediyeden istersiniz. Oturum iznini IND'de, vatandaşlığa geçişi belediyede halledersiniz.",
+      "quiz": [
+        {
+          "id": "instanties-4-1",
+          "prompt": "Pasaport veya kimlik kartını nereden istersiniz?",
+          "options": ["Polisten.", "Postaneden.", "Kayıtlı olduğunuz belediyeden."],
+          "explanation": "Pasaport veya kimlik kartını kayıtlı olduğunuz belediyeden şahsen istersiniz."
+        },
+        {
+          "id": "instanties-4-2",
+          "prompt": "Abebe sürücü sınavını geçti. Ehliyetini nereden ister?",
+          "options": ["Belediyeden.", "Sürücü kursundan.", "IND'den."],
+          "explanation": "Sürücü sınavından sonra ehliyet kartını belediyeden istersiniz. Ancak teslim aldıktan sonra araba kullanabilirsiniz."
+        },
+        {
+          "id": "instanties-4-3",
+          "prompt": "Oturum izinleriyle hangi kurum ilgilenir?",
+          "options": ["UWV.", "IND.", "GGD."],
+          "explanation": "Oturum izinlerini IND'den istersiniz. Hangi izne ihtiyacınız olduğu durumunuza bağlıdır."
+        },
+        {
+          "id": "instanties-4-4",
+          "prompt": "Abebe beş yıldan fazla bir süredir Hollanda'da yasal olarak yaşıyor ve Hollanda vatandaşı olmak istiyor. Bunu nereden ister?",
+          "options": ["İşvereninden.", "Temsilciler Meclisinden (Tweede Kamer).", "Belediyesinden."],
+          "explanation": "5 yıl veya daha uzun süredir Hollanda'da yasal olarak mı yaşıyorsunuz? O zaman belediyenizden vatandaşlığa geçiş isteyebilirsiniz."
+        },
+        {
+          "id": "instanties-4-5",
+          "prompt": "Abebe 35 yaşında ve vatandaşlığa geçişle Hollanda vatandaşı oluyor. Diğer vatandaşlığıyla genellikle ne yapması gerekir?",
+          "options": ["Hiçbir şey, her zaman ikisini de korur.", "Ondan vazgeçmesi.", "Onu çocuklarına vermesi."],
+          "explanation": "18 yaşında veya daha büyük müsünüz? O zaman vatandaşlığa geçişten sonra ilke olarak diğer vatandaşlığınızdan vazgeçmeniz gerekir. İstisnalar vardır."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Ücret ve vergi",
+      "situation": "Katarzyna ilk maaş bordrosunu alıyor. Banka hesabındaki tutar, sözleşmesindeki ücretten daha düşük.",
+      "body": [
+        "İşvereninizden, çoğu zaman dijital olarak, bir maaş bordrosu (loonstrook) alırsınız. Üzerinde ücretinizin nasıl oluştuğu yazılıdır. Brüt ücret (brutoloon), kesintilerden önceki ücrettir. İşvereniniz bundan ücret vergisini ve primleri keser. Geriye kalan net ücrettir (nettoloon): bu hesabınıza gelir.",
+        "Yılın başında, önceki yıla ait ücretinizi ve kesilen vergiyi gösteren bir yıllık döküm (jaaropgave) alırsınız. Yıllık dökümlerinizi ve maaş bordrolarınızı en az 5 yıl saklayın: Vergi Dairesi geriye dönük bu kadar süre ek vergi talep edebilir.",
+        "Çoğu zaman gelir vergisi beyannamesi vermeniz gerekir; bunun için genellikle Vergi Dairesinden bir davet alırsınız. Beyannameden sonra bazen ek vergi ödemeniz gerekir, ama bazen para geri alırsınız.",
+        "Beyannamenizde yardımı örneğin BelastingTelefoon'dan (Vergi Dairesinin telefon hattı), Vergi Dairesinden alınan bir randevuda veya bazı kütüphanelerde alırsınız. Vergi paralarıyla devlet diğerlerinin yanında eğitimi, sağlık hizmetlerini, yolları ve setleri, polisi ve yargıyı öder."
+      ],
+      "remember": "Net, brütten vergi ve primler çıkarılınca kalandır. Yıllık dökümlerinizi en az 5 yıl saklayın ve Vergi Dairesi istediğinde beyanname verin.",
+      "quiz": [
+        {
+          "id": "instanties-5-1",
+          "prompt": "Brüt ve net ücret arasındaki fark nedir?",
+          "options": ["Net, vergi ve primler kesildikten sonraki ücrettir.", "Net her zaman brütten yüksektir.", "Hiçbir fark yoktur."],
+          "explanation": "Brüt ücretinizden ücret kesintileri yapılır. Geriye kalan, net ücretinizdir."
+        },
+        {
+          "id": "instanties-5-2",
+          "prompt": "Yıllık dökümünüzü en iyisi ne kadar süre saklarsınız?",
+          "options": ["Bir hafta.", "En az 5 yıl.", "Hemen atabilirsiniz."],
+          "explanation": "Vergi Dairesi 5 yıla kadar geriye dönük ek vergi talep edebilir. Bu yüzden belgelerinizi en az 5 yıl saklayın."
+        },
+        {
+          "id": "instanties-5-3",
+          "prompt": "Gelir vergisi beyannamesi verdikten sonra bazen ne olur?",
+          "options": ["Her zaman para cezası alırsınız.", "İşinizi kaybedersiniz.", "Para geri alırsınız veya ek ödeme yapmanız gerekir."],
+          "explanation": "Beyannamenizden sonra bir vergi bildirimi alırsınız. Bazen vergi ödemeniz gerekir, bazen para geri alırsınız."
+        },
+        {
+          "id": "instanties-5-4",
+          "prompt": "Katarzyna vergi beyannamesi için yardım istiyor. Örneğin nereye başvurabilir?",
+          "options": ["Aile hekimine.", "Bazı kütüphanelere.", "Gıda bankasına."],
+          "explanation": "Bazı kütüphaneler dijital devlet işlerinde, örneğin vergi beyannamenizde yardım eder."
+        },
+        {
+          "id": "instanties-5-5",
+          "prompt": "Devlet vergi parasını neye harcar?",
+          "options": ["Eğitime, sağlığa, yollara ve polise.", "Yalnızca kraliyet ailesine.", "Şirketlerin maaşlarına."],
+          "explanation": "Hollanda vergi parasıyla diğerlerinin yanında yönetimi, yolları ve setleri, sağlık hizmetlerini, polisi, sosyal hizmetleri ve eğitimi öder."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Devlet katkıları ve çocuk parası",
+      "situation": "Rania yarı zamanlı çalışıyor ve sosyal kiralık bir evde kiracı. Kreşe giden iki yaşında bir kızı var.",
+      "body": [
+        "Düşük veya orta bir geliriniz mi var? O zaman belki bir devlet katkısı (toeslag) alabilirsiniz: sağlık sigortanızın (zorgtoeslag), kiranızın (huurtoeslag), çocuk bakımının (kinderopvangtoeslag) veya çocuklarınızın (kindgebonden budget) masraflarına bir katkı. Devlet katkıları, Vergi Dairesinin bir bölümü olan Dienst Toeslagen'den gelir.",
+        "Bir devlet katkısına kendiniz başvurursunuz, çevrimiçi olarak Mijn toeslagen ve DigiD'nizle. Bir devlet katkısına yalnızca bir kez başvurmanız gerekir; şartları karşılamaya devam ederseniz kendiliğinden devam eder.",
+        "Bir devlet katkısı, beklenen gelirinize dayanan bir avanstır. Geliriniz mi değişiyor? O zaman bunu zamanında kendiniz bildirin. Yoksa daha sonra belki para geri ödemeniz gerekir.",
+        "Çocuk parası (kinderbijslag) başka bir şeydir: onu Sosyal Sigortalar Bankasından (Sociale Verzekeringsbank, SVB) alırsınız. Doğum bildiriminden sonra SVB size çocuk parasına nasıl başvuracağınızla ilgili bir mektup gönderir."
+      ],
+      "remember": "Devlet katkılarına Dienst Toeslagen'den başvurursunuz. Değişen bir geliri zamanında bildirin. Çocuk parasını SVB'den alırsınız.",
+      "quiz": [
+        {
+          "id": "instanties-6-1",
+          "prompt": "Hangi devlet katkısı kira masraflarına bir katkıdır?",
+          "options": ["Kira katkısı (huurtoeslag).", "Sağlık sigortası katkısı (zorgtoeslag).", "Çocuk parası (kinderbijslag)."],
+          "explanation": "Devlet katkıları sağlık sigortası, çocuklar, kira ve çocuk bakımı masraflarına bir katkıdır. Kira için kira katkısı vardır."
+        },
+        {
+          "id": "instanties-6-2",
+          "prompt": "Bir devlet katkısına nasıl başvurursunuz?",
+          "options": ["Belediye bunu otomatik yapar.", "Kendiniz başvurursunuz, çevrimiçi olarak Mijn toeslagen ile.", "İşvereniniz başvurur."],
+          "explanation": "Bir devlet katkısına Mijn toeslagen ile başvurursunuz. Bunu yalnızca bir kez yapmanız gerekir; sonra şartları karşılamaya devam ederseniz devam eder."
+        },
+        {
+          "id": "instanties-6-3",
+          "prompt": "Rania daha fazla saat çalışmaya başlıyor ve daha fazla kazanacak. Ne yapması gerekir?",
+          "options": ["Hiçbir şey, kimse fark etmez.", "Devlet katkısını durdurup bir daha hiç başvurmaması.", "Yeni gelirini zamanında bildirmesi."],
+          "explanation": "Bir devlet katkısı beklenen gelirinize dayanan bir avanstır. Geliriniz mi değişiyor? O zaman bunu kendiniz bildirin."
+        },
+        {
+          "id": "instanties-6-4",
+          "prompt": "Rania bir devlet katkısı alıyor. Her yıl yeniden başvurması gerekir mi?",
+          "options": ["Evet, her yıl yeniden.", "Hayır, şartları karşılamaya devam ederse devam eder.", "Evet, her ay."],
+          "explanation": "Bir devlet katkısına yalnızca bir kez başvurmanız gerekir. Katkı yeni yılda kendiliğinden devam eder."
+        },
+        {
+          "id": "instanties-6-5",
+          "prompt": "Çocuk parasına hangi kuruluştan başvurursunuz?",
+          "options": ["Sosyal Sigortalar Bankasından (SVB).", "Okuldan.", "IND'den."],
+          "explanation": "Çocuğunuz belediyeye bildirildikten sonra SVB size çocuk parasına nasıl başvuracağınızla ilgili bir mektup gönderir."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Polis",
+      "situation": "Pieter eve geliyor ve evine hırsız girdiğini görüyor. Dizüstü bilgisayarı yok.",
+      "body": [
+        "Polis insanları korur, denetim yapar ve herkesin yasaya uymasını sağlar. Polisin talimatlarına uymanız gerekir.",
+        "Polisten örneğin rahatsızlık, kaza, hırsızlık, ev hırsızlığı, şiddet, dolandırıcılık veya ayrımcılıkta yardım isteyebilirsiniz. Acil durumda 112'yi ararsınız.",
+        "Bir suçun mağduru veya tanığı mısınız? O zaman şikâyette bulunabilir (aangifte) veya bildirimde bulunabilirsiniz (melding). Şikâyetle failin kovuşturulmasını istersiniz. Cinayet veya adam öldürme gibi bazı ağır suçlarda şikâyette bulunmak zorunludur.",
+        "14 yaşından itibaren herkes, polis istediğinde geçerli bir kimlik belgesi gösterebilmelidir. Onu her zaman yanınızda taşımanız gerekmez, ama pratikte bu gereklidir. Gösteremezseniz para cezası alabilirsiniz."
+      ],
+      "remember": "Polisin talimatlarına uyun ve kimlik belgenizi yanınızda taşıyın. Bir suçta şikâyette bulunursunuz.",
+      "quiz": [
+        {
+          "id": "instanties-7-1",
+          "prompt": "Bir polis memuru kaldırımda bisiklet sürmeyi bırakmanızı söylüyor. Ne yaparsınız?",
+          "options": ["Memurun söylediğini yaparsınız.", "Bisiklet sürmeye devam edersiniz.", "Tartışırsınız ve dinlemezsiniz."],
+          "explanation": "Polisin talimatlarına uymanız gerekir."
+        },
+        {
+          "id": "instanties-7-2",
+          "prompt": "Pieter'in evine hırsız girdi ve dizüstü bilgisayarı çalındı. Ne yapabilir?",
+          "options": ["Hiçbir şey, polis bunda yardım etmez.", "Polise şikâyette bulunmak.", "Belediyeye bir mektup göndermek."],
+          "explanation": "Ev hırsızlığı gibi bir suçun mağduru musunuz? O zaman polise şikâyette veya bildirimde bulunabilirsiniz."
+        },
+        {
+          "id": "instanties-7-3",
+          "prompt": "Ne zaman şikâyette bulunmak zorundasınız?",
+          "options": ["Çalınan bir bisiklette.", "Komşularla bir kavgada.", "Cinayet gibi ağır bir suçta."],
+          "explanation": "Bazı durumlarda şikâyette bulunmak zorundasınız, örneğin cinayet veya adam öldürmede."
+        },
+        {
+          "id": "instanties-7-4",
+          "prompt": "Hangi yaştan itibaren polise kimlik belgesi gösterebilmeniz gerekir?",
+          "options": ["14 yaşından itibaren.", "21 yaşından itibaren.", "65 yaşından itibaren."],
+          "explanation": "14 yaşından itibaren herkes, polis istediğinde geçerli bir kimlik belgesi gösterebilmelidir."
+        },
+        {
+          "id": "instanties-7-5",
+          "prompt": "Sokakta ayrımcılığa uğruyor ve size hakaret ediliyor. Polisten yardım isteyebilir misiniz?",
+          "options": ["Hayır, polis bunun için değil.", "Yalnızca yaralıysanız.", "Evet, polis ayrımcılıkta da yardım eder."],
+          "explanation": "Diğerlerinin yanında rahatsızlık, kaza, hırsızlık, şiddet, dolandırıcılık ve ayrımcılıkta polisin yardımını isteyebilirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Şikâyet etmek, itiraz etmek ve hukuki yardım",
+      "situation": "Belediye, Omar'ın özel sosyal yardım (bijzondere bijstand) başvurusunu reddediyor. O bunu haksız buluyor. Ayrıca gişede kendisine kaba davranıldı.",
+      "body": [
+        "Devletin bir kararına katılmıyor musunuz? O zaman kararı veren kuruluşa itiraz (bezwaar) edebilirsiniz. Bunu 6 hafta içinde yapmanız gerekir. İtirazınızda neden katılmadığınızı açıklarsınız.",
+        "Devlet tarafından, örneğin belediye, UWV veya polis tarafından kötü muamele mi gördünüz ya da ayrımcılığa mı uğradınız? O zaman önce o kuruluşa bir şikâyette bulunun. Şikâyetinizin nasıl ele alındığından memnun değil misiniz? O zaman ücretsiz olarak Ulusal Ombudsmana veya belediyenizin ombudsmanına gidebilirsiniz.",
+        "Devlette ve polisteki yolsuzluk yasaktır ve suçtur. Bir memur veya polis, sizin için bir şeyi halletmek için para veya hediye kabul edemez.",
+        "Hukuki tavsiye için Hukuki Danışma Bürosuna (Juridisch Loket) veya bir avukata gidebilirsiniz. Geliriniz düşük mü? O zaman devlet destekli hukuki yardım (rechtsbijstand) alabilirsiniz. O zaman gelirinize ve varlığınıza bağlı bir kişisel katkı ödersiniz."
+      ],
+      "remember": "İtirazı 6 hafta içinde yaparsınız. Şikâyeti önce kuruluşun kendisine, sonra ombudsmana yaparsınız. Hukuki yardımı Hukuki Danışma Bürosundan veya bir avukattan alırsınız.",
+      "quiz": [
+        {
+          "id": "instanties-8-1",
+          "prompt": "Omar belediyenin kararına katılmıyor. Ne yapabilir?",
+          "options": ["6 hafta içinde itiraz edebilir.", "Hiçbir şey, bir karar her zaman kesindir.", "Memura para verebilir."],
+          "explanation": "Devletin bir kararına karşı, kararı veren kuruluşa 6 hafta içinde itiraz edebilirsiniz."
+        },
+        {
+          "id": "instanties-8-2",
+          "prompt": "Omar belediyeye şikâyette bulundu, ama ele alınma biçiminden memnun değil. O zaman nereye başvurabilir?",
+          "options": ["Süpermarkete.", "Ulusal Ombudsmana veya belediye ombudsmanına.", "Hiçbir yere."],
+          "explanation": "Şikâyetinizin ele alınmasından memnun değil misiniz? O zaman Ulusal Ombudsmana veya belediyenizin ombudsman hizmetine gidebilirsiniz."
+        },
+        {
+          "id": "instanties-8-3",
+          "prompt": "Bir memur, ona 100 avro verirseniz izninizin daha çabuk hazır olacağını söylüyor. Hangisi doğrudur?",
+          "options": ["Bu Hollanda'da normaldir.", "Kibarca sorarsanız olur.", "Bu yolsuzluktur ve suçtur."],
+          "explanation": "Devlette ve polisteki yolsuzluk yasaktır ve suçtur."
+        },
+        {
+          "id": "instanties-8-4",
+          "prompt": "Hukuki bir sorununuz var ve tavsiye istiyorsunuz. Nereye başvurabilirsiniz?",
+          "options": ["Eczaneye.", "Hukuki Danışma Bürosuna veya bir avukata.", "Vergi Dairesine."],
+          "explanation": "Hukuki yardım için Hukuki Danışma Bürosuna veya bir avukata başvurabilirsiniz."
+        },
+        {
+          "id": "instanties-8-5",
+          "prompt": "Omar'ın geliri düşük ve bir avukata ihtiyacı var. Hangisi doğrudur?",
+          "options": ["Devlet destekli hukuki yardım alabilir ve gelirine uygun bir kişisel katkı öder.", "Avukatı her zaman tamamen kendisi ödemek zorundadır.", "Düşük gelirli insanların avukat tutmasına izin yoktur."],
+          "explanation": "Hukuki yardımı ödeyemiyor musunuz? O zaman devlet destekli hukuki yardım alabilirsiniz. Neredeyse her zaman gelirinize ve varlığınıza bağlı bir kişisel katkı ödersiniz."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Sigortalar",
+      "situation": "Lucas'ın küçük oğlu arkadaşlarının evinde yanlışlıkla pahalı bir televizyonu deviriyor. Arkadaşlar zararı kimin ödeyeceğini soruyor.",
+      "body": [
+        "Hollanda'da belirli risklere karşı sigorta yaptırmak olağandır. Bazı sigortalar zorunludur. Sağlık sigortası zorunludur. Arabanız, motosikletiniz veya küçük motosikletiniz (brommer) mi var? O zaman bir zorunlu mali sorumluluk sigortanız (WA-verzekering) olmalıdır; bu, aracınızla başkasına verdiğiniz zararı öder. Bir araba için motorlu taşıtlar vergisi de ödersiniz.",
+        "Kişisel sorumluluk sigortası (aansprakelijkheidsverzekering) zorunlu değildir, ama çok akıllıcadır. Bu, sizin veya çocuklarınızın yanlışlıkla başkasına verdiği zararı öder. Bu zarar çok yüksek olabilir.",
+        "İpotekli kendi eviniz mi var? O zaman ipotek veren kurum genellikle bir bina sigortası (opstalverzekering) ister. Bu, evin kendisine verilen zararı öder, örneğin yangın veya fırtınadan. Bir ev eşyası sigortası (inboedelverzekering) eşyalarınıza verilen zararı öder.",
+        "Bir sigortayı bir sigorta şirketinden, çoğu zaman çevrimiçi yaptırırsınız. Bir zararınız mı var? O zaman bunu fotoğraflar ve fişlerle mümkün olduğunca çabuk sigorta şirketinize bildirin. Durumunuz, örneğin birlikte yaşama veya bir çocukla mı değişiyor? O zaman sigortalarınızı uyarlayın."
+      ],
+      "remember": "Sağlık sigortası ve arabanız için zorunlu mali sorumluluk sigortası zorunludur. Kişisel sorumluluk sigortası zorunlu değildir, ama akıllıcadır.",
+      "quiz": [
+        {
+          "id": "instanties-9-1",
+          "prompt": "Hollanda'da yaşayan veya çalışan herkes için hangi sigorta zorunludur?",
+          "options": ["Seyahat sigortası.", "Sağlık sigortası.", "Ev eşyası sigortası."],
+          "explanation": "Sağlık sigortası zorunludur."
+        },
+        {
+          "id": "instanties-9-2",
+          "prompt": "Lucas'ın küçük oğlu yanlışlıkla arkadaşların televizyonunu kırıyor. Bunu hangi sigorta öder?",
+          "options": ["Kişisel sorumluluk sigortası.", "Sağlık sigortası.", "Lucas'ın bina sigortası."],
+          "explanation": "Kişisel sorumluluk sigortası, yanlışlıkla başkasına verdiğiniz zararı karşılar."
+        },
+        {
+          "id": "instanties-9-3",
+          "prompt": "Kişisel sorumluluk sigortası zorunlu mudur?",
+          "options": ["Evet, polis bunu kontrol eder.", "Evet, 65 yaşından itibaren.", "Hayır, ama akıllıcadır."],
+          "explanation": "Kişisel sorumluluk sigortası zorunlu değildir, ama bir tane yaptırmak akıllıcadır."
+        },
+        {
+          "id": "instanties-9-4",
+          "prompt": "Nadia bir araba satın alıyor. Hangi sigortası olmalıdır?",
+          "options": ["Hiçbiri; sigorta isteğe bağlıdır.", "Zorunlu mali sorumluluk sigortası (WA-verzekering).", "Yalnızca seyahat sigortası."],
+          "explanation": "Arabanız, motosikletiniz veya küçük motosikletiniz için zorunlu mali sorumluluk sigortanız olmalıdır."
+        },
+        {
+          "id": "instanties-9-5",
+          "prompt": "İpotekle bir ev satın alıyorsunuz. Banka genellikle hangi sigortayı ister?",
+          "options": ["Bina sigortası (opstalverzekering).", "Seyahat sigortası.", "Cenaze sigortası."],
+          "explanation": "Bina sigortası yasal olarak zorunlu değildir, ama ipotek veren kurum yaptırmanızı isteyebilir."
+        }
+      ]
+    }
+  ]
+}

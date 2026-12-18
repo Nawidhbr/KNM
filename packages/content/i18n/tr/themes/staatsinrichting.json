@@ -1,0 +1,314 @@
+{
+  "theme": "staatsinrichting",
+  "title": "Devlet yapısı ve hukuk devleti",
+  "lead": "Kral, parlamento, kuvvetler ayrılığı, seçimler ve temel haklarınız.",
+  "indexLead": "Kral, parlamento ve hükümet, seçme hakkı, temel haklar ve eşit muamele.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Kral, parlamento ve hükümet",
+      "situation": "Ali televizyonda kralı bakanlarla birlikte bir sarayın merdiveninde görüyor. Hollanda'da kararları kimin verdiğini merak ediyor.",
+      "body": [
+        "Hollanda, bir kraliyet ailesi olan bir krallıktır. Kral devlet başkanıdır (staatshoofd), ama yetkileri çok sınırlıdır. Daha çok törensel bir rolü vardır. Hükümetin yaptıklarından bakanlar sorumludur.",
+        "Hollanda demokratik bir hukuk devletidir. Parlamento iki meclisten oluşur: Temsilciler Meclisi (Tweede Kamer) ve Senato (Eerste Kamer). Parlamento hükümeti denetler ve hükümetle birlikte yasaları yapar. Bir yasa, ancak iki meclis de yasa tasarısını (wetsvoorstel) kabul ettikten sonra yürürlüğe girer.",
+        "Birçok siyasi parti vardır. Seçimlerden sonra bir veya birkaç parti birlikte bir hükümet kurar. Hükümet kral ve bakanlardan oluşur. Başbakan (minister-president) bakanlara liderlik eder.",
+        "Hollanda'nın, her birinin kendi görevleri olan üç yönetim katmanı vardır: merkezî devlet (het Rijk), eyaletler ve belediyeler."
+      ],
+      "remember": "Kralın daha çok törensel bir rolü vardır. Parlamento (Temsilciler Meclisi ve Senato), hükümetle birlikte yasaları yapar.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-1-1",
+          "prompt": "Hollanda'da kralın rolü nedir?",
+          "options": ["Bütün yasaları tek başına yapar.", "Daha çok törensel bir rolü vardır; bakanlar sorumludur.", "Hâkimlerin amiridir."],
+          "explanation": "Kralın yetkileri çok sınırlıdır. Kral dokunulmazdır; sorumlu olan bakanlardır."
+        },
+        {
+          "id": "staatsinrichting-1-2",
+          "prompt": "Hollanda parlamentosu hangi iki meclisten oluşur?",
+          "options": ["Temsilciler Meclisi ve Senato.", "Ticaret Odası ve Temsilciler Meclisi.", "Belediye meclisi ve eyalet."],
+          "explanation": "Parlamento Senato (Eerste Kamer) ve Temsilciler Meclisinden (Tweede Kamer) oluşur."
+        },
+        {
+          "id": "staatsinrichting-1-3",
+          "prompt": "Yeni bir yasa ne zaman yürürlüğe girer?",
+          "options": ["Kral onu televizyonda okuduğunda.", "Başbakan istediğinde.", "Temsilciler Meclisi ve Senato yasa tasarısını kabul ettiğinde."],
+          "explanation": "Bir yasa, ancak Senato ve Temsilciler Meclisi yasa tasarısını kabul ettikten sonra yürürlüğe girer."
+        },
+        {
+          "id": "staatsinrichting-1-4",
+          "prompt": "Hükümeti kimler birlikte oluşturur?",
+          "options": ["Kral ve bakanlar.", "Bütün belediye başkanları.", "Hâkimler."],
+          "explanation": "Kral ve bakanlar birlikte hükümeti oluşturur. Başbakan bakanlara liderlik eder."
+        },
+        {
+          "id": "staatsinrichting-1-5",
+          "prompt": "Hollanda'nın hangi üç yönetim katmanı vardır?",
+          "options": ["Kral, kilise ve ordu.", "Merkezî devlet, eyaletler ve belediyeler.", "Kuzey, orta ve güney."],
+          "explanation": "Hollanda'da her birinin kendi görevleri olan üç yönetim düzeyi vardır: merkezî devlet, eyaletler ve belediyeler."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Avrupa Birliği'nde Hollanda",
+      "situation": "Ewa Polonya'dan geliyor ve Westland'de bir serada çalışıyor. Çalışma iznine ihtiyacı olmadı.",
+      "body": [
+        "Hollanda, Avrupa Birliği'nin (AB) üyesidir. AB'de 27 Avrupa ülkesi iş birliği yapar. Üye devlet olarak Hollanda, AB'de yapılan anlaşmalara ve kurallara uymak zorundadır.",
+        "Vatandaşlar için AB, diğerlerinin yanında kişilerin ve malların serbest dolaşımı demektir. AB ülkelerinin sakinleri ilke olarak diğer AB ülkelerinde yaşayabilir, çalışabilir ve seyahat edebilir. Ürünler AB içinde sınır kontrolü olmadan taşınabilir.",
+        "AB sakinleri her 5 yılda bir Avrupa Parlamentosunu seçer. Avrupa Parlamentosu üyeleri yeni Avrupa yasaları hakkında karara katılır."
+      ],
+      "remember": "Hollanda AB üyesidir ve AB kurallarına uymak zorundadır. AB vatandaşları ilke olarak diğer AB ülkelerinde serbestçe yaşayabilir, çalışabilir ve seyahat edebilir.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-2-1",
+          "prompt": "Hollanda AB üyesidir. Bu, Hollanda yasaları ve kuralları için ne anlama gelir?",
+          "options": ["Hollanda AB'nin anlaşmalarına ve kurallarına uymak zorundadır.", "Hollanda AB kurallarını her zaman görmezden gelebilir.", "Bütün Hollanda yasalarını AB yapar."],
+          "explanation": "Üye devlet olarak Hollanda, AB'de yapılan anlaşmalara ve kurallara uymak zorundadır."
+        },
+        {
+          "id": "staatsinrichting-2-2",
+          "prompt": "Ewa başka bir AB ülkesinden geliyor. Hollanda'da yaşayıp çalışabilir mi?",
+          "options": ["Hayır, asla.", "Evet, ilke olarak: AB'de kişilerin serbest dolaşımı vardır.", "Yalnızca bir Hollandalıyla evlenirse."],
+          "explanation": "AB içinde sakinler daha kolay göç edebilir ve seyahat edebilir. İlke olarak kişilerin serbest dolaşımı vardır."
+        },
+        {
+          "id": "staatsinrichting-2-3",
+          "prompt": "AB'de kaç ülke iş birliği yapar?",
+          "options": ["12.", "193.", "27."],
+          "explanation": "AB'de 27 Avrupa ülkesi iş birliği yapar."
+        },
+        {
+          "id": "staatsinrichting-2-4",
+          "prompt": "Avrupa Parlamentosu seçimleri ne sıklıkla yapılır?",
+          "options": ["Her yıl.", "Her 5 yılda bir.", "Hiçbir zaman; üyeler atanır."],
+          "explanation": "Avrupa Birliği sakinleri her 5 yılda bir Avrupa Parlamentosu üyelerini seçer."
+        },
+        {
+          "id": "staatsinrichting-2-5",
+          "prompt": "AB'nin ürünler için bir avantajı nedir?",
+          "options": ["Ürünler AB içinde sınır kontrolü olmadan taşınabilir.", "Ürünler her yerde daha pahalı olur.", "Artık yurt dışından hiçbir şey satın alamazsınız."],
+          "explanation": "AB içinde mallar sınır kontrolü olmadan her yere taşınabilir."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Kuvvetler ayrılığı",
+      "situation": "Hâkim, Samir ile eski işvereni arasındaki anlaşmazlıkta karar verdi. Samir karara katılmıyor.",
+      "body": [
+        "Bir hukuk devletinde herkes yasaya uymak zorundadır: vatandaşlar, kuruluşlar ve devlet. Tek bir kişinin veya grubun çok fazla güç kazanmasını önlemek için güç üç kuvvete bölünmüştür. Buna kuvvetler ayrılığı veya trias politica denir.",
+        "Yasama kuvveti yasaları yapar: hükümet ve parlamento birlikte. Yürütme kuvveti yasaları uygular ve yönetir: hükümet, bakanlarla. Yargı kuvveti kurallarla ilgili anlaşmazlıklarda karar verir: hâkimler.",
+        "Hâkimler bağımsızdır. Hâkimin kararını kabul etmeniz gerekir. Karara katılmıyor musunuz? O zaman genellikle istinafa (hoger beroep) gidebilirsiniz. O zaman daha yüksek bir mahkeme, örneğin bir bölge istinaf mahkemesi (gerechtshof), davayı yeniden görür."
+      ],
+      "remember": "Güç bölünmüştür: yasama (yasa yapmak), yürütme (yönetmek) ve yargı (hüküm vermek). Hâkime katılmıyor musunuz? İstinafa gidin.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-3-1",
+          "prompt": "Hollanda'da güç neden üç kuvvete bölünmüştür?",
+          "options": ["Kimse çok fazla güç kazanmasın diye.", "Daha çok memur olsun diye.", "Çünkü kral bunu seviyor."],
+          "explanation": "Kuvvetler ayrılığı sayesinde bütün güç tek bir kişiye veya gruba geçmez. Bu, bir hukuk devletinde önemlidir."
+        },
+        {
+          "id": "staatsinrichting-3-2",
+          "prompt": "Yargı kuvveti ne yapar?",
+          "options": ["Yasa yapar.", "Kurallarla ilgili anlaşmazlıklarda karar verir.", "Vergi toplar."],
+          "explanation": "Yargı kuvveti, yani hâkimler, kurallarla ilgili anlaşmazlıklarda karar verir."
+        },
+        {
+          "id": "staatsinrichting-3-3",
+          "prompt": "Yasama kuvvetini kimler birlikte oluşturur?",
+          "options": ["Hâkimler ve polis.", "Belediyeler.", "Hükümet ve parlamento."],
+          "explanation": "Parlamentonun yasama işlevi vardır ve hükümetle birlikte yasaları yapar."
+        },
+        {
+          "id": "staatsinrichting-3-4",
+          "prompt": "Samir hâkimin kararına katılmıyor. Genellikle ne yapabilir?",
+          "options": ["Kararı görmezden gelebilir.", "İstinafa gidebilir.", "Hâkime para cezası verebilir."],
+          "explanation": "Bir karara katılmıyor musunuz? Genellikle istinafa gidebilirsiniz. O zaman daha yüksek bir mahkeme davayı yeniden görür."
+        },
+        {
+          "id": "staatsinrichting-3-5",
+          "prompt": "Bir hukuk devletinde yasaya kim uymak zorundadır?",
+          "options": ["Yalnızca vatandaşlar.", "Herkes: vatandaşlar, kuruluşlar ve devlet.", "Yalnızca yabancılar."],
+          "explanation": "Bir hukuk devletinde herkes hukuka uymak zorundadır: vatandaşlar, kuruluşlar ve devlet."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Seçme hakkı ve seçimler",
+      "situation": "Mariam yedi yıldır Hollanda'da yasal olarak yaşıyor, ama Türk vatandaşı. Belediye meclisi seçimleri için bir oy pusulası kartı (stempas) alıyor.",
+      "body": [
+        "Seçim hakkı (kiesrecht), seçme ve seçilme hakkıdır. Aktif seçim hakkı oy verme hakkıdır. Pasif seçim hakkı aday olma ve seçilme hakkıdır. 18 yaş ve üstü Hollandalıların seçim hakkı vardır.",
+        "Farklı seçimler vardır: belediye meclisi, eyalet meclisi (Provinciale Staten), su kurulları (waterschappen), Temsilciler Meclisi ve Avrupa Parlamentosu için. Bazen bir referandum olur.",
+        "Hollandalı değil misiniz, ama en az beş yıldır kesintisiz olarak Hollanda'da yasal olarak mı yaşıyorsunuz? O zaman belediye meclisi seçimlerine katılabilirsiniz. Belediye meclisi belediyenizdeki planlar ve kurallar hakkında karar verir, örneğin çöp, trafik ve konut yapımı hakkında.",
+        "Oy vererek alınan kararlar üzerinde etkiniz olur."
+      ],
+      "remember": "Aktif seçim hakkı oy vermek, pasif seçim hakkı seçilmektir. Beş yıllık yasal oturumdan sonra Hollandalı olmayan biri olarak belediye meclisi için oy verebilirsiniz.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-4-1",
+          "prompt": "Aktif seçim hakkı nedir?",
+          "options": ["Oy verme hakkı.", "Seçilme hakkı.", "Spor salonuna gitme yükümlülüğü."],
+          "explanation": "Seçim hakkı, seçme (aktif) ve seçilme (pasif) hakkıdır."
+        },
+        {
+          "id": "staatsinrichting-4-2",
+          "prompt": "Pasif seçim hakkı nedir?",
+          "options": ["Seçimlerde evde kalma hakkı.", "Seçilme hakkı.", "Başkası için oy verme hakkı."],
+          "explanation": "Pasif seçim hakkı, örneğin meclis üyesi veya milletvekili olarak seçilme hakkıdır."
+        },
+        {
+          "id": "staatsinrichting-4-3",
+          "prompt": "Mariam Hollandalı değil, ama yedi yıldır Hollanda'da yasal olarak yaşıyor. Hangi seçimde oy verebilir?",
+          "options": ["Temsilciler Meclisi seçiminde.", "Hiçbir seçimde.", "Belediye meclisi seçiminde."],
+          "explanation": "En az beş yıldır kesintisiz olarak Hollanda'da yasal olarak bulunan Hollandalı olmayanların belediye meclisi seçimlerinde oy hakkı vardır."
+        },
+        {
+          "id": "staatsinrichting-4-4",
+          "prompt": "Hollanda'da hangi seçim vardır?",
+          "options": ["Kral seçimi.", "Su kurulları seçimi.", "Hâkim seçimi."],
+          "explanation": "Belediyeler, eyaletler, su kurulları, Temsilciler Meclisi ve Avrupa Parlamentosu için seçimler ve bazen referandumlar vardır."
+        },
+        {
+          "id": "staatsinrichting-4-5",
+          "prompt": "Belediye meclisi ne hakkında karar verir?",
+          "options": ["Çöp ve konut yapımı gibi belediyedeki planlar ve kurallar hakkında.", "Savaş ve barış hakkında.", "Avrupa yasaları hakkında."],
+          "explanation": "Belediye meclisi, belediyedeki planlar ve kurallar hakkında karar verir, örneğin çöp, trafik ve konut yapımı hakkında."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Eşitlik, ifade özgürlüğü ve din",
+      "situation": "Bir doğum gününde Leila'nın amcası kızların okumasına gerek olmadığını söylüyor. Leila doktor olmak istiyor.",
+      "body": [
+        "Kadınlar ve erkekler yasa önünde eşittir ve eşit muamele görmelidir. Gelişmek için aynı fırsatlara sahiptirler, örneğin okuyarak ve çalışarak.",
+        "Yasa ifade özgürlüğünü korur: devlet sizi engellemeden görüşünüzü ifade edebilirsiniz. Ama sınırlar vardır. Yasaya göre yasak olan hiçbir şeyi söyleyemez veya yazamazsınız, örneğin tehdit etmek veya şiddete ya da nefrete çağırmak. Ve sizin söyledikleriniz başkaları için kırıcı olabilir.",
+        "Hollanda'da din özgürlüğü geçerlidir. Herkes bir din veya dünya görüşü (levensovertuiging) seçebilir veya hiçbir inancı olmayabilir ve bunu gösterebilir. Devlet, yasaya uydukları sürece inanç topluluklarının iç işlerine karışmaz.",
+        "Devletin yasaları, bir dinin veya geleneğin kurallarının üstündedir."
+      ],
+      "remember": "Erkekler ve kadınlar eşittir. Görüşünüzü ifade edebilir ve inancınızı seçebilirsiniz, ama devletin yasası her zaman önce gelir.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-5-1",
+          "prompt": "Leila doktor olmak istiyor. Bir kadın olarak bir erkekle aynı fırsatlara sahip mi?",
+          "options": ["Hayır, erkekler önce gelir.", "Evet, kadınlar ve erkekler eşittir ve aynı fırsatlara sahiptir.", "Yalnızca ailesi onaylarsa."],
+          "explanation": "Anayasa cinsiyete dayalı ayrımı yasaklar. Kadınlar ve erkekler, örneğin eğitim ve iş yoluyla aynı fırsatlara sahiptir."
+        },
+        {
+          "id": "staatsinrichting-5-2",
+          "prompt": "İfade özgürlüğü ne demektir?",
+          "options": ["Tehditler dahil her şeyi söyleyebilirsiniz.", "Yasanın sınırları içinde, devlet sizi engellemeden görüşünüzü ifade edebilirsiniz.", "Yalnızca politikacılar görüşlerini söyleyebilir."],
+          "explanation": "Anayasanın 7. maddesi görüşünüzü ifade etme özgürlüğünüzü korur. Ama yasaya göre yasak olan hiçbir şeyi söyleyemez veya yazamazsınız."
+        },
+        {
+          "id": "staatsinrichting-5-3",
+          "prompt": "Biri internette tanınmış bir Hollandalıya bir şey yapmak istediğini söylüyor. Bu ifade özgürlüğüne girer mi?",
+          "options": ["Hayır, tehdit etmek yasaya göre yasaktır.", "Evet, internette her şey serbesttir.", "Evet, şaka olarak söylüyorsa."],
+          "explanation": "İfade özgürlüğünün sınırları vardır: tehdit gibi yasaya göre yasak olan hiçbir şeyi söyleyemez veya yazamazsınız."
+        },
+        {
+          "id": "staatsinrichting-5-4",
+          "prompt": "Din özgürlüğü ne demektir?",
+          "options": ["Herkesin aynı inanca sahip olması gerekir.", "Yalnızca Hristiyanlar inançlarını gösterebilir.", "Herkes kendi dinini veya dünya görüşünü seçebilir."],
+          "explanation": "Anayasanın 6. maddesi: herkesin dinini veya dünya görüşünü özgürce yaşama hakkı vardır."
+        },
+        {
+          "id": "staatsinrichting-5-5",
+          "prompt": "Dinî bir kural bir Hollanda yasasıyla çatışıyor. Hangisi önce gelir?",
+          "options": ["Dinî kural.", "Devletin yasası.", "Ailenin kararı."],
+          "explanation": "Devletin yasaları, din ve geleneğin kurallarının üstündedir."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Ayrımcılık yasağı ve gizlilik",
+      "situation": "Hasan bir şirkete başvuruyor. Şirketin 'tercihen yabancı istemediğini' duyuyor. Şirket ayrıca pasaportunun bir kopyasını istiyor.",
+      "body": [
+        "Anayasanın 1. maddesi şöyle der: Hollanda'daki herkes eşit durumlarda eşit muamele görmelidir. Din, dünya görüşü, siyasi görüş, ırk, cinsiyet, engellilik, cinsel yönelim veya herhangi bir nedenle ayrımcılık yapılamaz.",
+        "Ayrımcılığa mı uğruyorsunuz veya dışlanıyor musunuz? Bunu bir ayrımcılıkla mücadele bürosuna (Discriminatie.nl, telefonla da) veya polise bildirin.",
+        "Yasa gizliliğinizi (privacy) de korur. Devletle ve diğer kuruluşlarla yalnızca görevleri için ihtiyaç duydukları kişisel bilgileri (persoonsgegevens) paylaşın. Bir kuruluş kimlik belgenizin bir kopyasını mı istiyor? O zaman neden gerekli olduğunu sorun ve BSN'nizi okunmaz hâle getirin.",
+        "Bir kuruluşun hakkınızda hangi bilgilere sahip olduğunu her zaman sorabilirsiniz. Buna bilgi edinme hakkı (recht op inzage) denir. Bilgileriniz doğru değil mi? O zaman düzeltilmesini isteyebilirsiniz."
+      ],
+      "remember": "Ayrımcılık yasaktır (Anayasa 1. madde); bunu bildirin. Yalnızca gerekli bilgileri paylaşın ve bilgilerinizi her zaman görebilirsiniz.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-6-1",
+          "prompt": "Anayasanın 1. maddesinde ne yazılıdır?",
+          "options": ["Herkesin eşit durumlarda eşit muamele görmesi gerektiği ve ayrımcılığa izin verilmediği.", "Kralın her zaman haklı olduğu.", "Herkesin vergi ödemesi gerektiği."],
+          "explanation": "1. madde: Hollanda'da bulunan herkese eşit durumlarda eşit muamele edilir. Ayrımcılığa izin verilmez."
+        },
+        {
+          "id": "staatsinrichting-6-2",
+          "prompt": "Hasan bir iş başvurusunda kökeni nedeniyle ayrımcılığa uğruyor. Bunu nereye bildirebilir?",
+          "options": ["Bir ayrımcılıkla mücadele bürosuna veya polise.", "Gıda bankasına.", "Hiçbir yere; bu normaldir."],
+          "explanation": "Neredeyse her belediyenin bir ayrımcılıkla mücadele bürosu vardır (Discriminatie.nl). Ayrımcılığı polise de bildirebilirsiniz."
+        },
+        {
+          "id": "staatsinrichting-6-3",
+          "prompt": "Bir ev sahibi Ingrid'e lezbiyen olduğu için ev kiralamak istemiyor. Buna izin var mı?",
+          "options": ["Evet, ev sahibi seçebilir.", "Hayır, cinsel yönelime dayalı ayrımcılığa izin verilmez.", "Yalnızca büyük şehirlerde yok."],
+          "explanation": "Anayasanın 1. maddesi, diğerlerinin yanında cinsel yönelime dayalı ayrımcılığı yasaklar."
+        },
+        {
+          "id": "staatsinrichting-6-4",
+          "prompt": "Bir kuruluş kimlik belgenizin bir kopyasını istiyor. Önce neyi sorabilirsiniz?",
+          "options": ["Hiçbir şey; her zaman vermeniz gerekir.", "Para.", "Kopyanın neden gerekli olduğunu."],
+          "explanation": "Kopya isteyen kuruluş bunun neden gerekli olduğunu açıklamalıdır. Çoğu zaman belge numarası yeterlidir."
+        },
+        {
+          "id": "staatsinrichting-6-5",
+          "prompt": "Bir kuruluşun hakkınızda hangi bilgilere sahip olduğunu öğrenmek istiyorsunuz. Bunu sorabilir misiniz?",
+          "options": ["Evet, bu bilgi edinme hakkıdır.", "Hayır, bu gizlidir.", "Yalnızca avukatsanız."],
+          "explanation": "Bir kuruluşa hangi kişisel bilgilerinizi kullandığını sorabilirsiniz. Doğru değillerse düzeltilmesini isteyebilirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Bedeniniz, şiddet ve kendi kaderini tayin",
+      "situation": "Fatma'nın komşusu sık sık bağırıyor ve Fatma tokat sesleri duyuyor. Çocuklar ağlıyor. Fatma ne yapacağını bilmiyor.",
+      "body": [
+        "Yasa bedeninizi korur. Her türlü şiddet ve istenmeyen yakınlaşma suçtur. Bu, aile içinde de geçerlidir: ev içi şiddet (huiselijk geweld), namus cinayeti, çocukları dövmek ve kızların sünnet edilmesi suçtur. Sokakta şiddet de suçtur.",
+        "Ev içi şiddetin veya çocuk istismarının mağduru veya tanığı mısınız ya da bundan şüpheleniyor musunuz? O zaman Veilig Thuis'u (Güvenli Ev) arayın: 0800-2000, ücretsiz ve gece gündüz ulaşılabilir. Adınızı vermeyebilirsiniz. Doğrudan tehlikede misiniz? 112'yi arayın.",
+        "Kadınların kendi kaderini tayin hakkı vardır: kendi bedenleri ve hayatları hakkında kendileri karar verebilirler. Örneğin kiminle evlenecekleri. Zorla evlendirme suçtur. İstenmeyen bir hamileliği olan bir kadın kürtajı kendisi seçebilir.",
+        "Hollanda'da yaşayan 18 yaşından büyük herkes Bağışçı Kaydında (Donorregister) yer alır. Hiçbir şey doldurmazsanız adınızın yanında 'organ bağışına itirazı yok' yazar ve organlarınız ölümünüzden sonra bir hastaya gidebilir. Bunu istemiyor musunuz veya yalnızca kısmen mi istiyorsunuz? O zaman bunu Bağışçı Kaydına yazdırın."
+      ],
+      "remember": "Şiddet, evde de, suçtur; Veilig Thuis'u arayın (0800-2000). Kadınlar kendi bedenleri hakkında kendileri karar verir. Hiçbir şey doldurmazsanız organ bağışçısı olursunuz.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-7-1",
+          "prompt": "Fatma, komşularının çocuklarına kötü davrandığından şüpheleniyor. Tavsiye için kimi arayabilir?",
+          "options": ["Veilig Thuis'u (0800-2000).", "Vergi Dairesini.", "Hiç kimseyi; bu onların işi."],
+          "explanation": "Ev içi şiddet ve çocuk istismarında (veya şüphesinde) Veilig Thuis'u ücretsiz ve gece gündüz arayabilirsiniz: 0800-2000."
+        },
+        {
+          "id": "staatsinrichting-7-2",
+          "prompt": "Bu davranışlardan hangisi Hollanda'da suçtur?",
+          "options": ["Çocuğunuza sarılmak.", "Bir kızın sünnet edilmesi.", "Çocuğunuzu yatağa göndermek."],
+          "explanation": "Yasa vücut bütünlüğünü korur. Kızların sünnet edilmesi, namus cinayeti, ev içi şiddet ve çocukları dövmek suçtur."
+        },
+        {
+          "id": "staatsinrichting-7-3",
+          "prompt": "Bağışçı Kaydında hiçbir şey doldurmadınız. O zaman adınızın yanında ne yazar?",
+          "options": ["Bağışçı değil.", "Hiçbir şey; kayıtta yer almazsınız.", "Organ bağışına itirazı yok."],
+          "explanation": "Hiçbir seçim doldurmazsanız adınızın yanında 'organ bağışına itirazı yok' yazar."
+        },
+        {
+          "id": "staatsinrichting-7-4",
+          "prompt": "Ölümünüzden sonra organlarınızı bağışlamak istemiyorsunuz. Ne yaparsınız?",
+          "options": ["Seçiminizi Bağışçı Kaydına yazdırırsınız.", "Hiçbir şey; bu asla sorulmadan olmaz.", "Komşulara söylersiniz."],
+          "explanation": "Bağışçı Kaydında seçiminizi çevrimiçi veya posta yoluyla doldurursunuz. Bağışçı olmak istemediğinizi veya yalnızca kısmen istediğinizi kaydettirebilirsiniz."
+        },
+        {
+          "id": "staatsinrichting-7-5",
+          "prompt": "Kadınların kendi kaderini tayin hakkı ne demektir?",
+          "options": ["Onun bedeni hakkında kocası karar verir.", "Kiminle evleneceğini ailesi seçer.", "Kendi bedeni ve hayatı hakkında kendisi karar verir."],
+          "explanation": "Kadınlar hayatları ve bedenleri hakkında kendileri karar verir, örneğin kiminle evlenecekleri. Zorla evlendirme suçtur."
+        }
+      ]
+    }
+  ]
+}

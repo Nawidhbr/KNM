@@ -1,0 +1,271 @@
+{
+  "theme": "onderwijs-en-opvoeding",
+  "title": "Eğitim ve çocuk yetiştirme",
+  "lead": "Okul sistemi, zorunlu eğitim, çocuk bakımı, veliler ve okul, çocuk yetiştirmede yardım ve okul masrafları.",
+  "indexLead": "Okul sistemi, zorunlu eğitim, çocuk bakımı, velilerin rolü ve okul masrafları.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Hollanda okul sistemi",
+      "situation": "Mustafa'nın 3 yaşında bir kızı ve 11 yaşında bir oğlu var. Hangi okulların olduğunu ve oğlunun ortaokula nasıl geçeceğini öğrenmek istiyor.",
+      "body": [
+        "4 yaşından küçük çocuklar çocuk bakımına (kinderopvang) gidebilir. Küçük bir çocuğun dilde zorluğu mu var? O zaman okul öncesi eğitim (voorschoolse educatie) alabilir. Bunu genellikle çocuk sağlığı merkezinden (consultatiebureau) duyarsınız.",
+        "Çocukların çoğu 4 yaşında ilkokula (basisschool) gider. İlkokulun 8 sınıfı (groepen) vardır. 8. sınıfta çocuğunuz bir okul tavsiyesi (schooladvies) alır. Bu tavsiyeyle çocuğunuzu ortaokula kaydettirirsiniz.",
+        "Orta öğretimde farklı okul türleri vardır: uygulamalı eğitim (praktijkonderwijs), vmbo, havo ve vwo. Bundan sonra gençler örneğin mbo'da, hbo'da veya üniversitede okumaya devam edebilir. Bir sonraki eğitim için kabul şartları olabilir.",
+        "Bir çocuğun normal bir okulun sağlayamayacağı uzman desteğe mi ihtiyacı var? O zaman özel eğitim (speciaal onderwijs) vardır, örneğin görme veya işitme engelli ya da zihinsel engelli çocuklar için."
+      ],
+      "remember": "İlkokuldan (8 sınıf) sonra çocuğunuz uygulamalı eğitim, vmbo, havo veya vwo için bir okul tavsiyesi alır. Ek desteğe ihtiyacı olan çocuklar için özel eğitim vardır.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-1-1",
+          "prompt": "Mustafa'nın 3 yaşındaki kızı Felemenkçede zorlanıyor. Ona ne yardım edebilir?",
+          "options": ["Okul öncesi eğitim.", "Vwo.", "Öğrenim kredisi."],
+          "explanation": "Okul öncesi eğitim, (dil) geriliği olabilecek 2,5 ile 4 yaş arası küçük çocuklar içindir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-2",
+          "prompt": "Bir öğrenci ortaokul için okul tavsiyesini ne zaman alır?",
+          "options": ["1. sınıfta.", "8. sınıfta.", "Bitirme sınavından sonra."],
+          "explanation": "Öğrenciler ilkokulun 8. sınıfında bir okul tavsiyesi alır. Ortaokula kabul için buna ihtiyaçları vardır."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-3",
+          "prompt": "Orta öğretimde hangi okul türleri vardır?",
+          "options": ["Yalnızca gymnasium (klasik lise).", "Anaokulu ve oyun grubu.", "Uygulamalı eğitim, vmbo, havo ve vwo."],
+          "explanation": "Orta öğretimde farklı okul türleri vardır: uygulamalı eğitim, vmbo, havo ve vwo."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-4",
+          "prompt": "Bir çocuk işitme engelli ve normal bir okulun veremeyeceği özel desteğe ihtiyacı var. O zaman ne vardır?",
+          "options": ["Hiçbir şey; çocuk evde kalır.", "Özel eğitim.", "Yalnızca özel ders."],
+          "explanation": "(Orta) özel eğitim, uzman desteğe ihtiyacı olan öğrenciler içindir, örneğin işitme engelli veya az duyan öğrenciler."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-5",
+          "prompt": "Çocukların çoğu kaç yaşında ilkokula gider?",
+          "options": ["4 yaşında.", "7 yaşında.", "12 yaşında."],
+          "explanation": "Çocukların çoğu daha 4 yaşındayken okula gider. Zorunlu eğitim ancak 5 yaşında başlar."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Okul seçimi ve zorunlu eğitim",
+      "situation": "Bakri ailesi mayıs ayında üç haftalığına yurt dışındaki akrabalarına gitmek istiyor. 7 ve 15 yaşındaki çocukları okula gidiyor.",
+      "body": [
+        "Hollanda'da eğitim özgürlüğü vardır. Devlet okulları (openbare scholen) vardır: bunlar herkese açıktır ve bir dine dayalı ders vermez. Özel okullar (bijzondere scholen) da vardır: bunlar bir din, dünya görüşü veya bir eğitim anlayışına dayalı ders verir, örneğin Hristiyan, İslami veya Montessori okulu. Devlet her iki türü de finanse eder.",
+        "5 ile 16 yaş arasındaki çocuklar zorunlu eğitime (leerplicht) tabidir: okula gitmek zorundadırlar. Veliler çocuklarını bir okula kaydettirmeli ve gerçekten gitmesini sağlamalıdır. Zorunlu eğitim çağındaki çocuğunu evde tutan veliler suç işlemiş olur.",
+        "Başlangıç yeterliliği (startkwalificatie) olmayan 16 ve 17 yaşındaki gençler yeterlilik edinme zorunluluğuna (kwalificatieplicht) tabidir. Başlangıç yeterliliği en az bir havo, vwo veya mbo 2. düzey diplomasıdır. Bunu alana kadar okula gitmek zorundadırlar.",
+        "Okulun belirlediği tatiller herkes için geçerlidir. Zorunlu eğitim çağındaki bir çocuğu okul tatilleri dışında tatile götüremezsiniz; aksi hâlde para cezası alabilirsiniz. Yalnızca işiniz nedeniyle hiçbir okul tatilinde gidemiyorsanız müdürden izin isteyebilirsiniz."
+      ],
+      "remember": "5 ile 16 yaş arasındaki çocuklar zorunlu eğitime, 16 ile 18 yaş arasındakiler yeterlilik edinme zorunluluğuna tabidir. Tatile okul tatillerinde gidersiniz.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-2-1",
+          "prompt": "Özel okul (bijzondere school) nedir?",
+          "options": ["Yalnızca zengin çocuklar için bir okul.", "Bir din, dünya görüşü veya eğitim anlayışına dayalı ders veren bir okul.", "Öğretmeni olmayan bir okul."],
+          "explanation": "Özel okullar bir din, dünya görüşü veya eğitim anlayışına dayalı ders verir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-2",
+          "prompt": "Devlet okullarını ve özel okulları kim finanse eder?",
+          "options": ["Devlet.", "Yalnızca veliler.", "Kilise veya cami."],
+          "explanation": "Okullar şartları karşılıyorsa devlet her iki eğitim türünü de finanse eder."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-3",
+          "prompt": "Çocuklar hangi yaştan hangi yaşa kadar zorunlu eğitime tabidir?",
+          "options": ["2'den 10 yaşına kadar.", "5'ten 16 yaşına kadar.", "12'den 21 yaşına kadar."],
+          "explanation": "Hollanda'da yaşayan 5 ile 16 yaş arasındaki bütün çocuklar, başka vatandaşlıktaki çocuklar da, zorunlu eğitime tabidir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-4",
+          "prompt": "16 yaşındaki bir gencin henüz havo, vwo veya mbo 2 diploması yok. Okulu bırakıp tam zamanlı çalışmaya başlayabilir mi?",
+          "options": ["Evet, 16 yaşından itibaren bu her zaman olur.", "Evet, ailesi onaylarsa.", "Hayır, başlangıç yeterliliği alana veya 18 yaşına girene kadar yeterlilik edinme zorunluluğuna tabidir."],
+          "explanation": "Başlangıç yeterliliği olmayan 16 ile 18 yaş arasındaki gençler yeterlilik edinme zorunluluğuna tabidir. Tam zamanlı çalışamazlar."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-5",
+          "prompt": "Bakri ailesi zorunlu eğitim çağındaki çocuklarıyla mayısta, okul tatili dışında üç haftalığına tatile gitmek istiyor. Bu olur mu?",
+          "options": ["Evet, okula bir kart gönderirlerse.", "Evet, üç hafta her zaman olur.", "Hayır, olmaz; para cezası alabilirler."],
+          "explanation": "Zorunlu eğitim çağındaki bir çocuğu okul tatilleri dışında tatile götüremezsiniz. Para cezası alabilirsiniz. Yalnızca işiniz nedeniyle istisna olarak müdür en fazla 10 gün izin verir."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Çocuk bakımı ve okulda cinsel eğitim",
+      "situation": "Joyce yeniden çalışmaya başlıyor. 2 yaşındaki oğlunun çocuk bakımına gitmesi, 6 yaşındaki kızının da okuldan sonra bakılması gerekiyor.",
+      "body": [
+        "Henüz okula gitmeyen çocuklar için çocuk bakımı (kinderopvang), okul çağındaki çocuklar için de okul saatleri öncesinde ve sonrasında ve tatillerde okul dışı bakım (buitenschoolse opvang, bso) vardır.",
+        "Çocuk bakımı para tutar. Çalışıyor musunuz, okuyor musunuz veya zorunlu uyum sürecinde misiniz? Ve çocuğunuz kayıtlı bir çocuk bakım yerine mi gidiyor? O zaman masraflara bir katkı olan çocuk bakımı katkısı (kinderopvangtoeslag) alabilirsiniz.",
+        "Okul öncesi eğitim (vve), (dil) geriliği olabilecek 2,5 ile 4 yaş arasındaki küçük çocuklar içindir. Hangi çocukların bunu alacağına belediye karar verir. Bilgiyi çocuk sağlığı merkezinden ve belediyenizin web sitesinden alırsınız.",
+        "İlkokullar ve ortaokullar ilişkiler, cinsellik ve cinsel çeşitlilik hakkında ders vermek zorundadır. Çocuklar örneğin arkadaşlık, sınır koymak ve farklı olan insanlara saygıyla davranmak hakkında öğrenir. Dersler yaşa uygundur. Eğitim Müfettişliği bunu denetler."
+      ],
+      "remember": "Çocuk bakımı için çocuk bakımı katkısı alabilirsiniz; okul öncesi eğitim hakkında çocuk sağlığı merkezinden ve belediyeden daha fazla bilgi alırsınız. Cinsel eğitim, eğitimin zorunlu bir parçasıdır.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-3-1",
+          "prompt": "Joyce'un 6 yaşındaki kızının okuldan sonra bakılması gerekiyor. Nereye gidebilir?",
+          "options": ["Okul dışı bakıma (bso).", "Mbo'ya.", "Çocuk sağlığı merkezine."],
+          "explanation": "Okul dışı bakım (bso), okul çağındaki çocuklar için okul saatleri öncesinde ve sonrasında vardır."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-2",
+          "prompt": "Joyce çalışıyor ve oğlu kayıtlı bir çocuk bakım yerine gidiyor. Neye başvurabilir?",
+          "options": ["Okuldan çocuk parasına.", "UWV'den bir ödeneğe.", "Çocuk bakımı katkısına."],
+          "explanation": "Çocuğunuz kayıtlı bir gündüz bakımına veya bso'ya mı gidiyor ve siz çalışıyor musunuz? O zaman belki çocuk bakımı katkısı alırsınız."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-3",
+          "prompt": "Küçük çocuğunuzun okul öncesi eğitim alıp alamayacağını genellikle nereden duyarsınız?",
+          "options": ["Vergi Dairesinden.", "Çocuk sağlığı merkezinden.", "Polisten."],
+          "explanation": "Çocuk sağlığı merkezi, çocuğunuzun okul öncesi eğitime uygun olup olmadığını size bildirir. Şartları belediye belirler."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-4",
+          "prompt": "Okullar ilişkiler ve cinsellik hakkında ders vermek zorunda mıdır?",
+          "options": ["Hayır, bu yalnızca velilerin işidir.", "Yalnızca üniversitede.", "Evet, ilkokullar ve ortaokullar bununla yükümlüdür."],
+          "explanation": "Ulusal temel hedefler nedeniyle okullar ilişki ve cinsel eğitime yer vermek zorundadır."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-5",
+          "prompt": "Cinsel eğitim dersleri örneğin ne hakkındadır?",
+          "options": ["Arkadaşlık, sınır koymak ve farklı olan insanlara saygı hakkında.", "Araba kullanmak hakkında.", "Vergi ödemek hakkında."],
+          "explanation": "Konular arasında arkadaşlık, aşık olmak, sınırları ve istekleri ifade etmek ve sizden farklı olan insanlarla iyi geçinebilmek de vardır."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Veliler, çocuklar ve okul",
+      "situation": "Bilal'in 10 yaşındaki oğlu topla komşuların camını kırıyor. Bir hafta sonra Bilal, öğretmenle bir görüşme için davet alıyor.",
+      "body": [
+        "Veliler çocuklarının davranışlarından sorumludur. 14 yaşından küçük bir çocuk zarar mı verdi? O zaman veliler sorumludur. Çocuk 14 veya 15 yaşındaysa kendisi sorumludur, ama bazen veliler de. 16 yaşından küçük bir çocuk örneğin trafikte bir ceza mı aldı? O zaman bunu veliler öder. Kişisel sorumluluk sigortası zararı ödeyebilir.",
+        "Okullar velilerin çocuklarının gelişimiyle ilgilenmesini bekler. Öğretmenler ve veliler arasında örneğin çocuğunuzun sonuçları ve davranışı hakkında görüşmeler olur. Bunlara gidin.",
+        "Bir okul sizden evdeki önemli şeyler hakkında okulu bilgilendirmenizi, evde ödev için sakin bir yer sağlamanızı ve okulla iyi iş birliği yapmanızı bekleyebilir.",
+        "Veliler okulda gönüllü olarak da yardım edebilir, örneğin bir okul gezisinde veya okuma velisi (leesouder) olarak. Okul politikası hakkında söz sahibi olmak mı istiyorsunuz? O zaman veli kuruluna (ouderraad) veya katılım kuruluna (medezeggenschapsraad) üye olun."
+      ],
+      "remember": "Veliler, 14 yaşından küçük çocukların verdiği zarardan sorumludur. Öğretmenle görüşmelere gidin ve okulla iş birliği yapın.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-4-1",
+          "prompt": "Bilal'in oğlu 10 yaşında ve yanlışlıkla bir cam kırıyor. Zarardan kim sorumludur?",
+          "options": ["Hiç kimse.", "Okul.", "Veli olan Bilal."],
+          "explanation": "Çocuğunuz 14 yaşından küçük mü? O zaman sorumluluk velilere aittir. Kişisel sorumluluk sigortası zararı çoğu zaman ödeyebilir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-2",
+          "prompt": "13 yaşındaki bir çocuk ışıksız bisiklet sürdüğü için ceza alıyor. Bunu kim öder?",
+          "options": ["Veliler.", "Belediye.", "Bisiklet dükkânı."],
+          "explanation": "Çocuğunuz 16 yaşından küçük mü ve örneğin hafif bir trafik ihlali için ceza mı aldı? O zaman bunu veli ödemek zorundadır."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-3",
+          "prompt": "Bilal'in oğlunun öğretmeni onu bir görüşmeye davet ediyor. Bilal'den ne beklenir?",
+          "options": ["Gelmemesi; okul öğretmenin işidir.", "Gelmesi ve oğlunun gelişimi hakkında konuşması.", "Bir avukat getirmesi."],
+          "explanation": "Okullar velilerin ilgilenmesini bekler. Öğretmenler ve veliler arasında çocuğun gelişimi hakkında görüşme zamanları vardır."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-4",
+          "prompt": "Bir okul velilerden ne bekleyebilir?",
+          "options": ["Çocuklarının ödevini yapmalarını.", "Evdeki önemli şeyler hakkında okulu bilgilendirmelerini.", "Öğretmene para ödemelerini."],
+          "explanation": "Bir okul, evdeki önemli gelişmeler hakkında okulu bilgilendirmenizi ve ödev için sakin bir yer sağlamanızı bekleyebilir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-5",
+          "prompt": "Veliler ilkokulda gönüllü olarak nasıl yardım edebilir?",
+          "options": ["Bir okul gezisine katılarak veya okuma velisi olarak.", "Notları değiştirerek.", "Öğretmenin yerine ders vererek."],
+          "explanation": "İlkokulda örneğin okul gezilerine katılabilir veya okuma velisi olabilirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Çocuk yetiştirmede yardım",
+      "situation": "Aisha'nın 12 yaşındaki kızı evde sık sık sinirli, kötü uyuyor ve artık okula gitmek istemiyor. Aisha ne yapacağını bilmiyor.",
+      "body": [
+        "Çocuk yetiştirmek her zaman kolay değildir. Evde veya okulda çocuk yetiştirmeyle ilgili sorularınız veya sorunlarınız mı var? O zaman başvurabileceğiniz birçok yer vardır: Gençlik ve Aile Merkezi (CJG), belediyenin sosyal mahalle ekibi (wijkteam) veya gençlik ekibi, aile hekimi ve okul.",
+        "CJG, çocuk yetiştirme ve çocuğunuzun gelişimiyle ilgili sorularda yardım eder, örneğin uyku veya yeme sorunlarında ya da zor davranışlarda. Sosyal mahalle ekibi geçici olarak yardım edebilir ve daha ağır gençlik yardımını da ayarlayabilir. Belediyenize hangi ekibe gidebileceğinizi sorun.",
+        "Bir çocuğun gelişimi ciddi tehlikede mi ve gönüllü yardım işe yaramıyor mu? O zaman Çocuk Koruma Kurulu (Raad voor de Kinderbescherming) araştırma yapabilir. Kurul yalnızca ciddi endişelerde çocuk hâkiminden bir tedbir ister. Çocuk hâkimi karar verir, örneğin bir gözetim tedbiri (ondertoezichtstelling) hakkında: o zaman veliler çocuk yetiştirmede zorunlu olarak yardım alır."
+      ],
+      "remember": "Çocuk yetiştirmede yardım için CJG'ye, mahalle ekibine, aile hekimine veya okula gidersiniz. Çocuk koruma yalnızca ciddi endişelerde, hâkim aracılığıyla müdahale eder.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-5-1",
+          "prompt": "Aisha'nın kızının davranışıyla ilgili soruları var. Her zaman nereye başvurabilir?",
+          "options": ["Gençlik ve Aile Merkezine veya sosyal mahalle ekibine.", "Vergi Dairesine.", "IND'ye."],
+          "explanation": "CJG'ye ve sosyal mahalle ekibine veya gençlik ekibine çocuk yetiştirme ve davranışla ilgili sorularla her zaman başvurabilirsiniz."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-2",
+          "prompt": "Bunlardan hangisi de çocuk yetiştirmeyle ilgili sorunlarda velilere yardım edebilir?",
+          "options": ["Vergi danışmanı.", "Aile hekimi.", "Emlakçı."],
+          "explanation": "Veliler belediye, gençlik hizmetleri, aile hekimi ve okul gibi kurumlardan yardım alabilir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-3",
+          "prompt": "Sosyal mahalle ekibi ne yapabilir?",
+          "options": ["Yalnızca para cezası verir.", "Çocuğunuzu okuldan alır.", "Geçici olarak yardım eder ve gerekirse daha ağır yardım ayarlar."],
+          "explanation": "Sosyal mahalle ekibi geçici destek sunabilir ve daha ağır yardımı da ayarlar."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-4",
+          "prompt": "Çocuk koruma ne zaman müdahale eder?",
+          "options": ["Bir çocuğun karnesi kötü olduğunda.", "Ciddi endişelerde, gönüllü yardım işe yaramadığında.", "Veliler boşandığında her zaman."],
+          "explanation": "Gönüllü yardımın etkisi olmuyor mu ve çocuğun gelişimi ciddi tehlikede mi? O zaman Çocuk Koruma Kurulu çocuk hâkiminden bir tedbir isteyebilir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-5",
+          "prompt": "Bir çocuğun gözetim altına alınıp alınmayacağına kim karar verir?",
+          "options": ["Çocuk hâkimi.", "Komşular.", "Öğretmen."],
+          "explanation": "Gözetim gibi bir çocuk koruma tedbirinin gerekli olup olmadığına çocuk hâkimi karar verir."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Okul ve öğrenim masrafları",
+      "situation": "Monique'in geliri düşük. Oğlu ortaokula gidiyor ve okul bir okul gezisi için para istiyor. Kızı 18 yaşına giriyor ve mbo'ya gidecek.",
+      "body": [
+        "Okul ve öğrenimin masrafları vardır, örneğin ders malzemeleri, yol masrafları, okul ücreti veya ders ücreti ve ek etkinlikler için gönüllü bir veli katkısı (ouderbijdrage).",
+        "Okul gezisi veya spor günü gibi ek etkinlikler için veli katkısı gönüllüdür. Ödemek zorunda değilsiniz ve nedenini de açıklamak zorunda değilsiniz. Çocuğunuz yine de katılabilir. Diğer masraflar için okuldan indirim veya muafiyet isteyebilirsiniz.",
+        "Geliriniz düşük mü? O zaman okul, öğrenim, sağlık veya çocuk bakımı masrafları için düzenlemeler vardır. Belediye örneğin çocuklar para yetersizliği nedeniyle katılamadığında yardım eder. Belediyenize sorun.",
+        "18 yaşında veya daha büyük müsünüz ve tam zamanlı vmbo, havo veya vwo mu okuyorsunuz? O zaman öğrenci katkısı (tegemoetkoming scholieren) alabilirsiniz. Mbo'da, hbo'da veya üniversitede mi okuyorsunuz? O zaman öğrenim kredisi (studiefinanciering) alabilirsiniz. İkisine de DUO'dan (Eğitim Uygulama Dairesi), DigiD'nizle Mijn DUO üzerinden başvurursunuz."
+      ],
+      "remember": "Veli katkısı gönüllüdür. Düşük gelirde belediye yardım edebilir. Öğrenim kredisine ve öğrenci katkısına DUO'dan başvurursunuz.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-6-1",
+          "prompt": "Çocuğunuz okula gittiğinde hangi masraflarla karşılaşabilirsiniz?",
+          "options": ["Ders malzemeleri, yol masrafları ve bir veli katkısı.", "Hiçbiriyle; okul her zaman tamamen ücretsizdir.", "Yalnızca öğretmenin maaşıyla."],
+          "explanation": "Eğitimin okul ücreti, gönüllü veli katkısı, ders malzemeleri ve yol masrafları gibi masrafları vardır."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-2",
+          "prompt": "Monique okul gezisi için gönüllü veli katkısını ödeyemiyor. Oğlu katılabilir mi?",
+          "options": ["Hayır, yalnızca ödeyen çocuklar katılır.", "Evet, ödemeyen velilerin çocukları her zaman katılabilir.", "Yalnızca nedenini yazan bir mektup yazarsa."],
+          "explanation": "Gönüllü veli katkısı zorunlu değildir. Ödemeyen velilerin çocukları her zaman katılabilir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-3",
+          "prompt": "Monique'in geliri düşük ve çocukları için spor ve okul malzemelerini ödemekte zorlanıyor. Nereden yardım isteyebilir?",
+          "options": ["Belediyeden.", "IND'den.", "Polisten."],
+          "explanation": "Belediyeler, velilerin para yetersizliği nedeniyle çocuklar yaşıtlarıyla birlikte katılamadığında yardım edebilir."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-4",
+          "prompt": "Monique'in kızı mbo'ya gidiyor. Öğrenim kredisine nereden başvurur?",
+          "options": ["Okuldan.", "Belediyeden.", "DUO'dan."],
+          "explanation": "Mbo'ya, hbo'ya veya üniversiteye kayıtlı mısınız? O zaman DUO'dan öğrenim kredisine başvurabilirsiniz."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-5",
+          "prompt": "18 yaşındaki bir öğrenci tam zamanlı havo'da okuyor. DUO'nun hangi düzenlemesine başvurabilir?",
+          "options": ["Çocuk bakımı katkısına.", "Öğrenci katkısına (tegemoetkoming scholieren).", "Bir işsizlik ödeneğine (WW)."],
+          "explanation": "Tam zamanlı vmbo, havo veya vwo mu okuyorsunuz ve 18 yaşında veya daha büyük müsünüz? O zaman öğrenci katkısı alabilirsiniz. Buna Mijn DUO üzerinden başvurursunuz."
+        }
+      ]
+    }
+  ]
+}

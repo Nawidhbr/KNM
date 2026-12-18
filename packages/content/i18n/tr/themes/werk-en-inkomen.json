@@ -1,0 +1,312 @@
+{
+  "theme": "werk-en-inkomen",
+  "title": "Çalışma ve gelir",
+  "lead": "Hollanda'da insanların kendi gelirlerini mümkün olduğunca kendilerinin kazanması beklenir. Bu konuda nasıl iş aradığınızı, sözleşmenizde ne yazdığını, işiniz olmadığında ne yaptığınızı, ayrımcılığa karşı ne yapabileceğinizi ve kendi işinizi nasıl kurduğunuzu öğrenirsiniz.",
+  "indexLead": "İş aramak, sözleşmeniz, sosyal ödenek, işte ayrımcılık ve kendi işiniz.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "İş aramak ve başvurmak",
+      "situation": "Samira bir süpermarkette çalışmak istiyor. Bir iş ilanını nasıl bulacağını henüz bilmiyor.",
+      "body": [
+        "İş ilanı (vacature), boş olan bir iştir. Birçok ilan internette, çevrimiçi iş ilanı sitelerindedir. Bir geçici iş bulma bürosuna (uitzendbureau) da kaydolabilirsiniz. Geçici iş bulma bürosu sizin için bir şirkette iş arar.",
+        "Ailenize, arkadaşlarınıza ve komşularınıza da iş aradığınızı söyleyin. Bu sizin kendi çevrenizdir (netwerk). Birçok insan işini tanıdığı biri aracılığıyla bulur.",
+        "Bir işe başvurduğunuzda genellikle bir özgeçmiş (cv) ve bir başvuru mektubu gönderirsiniz. Bazen çevrimiçi bir form doldurursunuz. Özgeçmiş, eğitiminizin ve iş deneyiminizin bir özetidir.",
+        "Bir iş görüşmesine hazırlanmanız gerekir. İşverenler genellikle sizin de birkaç soru sormanızı iyi karşılar, örneğin iş veya çalışma saatleri hakkında. Bir işveren şartlar koyabilir, örneğin Felemenkçeyi ne kadar iyi konuştuğunuza."
+      ],
+      "remember": "Aynı anda üç yoldan arayın: çevrimiçi, bir geçici iş bulma bürosu aracılığıyla ve kendi çevreniz aracılığıyla. Her görüşmeye hazırlanın ve siz de sorular sorun.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-1-1",
+          "prompt": "Bir geçici iş bulma bürosu ne yapar?",
+          "options": ["Sizin için bir şirkette iş arar.", "Sosyal ödeneğinizi öder.", "Diplomanızı kontrol eder."],
+          "explanation": "Bir geçici iş bulma bürosuna kaydolursunuz. Büro da sizin için bir şirkette iş arar. Sosyal ödeneği UWV'den veya belediyeden alırsınız."
+        },
+        {
+          "id": "werk-en-inkomen-1-2",
+          "prompt": "Bir işe başvurduğunuzda genellikle ne gönderirsiniz?",
+          "options": ["Pasaportunuzu ve banka kartınızı.", "Bir özgeçmiş ve bir başvuru mektubu.", "Kira sözleşmenizi."],
+          "explanation": "Bir başvuruda genellikle bir özgeçmiş ve bir mektup gönderirsiniz veya çevrimiçi bir form doldurursunuz. Pasaportunuzu ancak işi aldığınızda gösterirsiniz."
+        },
+        {
+          "id": "werk-en-inkomen-1-3",
+          "prompt": "Kendi çevreniz (netwerk) nedir?",
+          "options": ["Evdeki internet bağlantınız.", "Tanıdığınız insanlar, örneğin aile, arkadaşlar ve komşular.", "İş ilanları olan bir web sitesi."],
+          "explanation": "Çevreniz, tanıdığınız insanlardır. Onlara iş aradığınızı söyleyin: birçok insan böyle iş bulur."
+        },
+        {
+          "id": "werk-en-inkomen-1-4",
+          "prompt": "Bir iş görüşmeniz var. İşverenler genellikle neyi iyi karşılar?",
+          "options": ["Hiçbir şey sormamanızı.", "Hazırlıksız gelmenizi.", "İş hakkında sizin de birkaç soru sormanızı."],
+          "explanation": "İşverenler genellikle iş veya çalışma koşulları hakkında soru sormanızı takdir eder. Bu, ilgili olduğunuzu gösterir."
+        },
+        {
+          "id": "werk-en-inkomen-1-5",
+          "prompt": "Bir işveren Felemenkçenize şart koyabilir mi?",
+          "options": ["Evet, bir işveren dilinize şart koyabilir.", "Hayır, bu her zaman ayrımcılıktır.", "Yalnızca devlette çalışıyorsanız."],
+          "explanation": "Bir işveren neler yapabildiğinize, dil ve iletişim becerilerinize de şart koyabilir. Bu yüzden Felemenkçeyi iyi öğrenmek yardımcı olur."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Şansınız, diplomanız ve eğitim",
+      "situation": "Yonas kendi ülkesinde elektrikçiydi. Diplomasının Hollanda'da bir değeri olup olmadığını öğrenmek istiyor.",
+      "body": [
+        "İş bulma şansınız farklı şeylere bağlıdır: eğitiminiz, iş deneyiminiz, ne zaman çalışabildiğiniz, motivasyonunuz ve Felemenkçeyi ne kadar iyi konuştuğunuz.",
+        "Yurt dışından bir diplomanız mı var? O zaman Hollanda'da ne değerinde olduğunu araştırtabilirsiniz. Buna diploma değerlendirmesi (diplomawaardering) denir. Bunun için Uluslararası Diploma Değerlendirme kurumuna (IDW) başvurabilirsiniz.",
+        "Öğrenmek okuldan sonra bitmez. Bir kurs veya eğitimle (bijscholing) iş bulma şansınız artar.",
+        "Uyum sürecindeki kişiler, İş Piyasası ve Katılım Modülü (MAP) ile veya eğitimle işe hazırlanabilir. Ama gelir kazanmak için sizin de çaba göstermeniz gerekir."
+      ],
+      "remember": "Yabancı bir diplomayı IDW'de değerlendirtin ve öğrenmeye devam edin: dil, eğitim ve deneyim birlikte iş bulma şansınızı artırır.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-2-1",
+          "prompt": "Yabancı diplomanızın Hollanda'da ne değerinde olduğunu nerede araştırtırsınız?",
+          "options": ["Vergi Dairesinde (Belastingdienst).", "Uluslararası Diploma Değerlendirme kurumunda (IDW).", "Aile hekiminde."],
+          "explanation": "IDW, yabancı bir diplomanın Hollanda'da ne değerinde olduğuna bakar. Bununla neler yapabildiğinizi gösterebilirsiniz."
+        },
+        {
+          "id": "werk-en-inkomen-2-2",
+          "prompt": "İş bulma şansınızı ne etkiler?",
+          "options": ["Yalnızca yaşınız.", "Yalnızca nerede oturduğunuz.", "Diğerlerinin yanında eğitiminiz, iş deneyiminiz ve Felemenkçeniz."],
+          "explanation": "Eğitim, iş deneyimi, uygunluk, motivasyon ve Felemenkçeniz hepsi rol oynar."
+        },
+        {
+          "id": "werk-en-inkomen-2-3",
+          "prompt": "Ek eğitim (bijscholing) neden önemlidir?",
+          "options": ["İş piyasasındaki şansınızı artırır.", "40 yaşın üstündeki herkes için zorunludur.", "Her zaman daha fazla maaş almanızı sağlar."],
+          "explanation": "Ek eğitimle yeni şeyler öğrenirsiniz. Bu sayede iş bulma şansınız artar."
+        },
+        {
+          "id": "werk-en-inkomen-2-4",
+          "prompt": "Uyum sürecindeki kişiler işe neyle hazırlanabilir?",
+          "options": ["Bir ehliyetle.", "İş Piyasası ve Katılım Modülü (MAP) veya eğitimle.", "Bir sağlık sigortasıyla."],
+          "explanation": "MAP ve eğitim, Hollanda'da işe hazırlanmanıza yardım eder."
+        },
+        {
+          "id": "werk-en-inkomen-2-5",
+          "prompt": "Gelir kazanmak için kimin çaba göstermesi gerekir?",
+          "options": ["Yalnızca belediyenin.", "Yalnızca eşinizin.", "Sizin kendinizin."],
+          "explanation": "Hollanda'da gelir kazanmak için sizin kendinizin çaba göstermeniz beklenir. Yardım vardır, ama her şey sizinle başlar."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "İş yok: UWV mi, belediye mi?",
+      "situation": "Karim iki yıl bir fabrikada çalıştı. Sözleşmesi bitiyor. Nereden yardım isteyeceğini bilmiyor.",
+      "body": [
+        "Hollanda'da iş bulamayan veya (tam) çalışamayan insanlar için bir güvenlik ağı vardır. Örneğin işsizlik ödeneği (WW), sosyal yardım (bijstand), iş göremezlik ödeneği ve devlet katkıları (toeslagen) vardır.",
+        "Daha önce çalıştınız ve işsiz mi kaldınız ya da çalışamaz duruma mı geldiniz? O zaman hemen UWV ile iletişime geçin. Oraya kaydolur ve bir ödenek için başvurursunuz.",
+        "Hollanda'da henüz çalışmadınız mı? O zaman hemen belediyeyle iletişime geçin. Orada örneğin sosyal yardım için başvurursunuz.",
+        "Bir ödenekle haklarınız ve yükümlülükleriniz vardır. İlke olarak size önerilen işi kabul etmeniz gerekir. Ve geliriniz değişirse bunu bildirmeniz gerekir, çünkü bu ödeneğinizi etkileyebilir. Belediyeyle veya UWV ile eğitim hakkında da konuşabilirsiniz."
+      ],
+      "remember": "Daha önce çalıştıysanız: UWV'ye. Henüz çalışmadıysanız: belediyeye. Bunu hemen yapın ve gelirinizdeki değişiklikleri her zaman bildirin.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-3-1",
+          "prompt": "Karim iki yıl çalıştı ve işsiz kalıyor. Hemen nereye gider?",
+          "options": ["UWV'ye.", "Ticaret Odasına (KVK).", "Aile hekimine."],
+          "explanation": "Daha önce çalışmış ve işsiz kalan kişi hemen UWV'ye kaydolur ve orada bir ödenek için başvurur."
+        },
+        {
+          "id": "werk-en-inkomen-3-2",
+          "prompt": "Lina Hollanda'da hiç çalışmadı ve hiç geliri yok. Nereden yardım ister?",
+          "options": ["UWV'den.", "Belediyeden.", "Komşusunun işvereninden."],
+          "explanation": "Çalışma geçmişi olmadan belediyeye gidersiniz. Orada örneğin sosyal yardım için başvurabilirsiniz."
+        },
+        {
+          "id": "werk-en-inkomen-3-3",
+          "prompt": "Bir ödenek alıyorsunuz ve size bir iş öneriliyor. İlke olarak ne geçerlidir?",
+          "options": ["Her zaman reddedebilirsiniz.", "İşi kabul etmeniz gerekir.", "Önce ödeneğinizi durdurmanız gerekir."],
+          "explanation": "Bir ödenekle yükümlülükleriniz de vardır. Bunlardan biri, önerilen işi ilke olarak kabul etmenizdir."
+        },
+        {
+          "id": "werk-en-inkomen-3-4",
+          "prompt": "Sosyal yardım alıyorsunuz ve haftada birkaç saat çalışmaya başlıyorsunuz. Ne yaparsınız?",
+          "options": ["Hiçbir şey, birkaç saat fark etmez.", "Bildirirsiniz, çünkü geliriniz değişiyor.", "Yıl sonunu beklersiniz."],
+          "explanation": "Gelirinizdeki bir değişiklik ödeneğinizi etkileyebilir. Bu yüzden bunu her zaman zamanında bildirirsiniz."
+        },
+        {
+          "id": "werk-en-inkomen-3-5",
+          "prompt": "Sosyal yardım (bijstand) nedir?",
+          "options": ["Çabalarına rağmen geliri olmayan insanlar için bir güvenlik ağı.", "Herkes için ek bir maaş.", "Kendinizin yaptırdığı bir sigorta."],
+          "explanation": "Sosyal yardım, çabasına rağmen geliri olmayanlar için belediyenin (geçici) bir güvenlik ağıdır."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "İş sözleşmeniz",
+      "situation": "Ahmed bir depoda iş buldu. İmzalaması için bir sözleşme alıyor.",
+      "body": [
+        "Bir iş sözleşmesinde (arbeidsovereenkomst) sizin ve işvereninizin hakları ve yükümlülükleri yazılıdır. Örneğin çalışma saatleriniz, maaşınız, izinleriniz ve hastalandığınızda ne olacağı.",
+        "Birçok sektörde bir toplu iş sözleşmesi (cao) vardır. Bunda o sektördeki bütün çalışanlar için anlaşmalar yazılıdır. Bunun yanında çalışma koşullarınız hakkında işvereninizle kendiniz de pazarlık yapabilirsiniz.",
+        "Farklı sözleşme türleri vardır: süresiz sözleşme, süreli sözleşme ve bir geçici iş bulma bürosu aracılığıyla sözleşme. Yarı zamanlı çalışmak, yani tam bir haftadan daha az saat çalışmak, Hollanda'da çok yaygındır.",
+        "İşvereniniz nasıl çalıştığınızı değerlendirebilir. Bunun için çoğu zaman bir değerlendirme görüşmesi yapılır. Buna hazırlanabilirsiniz."
+      ],
+      "remember": "İmzalamadan önce sözleşmenizi okuyun: içinde haklarınız ve yükümlülükleriniz yazılıdır. Sektörünüz için bir toplu iş sözleşmesi olup olmadığına da bakın.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-4-1",
+          "prompt": "Bir iş sözleşmesinde ne yazılıdır?",
+          "options": ["Çalışanın ve işverenin hakları ve yükümlülükleri.", "Yalnızca şirketin adresi.", "Tıbbi bilgileriniz."],
+          "explanation": "Sözleşmeniz sizin ve işvereninizin haklarını ve yükümlülüklerini anlatır, örneğin çalışma saatleri, maaş ve izin."
+        },
+        {
+          "id": "werk-en-inkomen-4-2",
+          "prompt": "Toplu iş sözleşmesi (cao) nedir?",
+          "options": ["İşverenden bir para cezası.", "Bir sektördeki bütün çalışanlar için çalışma koşullarına dair anlaşmalar.", "Yeni çalışanlar için bir kurs."],
+          "explanation": "Bir toplu iş sözleşmesi (cao), bir sektördeki bütün çalışanlar için örneğin ücret ve izin hakkında anlaşmalar içerir."
+        },
+        {
+          "id": "werk-en-inkomen-4-3",
+          "prompt": "Sektörünüzde bir toplu iş sözleşmesi var. Yine de işvereninizle kendiniz pazarlık yapabilir misiniz?",
+          "options": ["Hayır, bu yasaktır.", "Yalnızca süresiz bir sözleşmeniz varsa.", "Evet, yapabilirsiniz."],
+          "explanation": "Toplu iş sözleşmesinden bağımsız olarak, çalışma koşullarınız hakkında işvereninizle pazarlık yapma hakkınız vardır."
+        },
+        {
+          "id": "werk-en-inkomen-4-4",
+          "prompt": "Hollanda'da hangi tür sözleşme vardır?",
+          "options": ["Yalnızca süresiz sözleşmeler.", "Süresiz, süreli ve geçici iş bulma bürosu aracılığıyla.", "Yalnızca bir yıllık sözleşmeler."],
+          "explanation": "Süresiz bir sözleşmeniz, süreli bir sözleşmeniz veya bir geçici iş bulma bürosu aracılığıyla bir sözleşmeniz olabilir."
+        },
+        {
+          "id": "werk-en-inkomen-4-5",
+          "prompt": "Hollanda'da ne çok yaygındır?",
+          "options": ["Yarı zamanlı çalışmak.", "Sözleşmesiz çalışmak.", "Haftada yedi gün çalışmak."],
+          "explanation": "Hollanda'da birçok insan yarı zamanlı çalışır: tam bir çalışma haftasından daha az saat."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "İşte söz sahibi olmak ve maaş bordronuz",
+      "situation": "Fatma büyük bir şirkette çalışıyor. Bir iş arkadaşı sendikaya üye olmak isteyip istemediğini soruyor.",
+      "body": [
+        "Çalışanlar şirketleri hakkında söz sahibi olabilir. Çalışan temsilcileri kurulu (ondernemingsraad, OR) çalışanlar adına yönetimle konuşur. Okullarda buna katılım kurulu (medezeggenschapsraad) denir. Bir personel derneği de çalışan katılımının bir biçimidir.",
+        "Bir sendika (vakbond), çalışanların haklarını ve çıkarlarını savunur. Sendikalar işverenlerle toplu iş sözleşmeleri de yapar.",
+        "İşvereniniz maaşınızdan vergi ve primleri keser ve bunları devlete öder. Bu yüzden aldığınız tutar, sözleşmenizdeki tutardan düşüktür."
+      ],
+      "remember": "Çalışan temsilcileri kurulu ve sendika aracılığıyla çalışanların etkisi vardır. Vergi ve primler, maaşınızı almadan önce kesilir.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-5-1",
+          "prompt": "Çalışan temsilcileri kurulu (OR) ne yapar?",
+          "options": ["Maaşları öder.", "Çalışanlar adına yönetimle konuşur.", "Yeni müşteriler arar."],
+          "explanation": "Çalışan temsilcileri kurulu çalışanları temsil eder ve şirket hakkında yönetimle konuşur."
+        },
+        {
+          "id": "werk-en-inkomen-5-2",
+          "prompt": "Bir sendika ne yapar?",
+          "options": ["Çalışanların haklarını ve çıkarlarını savunur.", "Ehliyet verir.", "Belediye vergisini toplar."],
+          "explanation": "Bir sendika çalışanları savunur ve işverenlerle toplu iş sözleşmeleri yapar."
+        },
+        {
+          "id": "werk-en-inkomen-5-3",
+          "prompt": "Bir toplu iş sözleşmesini kimler birlikte yapar?",
+          "options": ["Belediye ve polis.", "Sendikalar ve işverenler.", "Aile hekimi ve eczane."],
+          "explanation": "Sendikalar, bir toplu iş sözleşmesi için işverenlerle pazarlık yapar."
+        },
+        {
+          "id": "werk-en-inkomen-5-4",
+          "prompt": "Hesabınıza neden sözleşmenizdeki maaştan daha az para gelir?",
+          "options": ["Çünkü işvereniniz vergi ve primleri keser.", "Çünkü banka para tutar.", "Çünkü sendika bir kısmını alır."],
+          "explanation": "İşvereniniz maaşınızdan vergi ve primleri keser ve öder. Geriye kalan size ödenir."
+        },
+        {
+          "id": "werk-en-inkomen-5-5",
+          "prompt": "Bir okulda personel ve veliler adına söz sahibi olan kurulun adı nedir?",
+          "options": ["Belediye meclisi.", "Temsilciler Meclisi (Tweede Kamer).", "Katılım kurulu (medezeggenschapsraad)."],
+          "explanation": "Okullarda söz sahibi olan kurula katılım kurulu denir. Şirketlerde bu, çalışan temsilcileri kuruludur."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "İşte ayrımcılık",
+      "situation": "Hamid sık sık başvuruyor, ama hiç görüşmeye çağrılmıyor. Bir iş arkadaşı kökeni hakkında şakalar yapıyor.",
+      "body": [
+        "İş piyasasında ve işte ayrımcılık Hollanda'da yasayla yasaktır. Bu, işverenler için de iş arkadaşları için de geçerlidir.",
+        "Ayrımcılığa uğradığınızı mı düşünüyorsunuz? O zaman yardım isteyebilirsiniz. İşte bir güven kişisine (vertrouwenspersoon) gidebilirsiniz. Sendikaya veya eşit haklar için çalışan bir kuruluşa da gidebilirsiniz, örneğin bir ayrımcılıkla mücadele bürosuna veya İnsan Hakları Kuruluna (College voor de Rechten van de Mens)."
+      ],
+      "remember": "İşte ayrımcılık yasaktır, iş arkadaşlarından gelen de. Yalnız değilsiniz: güven kişisi, sendika ve ayrımcılıkla mücadele bürosu yardım eder.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-6-1",
+          "prompt": "İşte ayrımcılık yasak mıdır?",
+          "options": ["Hayır, yalnızca devlette.", "Evet, işverenler ve iş arkadaşları tarafından.", "Yalnızca yazılıysa."],
+          "explanation": "İşte ayrımcılık yasayla yasaktır, hem işveren hem de iş arkadaşları tarafından."
+        },
+        {
+          "id": "werk-en-inkomen-6-2",
+          "prompt": "Ayrımcılığa uğradığınızı düşünüyorsanız işte kime başvurabilirsiniz?",
+          "options": ["Bir güven kişisine.", "Vergi Dairesine.", "Sosyal konut kuruluşuna."],
+          "explanation": "Birçok kuruluşun bir güven kişisi vardır. Onunla ayrımcılık hakkında güven içinde konuşabilirsiniz."
+        },
+        {
+          "id": "werk-en-inkomen-6-3",
+          "prompt": "Hangi kuruluş eşit haklar için çalışır?",
+          "options": ["Ticaret Odası (KVK).", "UWV.", "İnsan Hakları Kurulu (College voor de Rechten van de Mens)."],
+          "explanation": "İnsan Hakları Kurulu ve ayrımcılıkla mücadele büroları eşit muamele için çalışır."
+        },
+        {
+          "id": "werk-en-inkomen-6-4",
+          "prompt": "Bir iş arkadaşı kökeniniz hakkında sürekli kırıcı şakalar yapıyor. Hangisi doğrudur?",
+          "options": ["Bunu kabul etmeniz gerekir, sadece bir şaka.", "Yardım isteyebilirsiniz, çünkü iş arkadaşlarının ayrımcılığı da yasaktır.", "Size yalnızca işvereniniz ayrımcılık yapabilir."],
+          "explanation": "İş arkadaşlarının ayrımcılığı da yasaktır. Bir güven kişisinden veya sendikadan yardım isteyebilirsiniz."
+        },
+        {
+          "id": "werk-en-inkomen-6-5",
+          "prompt": "Sendika işte ayrımcılıkta size yardım edebilir mi?",
+          "options": ["Evet, sendika çalışanların haklarını savunur.", "Hayır, sendika yalnızca maaşla ilgilenir.", "Yalnızca on yıldır üyeyseniz."],
+          "explanation": "Sendika çalışanların haklarını savunur, ayrımcılıkta da."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Kendi işinizi kurmak",
+      "situation": "Ali kendi kuaför salonunu açmak istiyor. Şu anda sosyal yardım alıyor.",
+      "body": [
+        "Kendi işinizi mi kurmak istiyorsunuz? O zaman Ticaret Odasına (Kamer van Koophandel, KVK) kaydolmanız gerekir. Bu zorunludur. KVK'da işinizi kurarken yardım da alabilirsiniz.",
+        "Bir ödenek mi alıyorsunuz? KVK'ya kaydolduğunuzda ödenek hakkınız ilke olarak sona erer. Bu yüzden önce belediyeyle veya ödeneğinizi ödeyen kurumla konuşun.",
+        "Girişimci olarak birçok şeyi kendiniz ayarlarsınız. Sizin için emeklilik ve sigorta ayarlayan bir işvereniniz yoktur. Ek bir emeklilik ve bir iş göremezlik sigortasını kendiniz yaptırabilirsiniz."
+      ],
+      "remember": "Kendi işiniz: KVK'ya kaydolmak zorunludur. Bir ödenek alıyorsanız önce belediyeyle veya UWV ile konuşun.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-7-1",
+          "prompt": "Kendi işinizi kurduğunuzda nereye kaydolmanız gerekir?",
+          "options": ["Ticaret Odasına (KVK).", "Aile hekimine.", "Sosyal konut kuruluşuna."],
+          "explanation": "Bir iş kurduğunuzda KVK'ya kaydolmak zorunludur."
+        },
+        {
+          "id": "werk-en-inkomen-7-2",
+          "prompt": "Ali bir ödenek alıyor ve bir iş kurmak istiyor. Önce ne yapar?",
+          "options": ["Hemen kaydolur ve hiçbir şey söylemez.", "Belediyeyle veya ödeneğini ödeyen kurumla konuşur.", "Komşularına sorar."],
+          "explanation": "KVK'ya kaydolunca ödenek hakkı ilke olarak sona erer. Bu yüzden önceden konuşmak akıllıcadır."
+        },
+        {
+          "id": "werk-en-inkomen-7-3",
+          "prompt": "Serbest çalışan bir girişimcinin emekliliğini kim ayarlar?",
+          "options": ["İşveren.", "Sendika.", "Girişimcinin kendisi."],
+          "explanation": "Bir girişimcinin işvereni yoktur. Ek bir emekliliği ve iş göremezlik sigortasını kendiniz ayarlarsınız."
+        },
+        {
+          "id": "werk-en-inkomen-7-4",
+          "prompt": "Bir iş kurarken nereden yardım alabilirsiniz?",
+          "options": ["KVK'dan.", "Polisten.", "Eczaneden."],
+          "explanation": "Ticaret Odası, iş kurmak isteyen girişimcilere yardım eder."
+        },
+        {
+          "id": "werk-en-inkomen-7-5",
+          "prompt": "KVK'ya kaydolduğunuzda ödeneğinize ilke olarak ne olur?",
+          "options": ["Artar.", "Ödenek hakkınız sona erer.", "Hiçbir şey değişmez."],
+          "explanation": "Girişimci olduğunuzda ödenek hakkınız ilke olarak sona erer. Bu yüzden önce konuşun."
+        }
+      ]
+    }
+  ]
+}

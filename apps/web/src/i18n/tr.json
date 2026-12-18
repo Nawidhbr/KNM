@@ -1,0 +1,647 @@
+{
+  "meta": {
+    "tagline": "KNM sınavına ders ders hazırlanın",
+    "homeDescription": "KNM uyum sınavına hazırlanın: her konuda kısa dersler ve testler, Hollanda hakkında bilgi sayfaları ve tekrar. Sade bir dille.",
+    "titleSuffix": "KNM alıştırma"
+  },
+  "nav": {
+    "main": "Ana menü",
+    "home": "Ana sayfa",
+    "study": "Dersler",
+    "studyShort": "Dersler",
+    "topics": "Bilgi sayfaları",
+    "news": "Neler değişiyor",
+    "newsShort": "Haberler",
+    "about": "Hakkında",
+    "practice": "Tekrar",
+    "glossary": "Kelimeler",
+    "themes": "Konular",
+    "contact": "İletişim",
+    "privacy": "Gizlilik",
+    "exam": "Deneme sınavı",
+    "wegwijs": "Wegwijs"
+  },
+  "header": {
+    "search": "Ara",
+    "settings": "Ayarlar",
+    "darkTheme": "Koyu tema",
+    "install": "Uygulama olarak yükle",
+    "installIos": "Safari'de Paylaş'a dokunun ve 'Ana Ekrana Ekle'yi seçin.",
+    "installOther": "Tarayıcınızın menüsünde 'Uygulamayı yükle' veya 'Ana ekrana ekle'yi seçin.",
+    "language": "Dil",
+    "inPreparation": "Hazırlanıyor",
+    "langNote": "Bütün açıklamalar, yetkin bir öğretmen inceleyene kadar taslaktır. Henüz çevirisi olmayan yerlerde Felemenkçe metni görürsünüz."
+  },
+  "footer": {
+    "draft": "Bu site geliştirme aşamasındadır. Bütün dersler ve sayfalar, yetkin bir öğretmenin henüz incelemediği taslaklardır. Site DUO veya devletle bağlantılı değildir.",
+    "privacy": "Gizlilik",
+    "terms": "Koşullar",
+    "accessibility": "Erişilebilirlik"
+  },
+  "search": {
+    "placeholder": "Bir konu, ders veya kelime arayın",
+    "close": "Kapat",
+    "hint": "Dersleri, bilgi sayfalarını ve kelimeleri aramak için yazın.",
+    "none": "Hiçbir şey bulunamadı. Başka bir kelime deneyin.",
+    "results": "Arama sonuçları"
+  },
+  "home": {
+    "kicker": "Hollanda Toplumu Bilgisi",
+    "title": "KNM sınavını ders ders geçin",
+    "lead": "Çalışma, konut, sağlık, kurumlar ve hukuk devleti hakkında sade bir dille kısa dersler. Her dersten sonra kısa bir test: iki yıldızla bir sonraki ders açılır.",
+    "start": "Öğrenmeye başla",
+    "continueTo": "Devam et: {name}",
+    "searchLabel": "Derslerde ve bilgi sayfalarında arayın",
+    "themesTitle": "Sınavın sekiz konusu",
+    "themesLead": "Sınav sekiz konuyu kapsar. İstediğiniz yerden başlayın; her konunun içinde dersler tek tek açılır.",
+    "topicsTitle": "Bilgi sayfaları",
+    "topicsLead": "Sınavdaki konular, sakin sakin anlatılmış.",
+    "allTopics": "Bütün konular",
+    "newsTitle": "Neler değişiyor",
+    "allNews": "Bütün değişiklikler",
+    "examTitle": "KNM sınavı nasıl yapılır?",
+    "examLead": "DUO'da bilgisayarda 45 dakika, resimli çoktan seçmeli sorular, sade Felemenkçe ile.",
+    "examCta": "Sınavın nasıl yapıldığını okuyun",
+    "steps": [
+      "Bir konu seçin",
+      "Kısa bir ders okuyun",
+      "Testi yapın: iki yıldızla bir sonraki ders açılır",
+      "Hatalarınızı tekrar edin ve bir deneme sınavına girin"
+    ],
+    "stepsTitle": "Nasıl çalışır"
+  },
+  "study": {
+    "title": "Dersler",
+    "description": "KNM sınavına konu konu hazırlanın: beş soruluk testi olan kısa dersler. İki yıldızla bir sonraki ders açılır.",
+    "lead": "Bir konu seçin. Her konunun içinde dersler tek tek açılır: testte en az iki yıldız (10 üzerinden 7) alın, bir sonraki ders açılır.",
+    "themeLabel": "Konu {n}",
+    "lessons": "{n} ders",
+    "soon": "Hazırlanıyor",
+    "soonLong": "Bu konu yakında geliyor. Bu arada bilgi sayfalarını okuyun.",
+    "progress": "{m} dersten {n} tanesi geçildi",
+    "start": "1. dersle başla",
+    "continue": "{n}. dersle devam et",
+    "allDone": "Bütün dersler geçildi",
+    "practiceCta": "Geçtiğiniz dersleri tekrar edin",
+    "lessonsTitle": "Dersler",
+    "eindtermenTitle": "Sınavda ne soruluyor",
+    "eindtermenLead": "Bu konu, KNM sınavının öğrenme hedeflerini (eindtermen) izler (Staatscourant 2024, 15802). Her soru bir hedefe aittir.",
+    "themeSeoTitle": "KNM {theme}: dersler ve alıştırma soruları",
+    "lessonSeoTitle": "{lesson} – KNM {theme}"
+  },
+  "lesson": {
+    "of": "Ders {n} / {m}",
+    "situation": "Durum",
+    "theLesson": "Ders",
+    "remember": "Unutmayın",
+    "sources": "Kaynaklar",
+    "eindtermen": "Öğrenme hedefleri",
+    "next": "Sonraki ders:",
+    "continue": "Devam et",
+    "themeDone": "{theme} konusunun bütün derslerini geçtiniz.",
+    "backToTheme": "{theme} konusuna dön",
+    "toThemes": "Konulara git",
+    "quizIntro": "Bu dersle ilgili beş soru. 10 üzerinden 7 ile (iki yıldız) bir sonraki ders açılır.",
+    "quizPassed": "Geçtiniz! Bir sonraki ders açık.",
+    "quizFailed": "Henüz geçemediniz. Dersi tekrar okuyun ve bir kez daha deneyin.",
+    "themeDoneQuiz": "Geçtiniz! Bu konunun bütün derslerini geçtiniz.",
+    "translated": "Bu ders Felemenkçeden Türkçeye çevrilmiştir. Çeviri henüz Türkçe konuşan biri tarafından incelenmedi."
+  },
+  "lock": {
+    "title": "Henüz açık değil",
+    "lessonBody": "Bu ders, {name} dersini en az iki yıldızla geçtiğinizde açılır.",
+    "page": "Bu ders, önceki dersi en az iki yıldızla geçtiğinizde açılır.",
+    "cta": "{name} dersine git"
+  },
+  "quiz": {
+    "title": "Test",
+    "intro": "{n} soru. İki yıldızla bir sonraki ders açılır.",
+    "score": "10 üzerinden {score}",
+    "passed": "Geçtiniz!",
+    "failed": "Henüz geçemediniz. Tekrar deneyin.",
+    "best": "En iyi puanınız: 10 üzerinden {score}",
+    "starsLabel": "3 yıldızdan {n}",
+    "again": "Tekrar"
+  },
+  "practice": {
+    "title": "Tekrar",
+    "description": "Geçtiğiniz dersleri tekrar edin: dersleri seçin, soruları ve cevapları karıştırın ve bir tekrar testi yapın.",
+    "lead": "Tekrar etmek, aklınızda tutmanın en iyi yoludur. Burada yalnızca geçtiğiniz dersleri tekrar edersiniz.",
+    "howTitle": "Nasıl çalışır",
+    "how": [
+      "Geçtiğiniz bir veya daha fazla ders seçin.",
+      "Sorular ve cevaplar karıştırılır.",
+      "Testi yapın ve puanınızı görün."
+    ],
+    "emptyTitle": "Henüz tekrar edilecek bir şey yok",
+    "emptyBody": "Önce bir dersi en az iki yıldızla geçin. Sonra burada tekrar edebilirsiniz.",
+    "emptyCta": "Konulara git",
+    "count": "{n} soru",
+    "none": "Bir veya daha fazla ders seçin.",
+    "chosen": "{n} seçildi",
+    "right": "Doğru!",
+    "wrong": "Yanlış.",
+    "passedOf": "{m} dersten {n} tanesi geçildi",
+    "notYet": "{n} ders henüz geçilmedi",
+    "selectAll": "Hepsini seç",
+    "selectBook": "Bütün konuyu seç",
+    "start": "Tekrara başla",
+    "options": "Seçenekler",
+    "shuffleQuestions": "Soruları karıştır",
+    "shuffleAnswers": "Cevapları karıştır",
+    "toBook": "{book} konusuna git",
+    "reshuffle": "Tekrar karıştır",
+    "choose": "Başka dersler seç",
+    "question": "Soru {n}",
+    "yourPath": "",
+    "otherPaths": "",
+    "smartTitle": "Akıllı tekrar",
+    "smartDue": "Daha önce yanlış cevapladığınız {n} soru tekrar için hazır.",
+    "smartOne": "Daha önce yanlış cevapladığınız 1 soru tekrar için hazır.",
+    "smartLater": "Şu anda tekrar edilecek bir şey yok. Bir sonraki tekrarınız: {date}.",
+    "smartHow": "Yanlış cevapladığınız bir soru geri gelir: hemen, sonra 1, 3 ve 7 gün sonra. Dört doğru cevaptan sonra o soru biter.",
+    "smartStart": "Hatalarınızı tekrar edin",
+    "examCta": "Deneme sınavına girin",
+    "examLead": "Bütün konuların karışık olduğu bir teste hazır mısınız?",
+    "transferCta": "İlerlemenizi başka bir cihaza taşıyın"
+  },
+  "term": {
+    "draft": "Taslak · henüz bir öğretmen tarafından incelenmedi",
+    "reviewedBy": "{name} tarafından incelendi · {date}"
+  },
+  "topics": {
+    "title": "Bilgi sayfaları",
+    "description": "KNM sınavındaki konular sade bir dille: DigiD, aile hekimi, devlet katkıları, zorunlu eğitim, parlamento ve daha fazlası.",
+    "lead": "KNM sınavındaki konular, sakin sakin anlatılmış. Her sayfa öğrenme hedeflerini ve resmî kaynakları belirtir.",
+    "eindtermen": "Öğrenme hedefleri",
+    "checked": "{date} tarihinde kontrol edildi",
+    "sources": "Kaynaklar",
+    "theme": "Konu",
+    "study": "Bu konuyu çalışın",
+    "general": "Sınav hakkında"
+  },
+  "news": {
+    "title": "Neler değişiyor",
+    "description": "Uyum süreci ve KNM sınavındaki değişiklikler, her biri resmî kaynağıyla.",
+    "lead": "Uyum süreci kurallarındaki ve KNM sınavındaki değişiklikler, her biri resmî kaynağıyla.",
+    "readAt": "{site} sitesinde okuyun"
+  },
+  "glossary": {
+    "title": "Kelimeler",
+    "description": "KNM derslerindeki zor Felemenkçe kelimeler, Türkçe açıklamalarıyla.",
+    "lead": "Derslerdeki zor kelimeler Felemenkçe olarak, sade bir Türkçe açıklamayla. Sınavda bu kelimeleri Felemenkçe görürsünüz; derslerde bu kelimelere dokunabilirsiniz.",
+    "filter": "Bir kelime arayın",
+    "topicLink": "Devamını okuyun"
+  },
+  "gloss": {
+    "label": "Açıklama",
+    "close": "Kapat"
+  },
+  "about": {
+    "title": "Bu site hakkında",
+    "description": "Bu sitenin ne olduğu, derslerin nasıl hazırlandığı ve sitenin arkasında kimin olduğu.",
+    "lead": "Bu site, insanların uyum sürecindeki Hollanda Toplumu Bilgisi (KNM) sınavına hazırlanmasına yardım eder.",
+    "body": [
+      "Dersler, 1 Temmuz 2025'ten beri geçerli olan KNM sınavının öğrenme hedeflerini izler (Staatscourant 2024, 15802). Her test sorusu bir hedefe aittir ve her ders ve sayfa kaynaklarını belirtir.",
+      "Dersler yapay zekâ yardımıyla taslak olarak yazılır ve öğrenme hedeflerine ve resmî kaynaklara göre kontrol edilir. Yetkin bir ikinci dil olarak Felemenkçe öğretmeni inceleyene kadar taslak olarak işaretli kalırlar.",
+      "Site gerçek sınav soruları kullanmaz ve DUO veya devletle bağlantılı değildir. Resmî deneme sınavı için inburgeren.nl sitesine gidin.",
+      "Bir hata mı gördünüz? İletişim sayfasından bize bildirin."
+    ]
+  },
+  "privacy": {
+    "title": "Gizlilik",
+    "description": "Bu sitenin neleri sakladığı ve saklamadığı: ilerlemeniz kendi tarayıcınızda kalır.",
+    "body": [
+      "İlerlemeniz (puanlarınız, hangi derslerin açık olduğu ve hangi soruları hâlâ tekrar etmeniz gerektiği) ve ayarlarınız (koyu tema, yardım çevirisi) yalnızca kendi tarayıcınızda (localStorage) saklanır. Biz bunları hiç görmeyiz.",
+      "İlerlemenizi başka bir cihaza taşımak için bir bağlantı oluşturursanız, ilerlemeniz bağlantının içindedir (# işaretinden sonra). Tarayıcınız bir adresin bu kısmını sunucumuza göndermez.",
+      "Felemenkçe, kendi sitemizdeki ses kayıtlarından okunur. Diğer diller kendi tarayıcınız veya cihazınız tarafından okunur; bunun için hiçbir şey göndermeyiz. Bazı tarayıcılar sesleri için tarayıcı üreticisinin çevrimiçi bir hizmetini kullanır.",
+      "Canlı sitede ziyaretleri çerezsiz sayarız (Vercel Web Analytics) ve birkaç adımı da: bitirilen bir test veya deneme sınavı (geçilmiş ya da geçilmemiş), başlatılan veya tamamlanan bir ödeme. Sizi tanımlayabilecek hiçbir şey saklanmaz.",
+      "Bir sayfadaki bir betik hata verirse, sunucumuza kısa bir hata raporu gönderilir: sayfa, mesaj, sitenin sürümü ve tarayıcınızın adı. Sizinle ilgili hiçbir şey yoktur.",
+      "Uygulamayı bir yerin QR koduyla açarsanız (örneğin bir kabul merkezi), tarayıcınız o yerin kodunu ve adını saklar; böylece her şey açık kalır. Tarayıcınız haftada bir kez sunucumuza o yerin lisansının hâlâ geçerli olup olmadığını sorar; yalnızca o kod gönderilir. Bir yerin kodunun ne sıklıkla açıldığını, sizinle ilgili hiçbir bilgi olmadan sayarız.",
+      "İletişim formunu kullanırsanız, mesajınız bize e-postayla gönderilir. Sitede saklanmaz."
+    ],
+    "payments": [
+      "Erişim satın alırsanız, Mollie üzerinden ödersiniz. Ödemenizi Mollie işler; biz yalnızca ödeyip ödemediğinizi, ne zaman ödediğinizi ve verdiğiniz e-posta adresini görürüz. Bunu yalnızca erişim bağlantınızı ve satın alma onayınızı göndermek için kullanırız (Resend üzerinden). Kendimize ait bir müşteri veritabanı tutmayız: ödeme Mollie'de kalır ve orada vergi nedeniyle yedi yıl saklanır.",
+      "Erişiminiz (bir kod ve bitiş tarihi) yalnızca kendi tarayıcınızda (localStorage) saklanır."
+    ]
+  },
+  "contact": {
+    "title": "İletişim",
+    "description": "Bize ulaşın: bir soru, bir dersteki hata veya dil okulu olarak iş birliği.",
+    "lead": "Bütün dersler, bir öğretmen inceleyene kadar taslaktır. Sizden haber almaktan memnuniyet duyarız.",
+    "emailLabel": "Veya doğrudan e-posta gönderin",
+    "reasonsTitle": "Ne hakkında yazabilirsiniz?",
+    "reasons": [
+      "Bir ders veya konu hakkında bir soru",
+      "Bir derste, soruda veya çeviride bir hata (sayfayı belirtin)",
+      "Dil okulu, belediye veya kuruluş olarak iş birliği"
+    ],
+    "reply": "Her mesajı okuyoruz, ancak hızlı cevap vereceğimize söz veremeyiz.",
+    "form": {
+      "title": "Mesaj gönderin",
+      "name": "Ad",
+      "email": "E-posta adresi",
+      "emailHint": "Size cevap verebilmemiz için. Başka hiçbir şey için kullanmayız.",
+      "topic": "Konu",
+      "topics": {
+        "question": "Bir ders veya konu hakkında bir soru",
+        "correction": "Bir derste veya soruda bir hata",
+        "school": "Okul veya kuruluş olarak iş birliği",
+        "other": "Başka bir şey"
+      },
+      "page": "Hangi sayfa? (isteğe bağlı)",
+      "pageHint": "Sayfanın adresi veya adı.",
+      "message": "Mesajınız",
+      "send": "Gönder",
+      "sending": "Gönderiliyor…",
+      "sent": "Teşekkürler, mesajınız gönderildi.",
+      "invalid": "Lütfen adınızı, geçerli bir e-posta adresi ve bir mesaj yazın.",
+      "failed": "Mesaj buradan gönderilemedi. E-posta programınız mesaj doldurulmuş olarak açılacak; veya bize doğrudan {email} adresine yazın.",
+      "note": "Mesajınız {email} adresine gönderilir. Bu sitede saklanmaz."
+    }
+  },
+  "offline": {
+    "title": "İnternet bağlantınız yok",
+    "description": "Bu sayfa çevrimdışı kullanım için kaydedilmedi.",
+    "body": "Bu sayfa henüz cihazınıza kaydedilmedi. Daha önce açtığınız dersler internetsiz de okunabilir."
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Bu sayfa yok (artık yok).",
+    "body": "Bu sayfa yok (artık yok). Konulara gidin veya aradığınızı arayın."
+  },
+  "seo": {
+    "/": {
+      "title": "KNM sınavına hazırlık: dersler ve alıştırma soruları",
+      "description": "KNM uyum sınavına hazırlanın: her konuda alıştırma sorulu kısa dersler, sade Türkçe açıklamalar ve Hollanda hakkında bilgi sayfaları."
+    },
+    "/study/": {
+      "title": "KNM alıştırma soruları: çalışma, konut, sağlık",
+      "description": "KNM sınavına konu konu hazırlanın: çalışma ve gelir, konut, sağlık, kurumlar ve daha fazlası. Beş soruluk testi olan kısa dersler."
+    },
+    "/practice/": {
+      "title": "KNM deneme testi: sorularınızı tekrar edin",
+      "description": "Geçtiğiniz derslerin KNM sorularıyla bir deneme testi yapın. Bir konu veya hepsini seçin ve emin olana kadar çalışın."
+    },
+    "/topics/": {
+      "title": "KNM bilgi sayfaları: Hollanda'da hayat Türkçe anlatıldı",
+      "description": "DigiD, aile hekimi, devlet katkıları, belediye, çalışma ve parlamento hakkında sade açıklamalar: KNM sınavı için bilmeniz gerekenler."
+    },
+    "/glossary/": {
+      "title": "KNM kelime listesi: zor Felemenkçe kelimeler Türkçe",
+      "description": "KNM sınavındaki zor kelimeler Türkçe açıklamalarıyla: eigen risico'dan toeslag'a, BSN'den uitkering'e."
+    },
+    "/news/": {
+      "title": "Uyum süreci ve KNM sınavı: neler değişiyor?",
+      "description": "Uyum sürecindeki ve KNM sınavındaki değişiklikler, kısaca açıklanmış, her biri resmî kaynağıyla."
+    },
+    "/exam/": {
+      "title": "KNM deneme sınavı: 45 dakikada 40 soru",
+      "description": "Bütün konulardan alıştırma soruları ve 45 dakikalık süreyle bir KNM deneme sınavına girin. Konu başına puanınızı ve hatalarınızın açıklamasını görün."
+    },
+    "/wegwijs/": {
+      "title": "Yeni gelenler için günlük Felemenkçe: kısa konuşmalar",
+      "description": "Her gün ihtiyacınız olan Felemenkçeyi öğrenin: aile hekimini aramak, yol sormak, belediye, mağaza ve okul. Kelimeli ve testli kısa konuşmalar."
+    },
+    "/organisations/": {
+      "title": "Yeni gelenler için KNM ve Felemenkçe: COA ve belediyeler",
+      "description": "Yeni gelenler için ücretsiz bir uygulama: KNM sınavına hazırlık ve günlük Felemenkçe, birlikte çalışılacak konuşmalarla. COA, belediyeler ve dil okulları için."
+    }
+  },
+  "buy": {
+    "title": "Bütün konulara erişim",
+    "description": "KNM sınavının bütün konularını €{price} karşılığında bir yıl boyunca çalışın. Tek ödeme, abonelik yok.",
+    "lead": "Konu 1 ve bilgi sayfaları ücretsizdir. €{price} karşılığında diğer bütün konuları bir yıl boyunca dersler, testler ve tekrarla çalışırsınız.",
+    "points": [
+      "KNM sınavının bütün konuları, kısa dersler ve alıştırma sorularıyla",
+      "Hatalarınızın akıllı tekrarı ve bütün konuları içeren bir deneme sınavı",
+      "Bir yıllık erişim, telefonunuzda veya başka bir bilgisayarda da",
+      "Tek ödeme, abonelik yok"
+    ],
+    "priceLine": "Tek ödeme, KDV dahil",
+    "email": "E-posta adresiniz",
+    "emailHint": "Erişim bağlantınızı buraya göndeririz.",
+    "consent": "Koşulları kabul ediyorum ve erişimi hemen istiyorum. Böylece 14 günlük cayma hakkım sona erer.",
+    "termsLink": "Koşulları okuyun",
+    "pay": "Öde: €{price}",
+    "payNote": "Mollie üzerinden güvenle ödersiniz: iDEAL, kart veya başka bir yöntemle.",
+    "guarantee": "Memnun kalmadınız mı? 14 gün içinde bize e-posta gönderin, paranızı geri alırsınız.",
+    "haveCode": "Zaten ödediniz mi?",
+    "haveCodeBody": "E-postanızdaki bağlantıyı bu cihazda açın veya buraya yapıştırın.",
+    "codeLabel": "Erişim bağlantısı veya kodu",
+    "redeem": "Aç",
+    "checking": "Kontrol ediliyor…",
+    "redirecting": "Ödeme sayfasına yönlendiriliyorsunuz…",
+    "pending": "Ödemeniz henüz gelmedi. Birkaç saniye sonra tekrar bakacağız.",
+    "pendingLong": "Ödemeniz henüz gelmedi. E-postanızdaki bağlantıyı daha sonra açın veya {email} adresine yazın.",
+    "failed": "Bu ödeme gerçekleşmedi veya iptal edildi. Hiçbir ücret alınmadı.",
+    "refunded": "Bu ödeme iade edildi, bu yüzden artık erişim vermiyor.",
+    "invalid": "Bu kod doğru değil. E-postanızdaki bağlantının tamamını kopyalayın.",
+    "missing": "E-posta adresinizi yazın ve kutucuğu işaretleyin.",
+    "error": "Bir şeyler ters gitti. Daha sonra tekrar deneyin veya {email} adresine yazın.",
+    "off": "Satın almak henüz mümkün değil. Konu 1'i ve bilgi sayfalarını şimdiden ücretsiz kullanabilirsiniz.",
+    "done": "Tamam! {date} tarihine kadar erişiminiz var.",
+    "doneLink": "Başka bir cihazda da çalışmak mı istiyorsunuz? E-postanızdaki bağlantıyı orada açın.",
+    "already": "{date} tarihine kadar zaten erişiminiz var.",
+    "start": "Konulara git",
+    "lockTitle": "Erişimle",
+    "lessonBody": "Bu ders, erişimle açılan konulara aittir. €{price} karşılığında bütün konuları bir yıl çalışırsınız. Konu 1 ücretsizdir.",
+    "themeBody": "Bu konu, erişimle açılan konulara aittir. €{price} karşılığında bütün konuları bir yıl çalışırsınız. Konu 1 ücretsizdir.",
+    "cta": "€{price} karşılığında erişim",
+    "tryFree": "Konu 1'i ücretsiz deneyin",
+    "tag": "Erişimle",
+    "bannerTitle": "Bütün konular €{price}",
+    "bannerBody": "Konu 1 ücretsizdir. Diğer konular için bir kez €{price} ödersiniz ve bir yıl çalışırsınız.",
+    "licence": "{name} sayesinde her şey sizin için zaten açık."
+  },
+  "terms": {
+    "title": "Koşullar",
+    "description": "Bütün konulara erişimin koşulları: ne satın aldığınız, teslimat, cayma, iade ve biz kimiz.",
+    "missing": "Şirket bilgileri daha sonra eklenecek.",
+    "binding": "Bu, koşulların Türkçe çevirisidir. Bu metin ile Felemenkçe metin arasında bir fark varsa, Felemenkçe metin geçerlidir.",
+    "sections": [
+      {
+        "h": "Biz kimiz",
+        "p": [
+          "{site} (nederlands.app), {company} şirketinin bir hizmetidir, {address}. Ticaret Odası (KvK) numarası {kvk}, KDV numarası {vat}. E-posta: {email}."
+        ]
+      },
+      {
+        "h": "Ne satın alıyorsunuz",
+        "p": [
+          "€{price} karşılığında (%{vatRate} KDV dahil), ödediğiniz andan itibaren sitenin bütün konularına {days} günlük erişim alırsınız. Bu tek bir ödemedir, abonelik değildir: {days} gün sonra erişim kendiliğinden biter.",
+          "Konu 1 ve bilgi sayfaları her zaman ücretsizdir."
+        ]
+      },
+      {
+        "h": "Teslimat",
+        "p": [
+          "Ödedikten sonra, ödeme yaptığınız cihazda hemen erişiminiz olur. Ayrıca bir bağlantı içeren bir e-posta alırsınız; bu bağlantı diğer cihazlarınızda size erişim verir.",
+          "Erişiminiz tarayıcınızda saklanır. Tarayıcı verilerinizi silerseniz, e-postanızdaki bağlantıyı tekrar açın."
+        ]
+      },
+      {
+        "h": "Cayma ve iade",
+        "p": [
+          "Erişimi hemen istersiniz. Böylece erişiminiz olduğu anda 14 günlük yasal cayma hakkınız sona erer (Hollanda Medeni Kanunu, madde 6:230p).",
+          "Yine de satın aldıktan sonraki 14 gün içinde {email} adresine yazarsanız paranızı iade ederiz. Erişiminiz o zaman sona erer."
+        ]
+      },
+      {
+        "h": "İçerik hakkında",
+        "p": [
+          "Dersler, yetkin bir öğretmenin henüz incelemediği taslaklardır. Her şeyi doğru ve güncel tutmak için elimizden geleni yaparız, ancak sınavı geçeceğinizi garanti etmeyiz.",
+          "Site DUO veya devletle bağlantılı değildir ve gerçek sınav soruları kullanmaz."
+        ]
+      },
+      {
+        "h": "Ödeme",
+        "p": [
+          "Ödemeler Mollie üzerinden yapılır. Banka bilgilerinizi veya kart numaralarınızı görmeyiz; yalnızca ödeyip ödemediğinizi ve ne zaman ödediğinizi öğreniriz."
+        ]
+      },
+      {
+        "h": "Sorular ve şikâyetler",
+        "p": [
+          "{email} adresine yazın. Beş iş günü içinde cevap veririz."
+        ]
+      },
+      {
+        "h": "Hukuk",
+        "p": [
+          "Bu koşullar ve satın alma işleminiz Hollanda hukukuna tabidir."
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "title": "KNM deneme sınavı",
+    "description": "Bir KNM deneme sınavına girin: 45 dakikada bütün konulardan 40 soru. Sonunda konu başına puanınızı ve hatalarınızın açıklamasını görürsünüz.",
+    "lead": "Sınavdaki gibi çalışın: bütün konulardan karışık sorular, süreyle. Doğru cevapları yalnızca sonunda görürsünüz.",
+    "how": [
+      "{themes} konunun hepsinden {n} soru",
+      "Gerçek sınavdaki gibi {min} dakikanız var",
+      "Bir soruya geri dönüp cevabınızı değiştirebilirsiniz",
+      "Sonunda: konu başına puanınız ve hatalarınızın açıklaması"
+    ],
+    "start": "Deneme sınavına başla",
+    "note": "Deneme sınavı gerçek bir sınav değildir ve DUO'da geçip geçmeyeceğinizi söylemez. Ne bildiğinizi görmenize yardım eder.",
+    "position": "Soru {n} / {m}",
+    "timer": "Kalan süre",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "submit": "Teslim et",
+    "submitSure": "Yine de teslim et",
+    "unanswered": "Henüz {n} soruyu cevaplamadınız.",
+    "overview": "Soruların özeti",
+    "timeUp": "Süre doldu. Cevaplarınız teslim edildi.",
+    "resultTitle": "Sonucunuz",
+    "score": "{m} sorudan {n} doğru (%{pct})",
+    "pass": "Tebrikler! %70 veya daha fazla doğru cevap verdiniz.",
+    "fail": "Henüz yeterli değil: %70'ten az doğru cevap verdiniz. En çok hata yaptığınız konuları çalışın.",
+    "perTheme": "Konu başına",
+    "themeScore": "{m} sorudan {n}",
+    "practiceTheme": "Bu konuyu çalışın",
+    "mistakes": "Hatalarınız",
+    "noMistakes": "Hepsini doğru cevapladınız!",
+    "yourAnswer": "Cevabınız: {a}",
+    "noAnswer": "Cevap yok",
+    "rightAnswer": "Doğru cevap: {a}",
+    "again": "Bir deneme sınavı daha",
+    "toReview": "Hatalarınızı tekrar edin",
+    "loading": "Sorular yükleniyor…",
+    "lockBody": "Deneme sınavında bütün konulardan sorular var. Tam erişimle gelir, {price} karşılığında."
+  },
+  "transfer": {
+    "title": "İlerlemenizi yanınızda götürün",
+    "description": "İlerlemenizi bir hesap olmadan, bir bağlantıyla başka bir cihaza taşıyın.",
+    "lead": "İlerlemeniz yalnızca bu tarayıcıda saklanır. Telefonunuzda veya başka bir bilgisayarda devam etmek mi istiyorsunuz? Bir bağlantı oluşturun ve diğer cihazda açın.",
+    "make": "Bağlantı oluştur",
+    "copy": "Bağlantıyı kopyala",
+    "copied": "Kopyalandı",
+    "warn": "Bu bağlantı puanlarınızı ve varsa erişiminizi içerir. Başkalarıyla paylaşmayın.",
+    "summary": "{lessons} ders geçildi, tekrar edilecek {review} soru",
+    "foundTitle": "İlerleme bulundu",
+    "found": "Bu bağlantı şunları içeriyor: {summary}. Bu ilerleme bu cihaza alınsın mı? Burada zaten olanlar korunur: en iyi puan geçerlidir.",
+    "take": "İlerlemeyi al",
+    "done": "Tamam! İlerlemeniz artık bu cihazda da var.",
+    "broken": "Bu bağlantı geçerli değil (artık değil). Diğer cihazınızda yeni bir bağlantı oluşturun.",
+    "toStudy": "Öğrenmeye devam et"
+  },
+  "say": {
+    "lesson": "Dersi sesli oku",
+    "question": "Sesli oku",
+    "stop": "Durdur",
+    "listen": "Dinle",
+    "dialogue": "Konuşmayı dinle"
+  },
+  "help": {
+    "label": "yardım çevirisi",
+    "toggle": "Yardım çevirisi",
+    "setting": "Yardım çevirisi: {lang}"
+  },
+  "wegwijs": {
+    "title": "Wegwijs",
+    "fullTitle": "Wegwijs: günlük Felemenkçe",
+    "description": "Her gün ihtiyacınız olan Felemenkçeyi öğrenin: aile hekimini aramak, yol sormak, alışveriş yapmak, belediyeden gelen bir mektubu anlamak. Kelimeli ve testli kısa konuşmalar.",
+    "lead": "KNM'nin yanında: her gün ihtiyacınız olan Felemenkçe. Her durumda kısa bir konuşma, önemli kelimeler, kullanabileceğiniz cümleler, Hollanda'da işlerin nasıl yürüdüğüne dair bir ipucu ve kısa bir test var. Felemenkçe metin her zaman gösterilir, Türkçe anlamıyla birlikte.",
+    "unitLabel": "Bölüm {n}",
+    "situations": "{n} durum",
+    "of": "Durum {n} / {m}",
+    "goal": "Bu dersten sonra şunu yapabilirsiniz:",
+    "dialogue": "Konuşma",
+    "words": "Kelimeler",
+    "phrases": "Nasıl söylenir",
+    "tip": "Bilmekte fayda var",
+    "knm": "KNM sınavı için bu konuda daha fazlası:",
+    "next": "Sonraki durum:",
+    "unitDone": "{unit} bölümünün bütün durumlarını yaptınız.",
+    "toIndex": "Wegwijs'e git",
+    "quizIntro": "Bu durumla ilgili {n} soru.",
+    "quizPassed": "Tebrikler!",
+    "quizFailed": "Konuşmayı tekrar okuyun ve bir kez daha deneyin.",
+    "seoTitle": "{situation} – günlük Felemenkçe",
+    "unitSeoTitle": "{unit} – Wegwijs: günlük Felemenkçe",
+    "levels": {
+      "A0": "İlk kelimeler",
+      "A1": "Başlangıç (A1)",
+      "A2": "Biraz daha ileri (A2)"
+    },
+    "homeTitle": "Wegwijs: günlük Felemenkçe",
+    "homeLead": "KNM'nin yanında: kabul merkezi, aile hekimi, belediye, mağaza ve okul için kısa konuşmalar. Bunları tek başınıza veya birlikte rol oyunu olarak çalışın.",
+    "homeCta": "Wegwijs'e git",
+    "start": "1. durumla başla",
+    "dutchTitle": "Felemenkçe:",
+    "roleplay": {
+      "title": "Konuşmayı çalışın",
+      "intro": "Konuşmayı canlandırın. Rolünüzü seçin: uygulama karşınızdakinin cümlelerini söyler, siz kendi cümlelerinizi Felemenkçe yüksek sesle söylersiniz. Ancak ondan sonra doğru söyleyip söylemediğinizi görürsünüz.",
+      "as": "Ben {name}",
+      "together": "Birlikte çalışın",
+      "togetherNote": "Birlikte çalışın: bir telefonda iki kişi. Her biriniz bir rol alır ve telefonu birbirinize verirsiniz.",
+      "yourTurn": "Sıra sizde",
+      "turnOf": "Sıra: {name}",
+      "sayIt": "Cümleyi Felemenkçe yüksek sesle söyleyin. Sonra kontrol etmek için tıklayın.",
+      "reveal": "Cümleyi göster",
+      "next": "Sonraki",
+      "finish": "Bitti",
+      "stop": "Durdur",
+      "again": "Bir kez daha",
+      "done": "Tebrikler! Şimdi diğer rolle deneyin.",
+      "step": "Cümle {n} / {m}"
+    }
+  },
+  "orgs": {
+    "title": "COA, belediyeler ve dil okulları için",
+    "description": "Yeni gelenler için ücretsiz bir uygulama: KNM sınavına hazırlık ve günlük Felemenkçe. Sakinlerin neler aldığı ve kuruluşunuza neler kazandırdığı.",
+    "lead": "Yeni gelenler için bir uygulama, sakinler için ücretsiz. Önce KNM sınavı, çünkü ilk karşılaştıkları odur; yanında günlük Felemenkçe. Sakinler kendi başlarına ve birlikte öğrenir, çalışanlarınız da zaman kazanır.",
+    "partsTitle": "Sakinler neler alıyor",
+    "parts": [
+      {
+        "title": "KNM sınavı",
+        "text": "Sınavın öğrenme hedeflerini izleyen {themes} konu ve {lessons} ders; testler, akıllı tekrar ve bir deneme sınavıyla."
+      },
+      {
+        "title": "Wegwijs: günlük Felemenkçe",
+        "text": "{situations} durumlu {units} bölüm: kabul merkezinde yaşamak, aile hekimi, okul, iş, mağaza, banka, polis ve belediye."
+      },
+      {
+        "title": "Konuşma alıştırması",
+        "text": "Her konuşmada bir rol oyunu: uygulama karşıdaki kişiyi oynar, sakin kendi cümlelerini yüksek sesle söyler. Bir telefonda iki kişi için de."
+      },
+      {
+        "title": "Kendi dillerinde",
+        "text": "Her şey sade Felemenkçe, yanında yardım olarak çevirisiyle. Şimdi İngilizce, Darice, Arapça ve Türkçe; Tigrinya hazırlanıyor."
+      },
+      {
+        "title": "Çalışanlar için",
+        "text": "Her konu ve her bölüm için yazdırılacak bir ders planı ve projeksiyon veya televizyon için bir sunum; Felemenkçe ses ve altında çeviriyle."
+      }
+    ],
+    "gainsTitle": "Kuruluşunuza neler kazandırır",
+    "gains": [
+      "Daha az tercüman ve çalışan zamanı: sakinler grup buluşmaları arasında kendi başlarına çalışır.",
+      "Sakinler aile hekiminde, okulda ve gişede daha çabuk kendi başlarına idare eder.",
+      "Telefonda çalışır ve daha önce açılan sayfalar internetsiz de çalışır.",
+      "Hesap yok, isim yok: ilerleme cihazda kalır ve bir bağlantıyla başka bir cihaza taşınır.",
+      "Her Felemenkçe cümle dinlenebilir; erişilebilirlik açısından test edildi (WCAG 2.1 AA)."
+    ],
+    "togetherTitle": "Birlikte öğrenmek",
+    "together": "Birlikte daha iyi öğrenilir. Ev arkadaşları konuşmaları birbirleriyle çalışır, bir grup lideri de bir durumu bütün grupla yapabilir: önce birlikte dinlemek, sonra ikişerli rol oyunu.",
+    "accessTitle": "Sakinler nasıl erişim alır",
+    "access": [
+      "Her yer, asmak için A4 bir posterde kendi QR kodunu alır; açıklama Felemenkçe, İngilizce, Darice, Arapça ve Türkçedir.",
+      "Sakinler kodu telefonlarıyla tarar, dillerini seçer ve her şey hemen açılır: hesap yok, isim yok, e-posta adresi yok.",
+      "Lisans geçerli olduğu sürece her şey açık kalır. Uygulama bunu her hafta kendisi kontrol eder ve her yer için kodun ne sıklıkla açıldığını görürüz."
+    ],
+    "docsTitle": "Okumak ve paylaşmak için",
+    "docs": {
+      "staff": "Çalışanlar için: ders planları ve sunumlar",
+      "sheet": "Ürün bilgi sayfası (A4, yazdırmak için)",
+      "privacy": "Kuruluşlar için gizlilik ve veriler",
+      "a11y": "Erişilebilirlik"
+    },
+    "nextTitle": "Kuruluşlar için hazırlanıyor",
+    "next": [
+      "Her yer için anonim bir aylık özet: kişiler hakkında veri olmadan kaç ders ve test yapıldığı"
+    ],
+    "howTitle": "Nasıl çalışır",
+    "how": "Uygulama sakinler için ücretsizdir. Kuruluşlar bir lisans alır; böylece bütün sakinleri için her şey açık olur ve çalışanlar bölümünü ve özeti alırlar. Birkaç yerde bir pilot uygulamayla başlamaktan memnuniyet duyarız.",
+    "cta": "Pilot uygulama isteyin",
+    "draft": "Bütün dersler, yetkin bir öğretmen inceleyene kadar taslaktır. Uygulama DUO, COA veya devletle bağlantılı değildir.",
+    "footer": "Kuruluşlar için"
+  },
+  "share": {
+    "title": "Birlikte öğrenin",
+    "text": "Uygulamayı bir ev arkadaşınıza veya arkadaşınıza gönderin. Birlikte çalışmak daha iyidir ve ücretsizdir.",
+    "button": "Uygulamayı gönder",
+    "whatsapp": "WhatsApp ile",
+    "copied": "Bağlantı kopyalandı",
+    "message": "KNM sınavına ücretsiz hazırlan ve günlük Felemenkçe öğren:"
+  },
+  "start": {
+    "title": "Hoş geldiniz",
+    "description": "KNM sınavına ve günlük Felemenkçeye hazırlanmaya başlayın.",
+    "lead": "KNM sınavına ücretsiz hazırlanın ve günlük Felemenkçe öğrenin. Dilinizi seçin ve başlayın.",
+    "checking": "Kod kontrol ediliyor…",
+    "welcome": "Hoş geldiniz! {name} sayesinde her şey sizin için açık.",
+    "renews": "{name} katıldığı sürece her şey açık kalır. Hiçbir şey yapmanız gerekmez ve bir hesaba ihtiyacınız yoktur.",
+    "invalid": "Bu kod doğru değil. QR kodunu tekrar tarayın veya bir çalışana sorun.",
+    "unknown": "Bu yer (henüz) katılmıyor. Bir çalışana sorun. Konu 1 ve Wegwijs'in ilk bölümü her zaman ücretsizdir.",
+    "expired": "Bu yer artık katılmıyor. Konu 1 ve Wegwijs'in ilk bölümü ücretsiz kalır.",
+    "error": "Bu şimdi olmadı. İnternet bağlantınızı kontrol edin ve kodu tekrar tarayın.",
+    "languageTitle": "Dilinizi seçin",
+    "languageNote": "Dersler sade Felemenkçedir, yardım olarak bir çeviriyle. Sınav Felemenkçedir.",
+    "knmTitle": "KNM sınavına hazırlanın",
+    "knmText": "Kısa dersleri ve testleri olan sekiz konu ve bir deneme sınavı.",
+    "wegwijsTitle": "Wegwijs: günlük Felemenkçe",
+    "wegwijsText": "Kabul merkezi, aile hekimi, belediye, mağaza ve okul için kısa konuşmalar.",
+    "installTitle": "Uygulamayı telefonunuza yükleyin",
+    "installText": "O zaman tek dokunuşla açarsınız ve daha önce açtığınız dersler internetsiz de çalışır."
+  },
+  "poster": {
+    "title": "KNM sınavına ücretsiz hazırlanın",
+    "lead": "Ve günlük Felemenkçe öğrenin. Telefonunuzda, kendi dilinizde.",
+    "scan": "Kodu telefonunuzun kamerasıyla tarayın",
+    "place": "{name} sakinleri için"
+  },
+  "download": {
+    "title": "Her şey telefonunuzda",
+    "description": "Bütün dersleri ve Wegwijs'i telefonunuza indirin; böylece internetsiz de çalışırlar.",
+    "lead": "Bütün dersleri ve Wegwijs'i telefonunuza indirin. O zaman internetsiz de çalışırlar, örneğin kabul merkezindeki wifi zayıf olduğunda. Bunu wifi'niz varken yapın.",
+    "pages": "Dersler ve Wegwijs: {m} sayfadan {n}",
+    "audio": "Ses: {m} kayıttan {n}",
+    "withAudio": "Sesler de ({size})",
+    "start": "İndir",
+    "busyPages": "Dersler… {n} / {m}",
+    "busyAudio": "Ses… {n} / {m}",
+    "progress": "İlerleme",
+    "done": "Tamam! Her şey telefonunuzda.",
+    "doneNoAudio": "Tamam! Dersler telefonunuzda. Ses yalnızca internetle çalışır.",
+    "failed": "Her şey olmadı. Tekrar deneyin; inen kısımlar kayıtlı kalır.",
+    "offline": "Şu anda internetiniz yok. Wifi'niz olduğunda tekrar deneyin.",
+    "unsupported": "Bu tarayıcı dersleri saklayamaz. Siteyi Chrome, Safari veya Edge'de açın.",
+    "waiting": "Bir dakika, uygulama hazırlanıyor. Uzun sürerse sayfayı yenileyin.",
+    "iphone": "iPhone veya iPad'de her şey yalnızca uygulamayı ana ekranınıza eklerseniz saklanır.",
+    "menu": "Her şeyi indir"
+  }
+}

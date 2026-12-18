@@ -17,18 +17,18 @@ export type Locale = (typeof LOCALES)[number];
  * Help translations: shown beside the Dutch on the Dutch pages (folded under each paragraph and question), for learners
  * who read Dutch with difficulty. They live apart from the lessons, in i18n/<code>/themes/<theme>.json (schema
  * HelpTheme), and are merged into the text fields when the bundle is written. Dari (fa-af: Afghan Persian) was the first,
- * then Arabic (ar) and Tigrinya (ti).
+ * then Arabic (ar), Tigrinya (ti) and Turkish (tr).
  */
-export const HELP_LANGS = ["fa-af", "ar", "ti"] as const;
+export const HELP_LANGS = ["fa-af", "ar", "ti", "tr"] as const;
 export type HelpLang = (typeof HELP_LANGS)[number];
 
 /** One string per language; Dutch is required. */
 const str = z.string().min(1);
 const strs = z.array(z.string().min(1)).min(1);
-export const Text = z.object({ nl: str, en: str.optional(), "fa-af": str.optional(), ar: str.optional(), ti: str.optional() });
+export const Text = z.object({ nl: str, en: str.optional(), "fa-af": str.optional(), ar: str.optional(), ti: str.optional(), tr: str.optional() });
 export type Text = z.infer<typeof Text>;
 /** A list of strings per language (paragraphs, answer options). */
-export const TextList = z.object({ nl: strs, en: strs.optional(), "fa-af": strs.optional(), ar: strs.optional(), ti: strs.optional() });
+export const TextList = z.object({ nl: strs, en: strs.optional(), "fa-af": strs.optional(), ar: strs.optional(), ti: strs.optional(), tr: strs.optional() });
 export type TextList = z.infer<typeof TextList>;
 
 /** An eindterm code: theme.action (1.1) or theme.action.knowledge (1.1.2). */

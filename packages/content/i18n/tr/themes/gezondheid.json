@@ -1,0 +1,271 @@
+{
+  "theme": "gezondheid",
+  "title": "Sağlık ve sağlık hizmetleri",
+  "lead": "Aile hekimi, eczane, acil durumlar, sağlık sigortası ve kendi payı (eigen risico).",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Aile hekimi",
+      "situation": "Samira yeni taşındı. Birkaç haftadır başı ağrıyor ve kötü uyuyor, ama henüz bir aile hekimi yok.",
+      "body": [
+        "Aile hekimi (huisarts), hastalandığınızda veya sağlığınızla ilgili bir sorunuz olduğunda ilk başvuracağınız kişidir. Aile hekiminizi kendiniz seçersiniz, genellikle oturduğunuz yere yakın, ve oraya kaydolursunuz. Bir aile hekimi sizi reddedebilir, örneğin çok uzakta oturuyorsanız. Aile hekimi bulamıyor musunuz? Sağlık sigortası şirketiniz aramanıza yardım eder.",
+        "Kaydolmak zorunlu değildir ama akıllıcadır: o zaman bakıma ihtiyacınız olduğunda her zaman bir doktorunuz olur ve sağlık bilgileriniz bir tıbbi dosyada durur. Randevu için muayenehaneyi ararsınız veya çevrimiçi randevu alırsınız.",
+        "Birçok aile hekiminin yanında bir aile hekimi yardımcısı (praktijkondersteuner, POH) çalışır. Aile hekimine veya POH'a ruhsal şikâyetlerle de başvurabilirsiniz, örneğin moral bozukluğu, stres veya kötü uyku.",
+        "Aile hekimiyle veya POH ile konuştuklarınız gizlidir: buna tıbbi sır saklama yükümlülüğü (beroepsgeheim) denir. Bunu başkalarıyla ancak siz izin verirseniz paylaşabilirler. Henüz iyi Felemenkçe konuşmuyor musunuz? Bir tercüman kullanma hakkınız vardır."
+      ],
+      "remember": "Bir aile hekimine kaydolun. Oraya bedensel ve ruhsal şikâyetlerle başvurabilirsiniz ve konuştuklarınız gizli kalır.",
+      "quiz": [
+        {
+          "id": "gezondheid-1-1",
+          "prompt": "Aile hekiminizi kim seçer?",
+          "options": ["Belediye.", "İşvereniniz.", "Aile hekiminizi kendiniz seçersiniz."],
+          "explanation": "Genellikle aile hekiminizi kendiniz seçmekte ve aile hekiminizi değiştirmekte de serbestsiniz."
+        },
+        {
+          "id": "gezondheid-1-2",
+          "prompt": "Bir aile hekimi Samira'yı yeni hasta olarak kabul etmek istemiyor. Nedeni ne olabilir?",
+          "options": ["Muayenehaneden çok uzakta oturuyor.", "Yabancı bir adı var.", "Hiç hastalanmadı."],
+          "explanation": "Bir aile hekimi bazı durumlarda yeni bir hastayı reddedebilir, örneğin kişi çok uzakta oturuyorsa."
+        },
+        {
+          "id": "gezondheid-1-3",
+          "prompt": "Samira haftalardır morali bozuk ve stresli. Nereye başvurabilir?",
+          "options": ["Yalnızca polise.", "Aile hekimine veya aile hekimi yardımcısına.", "Hiçbir yere: bunun için bakım yok."],
+          "explanation": "Ruhsal şikâyetlerle de aile hekimine veya aile hekimi yardımcısına (POH) başvurabilirsiniz."
+        },
+        {
+          "id": "gezondheid-1-4",
+          "prompt": "Aile hekimi sizin izniniz olmadan işvereninize neyiniz olduğunu söyleyebilir mi?",
+          "options": ["Evet, işveren isterse.", "Evet, bu normaldir.", "Hayır, aile hekiminin tıbbi sır saklama yükümlülüğü vardır."],
+          "explanation": "Aile hekimiyle konuştuklarınız tıbbi sır saklama yükümlülüğü kapsamındadır. Ancak sizin izninizle başkalarıyla paylaşılabilir."
+        },
+        {
+          "id": "gezondheid-1-5",
+          "prompt": "Henüz iyi Felemenkçe konuşmuyorsunuz ve aile hekiminde bir randevunuz var. Ne yapabilirsiniz?",
+          "options": ["Bir tercüman kullanabilirsiniz.", "Hiçbir şey: Felemenkçe konuşmanız gerekir.", "Yalnızca bir not götürebilirsiniz."],
+          "explanation": "Aile hekiminde bir tercüman kullanma hakkınız vardır."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sevk ve eczane",
+      "situation": "Pedro aylardır dizinden rahatsız. Hastanede bir uzman doktora gitmek istiyor.",
+      "body": [
+        "Uzman bakım için, örneğin hastanede, genellikle aile hekiminden bir sevk mektubu (verwijsbrief) gerekir. Bu, birçok ruh sağlığı hizmeti için de geçerlidir. Aile hekimi sizi yalnızca tıbben gerekliyse sevk eder. Aile hekimi sizi sevk etmek istemiyor mu? O zaman nedenini açıklamak zorundadır.",
+        "Geçerli bir sevk mektubu olmadan bir uzmana mı gidiyorsunuz? O zaman tedaviyi belki kendiniz ödemeniz gerekir.",
+        "Reçeteli ilaçları yalnızca bir doktorun reçetesiyle alırsınız. Bunları eczaneden (apotheek) alırsınız. Eczacı ilaçları nasıl kullanacağınızı açıklar ve aldığınız diğer ilaçlara dikkat eder.",
+        "Bazı ilaçlar için reçete gerekmez, örneğin parasetamol veya saman nezlesine karşı ilaçların çoğu. Bunları drogist denen dükkânlardan veya başka mağazalardan da alırsınız."
+      ],
+      "remember": "Bir uzman için genellikle aile hekiminden bir sevk mektubu gerekir. Reçeteli ilaçları eczaneden alırsınız.",
+      "quiz": [
+        {
+          "id": "gezondheid-2-1",
+          "prompt": "Pedro hastanede bir uzmana gitmek istiyor. Genellikle neye ihtiyacı vardır?",
+          "options": ["Belediyeden bir mektuba.", "Aile hekiminden bir sevk mektubuna.", "Hiçbir şeye, öylece gidebilir."],
+          "explanation": "Uzman bakım için, örneğin hastanelerde, aile hekiminden bir sevk mektubu gerekir."
+        },
+        {
+          "id": "gezondheid-2-2",
+          "prompt": "Sevk mektubu olmadan bir uzmana giderseniz ne olabilir?",
+          "options": ["Tedaviyi belki kendiniz ödemeniz gerekir.", "Polisten para cezası alırsınız.", "Sağlık sigortanız durur."],
+          "explanation": "Geçerli bir sevk mektubu olmadan tedaviyi kendiniz ödemeniz gerekebilir veya ancak doğru sevkle tedavi edilirsiniz."
+        },
+        {
+          "id": "gezondheid-2-3",
+          "prompt": "Aile hekimi Pedro'ya reçeteli bir ilaç yazıyor. Bunu nereden alır?",
+          "options": ["Süpermarketten.", "Drogist dükkânından.", "Eczaneden."],
+          "explanation": "Reçeteli ilaçları yalnızca eczaneden, (aile) hekiminizin reçetesiyle alırsınız."
+        },
+        {
+          "id": "gezondheid-2-4",
+          "prompt": "Başınız ağrıyor ve parasetamol istiyorsunuz. Reçeteye ihtiyacınız var mı?",
+          "options": ["Evet, her zaman aile hekiminden.", "Hayır, bunu drogist dükkânından veya başka mağazalardan da alırsınız.", "Evet, uzmandan."],
+          "explanation": "Parasetamol gibi reçetesiz ilaçlar için reçete gerekmez. Bunlar drogist dükkânlarında ve başka mağazalarda da satılır."
+        },
+        {
+          "id": "gezondheid-2-5",
+          "prompt": "Bir ilaç aldığınızda eczacı ne yapar?",
+          "options": ["Nasıl kullanacağınızı açıklar.", "Yeni bir teşhis koyar.", "Sizi hastaneye gönderir."],
+          "explanation": "Eczacı ilaçları nasıl kullanmanız gerektiğini açıklar ve kullandığınız diğer ilaçları dikkate alır."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Diş hekimi, hamilelik ve bebeğiniz",
+      "situation": "Lina ilk çocuğuna hamile. 6 yaşındaki oğlu hiç diş hekimine gitmedi.",
+      "body": [
+        "Hollanda'da ağrınız olmasa da kontrol için düzenli olarak diş hekimine veya ağız hijyenistine gidersiniz. Diş hekiminizi kendiniz seçer ve oraya kaydolursunuz. 18 yaşına kadar çocuklar için temel sigorta, diş hekimindeki kontrolü ve tedaviyi öder.",
+        "Hamile misiniz? O zaman bir ebeden (verloskundige) bakım alırsınız. Ebe sizi hamilelik boyunca kontrol eder ve doğumda yardım eder. Ebe bakımı temel pakette (basispakket) vardır.",
+        "Doğumdan sonra evde lohusa bakımı (kraamzorg) alırsınız. Bunu zamanında, daha hamileyken ayarlayın. Lohusa bakımı da temel pakette vardır, ama saat başına bir kişisel katkı (eigen bijdrage) ödersiniz.",
+        "Bebeğiniz doğdu mu? O zaman doğumu belediyeye bildirirsiniz. Sonra çocuk sağlığı merkezinden (consultatiebureau) bir davet alırsınız. Orada bir çocuk doktoru ve bir hemşire çocuğunuzun büyümesini ve gelişimini takip eder. Çocuğunuz orada aşılarını da olur. Çocuk sağlığı merkezi ücretsizdir."
+      ],
+      "remember": "Düzenli olarak diş hekimine gidin. Hamilelikte ebe, doğumdan sonra lohusa bakımı ve çocuk sağlığı merkezi yardım eder.",
+      "quiz": [
+        {
+          "id": "gezondheid-3-1",
+          "prompt": "Hollanda'da diş hekimine ne zaman gidersiniz?",
+          "options": ["Yalnızca diş ağrınız olduğunda.", "Düzenli olarak, kontrol için.", "Hiçbir zaman, bunu aile hekimi yapar."],
+          "explanation": "Hollanda'da düzenli olarak diş hekimine veya ağız hijyenistine gitmek olağandır."
+        },
+        {
+          "id": "gezondheid-3-2",
+          "prompt": "Lina'nın 6 yaşındaki oğlu kontrol için diş hekimine gidiyor. Bunu kim öder?",
+          "options": ["Temel sigorta.", "Okul.", "Lina her zaman her şeyi kendisi öder."],
+          "explanation": "18 yaşına kadar çocuklar için temel sigorta, diş hekimindeki kontrolü ve tedaviyi karşılar."
+        },
+        {
+          "id": "gezondheid-3-3",
+          "prompt": "Lina hamile. Hamilelik boyunca onu genellikle kim kontrol eder?",
+          "options": ["Diş hekimi.", "Eczacı.", "Ebe."],
+          "explanation": "Hamilelik boyunca ebe bakımı alırsınız. Bu, temel pakette vardır."
+        },
+        {
+          "id": "gezondheid-3-4",
+          "prompt": "Çocuk sağlığı merkezi (consultatiebureau) ne yapar?",
+          "options": ["Sürücü kursu verir.", "Çocuğunuzun gelişimini takip eder ve aşı yapar.", "Bebek kıyafeti satar."],
+          "explanation": "Çocuk sağlığı merkezinde bir çocuk doktoru ve hemşire çocuğunuzun gelişimini takip eder. Bebeğiniz orada aşılarını da olur."
+        },
+        {
+          "id": "gezondheid-3-5",
+          "prompt": "Lina'nın bebeği doğdu ve belediyeye bildirildi. Sonra ne alır?",
+          "options": ["Çocuk sağlığı merkezinden bir davet.", "Belediyeden bir fatura.", "Polisten bir çağrı."],
+          "explanation": "Doğumu bildirdikten sonra çocuk sağlığı merkezinden bir davet alırsınız, örneğin çocuğunuzu aşılatmak için."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Acil durum: nöbetçi aile hekimi ve 112",
+      "situation": "Cumartesi akşamı. Karim'in küçük oğlunun ateşi çok yüksek ve çok ağlıyor. Aile hekiminin muayenehanesi kapalı.",
+      "body": [
+        "Aile hekiminiz kapalı mı ve iş bir sonraki iş gününe kadar bekleyemez mi? O zaman akşam, gece ve hafta sonu nöbetçi aile hekimini (huisartsenpost) ararsınız. Orada gelmeniz mi gerektiğini, yoksa daha sonra kendi aile hekiminizden randevu almanızın mı daha iyi olacağını söylerler.",
+        "Bir hastanenin acil servisine (spoedeisende hulp) gitmeden önce her zaman önce nöbetçi aile hekimini arayın. Aile hekiminin ve nöbetçi aile hekiminin bakımı kendi payı (eigen risico) kapsamına girmez. Acil servis için ise kendi payı ödersiniz.",
+        "Birinin hayatı tehlikede mi? O zaman hemen 112'yi arayın. Örneğin ciddi bir kazada, biri artık nefes almıyorsa veya yangında.",
+        "112 ambulans göndermiyor mu? O zaman nereye gidebileceğinizi duyarsınız, örneğin yakındaki bir aile hekimi muayenehanesine."
+      ],
+      "remember": "Mesai saatleri dışında nöbetçi aile hekimini ararsınız. Hayati tehlikede 112'yi ararsınız.",
+      "quiz": [
+        {
+          "id": "gezondheid-4-1",
+          "prompt": "Karim'in oğlunun cumartesi akşamı ateşi çok yüksek. Aile hekimi kapalı. Karim ne yapar?",
+          "options": ["Nöbetçi aile hekimini arar.", "Aramadan pazartesiyi bekler.", "Teşhis için eczaneye gider."],
+          "explanation": "Aile hekiminizin muayenehanesi kapalı mı ve iş bekleyemez mi? O zaman nöbetçi aile hekimini ararsınız."
+        },
+        {
+          "id": "gezondheid-4-2",
+          "prompt": "Akşam acil servise gitmek istiyorsunuz, ama durum hayati tehlike değil. Önce ne yaparsınız?",
+          "options": ["Doğrudan oraya gidersiniz.", "Önce nöbetçi aile hekimini ararsınız.", "Belediyeyi ararsınız."],
+          "explanation": "Hayati tehlike dışında, acil servise gitmeden önce her zaman önce nöbetçi aile hekimiyle iletişime geçin."
+        },
+        {
+          "id": "gezondheid-4-3",
+          "prompt": "Nöbetçi aile hekimi için kendi payı öder misiniz?",
+          "options": ["Evet, her zaman.", "Yalnızca hafta sonunda.", "Hayır, bu kendi payı kapsamına girmez."],
+          "explanation": "Nöbetçi aile hekimine gitmek için kendi payı ödemeniz gerekmez."
+        },
+        {
+          "id": "gezondheid-4-4",
+          "prompt": "Sokakta birinin düştüğünü ve artık nefes almadığını görüyorsunuz. Ne yaparsınız?",
+          "options": ["Hemen 112'yi ararsınız.", "Yarın aile hekimini ararsınız.", "Nöbetçi aile hekimini arar ve beklersiniz."],
+          "explanation": "Hayati tehlike olan bir durumda hemen 112'yi ararsınız."
+        },
+        {
+          "id": "gezondheid-4-5",
+          "prompt": "112'yi ne zaman ararsınız?",
+          "options": ["Soğuk algınlığında.", "Aile hekiminden randevu almak istediğinizde.", "Birinin hayatı tehlikede olduğunda."],
+          "explanation": "112, hayati tehlike olan durumlar içindir. Daha az acil sorunlar için aile hekimiyle veya nöbetçi aile hekimiyle iletişime geçersiniz."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Sağlık sigortası",
+      "situation": "Oksana Hollanda'ya yerleşiyor. Bir komşusu ona sağlık sigortası yaptırması gerektiğini söylüyor.",
+      "body": [
+        "Hollanda'da yaşayan veya çalışan herkesin bir temel sigortası (basisverzekering) olmalıdır. Bununla temel paketteki bakım için sigortalı olursunuz, örneğin aile hekimi, hastane, eczane, hamilelik ve doğum bakımı ve ruh sağlığı hizmetleri. Temel pakette ne olduğunu devlet belirler. 18 yaşından küçük çocuklar için de temel sigorta yaptırırsınız; onlar prim ödemez.",
+        "Sağlık sigortası şirketinizi kendiniz seçersiniz. Bir sigorta şirketi sizi temel sigorta için reddedemez. Yılda bir kez şirket değiştirebilirsiniz: eski sigortanızı 1 Ocak'tan önce iptal edin.",
+        "Ek sigorta (aanvullende verzekering) isteğe bağlıdır. Bu, örneğin 18 yaşında veya daha büyükseniz diş hekimi için veya fizyoterapi için kullanışlıdır.",
+        "18 yaşından itibaren bir kendi payı (eigen risico) ödersiniz: temel paketteki birçok bakımın ilk masraflarını kendiniz ödersiniz. Aile hekimi için kendi payı ödemezsiniz. Birçok sigorta şirketinde kendi payını taksitle ödeyebilirsiniz. Kişisel katkı (eigen bijdrage) başka bir şeydir: bazı bakımların masraflarının her zaman kendinizin ödediği bir kısmı."
+      ],
+      "remember": "Temel sigorta zorunludur, ek sigorta değildir. Aile hekimi için kendi payı ödemezsiniz.",
+      "quiz": [
+        {
+          "id": "gezondheid-5-1",
+          "prompt": "Oksana Hollanda'da yaşıyorsa sağlık sigortası yaptırmak zorunda mıdır?",
+          "options": ["Hayır, isteğe bağlıdır.", "Yalnızca hastaysa.", "Evet, temel sigorta zorunludur."],
+          "explanation": "Hollanda'da yaşayan veya çalışan herkes bir temel sigorta yaptırmak zorundadır."
+        },
+        {
+          "id": "gezondheid-5-2",
+          "prompt": "Ek sigorta hakkında hangisi doğrudur?",
+          "options": ["İsteğe bağlıdır.", "Herkes için zorunludur.", "Yalnızca çocuklar içindir."],
+          "explanation": "Temel sigorta zorunludur, ek sigorta değildir. Bununla, temel sigortanın karşılamadığı bakım için ek sigorta yaptırırsınız."
+        },
+        {
+          "id": "gezondheid-5-3",
+          "prompt": "Kendi payı (eigen risico) nedir?",
+          "options": ["Doktora geç kaldığınızda bir para cezası.", "Temel paketteki bakım için önce kendinizin ödediği tutar.", "İşvereninizin ödediği prim."],
+          "explanation": "Kendi payı zorunlu bir tutardır: temel paketteki bakımın masraflarının bir kısmını önce kendiniz ödersiniz. Sonra sigorta şirketi öder."
+        },
+        {
+          "id": "gezondheid-5-4",
+          "prompt": "Oksana aile hekimine gidiyor. Bunun için kendi payı öder mi?",
+          "options": ["Evet, her zaman.", "Yalnızca ilk randevuda.", "Hayır, aile hekimi bakımı için kendi payı geçerli değildir."],
+          "explanation": "Aile hekimi bakımı için, nöbetçi aile hekiminde de, kendi payı ödemezsiniz."
+        },
+        {
+          "id": "gezondheid-5-5",
+          "prompt": "Başka bir sağlık sigortası şirketine ne sıklıkla geçebilirsiniz?",
+          "options": ["Yılda bir kez.", "Hiçbir zaman.", "Yalnızca taşındığınızda."],
+          "explanation": "Yılda bir kez şirket değiştirebilirsiniz. Eski temel sigortanızı 1 Ocak'tan önce iptal edersiniz."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Bakımı ayarlamak: faturalar, DigiD ve belediyeden yardım",
+      "situation": "Bay Haddad yaşlı ve yalnız yaşıyor. Artık evini kendisi iyi temizleyemiyor. Sağlık faturalarına da çevrimiçi bakmak istiyor.",
+      "body": [
+        "Bir sağlık çalışanı faturayı genellikle doğrudan sağlık sigortası şirketinize gönderir. Faturaları sigorta şirketinizin çevrimiçi 'mijn omgeving' (kişisel sayfam) bölümünde görebilirsiniz. Bir şey doğru değil mi? Sağlık sigortası şirketinize bildirin. Faturayı siz mi aldınız? O zaman bunu sigorta şirketinize, çoğu zaman web sitesi veya uygulama aracılığıyla iletirsiniz.",
+        "Sağlıkla ilgili birçok işi dijital olarak hallederseniz. Sağlık sigortası şirketinize giriş yapmak veya sağlığınızla ilgili bilgilere bakmak için çoğu zaman bir DigiD gerekir. Tek başınıza yapamıyor musunuz? DigiD Machtigen (DigiD yetkilendirme) ile başka biri size yardım edebilir. O kişi kendi DigiD'siyle giriş yapar; kendi giriş bilgilerinizi asla vermezsiniz.",
+        "Evinizde yaşamaya devam edebilmek için yardıma mı ihtiyacınız var, örneğin ev işlerinde? O zaman belediyenizin Wmo gişesine veya sosyal mahalle ekibine (wijkteam) gidin. Belediye neye ihtiyacınız olduğunu sizinle birlikte araştırır.",
+        "Belediye başka sorunlarda da yardım eder, örneğin borçlarda veya yalnızlıkta. Belediyenin borçlara yardımı ücretsizdir."
+      ],
+      "remember": "Sağlık faturalarınızı sigorta şirketinizde çevrimiçi, çoğu zaman DigiD ile görürsünüz. Evde yardım veya borçlar için belediyeye ya da mahalle ekibine gidersiniz.",
+      "quiz": [
+        {
+          "id": "gezondheid-6-1",
+          "prompt": "Sağlık sigortası şirketinizin 'mijn omgeving' bölümünde hiç olmadığınız bir tedavi görüyorsunuz. Ne yaparsınız?",
+          "options": ["Hiçbir şey, nasılsa doğrudur.", "Sağlık sigortası şirketinize bildirirsiniz.", "112'yi ararsınız."],
+          "explanation": "'Mijn omgeving' bölümündeki faturanızda hatalar mı var? Bunu sağlık sigortası şirketinize bildirin. Şirket bunu araştırır."
+        },
+        {
+          "id": "gezondheid-6-2",
+          "prompt": "Sağlık faturalarınızı genellikle nerede görebilirsiniz?",
+          "options": ["Çevrimiçi, sağlık sigortası şirketinizin 'mijn omgeving' bölümünde.", "Yalnızca belediye binasında.", "Gazetede."],
+          "explanation": "Bir sağlık çalışanı faturayı genellikle sigorta şirketinize gönderir. Sonra sağlık sigortası şirketinizin web sitesindeki 'mijn omgeving' bölümünden bakabilirsiniz."
+        },
+        {
+          "id": "gezondheid-6-3",
+          "prompt": "Bay Haddad sağlık işlerini çevrimiçi hallederken kızından yardım istiyor. Bunu nasıl güvenli yapar?",
+          "options": ["Ona DigiD şifresini verir.", "Şifresini bilgisayarın yanındaki bir kâğıda yazar.", "Onu DigiD Machtigen ile yetkilendirir."],
+          "explanation": "DigiD Machtigen ile birine size yardım etmesi için izin verebilirsiniz. O kişi kendi DigiD'siyle giriş yapar; kendi giriş bilgilerinizi vermezsiniz."
+        },
+        {
+          "id": "gezondheid-6-4",
+          "prompt": "Bay Haddad artık evini kendisi temizleyemiyor. Nereden yardım isteyebilir?",
+          "options": ["Belediyenin Wmo gişesinden veya mahalle ekibinden.", "Vergi Dairesinden.", "Eczaneden."],
+          "explanation": "Belediyenizin Wmo gişesi veya sosyal mahalle ekibi, evde yardım hakkında bilgi verir ve başvuruda yardım eder."
+        },
+        {
+          "id": "gezondheid-6-5",
+          "prompt": "Borçlarınız var ve bunları nasıl çözeceğinizi bilmiyorsunuz. Size kim ücretsiz yardım edebilir?",
+          "options": ["Aile hekimi.", "Belediye.", "Süpermarket."],
+          "explanation": "Belediyeler, borçlarını çözmeleri için sakinlere ücretsiz yardım eder, örneğin bütçe danışmanlığı veya borç yapılandırmasıyla."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "theme": "wonen",
+  "title": "Konut",
+  "lead": "Ev bulmak, kiracı olarak haklarınız, enerji ve su, ve çöpleri ayırmak.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "İlk eviniz ve kira sözleşmeniz",
+      "situation": "Hamid'in oturum izni (verblijfsvergunning) var. Hâlâ bir sığınmacı kampında (azc) yaşıyor ve ev bekliyor.",
+      "body": [
+        "Oturum izni almış mülteciler (statushouders) ilk evlerini genellikle belediye (gemeente) aracılığıyla alır. Belediyeler, oturum izni almış mülteciler için konut sağlamak zorundadır. Kendiniz de ev arayabilirsiniz, örneğin aile veya arkadaşlar aracılığıyla. Aile göçmeni olarak eşinizin yanına mı geliyorsunuz? O zaman çoğunlukla onun evinde yaşarsınız.",
+        "Bir ev mi kiralıyorsunuz? O zaman bir kira sözleşmesi (huurcontract) alırsınız. Bu sözleşmede sizinle ev sahibi (verhuurder) arasındaki anlaşmalar yazılıdır. Örneğin kiranın ne kadar olduğu, ne zaman ödediğiniz, depozitonun (borg) ne kadar olduğu ve oturanlar için hangi kuralların geçerli olduğu. Ev sahibi kira sözleşmesini yazılı olarak hazırlamak zorundadır.",
+        "İmzalamadan önce kira sözleşmesini iyice okuyun. Bir şeyi anlamıyor musunuz? O zaman yardım isteyin, örneğin belediyenizden veya Hukuki Danışma Bürosundan (Juridisch Loket).",
+        "Konut piyasası her yerde aynı değildir. Kiralık bir ev için bekleme süresi her belediyede farklıdır."
+      ],
+      "remember": "İmzalamadan önce kira sözleşmenizi iyice okuyun: içinde kira, depozito ve ev sahibiyle anlaşmalar yazılıdır.",
+      "quiz": [
+        {
+          "id": "wonen-1-1",
+          "prompt": "Hamid oturum izni almış bir mülteci ve hâlâ sığınmacı kampında yaşıyor. İlk evini genellikle kim sağlar?",
+          "options": ["Polis.", "Belediye.", "İşvereni."],
+          "explanation": "Belediyeler, oturum izni almış mülteciler için uygun konut sağlamak zorundadır."
+        },
+        {
+          "id": "wonen-1-2",
+          "prompt": "Kira sözleşmesinde ne yazılıdır?",
+          "options": ["Sizinle ev sahibi arasındaki anlaşmalar, örneğin kira.", "Maaşınız ve çalışma saatleriniz.", "Sağlık sigortanız."],
+          "explanation": "Kira sözleşmesinde kiracı ile ev sahibi arasındaki anlaşmalar yazılıdır, örneğin kira, depozito ve başlangıç tarihi."
+        },
+        {
+          "id": "wonen-1-3",
+          "prompt": "Ev sahibi kira sözleşmesini yazılı olarak hazırlamak zorunda mıdır?",
+          "options": ["Hayır, sözlü bir anlaşma yeterlidir.", "Yalnızca kiracı isterse.", "Evet, kira sözleşmesi yazılı olmalıdır."],
+          "explanation": "Ev sahibi yazılı bir kira sözleşmesi hazırlamak zorundadır."
+        },
+        {
+          "id": "wonen-1-4",
+          "prompt": "Kiralık bir ev için bekleme süresi Hollanda'nın her yerinde aynı mıdır?",
+          "options": ["Hayır, her belediyede farklıdır.", "Evet, her yerde tam bir yıldır.", "Evet, hükümet bunu bütün ülke için belirler."],
+          "explanation": "Konut piyasası belediyeden belediyeye farklıdır. Bu yüzden kiralık ev için bekleme süresi her yerde farklıdır."
+        },
+        {
+          "id": "wonen-1-5",
+          "prompt": "Bir kira sözleşmesi alıyorsunuz, ama bir kısmını anlamıyorsunuz. Ne yaparsınız?",
+          "options": ["Hemen imzalarsınız; nasılsa doğrudur.", "İmzalamadan önce yardım istersiniz, örneğin belediyeden veya Hukuki Danışma Bürosundan.", "İmzalamazsınız ve ev sahibine hiçbir şey söylemezsiniz."],
+          "explanation": "Kira sözleşmeniz hakkında sorularınız mı var? Belediyenize, Hukuki Danışma Bürosuna veya Kira Komisyonuna (Huurcommissie) başvurabilirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Kiracı olarak haklarınız",
+      "situation": "Olga'nın kiralık evindeki kalorifer haftalardır bozuk. Ev sahibi hiçbir şey yapmıyor.",
+      "body": [
+        "Kiracı olarak yükümlülükleriniz vardır. Kirayı zamanında ödersiniz ve eve iyi bakarsınız. Küçük onarımları kendiniz yaparsınız, örneğin yeni bir klozet kapağı veya musluğa yeni bir conta.",
+        "Haklarınız da vardır. Ev sahibi evin bakımını yapmak zorundadır. Büyük bakım ev sahibine aittir, örneğin yeni bir kombi (cv-ketel) veya dış cephe boyası. Ev sahibi evinize öylece de giremez.",
+        "Kira koruması (huurbescherming) hakkınız vardır: ev sahibi kirayı öylece sona erdiremez. Ayrıca ev sahibinin ayrımcılığına ve yıldırmasına karşı da korunursunuz.",
+        "Bir kira artışı doğru değil mi? O zaman ev sahibinize itiraz edebilirsiniz. Örneğin kira veya bakım konusunda birlikte anlaşamıyor musunuz? O zaman çoğu durumda Kira Komisyonuna (Huurcommissie) gidebilirsiniz. Tavsiye için belediyenize veya Hukuki Danışma Bürosuna (Juridisch Loket) da gidebilirsiniz."
+      ],
+      "remember": "Büyük bakım ev sahibine aittir. Birlikte anlaşamıyor musunuz? Kira Komisyonundan, belediyeden veya Hukuki Danışma Bürosundan yardım isteyin.",
+      "quiz": [
+        {
+          "id": "wonen-2-1",
+          "prompt": "Kiralık evinizdeki kombi tamamen bozuldu. Yenisini kim öder?",
+          "options": ["Kiracı olarak siz.", "Belediye.", "Ev sahibi."],
+          "explanation": "Yeni bir kombi gibi büyük bakım, ev sahibine aittir."
+        },
+        {
+          "id": "wonen-2-2",
+          "prompt": "Musluğunuza yeni bir conta takılması gerekiyor. Bunu kim halleder?",
+          "options": ["Kiracı olarak siz.", "Ev sahibi.", "Su şirketi."],
+          "explanation": "Musluk contası gibi günlük bakımı kiracı kendisi yapar."
+        },
+        {
+          "id": "wonen-2-3",
+          "prompt": "Size göre doğru olmayan bir kira artışı alıyorsunuz. Ne yapabilirsiniz?",
+          "options": ["Kira ödemeyi bırakmak.", "Ev sahibinize itiraz etmek.", "Polisi aramak."],
+          "explanation": "Bir kira artışına karşı ev sahibinize itiraz edebilirsiniz. Ödemeyi bırakmayın: kirayı zamanında ödemek sizin yükümlülüğünüzdür."
+        },
+        {
+          "id": "wonen-2-4",
+          "prompt": "Siz ve ev sahibiniz bakım konusunda anlaşamıyorsunuz. Genellikle nereye başvurabilirsiniz?",
+          "options": ["Vergi Dairesine (Belastingdienst).", "UWV'ye.", "Kira Komisyonuna (Huurcommissie)."],
+          "explanation": "Kira, kira artışı veya bakım konusunda bir anlaşmazlıkta çoğu durumda önce Kira Komisyonuna gidebilirsiniz."
+        },
+        {
+          "id": "wonen-2-5",
+          "prompt": "Ev sahibiniz evinize öylece girebilir mi?",
+          "options": ["Evet, onun evi.", "Hayır, rahatsız edilmeden oturma hakkınız var.", "Evet, anahtarı varsa."],
+          "explanation": "Kiracı olarak evinizde rahatça oturma hakkınız vardır: rahatsız edilmeden oturabilirsiniz. Ev sahibi öylece içeri giremez."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Başka bir ev aramak",
+      "situation": "Nadia ve eşi küçük bir daire kiralıyor. İkinci çocukları olacak ve daha büyük bir ev istiyorlar.",
+      "body": [
+        "Üç çeşit ev vardır: sosyal kiralık evler, serbest piyasadaki kiralık evler ve satılık evler.",
+        "Sosyal kiralık evler daha düşük gelirli insanlar içindir ve en yüksek bir kira sınırı vardır. Bunları bir sosyal konut kuruluşundan (woningcorporatie) kiralarsınız. Bunun için önce ev arayan olarak kaydolmanız gerekir. Bunu mümkün olduğunca çabuk yapın: çoğu zaman uzun süre beklemeniz gerekir.",
+        "Sosyal konut kuruluşları şartlar koyar, örneğin gelirinize ve ailenizin büyüklüğüne. Serbest piyasada kiralık bir evi örneğin bir emlakçı (makelaar) aracılığıyla veya ilanlarda bulursunuz. Ev satın almak çoğu zaman bir emlakçı aracılığıyla olur.",
+        "Durumunuza ve gelirinize uygun bir ev arayın. Belediyeniz, bölgenizdeki ev sahipleri hakkında bilgi verir."
+      ],
+      "remember": "Ev arayan olarak mümkün olduğunca çabuk kaydolun: sosyal kiralık bir ev için bekleme süresi çoğu zaman uzundur.",
+      "quiz": [
+        {
+          "id": "wonen-3-1",
+          "prompt": "Hollanda'da hangi üç çeşit ev vardır?",
+          "options": ["Şehir evleri, köy evleri ve çiftlikler.", "Yalnızca belediyenin kiralık evleri.", "Sosyal kiralık, serbest piyasa ve satılık evler."],
+          "explanation": "Bir evi sosyal kiralık, serbest kira piyasası yoluyla veya ev satın alarak edinebilirsiniz."
+        },
+        {
+          "id": "wonen-3-2",
+          "prompt": "Sosyal kiralık bir ev istiyorsanız önce ne yaparsınız?",
+          "options": ["Bir sosyal konut kuruluşuna kaydolursunuz.", "Bir emlakçıya para ödersiniz.", "Krala bir mektup gönderirsiniz."],
+          "explanation": "Sosyal kiralık bir ev için bir sosyal konut kuruluşuna veya bu tür evler sunan başka bir kuruluşa kaydolmanız gerekir."
+        },
+        {
+          "id": "wonen-3-3",
+          "prompt": "Ev arayan olarak neden mümkün olduğunca çabuk kaydolursunuz?",
+          "options": ["Çünkü daha sonra artık kaydolamazsınız.", "Çünkü bir ev için çoğu zaman uzun süre beklemeniz gerekir.", "Çünkü o zaman kira ödemeniz gerekmez."],
+          "explanation": "Sosyal kiralık bir ev için bekleme süresi çoğu zaman uzundur. Ne kadar erken kaydolursanız o kadar iyi."
+        },
+        {
+          "id": "wonen-3-4",
+          "prompt": "Sosyal kiralık bir evde gelirinize kim şart koyabilir?",
+          "options": ["Süpermarket.", "Çocuklarınızın okulu.", "Sosyal konut kuruluşu."],
+          "explanation": "Sosyal konut kuruluşları gelirinize ve ailenizin büyüklüğüne şart koyabilir."
+        },
+        {
+          "id": "wonen-3-5",
+          "prompt": "Bölgenizdeki ev sahipleri hakkında nereden bilgi alırsınız?",
+          "options": ["Belediyeden.", "Aile hekiminden.", "Sendikadan."],
+          "explanation": "Belediye, çevrenizdeki kiralık evler ve ev sahipleri hakkında bilgi verir."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Enerji, su ve internet ayarlamak",
+      "situation": "Tesfay yeni evinin anahtarını alıyor. Henüz internet yok ve elektriğini kimin sağladığını bilmiyor.",
+      "body": [
+        "Bir ev aldığınızda enerji, su ve internet bağlantısını kendiniz ayarlarsınız. Enerji şirketini ve internet sağlayıcısını kendiniz seçersiniz. Bir sözleşme yapmadan önce farklı şirketleri karşılaştırın.",
+        "Sözleşmeniz başladığında sayaç değerlerini (meterstanden) çoğu zaman şirkete bildirirsiniz. Bunları elektrik, gaz ve su sayaçlarından okursunuz.",
+        "Elektrikte veya gazda bir arıza mı var, ya da gaz kokusu mu alıyorsunuz? O zaman ücretsiz arıza numarası 0800 - 9009'u arayın. İnternetiniz çalışmıyor mu? O zaman internet sağlayıcınızı arayın.",
+        "Evde bir şey mi bozuldu? Onarımı zamanında ayarlayın. Kiralık bir evde büyük bakımı ev sahibine bildirirsiniz; küçük onarımları kendiniz yaparsınız."
+      ],
+      "remember": "Enerji, su ve internetinizi kendiniz ayarlayın. Elektrik veya gaz arızasında ya da gaz kokusu aldığınızda ücretsiz 0800 - 9009'u arayın.",
+      "quiz": [
+        {
+          "id": "wonen-4-1",
+          "prompt": "Yeni bir ev alıyorsunuz. Enerji ve internet bağlantısını kim ayarlar?",
+          "options": ["Bunu her zaman belediye ayarlar.", "Bunu kendiniz ayarlarsınız.", "Bunu komşularınız ayarlar."],
+          "explanation": "Enerji, su ve internet bağlantısından kendiniz sorumlusunuz."
+        },
+        {
+          "id": "wonen-4-2",
+          "prompt": "Sokağınızda bir elektrik kesintisi var. Hangi numarayı ararsınız?",
+          "options": ["112.", "Belediyenin numarasını.", "Arıza numarası 0800 - 9009'u."],
+          "explanation": "Elektrik veya gaz arızası için ücretsiz Ulusal Arıza Numarası 0800 - 9009'u ararsınız."
+        },
+        {
+          "id": "wonen-4-3",
+          "prompt": "Yeni enerji sözleşmeniz başlıyor. Şirkete çoğu zaman neyi bildirirsiniz?",
+          "options": ["Sayaç değerlerinizi.", "Maaş bordronuzu.", "Diplomanızı."],
+          "explanation": "Sayaç değerlerini okur ve şirkete bildirirsiniz."
+        },
+        {
+          "id": "wonen-4-4",
+          "prompt": "Bir enerji şirketini nasıl seçersiniz?",
+          "options": ["Belediye sizin için seçer.", "Kapıyı çalan satıcıyı her zaman seçersiniz.", "Önce farklı şirketleri ve sözleşmeleri karşılaştırırsınız."],
+          "explanation": "Bir sözleşme yapmadan önce enerji şirketlerini ve sözleşmeleri karşılaştırmak akıllıcadır."
+        },
+        {
+          "id": "wonen-4-5",
+          "prompt": "Evde gaz kokusu alıyorsunuz. Ne yaparsınız?",
+          "options": ["Arıza numarası 0800 - 9009'u ararsınız.", "Uyursunuz ve yarın bakarsınız.", "Ev sahibinin bir gün gelmesini beklersiniz."],
+          "explanation": "Gaz kokusu mu alıyorsunuz? O zaman hemen ücretsiz arıza numarası 0800 - 9009'u arayın."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Enerji faturanız ve tasarruf",
+      "situation": "Ana yıl sonunda enerji şirketinden faturasını alıyor. Çok fazla ek ödeme yapması gerekiyor.",
+      "body": [
+        "Enerji ve su para tutar ve fiyatlar değişebilir, bazen çok. Enerji faturanızda ne kadar tükettiğinizi ve bunun neye mal olduğunu görürsünüz: sabit masraflar, tüketim masrafları ve vergiler.",
+        "Her ay sabit bir tutar ödersiniz: aylık taksit (termijnbedrag). Düşündüğünüzden fazla mı tüketiyorsunuz, ya da fiyat mı artıyor? O zaman aylık taksitinizi zamanında yükseltin. Böylece yıl sonunda birden çok fazla ek ödeme yapmanız gerekmez.",
+        "Sabit tarifeli ve değişken tarifeli sözleşmeler vardır. Sabit tarifede fiyat sözleşme sürdükçe aynı kalır. Değişken tarifede şirket fiyatı artırabilir veya düşürebilir. Sözleşmelerin süreleri de farklıdır. Sabit bir sözleşmeyi erken mi bitiriyorsunuz? O zaman çoğu zaman bir fesih ücreti (opzegvergoeding) ödersiniz.",
+        "Tasarruf etmek çevre için de cebiniz için de iyidir. Örneğin kaloriferi gündüz 19 dereceye, gece 15 dereceye ayarlayın. 5 dakikadan uzun duş almayın ve çamaşırlarınızı daha düşük sıcaklıkta yıkayın."
+      ],
+      "remember": "Aylık taksitinizi zamanında ayarlayın ve enerji tasarrufu yapın: bu, yüksek bir faturayı önler.",
+      "quiz": [
+        {
+          "id": "wonen-5-1",
+          "prompt": "Ana yıl sonunda çok ek ödeme yapmak zorunda. Bunu nasıl önleyebilirdi?",
+          "options": ["Sayaç değerlerini bildirmeyerek.", "Aylık taksitini zamanında yükselterek.", "Faturayı açmayarak."],
+          "explanation": "Daha fazla mı tüketiyorsunuz veya fiyat mı artıyor, aylık taksitinizi zamanında yükseltin. O zaman sonradan birden çok fazla ödemeniz gerekmez."
+        },
+        {
+          "id": "wonen-5-2",
+          "prompt": "Sabit ve değişken tarife arasındaki fark nedir?",
+          "options": ["Sabit tarifede fiyat aynı kalır; değişken tarifede değişebilir.", "Sabit tarife her zaman ücretsizdir.", "Hiçbir fark yoktur."],
+          "explanation": "Sabit tarifede fiyat sözleşme sürdükçe değişmez. Değişken tarifede şirket fiyatı değiştirebilir."
+        },
+        {
+          "id": "wonen-5-3",
+          "prompt": "Hangi ipucu enerji tasarrufuna yardım eder?",
+          "options": ["Kışın pencereleri bütün gün açık bırakmak.", "Daha uzun duş almak.", "Kaloriferi gece daha düşük ayarlamak."],
+          "explanation": "Kaloriferi gece daha düşük ayarlayın, örneğin 15 dereceye. Bu enerji ve para tasarrufu sağlar."
+        },
+        {
+          "id": "wonen-5-4",
+          "prompt": "Enerji ve suyu tasarruflu kullanmak neden iyidir?",
+          "options": ["Çünkü ev sahibi bunu zorunlu kılar.", "Çünkü enerji o zaman ücretsiz olur.", "Çevre için daha iyidir ve faturanız düşer."],
+          "explanation": "Enerji ve suyu tasarruflu kullanmak çevre için daha iyidir ve faturanızı olabildiğince düşük tutar."
+        },
+        {
+          "id": "wonen-5-5",
+          "prompt": "Enerji faturanızda ne görürsünüz?",
+          "options": ["Tüketiminizi ve bunun neye mal olduğunu.", "Kiranızı.", "Sağlık sigortanızı."],
+          "explanation": "Enerji faturasında tüketiminiz ve masraflar yazılıdır: sabit masraflar, tüketim masrafları ve vergiler."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Çöpleri ayırmak",
+      "situation": "Yusuf'un boş bir reçel kavanozu, eski gazeteleri ve sebze kabukları var. Hangisinin hangi kutuya gideceğini bilmiyor.",
+      "body": [
+        "Hollanda'da çöplerimizi ayırırız. Kâğıt, cam, plastik ve piller büyük ölçüde yeniden kullanılabilir. Bu, ham madde, enerji ve para tasarrufu sağlar. Böylece çevre için daha iyidir.",
+        "Ayrı kutular veya torbalar vardır: kabuklar ve kahve telvesi gibi sebze, meyve ve bahçe atıkları (gft) için; kâğıt ve karton için; cam için; ve birçok belediyede plastik ve metal ambalajlar ile içecek kartonları (pmd) için. Geriye kalan, diğer çöptür (restafval).",
+        "Kurallar belediyeden belediyeye farklıdır. Belediyeniz hangi kutunun ne için olduğunu ve çöplerin ne zaman toplandığını söyler. Bazen çöpleri kendiniz yakındaki bir konteynere götürürsünüz.",
+        "Bozuk cihazları diğer çöpe atmazsınız. Küçük cihazları mağazalardaki veya yapı marketlerdeki bir kutuya bırakabilirsiniz. Artık giymediğiniz kıyafetleri bir tekstil kutusuna veya bir ikinci el mağazasına (kringloopwinkel) bırakırsınız."
+      ],
+      "remember": "Çöplerinizi kendi belediyenizin kurallarına göre ayırın: böylece çok şey yeniden kullanılabilir.",
+      "quiz": [
+        {
+          "id": "wonen-6-1",
+          "prompt": "Çöpleri neden ayırırız?",
+          "options": ["Malzemeler yeniden kullanılabilsin diye.", "Daha az kira ödeyesiniz diye.", "Çünkü çöp o zaman daha az kokar."],
+          "explanation": "Ayrılmış çöpler büyük ölçüde yeniden kullanılabilir. Bu, ham madde, enerji ve para tasarrufu sağlar."
+        },
+        {
+          "id": "wonen-6-2",
+          "prompt": "Elma kabuklarını ve kahve telvesini nereye atarsınız?",
+          "options": ["Camın yanına.", "Gft atığının yanına.", "Kâğıdın yanına."],
+          "explanation": "Kabuklar, kahve telvesi ve diğer sebze, meyve ve bahçe atıkları gft'ye aittir."
+        },
+        {
+          "id": "wonen-6-3",
+          "prompt": "Oturduğunuz yerde çöp kurallarını kim belirler?",
+          "options": ["Süpermarket.", "İşvereniniz.", "Belediye."],
+          "explanation": "Çöp toplama ve ayırma kuralları yereldir: bunları belediyeniz belirler."
+        },
+        {
+          "id": "wonen-6-4",
+          "prompt": "Eski ekmek kızartma makineniz bozuldu. Onu ne yaparsınız?",
+          "options": ["Gft kutusuna atarsınız.", "Bırakırsınız, örneğin bir mağazadaki kutuya.", "Sokaktaki konteynerin yanına koyarsınız."],
+          "explanation": "Bozuk cihazlar normal çöpe ait değildir. Küçük cihazları bırakırsınız, örneğin mağazalardaki kutulara."
+        },
+        {
+          "id": "wonen-6-5",
+          "prompt": "Pmd nedir?",
+          "options": ["Plastik ve metal ambalajlar ile içecek kartonları.", "Kâğıt, süt ve kutular.", "Bahçe atığı."],
+          "explanation": "Pmd, plastik ve metal ambalajlar ile içecek kartonları demektir. Birçok belediyede bunları birlikte bırakırsınız."
+        }
+      ]
+    }
+  ]
+}

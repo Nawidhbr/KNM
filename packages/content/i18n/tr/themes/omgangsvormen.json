@@ -1,0 +1,272 @@
+{
+  "theme": "omgangsvormen",
+  "title": "Görgü kuralları, değerler ve normlar",
+  "lead": "Randevu almak, birlikte yaşama biçimleri, bayramlar ve aile olayları.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "İnsanlar birbirleriyle nasıl ilişki kurar?",
+      "situation": "Fatima kısa süredir bir ofiste çalışıyor. Bir iş arkadaşı ona 'Senin planını iyi bulmuyorum' diyor. Fatima buna şaşırıyor.",
+      "body": [
+        "Hollanda'da birçok insan ne düşündüğünü doğrudan söyler. Bir şeyi iyi bulmadıklarında da. Bu genellikle kabalık amacıyla söylenmez. Çoğu zaman nedenini de açıklarlar.",
+        "Görgü kuralları (omgangsvormen), insanların birbirleriyle ilişki kurma biçimleridir. Bunlar her yerde aynı değildir. Gruptan gruba, bölgeden bölgeye ve kuşaktan kuşağa farklıdır. İşte bazen bir spor kulübünde veya ailede olduğundan farklıdır.",
+        "Neyin olağan olduğunu bilmiyor musunuz? O zaman başkalarının nasıl yaptığına bakın veya sorun. Çoğu insan sizin sormanızdan hoşlanır."
+      ],
+      "remember": "Hollanda'da doğrudan sözler çoğu zaman dürüstçe söylenir. Neyin uygun olduğunu bilmiyor musunuz? Etrafınıza bakın veya sorun.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-1-1",
+          "prompt": "Bir iş arkadaşı 'Bunu iyi bir fikir bulmuyorum' diyor. Hollanda'da genellikle durum nedir?",
+          "options": ["Sizinle kavga etmek istiyor.", "Ne düşündüğünü dürüstçe söylüyor.", "İşten çıkarılmanızı istiyor."],
+          "explanation": "Hollanda'da birçok insan ne düşündüğünü doğrudan söyler. Bu genellikle dürüstçe söylenir, kabalık değildir."
+        },
+        {
+          "id": "omgangsvormen-1-2",
+          "prompt": "Görgü kuralları Hollanda'nın her yerinde aynı mıdır?",
+          "options": ["Evet, herkes aynı şekilde yapar.", "Hayır, yalnızca erkekler ve kadınlar farklı yapar.", "Hayır, gruba, bölgeye ve kuşağa göre farklıdır."],
+          "explanation": "Görgü kuralları sosyal gruba, bölgeye, kuşağa ve sınıfa göre farklı olabilir."
+        },
+        {
+          "id": "omgangsvormen-1-3",
+          "prompt": "Bir partidesiniz ve neyin olağan olduğunu bilmiyorsunuz. En iyisi ne yapmaktır?",
+          "options": ["Başkalarının nasıl yaptığına bakmak veya sormak.", "Hemen gitmek.", "Önceki ülkenizde yaptığınız şeyi yapmak."],
+          "explanation": "Bakmak ve sormak, neyin olağan olduğunu öğrenmenin en iyi yoludur. Hollandalılar sormanızdan hoşlanır."
+        },
+        {
+          "id": "omgangsvormen-1-4",
+          "prompt": "Birçok Hollandalı bir şeyi iyi bulmadığını neden doğrudan söyler?",
+          "options": ["Çünkü dürüst olmak birçok insan için önemlidir.", "Çünkü bu devletin bir kuralıdır.", "Çünkü konuşmaya vakitleri yoktur."],
+          "explanation": "Birçok Hollandalı dürüstlüğü önemli bulur. Bu yüzden ne düşündüklerini, çoğu zaman nedeniyle birlikte, doğrudan söylerler."
+        },
+        {
+          "id": "omgangsvormen-1-5",
+          "prompt": "Bir spor kulübüne ilk kez gidiyorsunuz. Oradaki görgü kurallarını en iyi nasıl öğrenirsiniz?",
+          "options": ["Kendi ülkeniz hakkında bir kitap okuyarak.", "Kulüptekilere sorarak ve onların nasıl yaptığına bakarak.", "Belediyeyi arayarak."],
+          "explanation": "Her grubun kendi görgü kuralları vardır. Bunları en iyi o gruptaki insanların kendisinden öğrenirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Randevu almak ve zamanında gelmek",
+      "situation": "Youssef'in yarın saat 10.00'da belediyede bir randevusu var. Bu akşam hastalanıyor.",
+      "body": [
+        "Hollanda'da genellikle önceden randevu alırsınız. Bunu aile hekiminde, belediyede ve diğer kurumlarda yaparsınız. İşte de bir toplantıyı çoğu zaman önceden planlarsınız. Birçok insan bir ajanda kullanır.",
+        "Randevuyu çoğu zaman çevrimiçi, bir web sitesi veya uygulama aracılığıyla alırsınız. Telefonla da arayabilirsiniz. İş arkadaşlarınızla birlikte bir saat kararlaştırırsınız.",
+        "Birçok insan zamanında gelmenizi önemli bulur. Gelemiyor musunuz? O zaman randevunuzu mümkün olduğunca çabuk iptal edin. Birçok insan bunu düzgün ve önemli bulur."
+      ],
+      "remember": "Önce randevu alın, zamanında gelin ve gelemeyecekseniz randevunuzu zamanında iptal edin.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-2-1",
+          "prompt": "Youssef'in yarın belediyede bir randevusu var ama hasta. Ne yapar?",
+          "options": ["Bir gün sonra randevusuz gider.", "Evde kalır ve hiçbir şey söylemez.", "Randevusunu mümkün olduğunca çabuk iptal eder."],
+          "explanation": "Gelemiyorsanız randevunuzu zamanında iptal edin. Hollanda'da birçok insan bunu önemli bulur."
+        },
+        {
+          "id": "omgangsvormen-2-2",
+          "prompt": "Bir şikâyetiniz hakkında aile hekimiyle konuşmak istiyorsunuz. Acil değil. Ne yaparsınız?",
+          "options": ["Önce randevu alırsınız.", "Size uygun olduğunda uğrarsınız.", "Aile hekiminin sizi aramasını beklersiniz."],
+          "explanation": "Aile hekiminde ve kurumlarda önceden randevu alırsınız, örneğin çevrimiçi veya telefonla."
+        },
+        {
+          "id": "omgangsvormen-2-3",
+          "prompt": "Saat 14.00'te bir iş görüşmeniz var. Ne zaman orada olursunuz?",
+          "options": ["14.30 civarında, fark etmez.", "Saat 14.00'te veya birkaç dakika önce.", "Alışverişi bitirdiğinizde."],
+          "explanation": "Birçok Hollandalı zamanında gelmenizi önemli bulur, özellikle bir iş görüşmesinde."
+        },
+        {
+          "id": "omgangsvormen-2-4",
+          "prompt": "Bir randevuya gidemeyecekseniz neden zamanında iptal edersiniz?",
+          "options": ["Çünkü birçok insan bunu önemli ve düzgün bulur.", "Çünkü polis bunu kontrol eder.", "Gerek yok, kimsenin umurunda değil."],
+          "explanation": "Hollanda'da birçok insan zamanında gelmeye ve randevuların zamanında iptal edilmesine değer verir."
+        },
+        {
+          "id": "omgangsvormen-2-5",
+          "prompt": "İşiniz hakkında bir iş arkadaşınızla görüşmek istiyorsunuz. Olağan olan nedir?",
+          "options": ["Toplantısı sırasında içeri girersiniz.", "Onun size gelmesini beklersiniz.", "Önceden bir saat kararlaştırırsınız."],
+          "explanation": "İşte de önceden randevu almak olağandır."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Birlikte yaşamak, evlenmek ve partnerlik",
+      "situation": "Sanne ve Mark beş yıldır birlikte yaşıyor. Evli değiller ve iki çocukları var. Komşuları Peter ve Ali ise evli.",
+      "body": [
+        "Hollanda'da insanlar farklı şekillerde birlikte yaşar. Birçok çift evlenmeden birlikte yaşar. Bu çok yaygındır.",
+        "İki kişi evlenebilir veya kayıtlı bir partnerlik (geregistreerd partnerschap) kurabilir. İkisi de yasayla düzenlenmiştir ve birbirine çok benzer. O zaman birbirinize karşı otomatik olarak haklarınız ve yükümlülükleriniz olur, örneğin birbirinize bakma yükümlülüğü.",
+        "Birkaç fark vardır. Evlilikte eşler birbirine 'evet' der. Evli olan ve boşanmak isteyen kişi her zaman hâkime gitmek zorundadır.",
+        "İki erkek veya iki kadın da evlenebilir veya kayıtlı bir partnerlik kurabilir. Bu da yasayla düzenlenmiştir.",
+        "İki kişi evlilik veya partnerlik olmadan mı birlikte yaşıyor? O zaman birbirlerine karşı otomatik olarak hakları ve yükümlülükleri olmaz. Anlaşmalarını bir birlikte yaşama sözleşmesinde (samenlevingscontract) yazılı hâle getirebilirler."
+      ],
+      "remember": "Birlikte yaşamak, evlenmek ve kayıtlı partnerlik Hollanda'da olağandır, iki erkek veya iki kadın için de.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-3-1",
+          "prompt": "Sanne ve Mark birlikte yaşıyor ama evli değiller. Hangisi doğrudur?",
+          "options": ["Bu Hollanda'da çok yaygındır.", "Bu Hollanda'da yasaktır.", "Bu yalnızca belediyenin izniyle olur."],
+          "explanation": "Evlenmeden birlikte yaşamak Hollanda'da çok yaygındır."
+        },
+        {
+          "id": "omgangsvormen-3-2",
+          "prompt": "Hollanda'da iki kadın birbiriyle evlenebilir mi?",
+          "options": ["Hayır, yalnızca bir erkek ve bir kadın evlenebilir.", "Evet, bu yasayla düzenlenmiştir.", "Yalnızca Amsterdam'da yaşıyorlarsa."],
+          "explanation": "Hollanda'da aynı cinsiyetten partnerler de evlenebilir veya kayıtlı bir partnerlik kurabilir."
+        },
+        {
+          "id": "omgangsvormen-3-3",
+          "prompt": "Evliliğe çok benzeyen nedir?",
+          "options": ["Bir kira sözleşmesi.", "Bir iş sözleşmesi.", "Kayıtlı bir partnerlik."],
+          "explanation": "Evlilik ve kayıtlı partnerlik birbirine çok benzer. Yalnızca birkaç fark vardır."
+        },
+        {
+          "id": "omgangsvormen-3-4",
+          "prompt": "Evlilik ile kayıtlı partnerlik arasında hangi fark vardır?",
+          "options": ["Evlilikte birbirinize 'evet' dersiniz.", "Partnerlikte çocuk sahibi olamazsınız.", "Partnerlik yasayla düzenlenmemiştir."],
+          "explanation": "Evlilikte eşler birbirine 'evet' der; kayıtlı partnerlikte bu gerekmez."
+        },
+        {
+          "id": "omgangsvormen-3-5",
+          "prompt": "Ahmed ve Lina evlenmeden birlikte yaşıyor. Paraları ve eşyaları hakkındaki anlaşmaları nasıl yazılı hâle getirebilirler?",
+          "options": ["Bir toplu iş sözleşmesinde.", "Bir birlikte yaşama sözleşmesinde.", "Aile hekiminde."],
+          "explanation": "Evlilik veya partnerlik olmadan birlikte yaşayanlar, anlaşmalarını bir birlikte yaşama sözleşmesinde yazılı hâle getirebilir."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Bayramlar ve anma günleri",
+      "situation": "4 Mayıs, akşam saat sekiz. Rania sokakta yürüyor. Birden birçok insan duruyor ve her yer sessizleşiyor.",
+      "body": [
+        "Hollanda'nın resmî bayramları vardır. Bunlar Yılbaşı (1 Ocak), Kutsal Cuma (Goede Vrijdag), Paskalya, Kral Günü (Koningsdag), Kurtuluş Günü (5 Mayıs), Göğe Yükseliş Günü, Pentekost ve Noel'dir (25 ve 26 Aralık). 31 Aralık'ta birçok insan yılbaşı gecesini kutlar.",
+        "Bir bayram her zaman bir tatil günü değildir. İzinli olup olmadığınız toplu iş sözleşmenizde veya iş sözleşmenizde yazılıdır.",
+        "Kral Günü'nde, 27 Nisan'da, Hollanda kralın doğum gününü kutlar. 27 Nisan pazar gününe mi denk geliyor? O zaman Kral Günü bir gün öncedir.",
+        "4 Mayıs'ta İkinci Dünya Savaşı'nın ve sonraki savaşların ve barış görevlerinin kurbanlarını anarız. Saat 20.00'de her yerde iki dakika sessizlik olur. 5 Mayıs'ta, Kurtuluş Günü'nde, Hollanda'nın 1945'te kurtuluşunu kutlarız.",
+        "Başka bayramlar bazı gruplar için önemlidir. Sinterklaas'ta, 5 Aralık'ta, çocuklar hediye alır. Bunun dışında Karnaval, Ramazan Bayramı (Suikerfeest) ve Keti Koti gibi bayramlar vardır. Keti Koti'de, 1 Temmuz'da, insanlar 1863'te Surinam'da ve Hollanda Antilleri'nde köleliğin kaldırılmasını anar ve kutlar."
+      ],
+      "remember": "4 Mayıs'ta saat 20.00'de iki dakika sessiz kalırsınız. 5 Mayıs'ta özgürlüğü kutlarız.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-4-1",
+          "prompt": "4 Mayıs, saat 20.00. Bütün Hollanda'da ne olur?",
+          "options": ["Havai fişek atılır.", "Mağazalar bir kutlama için açılır.", "İki dakika sessizlik olur."],
+          "explanation": "4 Mayıs'ta saat 20.00'de savaş kurbanlarını anmak için her yerde iki dakika sessizlik olur."
+        },
+        {
+          "id": "omgangsvormen-4-2",
+          "prompt": "Hollanda 5 Mayıs'ta neyi kutlar?",
+          "options": ["1945'teki kurtuluşu.", "Kralın doğum gününü.", "Yazın başlangıcını."],
+          "explanation": "5 Mayıs'ta, Kurtuluş Günü'nde, Hollanda'nın 1945'te kurtuluşunu kutlarız."
+        },
+        {
+          "id": "omgangsvormen-4-3",
+          "prompt": "Kral Günü'nde neyi kutlarız?",
+          "options": ["Savaşın sonunu.", "Kralın doğum gününü.", "Yeni yılı."],
+          "explanation": "Kral Günü, 27 Nisan'da kralın doğum gününün kutlandığı ulusal bayramdır."
+        },
+        {
+          "id": "omgangsvormen-4-4",
+          "prompt": "İnsanlar 1 Temmuz'da, Keti Koti'de neyi anar ve kutlar?",
+          "options": ["Köleliğin kaldırılmasını.", "1945'teki kurtuluşu.", "Kralın doğum gününü."],
+          "explanation": "Keti Koti'de insanlar 1863'te Surinam'da ve Hollanda Antilleri'nde köleliğin kaldırılmasını anar."
+        },
+        {
+          "id": "omgangsvormen-4-5",
+          "prompt": "Resmî bir bayram çalışanlar için her zaman tatil günü müdür?",
+          "options": ["Evet, bu yasada yazılıdır.", "Evet, ama yalnızca devlette çalışanlar için.", "Hayır, bu toplu iş sözleşmenizde veya sözleşmenizde yazılıdır."],
+          "explanation": "Bir bayramın tatil günü olduğunu söyleyen bir yasa yoktur. Bunu toplu iş sözleşmesi veya iş sözleşmesi düzenler."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Dernekler ve gönüllü çalışma",
+      "situation": "Kofi yeni bir şehre taşındı. Neredeyse hiç kimseyi tanımıyor ve insanlarla tanışmak istiyor.",
+      "body": [
+        "Hollanda'da birçok dernek ve kuruluş faaliyet gösterir. Spor kulüplerini, müzik derneklerini, mahalle evlerini ve insanlara yardım eden kuruluşları düşünün.",
+        "Gönüllü çalışma (vrijwilligerswerk), para almadan ve zorunlu olmadan yaptığınız bir iştir. Bunu başkaları veya toplum için yaparsınız. Örneğin yalnız olan biri için, bir spor kulübü için veya bir hayvan barınağı için.",
+        "Bir derneğe üye olmak veya gönüllü çalışmak insanlarla tanışmanıza yardım eder. Böylece bir sosyal çevre kurarsınız.",
+        "Gönüllü işleri belediyenizde, bir gönüllüler merkezinde veya yardım etmek istediğiniz kuruluşta bulursunuz."
+      ],
+      "remember": "Bir derneğe üye olun veya gönüllü çalışın: böylece insanlarla tanışırsınız.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-5-1",
+          "prompt": "Kofi yeni şehrinde insanlarla tanışmak istiyor. Ne yardımcı olabilir?",
+          "options": ["Bir derneğe üye olmak veya gönüllü çalışmak.", "Belediyenin onu davet etmesini beklemek.", "Yalnızca eski arkadaşlarıyla çevrimiçi konuşmak."],
+          "explanation": "Gönüllü çalışma ve derneklerde aktif olmak, bir sosyal çevre kurmaya yardım eder."
+        },
+        {
+          "id": "omgangsvormen-5-2",
+          "prompt": "Gönüllü çalışma nedir?",
+          "options": ["Geçici iş bulma bürosu aracılığıyla iş.", "Başkaları için ücretsiz ve zorunlu olmadan yaptığınız iş.", "Hâkimin size verdiği iş."],
+          "explanation": "Gönüllü çalışmayı ücretsiz ve zorunlu olmadan, başkaları veya toplum için yaparsınız."
+        },
+        {
+          "id": "omgangsvormen-5-3",
+          "prompt": "Gönüllü işi nerede bulabilirsiniz?",
+          "options": ["Vergi Dairesinde.", "Yalnızca polisde.", "Belediyede veya bir gönüllüler merkezinde."],
+          "explanation": "Belediyenize, bir gönüllüler merkezine veya yardım etmek istediğiniz kuruluşa sorun."
+        },
+        {
+          "id": "omgangsvormen-5-4",
+          "prompt": "Bunlardan hangisi bir dernektir?",
+          "options": ["Bir futbol kulübü.", "UWV.", "Belediye."],
+          "explanation": "Futbol kulübü gibi bir spor kulübü bir dernektir. UWV ve belediye devlet kurumlarıdır."
+        },
+        {
+          "id": "omgangsvormen-5-5",
+          "prompt": "Bir dernekte aktif olmak size en çok ne kazandırır?",
+          "options": ["Daha yüksek bir ödenek.", "Bir oturum izni.", "Yeni tanıdıklar ve bir sosyal çevre."],
+          "explanation": "Dernekler ve gönüllü çalışma aracılığıyla insanlarla tanışır ve bir çevre kurarsınız."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Doğum günü, doğum, düğün ve ölüm",
+      "situation": "Maria'nın komşusunun kızı on yaşına giriyor. Maria doğum günü partisine davet edildi.",
+      "body": [
+        "Bir doğum gününde doğum günü olan kişiyi tebrik edersiniz. Hollanda'da çoğu zaman aileyi ve diğer misafirleri de tebrik edersiniz: 'Gefeliciteerd met je dochter!' (Kızınız için tebrikler!)",
+        "Bir bebeğin doğumundan sonra çoğu zaman bir kart alırsınız. Sonra bebeği görmek için bir doğum ziyaretine (kraambezoek) gidebilirsiniz. Önce bir arasanız iyi olur. Doğum ziyaretinde çoğu zaman 'muisjes' serpilmiş peksimet (beschuit met muisjes) ikram edilir: erkek için mavi, kız için pembe.",
+        "Biri bir sınavı geçti mi? O zaman onu tebrik edersiniz.",
+        "Bir evlilik resmî olarak belediyede yapılır. Bazı insanlar bunun yanında dinî bir tören de yapar.",
+        "Biri vefat mı etti? O zaman aile çoğu zaman gazeteye bir ilan verir veya bir taziye kartı gönderir. Cenazeden sonra çoğu zaman kahve ve kek ikram edilir. O zaman aileye başsağlığı dileyebilirsiniz."
+      ],
+      "remember": "Bir doğum gününde aileyi de tebrik edin ve doğum ziyaretine gitmeden önce arayın.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-6-1",
+          "prompt": "Komşunuzun doğum günündesiniz. Eşi yanında duruyor. Ona çoğu zaman ne dersiniz?",
+          "options": ["'Gecondoleerd.' (Başınız sağ olsun.)", "'Gefeliciteerd met je vrouw!' (Eşiniz için tebrikler!)", "'Fijne feestdagen.' (İyi bayramlar.)"],
+          "explanation": "Hollanda'da bir doğum gününde yalnızca doğum günü olanı değil, aileyi de tebrik edersiniz."
+        },
+        {
+          "id": "omgangsvormen-6-2",
+          "prompt": "İş arkadaşınızın bebeği oldu. Bebeği görmeye gitmek istiyorsunuz. Düzgün olan nedir?",
+          "options": ["Önce arayıp uygun olup olmadığını sormak.", "Gecenin ortasında uğramak.", "Hiçbir şey söylemeden bir hafta boyunca her gün uğramak."],
+          "explanation": "Doğum ziyaretine gitmeden önce aramak kibarlıktır."
+        },
+        {
+          "id": "omgangsvormen-6-3",
+          "prompt": "Doğum ziyaretine gittiğinizde çoğu zaman ne ikram edilir?",
+          "options": ["Oliebollen (yılbaşı lokması).", "Pepernoten (küçük baharatlı kurabiyeler).", "Muisjes serpilmiş peksimet (beschuit met muisjes)."],
+          "explanation": "Doğum ziyaretinde çoğu zaman muisjes serpilmiş peksimet ikram edilir: erkek için mavi, kız için pembe."
+        },
+        {
+          "id": "omgangsvormen-6-4",
+          "prompt": "Hollanda'da bir evlilik resmî olarak nerede yapılır?",
+          "options": ["Belediyede.", "Polisde.", "Aile hekiminde."],
+          "explanation": "Bir evlilik resmî olarak belediyede yapılır. Bunun yanında dinî bir tören de olabilir."
+        },
+        {
+          "id": "omgangsvormen-6-5",
+          "prompt": "İş arkadaşınızın babası vefat etti. Olağan olan nedir?",
+          "options": ["İş arkadaşınızı tebrik edersiniz.", "İş arkadaşınıza başsağlığı dilersiniz, örneğin bir kartla.", "Bu konuda hiçbir şey söylemezsiniz."],
+          "explanation": "Bir ölümde aileye başsağlığı dilersiniz, örneğin bir kartla veya cenazeden sonra."
+        }
+      ]
+    }
+  ]
+}

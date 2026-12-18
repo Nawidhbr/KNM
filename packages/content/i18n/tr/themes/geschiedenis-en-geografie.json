@@ -1,0 +1,357 @@
+{
+  "theme": "geschiedenis-en-geografie",
+  "title": "Tarih ve coğrafya",
+  "lead": "Altın Çağ, sömürge geçmişi, İkinci Dünya Savaşı, eyaletler ve toplu taşıma.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Altın Çağ",
+      "situation": "Amir kızıyla birlikte Amsterdam'daki Rijksmuseum'u geziyor. Askerlerle dolu büyük bir tablonun önünde duruyorlar.",
+      "body": [
+        "On yedinci yüzyılda, o zamanki adıyla Cumhuriyet (Republiek) olan Hollanda, denizcilik ve ticaretle zenginleşti. Gemiler uzak yerlerden baharat, şeker, kahve, çay ve porselen getirdi. 1602'de Asya ile ticaret için Birleşik Doğu Hindistan Şirketi (VOC) kuruldu. Daha sonra Atlas Okyanusu çevresindeki ticaret için Batı Hindistan Şirketi (WIC) geldi.",
+        "VOC yalnızca bir ticaret şirketi değildi. Savaşlar da yaptı ve Asya'daki halka karşı çok şiddet kullandı. Bu da bu döneme aittir.",
+        "Zenginlik sayesinde sanat ve kültür gelişti. Rembrandt, Johannes Vermeer ve Frans Hals gibi birçok ressam çalıştı. Rembrandt'ın en ünlü tablosu 1642 tarihli Gece Devriyesi'dir (De Nachtwacht). Yalnızca zenginlerin değil, sıradan vatandaşların da evlerinde tabloları vardı.",
+        "O dönemde toprak kazanmak için göller de kurutuldu. Kuzey Hollanda'daki Beemster, 43 yel değirmeniyle boşaltıldı ve bir polder (polder) oldu. Beemster bugün UNESCO Dünya Mirası Listesi'ndedir."
+      ],
+      "remember": "On yedinci yüzyılda Hollanda ticaretle zenginleşti. O dönemi Rembrandt'ın Gece Devriyesi gibi tablolarda ve Beemster gibi polderlerde görürsünüz.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-1-1",
+          "prompt": "Hollanda on yedinci yüzyılda ne sayesinde zenginleşti?",
+          "options": ["Petrol ve gaz sayesinde.", "Denizcilik ve ticaret sayesinde.", "Turizm sayesinde."],
+          "explanation": "On yedinci yüzyılda denizaşırı ülkelerle ticaret büyüdü. VOC gibi şirketler bu ticareti örgütledi."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-2",
+          "prompt": "VOC neydi?",
+          "options": ["Asya ile ticaret için bir ticaret şirketi.", "Bir futbol kulübü.", "Bir siyasi parti."],
+          "explanation": "1602'de Asya ile ticaret için Birleşik Doğu Hindistan Şirketi kuruldu. VOC, o dönemin açık ara en büyük şirketi oldu."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-3",
+          "prompt": "Gece Devriyesi'ni (De Nachtwacht) kim yaptı?",
+          "options": ["Vincent van Gogh.", "Piet Mondriaan.", "Rembrandt."],
+          "explanation": "Gece Devriyesi, Rembrandt'ın en ünlü tablosudur. Onu 1642'de yaptı."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-4",
+          "prompt": "On yedinci yüzyılda kimin evinde tablo vardı?",
+          "options": ["Yalnızca kralın.", "Sıradan vatandaşların da.", "Hiç kimsenin, tablolar yalnızca kiliselerde asılıydı."],
+          "explanation": "Cumhuriyet'te milyonlarca tablo yapıldı. Yalnızca zenginlerin değil, sıradan vatandaşların da evlerinde tabloları vardı."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-5",
+          "prompt": "Beemster nasıl bir polder oldu?",
+          "options": ["Göl yel değirmenleriyle boşaltıldı.", "Bir göktaşı düştü.", "Su kendiliğinden buharlaştı."],
+          "explanation": "Beemster'i kurutmak için gölün çevresine bir set yapıldı. Sonra 43 yel değirmeni gölü boşalttı."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sömürgeler ve kölelik",
+      "situation": "1 Temmuz'da Fatima şehirde müzikli bir kutlama görüyor. Surinam kökenli komşusu bunun Keti Koti olduğunu anlatıyor.",
+      "body": [
+        "Hollanda'nın on yedinci yüzyıldan itibaren Asya'da ve Atlas Okyanusu çevresinde sömürgeleri vardı. Örneğin Hollanda Doğu Hint Adaları (bugün Endonezya), Surinam ve Karayipler'deki adalar.",
+        "Hollandalı tüccarlar insanları köleleştirdi ve onların ticaretini yaptı. Köleleştirilen bu insanlar plantasyonlarda, madenlerde ve evlerde ücretsiz çalışmak zorundaydı. Çoğu zaman direniş vardı. Hollanda köleliği Surinam'da ve Karayip adalarında ancak 1863'te yasakladı. Her yıl 1 Temmuz'da bu, Surinam dilinde 'kırılmış zincirler' anlamına gelen Keti Koti ile anılır ve kutlanır.",
+        "İkinci Dünya Savaşı'ndan sonra Endonezya bağımsız oldu; Hollanda bunu 1949'da tanıdı. Surinam 1975'te bağımsız oldu. Karayip adaları Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius ve Saba hâlâ Hollanda Krallığı'na aittir."
+      ],
+      "remember": "Hollanda'nın sömürgeleri vardı ve insanları köleleştirdi. Kölelik 1863'te kaldırıldı; 1 Temmuz'da Keti Koti vardır.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-2-1",
+          "prompt": "Sömürgelerde köleleştirilen insanlar ne yapmak zorundaydı?",
+          "options": ["Ücretsiz çalışmak, örneğin plantasyonlarda.", "Okula gitmek.", "Vergi toplamak."],
+          "explanation": "Köleleştirilenler ücret almadı ve plantasyonlarda, madenlerde ve evlerde zorla çalışmak zorunda kaldı."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-2",
+          "prompt": "Hollanda köleliği Surinam'da ve Karayip adalarında hangi yıl yasakladı?",
+          "options": ["1945'te.", "1602'de.", "1863'te."],
+          "explanation": "1 Temmuz 1863'te Atlas Okyanusu sömürgelerinde kölelik kaldırıldı."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-3",
+          "prompt": "1 Temmuz'da Keti Koti ile ne anılır ve kutlanır?",
+          "options": ["Kralın doğum günü.", "Köleliğin kaldırılması.", "İkinci Dünya Savaşı'nın sonu."],
+          "explanation": "1 Temmuz'da 'kırılmış zincirler' anlamına gelen Keti Koti ile köleliğin kaldırılması anılır ve kutlanır."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-4",
+          "prompt": "Surinam ne zaman bağımsız oldu?",
+          "options": ["1975'te.", "1863'te.", "Surinam hâlâ bir sömürge."],
+          "explanation": "Surinam 1975'te bağımsız oldu."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-5",
+          "prompt": "Curaçao ve Bonaire gibi Karayip adaları hakkında hangisi doğrudur?",
+          "options": ["Surinam'a aittirler.", "Hâlâ Hollanda Krallığı'na aittirler.", "Hiç sömürge olmadılar."],
+          "explanation": "Adalar on yedinci yüzyılda Hollanda tarafından fethedildi ve hâlâ Hollanda Krallığı'nın bir parçasıdır."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Suyla yaşamak, milli marş ve bayrak",
+      "situation": "Kofi arabayla Zeeland'den geçiyor. Uzun setler ve denizde dev bir baraj görüyor.",
+      "body": [
+        "Hollanda'nın büyük bir kısmı alçaktadır, bazen deniz seviyesinin altında. Hollandalılar yüzyıllardır su tehdidiyle yaşıyor. Bu yüzden setler (dijken), polderler ve değirmenler vardır.",
+        "31 Ocak'ı 1 Şubat'a bağlayan 1953 gecesi şiddetli bir fırtınada Zeeland'de, Batı Brabant'ta ve Güney Hollanda adalarında birçok set yıkıldı. Bu sel felaketinde (watersnoodramp) 1836 kişi hayatını kaybetti.",
+        "Felaketten sonra Delta Projesi (Deltawerken) inşa edildi: Güneybatı Hollanda'yı yüksek suya karşı koruyan barajlar ve fırtına seddeleri. Başyapıtı, Oosterschelde'deki fırtına seddesidir.",
+        "Wilhelmus, Hollanda'nın milli marşıdır. Genellikle yalnızca ilk kıtayı söyleriz. Hollanda bayrağı kırmızı, beyaz ve mavidir. Spor müsabakalarında birçok Hollandalı, kraliyet ailesinin rengi olan turuncuyu giyer."
+      ],
+      "remember": "Setler, polderler, değirmenler ve Delta Projesi, Hollanda'nın suyla nasıl yaşadığını gösterir. Milli marş Wilhelmus'tur; bayrak kırmızı-beyaz-mavidir.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-3-1",
+          "prompt": "1953'te Hollanda'nın güneybatısında ne oldu?",
+          "options": ["Büyük bir deprem.", "Bir sel felaketi: birçok set yıkıldı.", "Uzun bir kuraklık."],
+          "explanation": "31 Ocak'ı 1 Şubat'a bağlayan 1953 gecesi bir fırtına kabarmasında birçok set yıkıldı. 1836 kişi hayatını kaybetti."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-2",
+          "prompt": "Delta Projesi neden inşa edildi?",
+          "options": ["1953'teki gibi bir sel felaketini önlemek için.", "Şehirler için elektrik üretmek için.", "Gemilerin daha hızlı gitmesi için."],
+          "explanation": "Delta Projesi, 1953'teki gibi bir sel felaketini bundan sonra önlemek için inşa edildi."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-3",
+          "prompt": "Setler, polderler ve değirmenler neyi gösterir?",
+          "options": ["Hollanda'nın çok dağı olduğunu.", "Hollandalıların yürüyüşü sevdiğini.", "Hollanda'nın uzun zamandır su tehdidiyle yaşadığını."],
+          "explanation": "Polderler, değirmenler, setler ve Delta Projesi, su tehdidiyle yaşamanın uzun geleneğinin tanıklarıdır."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-4",
+          "prompt": "Hollanda'nın milli marşı hangisidir?",
+          "options": ["Wilhelmus.", "Lang zal ze leven (bir doğum günü şarkısı).", "La Marseillaise."],
+          "explanation": "Wilhelmus, Hollanda'nın resmî milli marşıdır. Genellikle yalnızca ilk kıtası söylenir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-5",
+          "prompt": "Hollanda bayrağının renkleri nelerdir?",
+          "options": ["Yeşil, beyaz ve kırmızı.", "Turuncu, beyaz ve yeşil.", "Kırmızı, beyaz ve mavi."],
+          "explanation": "Hollanda bayrağı kırmızı, beyaz ve mavidir. Turuncu, kraliyet ailesinin rengidir."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "İkinci Dünya Savaşı",
+      "situation": "4 Mayıs'ta akşam saat sekizde sokakta birden her yer çok sessiz oluyor. Dawit bunun nedenini merak ediyor.",
+      "body": [
+        "10 Mayıs 1940'ta Alman ordusu Hollanda'yı işgal etti. Rotterdam'ın bombalanmasından sonra Hollanda ordusu teslim oldu. Hollanda beş yıl işgal altında kaldı (bezetting).",
+        "İşgalci Yahudileri takip etti. Yüz binden fazla Yahudi Hollandalı toplama ve imha kamplarında öldürüldü. Bütün Avrupa'da Naziler yaklaşık altı milyon Yahudiyi öldürdü. Buna Holokost denir. Hollanda'dan en tanınmış kurban Anne Frank'tır; Arka Ev'de (Achterhuis) yazdığı günlük bütün dünyada okunur.",
+        "5 Mayıs 1945'te Alman ordusu teslim oldu ve Hollanda kurtuldu. Her yıl 4 Mayıs'ta bütün savaş kurbanlarını akşam saat sekizde iki dakikalık sessizlikle anarız. 5 Mayıs'ta Kurtuluş Günü'nü kutlarız: özgürlük içinde yaşadığımızı.",
+        "Yahudi düşmanlığı (antisemitizm) ve diğer ayrımcılık türleri Hollanda'da yasaya göre yasaktır."
+      ],
+      "remember": "Hollanda 1940'tan 1945'e kadar işgal altındaydı. 4 Mayıs'ta kurbanları anarız, 5 Mayıs'ta kurtuluşu kutlarız.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-4-1",
+          "prompt": "Almanya Hollanda'yı ne zaman işgal etti?",
+          "options": ["10 Mayıs 1940'ta.", "5 Mayıs 1945'te.", "1 Şubat 1953'te."],
+          "explanation": "10 Mayıs 1940'ta Alman ordusu Hollanda'yı işgal etti."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-2",
+          "prompt": "Holokost neydi?",
+          "options": ["Büyük bir sel.", "Nazilerin milyonlarca Yahudiyi öldürmesi.", "Bir barış antlaşması."],
+          "explanation": "Holokost sırasında, aralarında yüz binden fazla Yahudi Hollandalının da olduğu yaklaşık altı milyon Yahudi öldürüldü."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-3",
+          "prompt": "Hollanda'da 4 Mayıs'ta ne olur?",
+          "options": ["Kralın doğum gününü kutlarız.", "Karnaval kutlarız.", "Savaş kurbanlarını anarız."],
+          "explanation": "4 Mayıs'taki Ulusal Anma'da bütün savaş kurbanlarını birlikte anarız."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-4",
+          "prompt": "5 Mayıs'ta neyi kutlarız?",
+          "options": ["Hollanda'nın 1945'teki kurtuluşunu.", "Köleliğin sonunu.", "Yeni yılı."],
+          "explanation": "5 Mayıs'ta Hollanda'nın 1945'teki kurtuluşunu ve o zamandan beri özgürlük içinde yaşadığımızı kutlarız."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-5",
+          "prompt": "Hollanda'da antisemitizme izin var mı?",
+          "options": ["Evet, ifade özgürlüğüne girer.", "Yalnızca evde.", "Hayır, ayrımcılık yasaya göre yasaktır."],
+          "explanation": "Yahudilere karşı olan da dahil, ayrımcılık yasaya göre yasaktır."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "1945'ten sonra Hollanda: göç ve iş birliği",
+      "situation": "Mehmet çocuklarına, dedelerinin altmışlı yıllarda bir fabrikada çalışmak için Türkiye'den Hollanda'ya geldiğini anlatıyor.",
+      "body": [
+        "İkinci Dünya Savaşı'ndan sonra birçok insan Hollanda'ya geldi. Endonezya'dan 300.000'den fazla Hollandalı, Endonezya kökenli Hollandalı ve Moluku geldi. Yetmişli yıllarda yaklaşık 300.000 Surinamlı geldi. Karayip adalarından da birçok insan geldi.",
+        "Altmışlı yıllarda çok iş vardı. Hollanda İtalya, İspanya, Türkiye ve Fas gibi ülkelerden işçi getirdi. Bunlara 'misafir işçi' (gastarbeiders) dendi, çünkü geçici olarak kalacakları düşünülüyordu. Birçoğu kaldı ve ailesini getirdi. Daha sonra mülteciler ve Avrupa Birliği'nin diğer ülkelerinden insanlar da geldi.",
+        "Savaştan sonra Hollanda, barışı ve güvenliği korumak için diğer ülkelerle sıkı bir iş birliğine başladı. Hollanda 1945'te Birleşmiş Milletler'in (BM) ve 1949'da NATO'nun (NAVO) kurulmasına yardım etti. 1951'de daha sonra Avrupa Birliği (AB) olan Avrupa iş birliği başladı; Hollanda baştan beri içindeydi."
+      ],
+      "remember": "1945'ten beri eski sömürgelerden insanlar, misafir işçiler ve mülteciler Hollanda'ya geldi. Hollanda AB'de, NATO'da ve BM'de iş birliği yapar.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-5-1",
+          "prompt": "Türkiye ve Fas gibi ülkelerden gelen işçilere neden 'misafir işçi' dendi?",
+          "options": ["Çünkü otellerde çalıştılar.", "Çünkü yalnızca geçici olarak kalacakları düşünülüyordu.", "Çünkü ücret almadılar."],
+          "explanation": "Hollanda geçici işçiler arıyordu, adı bu yüzden 'misafir işçi'ydi. Gerçekte birçoğu Hollanda'da kaldı."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-2",
+          "prompt": "İkinci Dünya Savaşı'ndan sonra Hollanda'ya gelen birçok insan nereden geldi?",
+          "options": ["Endonezya ve Surinam gibi eski sömürgelerden.", "Yalnızca Almanya'dan.", "Yalnızca Amerika'dan."],
+          "explanation": "Savaştan sonra diğerlerinin yanında Endonezya'dan 300.000'den fazla insan ve yetmişli yıllarda yaklaşık 300.000 Surinamlı Hollanda'ya geldi."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-3",
+          "prompt": "NATO (NAVO) nedir?",
+          "options": ["Barış ve güvenlik için ülkelerin iş birliği.", "Bir Hollanda bankası.", "Askerler için bir okul."],
+          "explanation": "NATO, Avrupa ve Kuzey Amerika ülkelerinin siyasi ve askerî iş birliğidir. Hollanda 1949'da kurucularından biriydi."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-4",
+          "prompt": "Birleşmiş Milletler ne zaman kuruldu?",
+          "options": ["1602'de.", "1863'te.", "1945'te, İkinci Dünya Savaşı'ndan sonra."],
+          "explanation": "BM, 1945'te, İkinci Dünya Savaşı'ndan sonra, aralarında Hollanda'nın da olduğu 51 ülke tarafından kuruldu."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-5",
+          "prompt": "Avrupa ülkeleri savaştan sonra neden iş birliği yapmaya başladı?",
+          "options": ["Birlikte tek bir kral seçmek için.", "Yeni bir savaşı önlemek için.", "Sınırları kapatmak için."],
+          "explanation": "Avrupa'da bir daha savaş olmasın: Avrupa Birliği'ne giden iş birliğinin en önemli nedeni buydu."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Özgürlük ve kendi kaderini tayin",
+      "situation": "Marco işte, bir iş arkadaşının bir kadınla evli olduğunu duyuyor. Geldiği ülkede bu mümkün değil.",
+      "body": [
+        "Özellikle altmışlı yıllardan beri birçok Hollandalı bireysel özgürlüğü, eşitliği (emancipatie), hoşgörüyü ve kendi kaderini tayini (zelfbeschikking) çok önemli bulur. Kendi kaderini tayin, kendi hayatınız ve kendi bedeniniz hakkında kendinizin karar verebilmesi demektir.",
+        "Bunu yasada görürsünüz. İki erkek veya iki kadın birbiriyle evlenebilir. İstemeden hamile kalan bir kadın kürtajı seçebilir; bunun için örneğin aile hekimine veya bir kürtaj kliniğine gidebilir.",
+        "Ötanazi de yasayla düzenlenmiştir. Bir doktor özel durumlarda bir hastanın ölmesine yardım edebilir, ama yalnızca hasta bunu kendisi isterse ve acıya karşı yapılabilecek hiçbir şey kalmamışsa. Aile bunu isteyemez. Doktor sıkı kurallara uymak zorundadır.",
+        "Hollanda'da herkes bu konularda aynı düşünmez. Ama herkes yasaya uymalı ve başkalarının seçimlerine saygı göstermelidir."
+      ],
+      "remember": "Eşcinsel evlilik, kürtaj ve ötanazi Hollanda'da yasayla düzenlenmiştir. Bunlar, birçok Hollandalının kendi kaderini tayine verdiği önemle uyumludur.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-6-1",
+          "prompt": "Altmışlı yıllardan beri birçok Hollandalı neyi önemli bulur?",
+          "options": ["Bireysel özgürlüğü ve kendi kaderini tayini.", "Her şeyi kilisenin belirlemesini.", "Kadınların evde kalmasını."],
+          "explanation": "Özellikle altmışlı yıllardan beri birçok Hollandalı bireysel özgürlüğe, eşitliğe, hoşgörüye ve kendi kaderini tayine büyük değer verir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-2",
+          "prompt": "Hollanda'da iki kadın birbiriyle evlenebilir mi?",
+          "options": ["Hayır, bu yasaktır.", "Yalnızca Amsterdam'da.", "Evet, eşcinsel evlilik yasayla düzenlenmiştir."],
+          "explanation": "Eşcinsel evlilik Hollanda'da yasayla belirlenmiştir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-3",
+          "prompt": "Bir kadın istemeden hamile kaldı ve kürtajı düşünüyor. Nereye başvurabilir?",
+          "options": ["Hiçbir yere, kürtaj yasaktır.", "Aile hekimine veya bir kürtaj kliniğine.", "Yalnızca polise."],
+          "explanation": "Kürtajı düşünen kişi aile hekimine, bir kürtaj kliniğine veya bir karar destek kuruluşuna başvurabilir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-4",
+          "prompt": "Ötanaziyi kim isteyebilir?",
+          "options": ["Hastanın kendisi.", "Hastanın ailesi.", "Komşular."],
+          "explanation": "Ötanazi yalnızca hasta bunu kendisi isterse mümkündür. Aile veya arkadaşlar bunu isteyemez."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-5",
+          "prompt": "Bir doktor ne zaman ötanazi uygulayabilir?",
+          "options": ["Hasta yaşlıysa her zaman.", "Aile isterse.", "Yalnızca özel durumlarda ve doktor bütün kurallara uyarsa."],
+          "explanation": "Doktor Ötanazi Yasası'ndaki bütün şartlara uymazsa ötanazi suçtur."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Eyaletler ve şehirler",
+      "situation": "Joanna Utrecht'te yaşıyor. Kız kardeşi ziyarete geliyor ve parlamentonun nerede olduğunu ve başkentin neresi olduğunu öğrenmek istiyor.",
+      "body": [
+        "Amsterdam, Hollanda'nın başkentidir. Hükümet ve parlamento Lahey'dedir (Den Haag). Diğer büyük şehirler Rotterdam ve Utrecht'tir.",
+        "Hollanda'nın on iki eyaleti (provincies) vardır: Groningen, Fryslân, Drenthe, Overijssel, Flevoland, Gelderland, Utrecht, Kuzey Hollanda, Güney Hollanda, Zeeland, Kuzey Brabant ve Limburg. Groningen, Fryslân ve Drenthe kuzeydedir. Zeeland güneybatıda, Limburg ve Kuzey Brabant güneydedir.",
+        "Her eyaletin kendi yönetimi vardır. Eyalet örneğin eyalet yollarından, doğadan ve bölgesel ulaşımdan sorumludur.",
+        "Kendi bölgenizdeki en önemli şehirleri ve yerleri tanıyın. O zaman nerede oturabileceğinizi, çalışabileceğinizi veya eğitim alabileceğinizi daha iyi bilirsiniz."
+      ],
+      "remember": "Amsterdam başkenttir; hükümet Lahey'dedir. Hollanda'nın on iki eyaleti vardır.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-7-1",
+          "prompt": "Hollanda'nın başkenti neresidir?",
+          "options": ["Lahey (Den Haag).", "Rotterdam.", "Amsterdam."],
+          "explanation": "Amsterdam, Hollanda'nın başkentidir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-2",
+          "prompt": "Hükümet hangi şehirdedir?",
+          "options": ["Lahey'de (Den Haag).", "Amsterdam'da.", "Utrecht'te."],
+          "explanation": "Başkent Amsterdam'dır, ama hükümet Lahey'dedir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-3",
+          "prompt": "Hollanda'nın kaç eyaleti vardır?",
+          "options": ["Sekiz.", "On iki.", "Yirmi."],
+          "explanation": "Hollanda'nın kuzeyde Groningen'den güneyde Limburg'a kadar on iki eyaleti vardır."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-4",
+          "prompt": "Hangi eyalet Hollanda'nın güneybatısında, deniz kenarındadır?",
+          "options": ["Groningen.", "Zeeland.", "Drenthe."],
+          "explanation": "Zeeland güneybatıdadır. Delta Projesi de oradadır."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-5",
+          "prompt": "Kendi bölgenizdeki şehirleri ve yerleri bilmek neden kullanışlıdır?",
+          "options": ["O zaman nerede oturabileceğinizi, çalışabileceğinizi veya okuyabileceğinizi daha iyi bilirsiniz.", "Ehliyet için zorunludur.", "O zaman vergi ödemeniz gerekmez."],
+          "explanation": "Bölgenizi tanırsanız, konut, iş ve eğitim için hangi imkânlar olduğunu daha iyi görürsünüz."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Toplu taşımayla seyahat",
+      "situation": "Li'nin başka bir şehirde bir iş görüşmesi var. Arabası yok ve trenle ve otobüsle gitmek istiyor.",
+      "body": [
+        "Hollanda'da trenle, otobüsle, tramvayla ve metroyla seyahat edebilirsiniz. Yolculuğunuzu önceden bir yolculuk planlayıcısıyla planlayabilirsiniz, örneğin 9292 veya ulaşım şirketinin uygulaması. Orada saat kaçta yola çıktığınızı, nerede aktarma yaptığınızı ve yolculuğun ne kadar tuttuğunu görürsünüz.",
+        "Farklı biletler vardır. Banka kartınızla, kredi kartınızla, telefonunuzla veya bir OV kartıyla giriş ve çıkış yapabilirsiniz (in- en uitchecken). Tek bir bilet veya e-bilet de alabilirsiniz. Sık mı seyahat ediyorsunuz? O zaman bir abonelik (abonnement) daha ucuz olabilir.",
+        "Yolculuğa başladığınızda her zaman giriş yapın ve yolculuğunuz bittiğinde çıkış yapın. Banka kartıyla yolculuğunuzun parası hesabınızdan çekilir.",
+        "Bölgedeki otobüsler gibi bölgesel ulaşımdan (streekvervoer) eyalet sorumludur."
+      ],
+      "remember": "Yolculuğunuzu bir yolculuk planlayıcısıyla planlayın. Yolculuğun başında giriş, sonunda çıkış yapın.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-8-1",
+          "prompt": "Li treninin saat kaçta kalkacağını ve nerede aktarma yapacağını öğrenmek istiyor. Ne kullanır?",
+          "options": ["9292 gibi bir yolculuk planlayıcısı.", "Telefon rehberi.", "Belediyenin web sitesi."],
+          "explanation": "9292 gibi bir yolculuk planlayıcısıyla toplu taşıma yolculuğunuzu planlarsınız ve bir e-bilet de alabilirsiniz."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-2",
+          "prompt": "Otobüste ve trende neyle giriş ve çıkış yapabilirsiniz?",
+          "options": ["Yalnızca pasaportunuzla.", "Banka kartınızla, kredi kartınızla veya bir OV kartıyla.", "Sağlık kartınızla."],
+          "explanation": "Banka kartınızla, kredi kartınızla, telefonunuzla veya OV kartıyla giriş ve çıkış yapabilirsiniz."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-3",
+          "prompt": "Otobüs yolculuğunuz bittiğinde ne yaparsınız?",
+          "options": ["Çıkış yaparsınız.", "Kartınızı atarsınız.", "Hiçbir şey."],
+          "explanation": "Yolculuğunuzun başında giriş, sonunda çıkış yaparsınız."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-4",
+          "prompt": "Li banka kartıyla giriş yapıyor. Yolculuğun parasını nasıl öder?",
+          "options": ["Daha sonra belediyeden bir mektup alır.", "Şoföre nakit öder.", "Para hesabından çekilir."],
+          "explanation": "Banka kartıyla yolculuğunuzun parası doğrudan hesabınızdan çekilir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-5",
+          "prompt": "Bölgedeki otobüsler gibi bölgesel ulaşımdan kim sorumludur?",
+          "options": ["Kral.", "Eyalet.", "Okul."],
+          "explanation": "Eyaletteki bölgesel ulaşım, eyaletin görevidir."
+        }
+      ]
+    }
+  ]
+}
