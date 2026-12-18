@@ -1,0 +1,167 @@
+{
+  "unit": "vrije-tijd",
+  "title": "Boş zaman",
+  "lead": "Kütüphaneye ve bir spor kulübüne üye olmak, komşulara misafirliğe gitmek ve gönüllü çalışmak.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Kütüphanede",
+      "goal": "Kütüphaneye üye olabilir ve kitap ödünç alabilirsiniz.",
+      "speakers": ["Kütüphane görevlisi", "Hamid"],
+      "words": ["kütüphane", "üye olmak", "kart", "ödünç almak", "geri getirmek", "ücretsiz", "kurs", "üç hafta"],
+      "dialogue": [
+        "Günaydın. Üye olmak istiyorum.",
+        "Günaydın. Kimlik belgenizi görebilir miyim?",
+        "Evet, buyurun. Çocuklarım da üye olmak istiyor.",
+        "Güzel. Çocuklar için ücretsiz.",
+        "Bir kitabı ne kadar süre tutabilirim?",
+        "Üç hafta. Sonra geri getirirsiniz veya uygulamada süresini uzatırsınız.",
+        "Kolay Felemenkçe kitaplarınız da var mı?",
+        "Evet, şurada pencerenin yanında. Salı günü de bir dil kafesi var. Orada ücretsiz Felemenkçe pratik yaparsınız.",
+        "Ne güzel! Çok teşekkür ederim."
+      ],
+      "phrases": ["Üye olmak istiyorum.", "Bu kitabı ne kadar süre tutabilirim?", "Kolay Felemenkçe kitaplarınız var mı?", "Nerede Felemenkçe pratik yapabilirim?"],
+      "tip": "Kütüphanede kitap ödünç alırsınız, kolay Felemenkçe kitaplar da ve bazen kendi dilinizde. Çoğu kütüphanede çocuklar ücretsiz üyedir. Birçok kütüphanede bir Taalhuis (Dil Evi) veya bir dil kafesi vardır: orada ücretsiz Felemenkçe pratik yaparsınız. Orada bilgisayar ve DigiD konusunda da yardım alabilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-1-1",
+          "prompt": "Kitap ödünç almak istiyorsunuz. Bankoda ne dersiniz?",
+          "options": ["Ik wil graag lid worden. (Üye olmak istiyorum.)", "Ik wil graag betalen. (Ödemek istiyorum.)", "Ik wil graag een kamer. (Bir oda istiyorum.)"],
+          "explanation": "Kitap ödünç almak için önce kütüphaneye üye olursunuz."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-2",
+          "prompt": "\"Lenen\" ne demek?",
+          "options": ["Bir şeyi bir süre kullanıp sonra geri getirmek.", "Bir şey satın almak.", "Bir şeyi atmak."],
+          "explanation": "Ödünç aldığınız bir kitabı geri getirir veya süresini uzatırsınız."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-3",
+          "prompt": "Birçok kütüphanede nerede ücretsiz Felemenkçe pratik yapabilirsiniz?",
+          "options": ["Taalhuis'te veya dil kafesinde.", "Süpermarketin kasasında.", "Aile hekiminde."],
+          "explanation": "Birçok kütüphanede, sizinle pratik yapan gönüllülerin olduğu bir Taalhuis veya dil kafesi vardır."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Spor kulübünde",
+      "goal": "Çocuğunuzu bir spor kulübüne kaydettirebilir ve ne kadar tuttuğunu sorabilirsiniz.",
+      "speakers": ["Antrenör", "Fatima"],
+      "words": ["spor kulübü", "dernek, kulüp", "antrenman", "üyelik aidatı", "kaydettirmek", "denemek", "maç", "yardım etmek"],
+      "dialogue": [
+        "Merhaba. Oğlum futbol oynamak istiyor. Üye olabilir mi?",
+        "Tabii. Kaç yaşında?",
+        "Dokuz yaşında.",
+        "Önce iki kez ücretsiz antrenmana katılabilir. O zaman hoşuna gidip gitmediğini anlar.",
+        "Antrenmanlar ne zaman?",
+        "Çarşamba saat dörtte. Cumartesi günü bir maç oynar.",
+        "Üyelik aidatı ne kadar?",
+        "Web sitesinde yazıyor. Ödeyemiyor musunuz? O zaman belediyeye sorun. Belediye çoğu zaman yardım eder.",
+        "Veliler de yardım eder, örneğin bir maça giderken arabayla götürerek.",
+        "Bunu seve seve yaparım. Çarşamba görüşmek üzere!"
+      ],
+      "phrases": ["Çocuğum üye olmak istiyor.", "Antrenmanlar ne zaman?", "Ne kadar tutuyor?", "Bir yerde yardım edebilir miyim?"],
+      "tip": "Bir spor kulübü bir dernektir (vereniging). Üyeler aidat öder ve işlerin çoğunu gönüllüler, veliler de yapar: maçlara arabayla götürmek, kantinde yardım etmek veya çamaşır yıkamak. Çoğu zaman önce ücretsiz antrenmana katılabilirsiniz. Spor çok mu pahalı? Belediyenize sorun: birçok belediye çocukların spor masraflarına yardım eder, örneğin Jeugdfonds Sport & Cultuur (Gençlik Spor ve Kültür Fonu) aracılığıyla.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-2-1",
+          "prompt": "\"Contributie\" nedir?",
+          "options": ["Bir kulübün üyelerinin ödediği para.", "Kazandığınız bir ödül.", "Bir antrenman."],
+          "explanation": "Bir derneğin üyeleri aidat öder, genellikle yıllık veya aylık."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-2",
+          "prompt": "Çocuğunuzun ne zaman spor yapabileceğini öğrenmek istiyorsunuz. Ne sorarsınız?",
+          "options": ["Wanneer zijn de trainingen? (Antrenmanlar ne zaman?)", "Waar is het station? (İstasyon nerede?)", "Hoe heet u? (Adınız ne?)"],
+          "explanation": "Bu soruyla çocuğunuzun hangi gün ve saatlerde antrenman yaptığını öğrenirsiniz."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-3",
+          "prompt": "Spor aileniz için çok pahalı. Ne yapabilirsiniz?",
+          "options": ["Belediyeden yardım isterim.", "Ödemem ve yine de giderim.", "Hiçbir şey: spor yalnızca zenginler içindir."],
+          "explanation": "Birçok belediye çocukların spor masraflarına yardım eder."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Misafirlik",
+      "goal": "Bir daveti kabul edebilir, bir saat kararlaştırabilir ve ne içip ne içmediğinizi söyleyebilirsiniz.",
+      "speakers": ["Komşu Peter", "Amina"],
+      "words": ["misafirliğe gitmek", "davet", "komşu (erkek)", "komşu (kadın)", "kahve", "çay", "hoş, keyifli", "zamanında"],
+      "dialogue": [
+        "Merhaba Amina! Cumartesi kahve içmeye gelmek ister misin?",
+        "Seve seve! Saat kaçta?",
+        "Saat üçte. Uyar mı?",
+        "Evet, uyar. Ben kahve içmem. Çay içebilir miyim?",
+        "Tabii. Çayım da var. Çocuklarını da getirir misin?",
+        "Olur mu?",
+        "Evet, ne güzel! Onlar için limonatam var.",
+        "Çok teşekkürler. Cumartesi saat üçte görüşmek üzere!"
+      ],
+      "phrases": ["Seve seve! Saat kaçta?", "Kahve içmem. Çay içebilir miyim?", "Domuz eti yemem.", "On dakika geç geleceğim."],
+      "tip": "Hollanda'da misafirliğe gitmeden önce genellikle randevulaşırsınız ve kararlaştırılan saatte gelirsiniz. Geç mi kalacaksınız? Kısa bir mesaj gönderin. Ne yemediğinizi veya içmediğinizi rahatça söyleyebilirsiniz; bu kabalık değildir. Bir ziyaret çoğu zaman kısadır: bir iki saat kahve veya çay içip sohbet etmek.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-3-1",
+          "prompt": "Komşunuz soruyor: \"Cumartesi kahve içmeye gelmek ister misin?\" Ne dersiniz?",
+          "options": ["Graag! Hoe laat? (Seve seve! Saat kaçta?)", "Ik ben ziek. (Hastayım.)", "Waar is de bushalte? (Otobüs durağı nerede?)"],
+          "explanation": "Böylece daveti kabul eder ve hemen saat kaçta geleceğinizi sorarsınız."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-2",
+          "prompt": "Kahve içmiyorsunuz. Ne yaparsınız?",
+          "options": ["Bunu söyler ve başka bir şey isterim.", "Misafirliğe gitmem.", "Yine de içerim, çünkü hayır demek kabalıktır."],
+          "explanation": "Ne içmediğinizi veya yemediğinizi rahatça söyleyebilirsiniz. Bu kabalık değildir."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-3",
+          "prompt": "Saat üçte buluşmak üzere anlaştınız, ama geç kalacaksınız. Ne yaparsınız?",
+          "options": ["Geç geleceğimi bildiren bir mesaj gönderirim.", "Hiçbir şey, fark etmez.", "Ertesi gün giderim."],
+          "explanation": "Hollanda'da insanlar zamanında gelmeyi önemli bulur. Geç kalacaksanız haber verin."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Gönüllü çalışma",
+      "goal": "Gönüllü çalışma hakkında soru sorabilir ve neler yapabildiğinizi ve ne zaman vaktiniz olduğunu söyleyebilirsiniz.",
+      "speakers": ["Mahalle evi koordinatörü", "Karim"],
+      "words": ["gönüllü çalışma", "gönüllü", "mahalle evi", "ücretsiz (karşılıksız)", "yemek pişirmek", "deneyim", "haftada", "bildirmek"],
+      "dialogue": [
+        "İyi günler. Gönüllü çalışmak istiyorum.",
+        "Ne güzel! Neyi iyi yaparsınız?",
+        "İyi yemek pişiririm. Kendi ülkemde bir restoranda çalıştım.",
+        "Harika. Perşembe günü mahalledeki insanlar için birlikte yemek pişiriyoruz. Ne kadar vaktiniz var?",
+        "Haftada bir öğleden sonra. Bunun için para alır mıyım?",
+        "Hayır, karşılıksız. Ama insanlarla tanışır ve çok Felemenkçe konuşursunuz.",
+        "Sosyal ödenek alıyorum. Buna izin var mı?",
+        "Genellikle evet. Ama belediyeye veya UWV'ye bildirin.",
+        "Bildiririm. O zaman perşembe geliyorum!"
+      ],
+      "phrases": ["Gönüllü çalışmak istiyorum.", "İyi yemek pişiririm.", "Haftada bir öğleden sonra vaktim var.", "Ne yapmam gerekiyor?"],
+      "tip": "Gönüllü çalışma, başkaları için yapılan karşılıksız bir iştir, örneğin bir mahalle evinde, bir spor kulübünde, bir okulda veya gıda bankasında. İnsanlarla tanışır, Felemenkçe pratik yapar ve daha sonra iş ararken söyleyebileceğiniz deneyim kazanırsınız. Sosyal ödenek mi alıyorsunuz? O zaman genellikle gönüllü çalışabilirsiniz, ama belediyeye veya UWV'ye bildirin. Gönüllü işleri belediyenizin gönüllüler merkezinde bulursunuz.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-4-1",
+          "prompt": "Gönüllü çalışma nedir?",
+          "options": ["Başkaları için yaptığınız ve para almadığınız iş.", "Yüksek maaşlı iş.", "Hâkimin size yaptırdığı iş."],
+          "explanation": "Gönüllüler karşılıksız çalışır, örneğin bir mahalle evinde veya bir spor kulübünde."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-2",
+          "prompt": "Neyi iyi yaptığınızı söylemek istiyorsunuz. Ne dersiniz?",
+          "options": ["Ik kan goed koken. (İyi yemek pişiririm.)", "Ik heb honger. (Açım.)", "Ik ben moe. (Yorgunum.)"],
+          "explanation": "\"Ik kan goed …\" ile neyi iyi yaptığınızı söylersiniz."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-3",
+          "prompt": "Sosyal ödenek alıyorsunuz ve gönüllü çalışmak istiyorsunuz. Ne yaparsınız?",
+          "options": ["Belediyeye veya UWV'ye bildiririm.", "Kimseye söylemem.", "Sosyal ödeneğimi durdururum."],
+          "explanation": "Gönüllü çalışmaya genellikle izin vardır, ama belediye veya UWV bunu bilmek ister."
+        }
+      ]
+    }
+  ]
+}

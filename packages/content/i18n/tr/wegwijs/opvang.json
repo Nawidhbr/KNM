@@ -1,0 +1,165 @@
+{
+  "unit": "opvang",
+  "title": "Kabul merkezinde",
+  "lead": "COA gişesinde, bir sorunu bildirmek, ev arkadaşlarıyla yaşamak ve belediyedeki ilk görüşme.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "COA gişesinde",
+      "goal": "Gişede posta hakkında soru sorabilir ve danışmanınızla bir randevu alabilirsiniz.",
+      "speakers": ["COA görevlisi", "Ahmad"],
+      "words": ["gişe", "posta, mektuplar", "görevli", "danışman, rehber", "görüşme", "tercüman", "kart (kimlik kartı)", "yarın sabah"],
+      "dialogue": [
+        "Günaydın. Bana posta var mı?",
+        "Günaydın. Adınız ne, kartınızı görebilir miyim?",
+        "Ahmad Karimi. Buyurun.",
+        "Evet, size bir mektup var. Lütfen buraya imza atın.",
+        "Teşekkürler. Danışmanımla da konuşmak istiyorum.",
+        "Ne hakkında?",
+        "Çocuklarımın okulu hakkında. Bir tercüman da olabilir mi?",
+        "Yarın sabah saat on için bir randevu alıyorum, tercümanla.",
+        "Güzel, çok teşekkür ederim."
+      ],
+      "phrases": ["Bana posta var mı?", "Danışmanımla konuşmak istiyorum.", "Konu …", "Bir tercüman da olabilir mi?"],
+      "tip": "COA görevlileri merkezde yaşamanızda size yardım eder: posta, randevular, odanız, çocuklarınızın okulu ve bir doktor bulmak. Postanızı dikkatle okuyun ve saklayın. İltica sürecinizle ilgili sorular için gişeye değil, VluchtelingenWerk'e (Mülteci Yardım Kuruluşu) veya avukatınıza gidin.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-1-1",
+          "prompt": "Size bir mektup olup olmadığını öğrenmek istiyorsunuz. Gişede ne sorarsınız?",
+          "options": ["Is er post voor mij? (Bana posta var mı?)", "Waar is de balie? (Gişe nerede?)", "Hoe laat is het? (Saat kaç?)"],
+          "explanation": "Post mektuplar demektir. Gişede 'Is er post voor mij?' diye sorarsınız."
+        },
+        {
+          "id": "wegwijs-opvang-1-2",
+          "prompt": "Danışmanınızla görüşmeyi iyi anlamıyorsunuz. Ne istersiniz?",
+          "options": ["Kan er een tolk bij zijn? (Bir tercüman olabilir mi?)", "Kan ik een fiets krijgen? (Bir bisiklet alabilir miyim?)", "Is er post voor mij? (Bana posta var mı?)"],
+          "explanation": "Tercüman görüşmeyi çevirir. Önemli bir görüşmede bir şeyi anlamadığınızda bir tercüman isteyin."
+        },
+        {
+          "id": "wegwijs-opvang-1-3",
+          "prompt": "İltica sürecinizle ilgili bir sorunuz var. Nereye gidersiniz?",
+          "options": ["VluchtelingenWerk'e veya avukatınıza.", "Süpermarkete.", "Ev arkadaşlarınıza."],
+          "explanation": "COA merkezde yaşamanıza yardım eder. Süreciniz için VluchtelingenWerk ve avukatınız yardım eder."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Merkezde bir sorunu bildirmek",
+      "goal": "Odanızda veya biriminizde neyin bozuk olduğunu ve nerede olduğunu söyleyebilirsiniz.",
+      "speakers": ["COA görevlisi", "Mehret"],
+      "words": ["oda", "birim (yaşam birimi)", "duş", "tuvalet", "musluk", "sıcak su", "bildirmek", "tamirci"],
+      "dialogue": [
+        "Merhaba. Bizim birimde sıcak su yok.",
+        "Hangi birim?",
+        "Birim 12, oda 3. Duş soğuk, mutfaktaki musluk da.",
+        "Ne zamandan beri?",
+        "Dünden beri.",
+        "Not alıyorum. Tamirci bugün bakmaya gelecek.",
+        "Evde olmam gerekiyor mu?",
+        "Hayır, onda anahtar var. Önce kapıyı çalar."
+      ],
+      "phrases": ["Bizim birimde … bozuk.", "Sıcak su yok.", "Birim …, oda …", "Ne zaman tamir edilecek?"],
+      "tip": "Odanızda veya biriminizde bir şey mi bozuldu? Bunu gişede veya merkezinizin istediği şekilde bildirin ve tam olarak nerede olduğunu söyleyin: biriminizin ve odanızın numarası. Kendiniz tamir etmeye çalışmayın, özellikle elektrikle veya gazla. Gaz kokusu mu var ya da yangın mı çıktı? Dışarı çıkın ve 112'yi arayın.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-2-1",
+          "prompt": "Biriminizdeki duş soğuk. Gişede ne dersiniz?",
+          "options": ["In onze unit is er geen warm water. (Bizim birimde sıcak su yok.)", "Ik wil een nieuwe kamer. (Yeni bir oda istiyorum.)", "Ik ga douchen. (Duş alacağım.)"],
+          "explanation": "Sorunun ne olduğunu söyleyin: 'Er is geen warm water.'"
+        },
+        {
+          "id": "wegwijs-opvang-2-2",
+          "prompt": "Bir şeyi bildirirken neyi de söylersiniz?",
+          "options": ["Biriminizin ve odanızın numarasını.", "Doğum tarihinizi.", "Duşun kaç yaşında olduğunu."],
+          "explanation": "Birim ve oda numaranızla tamirci nereye gideceğini bilir."
+        },
+        {
+          "id": "wegwijs-opvang-2-3",
+          "prompt": "Mutfakta gaz kokuyor. Ne yaparsınız?",
+          "options": ["Dışarı çıkar ve 112'yi ararım.", "Kendim tamir ederim.", "Yarın gişeye giderim."],
+          "explanation": "Gaz tehlikelidir. Dışarı çıkın ve 112'yi arayın."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Ev arkadaşlarıyla birlikte yaşamak",
+      "goal": "Ev arkadaşlarınızla temizlik, mutfak ve sessizlik hakkında anlaşmalar yapabilirsiniz.",
+      "speakers": ["Hana", "Mariam"],
+      "words": ["ev arkadaşı", "temizlemek", "temizlik çizelgesi", "mutfak", "bulaşık", "sıra", "sessiz, sakin", "ev kuralları"],
+      "dialogue": [
+        "Mariam, biraz vaktin var mı? Mutfak hakkında bir şey konuşmak istiyorum.",
+        "Tabii. Ne oldu?",
+        "Bulaşıklar sık sık bekliyor. Bir temizlik çizelgesi yapalım mı?",
+        "İyi fikir. Ben mutfağı pazartesi ve perşembe yaparım.",
+        "O zaman ben salı ve cuma yaparım. Banyo da sırayla mı?",
+        "Olur. Bir şey daha: akşam saat ondan sonra telefonda biraz daha sessiz konuşabilir misin? Çocuklarım o saatte uyuyor.",
+        "Ah, özür dilerim. Bilmiyordum. Dikkat ederim.",
+        "Teşekkürler. Çizelgeyi mutfağa asalım."
+      ],
+      "phrases": ["Biraz vaktin var mı? Bir şey konuşmak istiyorum.", "Bir çizelge yapalım mı?", "Biraz daha sessiz olabilir misin?", "Özür dilerim, bilmiyordum."],
+      "tip": "Bir merkezde, çoğu zaman başka ülkelerden insanlarla, birbirinize yakın yaşarsınız. Her merkezin ev kuralları vardır, örneğin gece sessizlik ve temizlik hakkında. Bir şey sizi mi rahatsız ediyor? Hollanda'da olağan olduğu gibi bunu sakin ve doğrudan söyleyin. Birlikte çözemezseniz bir COA görevlisinden yardım isteyin.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-3-1",
+          "prompt": "Bulaşıklar hep bekliyor. Ne önerirsiniz?",
+          "options": ["Zullen we een schoonmaakrooster maken? (Bir temizlik çizelgesi yapalım mı?)", "Ik ga nooit meer koken. (Bir daha asla yemek yapmayacağım.)", "Ik zeg niets. (Hiçbir şey söylemem.)"],
+          "explanation": "Bir çizelgeyle herkes sırasının ne zaman olduğunu bilir."
+        },
+        {
+          "id": "wegwijs-opvang-3-2",
+          "prompt": "'De badkamer om de beurt.' Bu ne demek?",
+          "options": ["Önce biri temizler, sonra diğeri.", "Banyoyu kimse temizlemez.", "Her zaman birlikte temizlersiniz."],
+          "explanation": "Om de beurt: sırayla, biri diğerinden sonra."
+        },
+        {
+          "id": "wegwijs-opvang-3-3",
+          "prompt": "Ev arkadaşınız gece gürültü yapıyor. Önce ne yaparsınız?",
+          "options": ["Ona sakin bir şekilde söylerim.", "Eşyalarını atarım.", "Hemen polisi ararım."],
+          "explanation": "Önce sakin ve doğrudan söyleyin. Bu işe yaramazsa bir COA görevlisine sorun."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Belediyedeki ilk görüşme",
+      "goal": "Daha önce ne yaptığınızı ve ne istediğinizi söyleyebilirsiniz; böylece belediye sizinle bir plan yapabilir.",
+      "speakers": ["Danışman (belediye)", "Yonas"],
+      "words": ["danışman (belediye)", "uyum süreci", "plan", "eğitim, öğrenim", "diploma", "meslek", "dil okulu", "hedef"],
+      "dialogue": [
+        "Hoş geldin, Yonas. Bugün tanışıyoruz. Sonra uyum sürecin için birlikte bir plan yapacağız.",
+        "Teşekkür ederim. Felemenkçeyi hızlı öğrenmek istiyorum.",
+        "Güzel. Hangi eğitimi aldın?",
+        "Eritre'de iki yıl teknik eğitim aldım. Diplomam yanımda.",
+        "Çok iyi. İleride ne yapmak istiyorsun?",
+        "Elektrikçi olmak istiyorum. Ve önce dil okulunun yanında çalışmak istiyorum.",
+        "Bunu planına yazıyorum. Diplomanın Hollanda'da tanınıp tanınamayacağına da bakacağım.",
+        "Ne zaman haber alırım?",
+        "İki hafta sonra. Plan evine gelecek ve birlikte konuşacağız."
+      ],
+      "phrases": ["… okudum.", "… olarak çalıştım.", "… olmak istiyorum.", "Ne zaman haber alırım?"],
+      "tip": "Oturum izniniz var mı ve bir belediyede mi yaşayacaksınız? O zaman belediye sizinle uyum süreciniz, işiniz veya eğitiminiz için bir plan yapar. Diplomalarınızı ve işle ilgili belgelerinizi, kendi ülkenizden olanları da, yanınızda getirin. Neler yapabildiğinizi ve ne istediğinizi söyleyin: o zaman plan size daha iyi uyar.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-4-1",
+          "prompt": "Danışman soruyor: 'Hangi eğitimi aldın?' Ne dersiniz?",
+          "options": ["Ik heb twee jaar techniek gestudeerd. (İki yıl teknik eğitim aldım.)", "Ik woon in unit 12. (Birim 12'de oturuyorum.)", "Ik heb geen post. (Postam yok.)"],
+          "explanation": "Ne okuduğunuzu ve ne kadar süre okuduğunuzu söyleyin."
+        },
+        {
+          "id": "wegwijs-opvang-4-2",
+          "prompt": "Belediyedeki görüşmeye ne götürürsünüz?",
+          "options": ["Diplomalarınızı ve işle ilgili belgelerinizi.", "Hiçbir şey.", "Yalnızca telefonunuzu."],
+          "explanation": "Diplomalarınız ve belgelerinizle belediye neler yapabildiğinizi daha iyi görebilir."
+        },
+        {
+          "id": "wegwijs-opvang-4-3",
+          "prompt": "'Ik wil graag elektricien worden.' Ne söylüyorsunuz?",
+          "options": ["İleride hangi işi yapmak istediğinizi.", "Elektriğe ihtiyacınız olduğunu.", "Nerede oturduğunuzu."],
+          "explanation": "'Ik wil … worden' hangi mesleği istediğinizi söyler. Bu, planınıza yardımcı olur."
+        }
+      ]
+    }
+  ]
+}

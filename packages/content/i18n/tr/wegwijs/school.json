@@ -1,0 +1,170 @@
+{
+  "unit": "school",
+  "title": "Okul ve çocuklar",
+  "lead": "Çocuğunuzu okula kaydettirmek, çocuğunuzun hastalığını bildirmek, okuldan gelen bir mesajı anlamak ve öğretmenle konuşmak.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Çocuğunuzu kaydettirmek",
+      "goal": "Çocuğunuzun bir okula başlayıp başlayamayacağını ve bunun için neye ihtiyacınız olduğunu sorabilirsiniz.",
+      "speakers": ["Okul müdürü", "Zainab"],
+      "words": ["ilkokul", "kaydettirmek", "form", "sınıf", "öğretmen", "etrafa bakmak (gezmek)", "zorunlu eğitim", "vatandaşlık hizmet numarası (BSN)"],
+      "dialogue": [
+        "Günaydın. Oğlum altı yaşında. Bu okula başlayabilir mi?",
+        "Hoş geldiniz! Evet, 3. sınıfta hâlâ yer var. Adı ne?",
+        "Adı Yasin. Henüz az Felemenkçe konuşuyor.",
+        "Bu sorun değil. Dil konusunda ek yardım alacak.",
+        "Benden neye ihtiyacınız var?",
+        "Bu formu doldurun. Vatandaşlık hizmet numarasına da ihtiyacım var.",
+        "Önce biraz etrafa bakabilir miyiz?",
+        "Tabii. Size sınıfı göstereyim."
+      ],
+      "phrases": ["Çocuğum … yaşında.", "Hâlâ yer var mı?", "Benden neye ihtiyacınız var?", "Etrafa bakabilir miyiz?"],
+      "tip": "Çocuklar beşinci yaş günlerinden sonraki ayın ilk okul gününden itibaren okula gitmek zorundadır: bu zorunlu eğitimdir. Çocukların çoğu daha dört yaşından itibaren gider. Okulu kendiniz seçebilirsiniz. Önce bir gezin ve okulun Felemenkçe öğrenmede nasıl yardım ettiğini sorun.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-1-1",
+          "prompt": "Kızınızın okula başlayıp başlayamayacağını öğrenmek istiyorsunuz. Ne sorarsınız?",
+          "options": ["Is er nog plaats voor mijn dochter? (Kızım için hâlâ yer var mı?)", "Waar is mijn dochter? (Kızım nerede?)", "Hoe laat is mijn dochter? (Kızım saat kaç?)"],
+          "explanation": "'Is er nog plaats?' okulun hâlâ bir çocuk alıp alamayacağını sorar."
+        },
+        {
+          "id": "wegwijs-school-1-2",
+          "prompt": "Bir çocuk hangi yaştan itibaren okula gitmek zorundadır?",
+          "options": ["Beş yaşından itibaren.", "Sekiz yaşından itibaren.", "On iki yaşından itibaren."],
+          "explanation": "Zorunlu eğitim beş yaşında başlar. Çocukların çoğu daha dört yaşından itibaren okula gider."
+        },
+        {
+          "id": "wegwijs-school-1-3",
+          "prompt": "Çocuğunuz henüz az Felemenkçe konuşuyor. Normal bir ilkokula gidebilir mi?",
+          "options": ["Evet, ve çoğu zaman dil konusunda ek yardım alır.", "Hayır, önce Felemenkçe öğrenmesi gerekir.", "Hayır, asla."],
+          "explanation": "Her çocuk okula gidebilir. Okullar veya dil sınıfları Felemenkçe öğrenmede yardım eder."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Çocuğunuzun hastalığını bildirmek",
+      "goal": "Çocuğunuzun hasta olduğunu söylemek için okulu arayabilirsiniz.",
+      "speakers": ["Okul sekreterliği", "Halima"],
+      "words": ["hastalık bildirmek", "karın ağrısı", "evde kalmak", "sınıf", "(kadın, erkek) öğretmen", "devamsız", "sekiz buçuktan önce", "tekrar okula"],
+      "dialogue": [
+        "De Regenboog İlkokulu, günaydın.",
+        "Günaydın, ben Halima, Sara'nın annesi.",
+        "Günaydın. Sara hangi sınıfta?",
+        "5. sınıfta, Anne öğretmenin sınıfında. Sara hasta. Karnı ağrıyor.",
+        "Ne kötü. Anne öğretmene söylerim. Bugün evde mi kalıyor?",
+        "Evet. İyileşirse yarın tekrar okula gelir.",
+        "Tamam. Sara'ya geçmiş olsun!",
+        "Çok teşekkür ederim. Hoşça kalın!"
+      ],
+      "phrases": ["Ben …, … -nın annesi (babası).", "Çocuğum … sınıfında.", "… hasta ve bugün evde kalıyor.", "… yarın tekrar okula gelecek."],
+      "tip": "Çocuğunuzun hastalığını sabah okul başlamadan önce bildirin: telefonla veya okulun veli uygulamasıyla. Bildirmezseniz okul sizi arar. Okul tatilleri dışında tatil yasaktır; dinî bir bayram için okul müdüründen izin isteyebilirsiniz. Bunu zamanında yapın.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-2-1",
+          "prompt": "Kızınız hasta. Hastalığını okula ne zaman bildirirsiniz?",
+          "options": ["Sabah, okul başlamadan önce.", "Akşam.", "Hiç; gerek yok."],
+          "explanation": "Öğretmen bilsin diye çocuğunuzun hastalığını okul başlamadan önce bildirin."
+        },
+        {
+          "id": "wegwijs-school-2-2",
+          "prompt": "Okulu aradığınızda ne söylersiniz?",
+          "options": ["Adınızı, çocuğunuzun adını, sınıfı ve çocuğun hasta olduğunu.", "Yalnızca 'merhaba'.", "Adresinizi ve telefon numaranızı."],
+          "explanation": "Kim olduğunuzu, hangi çocuk için aradığınızı, hangi sınıf olduğunu ve neyi olduğunu söyleyin."
+        },
+        {
+          "id": "wegwijs-school-2-3",
+          "prompt": "Çocuklarınızla okul tatilleri dışında tatile gidebilir misiniz?",
+          "options": ["Hayır, buna izin yok.", "Evet, her zaman.", "Evet, kimseye söylemezseniz."],
+          "explanation": "Zorunlu eğitim nedeniyle çocuğunuz okuldan öylece uzak kalamaz. Dinî bir bayram için izin isteyebilirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Okuldan bir mesaj",
+      "goal": "Okuldan gelen kısa bir mesajı anlar ve ne yapmanız gerektiğini bilirsiniz.",
+      "speakers": ["Omar", "Başka bir veli"],
+      "words": ["veli uygulaması", "okul gezisi", "veli katkısı", "gönüllü", "izin", "beslenme çantası (öğle yemeği)", "öğretmen eğitim günü (okul yok)", "yanında getirmek"],
+      "dialogue": [
+        "Merhaba. Veli uygulamasında bir mesaj aldım. Sen anlıyor musun?",
+        "Bir göster. 14 Haziran'da 4. sınıf hayvanat bahçesine okul gezisine gidiyor.",
+        "Bunun için ödeme yapmam gerekiyor mu?",
+        "Okul 15 avro istiyor. Ödeyemiyor musun? O zaman çocuğun yine de gidebilir.",
+        "Yanında ne getirmesi gerekiyor?",
+        "Bir beslenme çantası ve içecek bir şey. Bir de uygulamada izin vermen gerekiyor.",
+        "Burada da 'cuma günü eğitim günü' yazıyor. O ne?",
+        "O gün çocuklar tatil. Öğretmenlerin kursu var."
+      ],
+      "phrases": ["Bu mesajı anlıyor musun?", "Bir şey ödemem gerekiyor mu?", "Çocuğum yanında ne getirmeli?", "O gün okul var mı?"],
+      "tip": "Okullar birçok mesajı bir uygulama veya e-posta aracılığıyla gönderir. Bunları her hafta okuyun. Veli katkısı gönüllüdür: ödeyemiyorsanız çocuğunuz yine de gezilere ve partilere katılabilir. Bir mesajı anlamıyor musunuz? Öğretmene veya başka bir veliye sorun.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-3-1",
+          "prompt": "Veli katkısını ödeyemiyorsunuz. Çocuğunuz okul gezisine gidebilir mi?",
+          "options": ["Evet, katkı gönüllüdür.", "Hayır, o zaman evde kalır.", "Yalnızca sonra öderseniz."],
+          "explanation": "Katkı gönüllüdür. Veliler ödemediği için bir çocuk dışarıda bırakılamaz."
+        },
+        {
+          "id": "wegwijs-school-3-2",
+          "prompt": "Mesajda 'Vrijdag is een studiedag.' yazıyor. Bu ne demek?",
+          "options": ["Cuma günü çocuklar için okul yok.", "Cuma günü çocukların bir sınavı var.", "Cuma günü çocuklar daha uzun kalmalı."],
+          "explanation": "Studiedag'da öğretmenler eğitim alır; çocuklar tatildir."
+        },
+        {
+          "id": "wegwijs-school-3-3",
+          "prompt": "'Uygulamada izin verin.' Ne yaparsınız?",
+          "options": ["Uygulamada çocuğunuzun gidebileceğini belirtirim.", "Para gönderirim.", "Şikâyet etmek için okulu ararım."],
+          "explanation": "Toestemming geven, uygun olduğunu söylemek demektir."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Öğretmenle bir görüşme",
+      "goal": "Çocuğunuzun okulda nasıl olduğunu sorabilir ve kendiniz de bir şey anlatabilirsiniz.",
+      "speakers": ["Öğretmen", "Nasrin"],
+      "words": ["veli görüşmesi", "karne", "okumak", "matematik (aritmetik)", "ilerlemek", "alıştırma yapmak", "utangaç", "kütüphane"],
+      "dialogue": [
+        "Gelmenize sevindim. Ali'nin nasıl olduğunu anlatmak istiyorum.",
+        "Memnuniyetle. Nasıl?",
+        "İyi. Matematikte ilerliyor. Okumada biraz zorlanıyor.",
+        "Evde ne yapabilirim?",
+        "Her gün birlikte on beş dakika okuyun. Kitapları kütüphaneden ücretsiz ödünç alabilirsiniz.",
+        "Ben de henüz iyi Felemenkçe okuyamıyorum.",
+        "Sorun değil. O zaman kendi dilinizde okuyun. Bu da yardım eder.",
+        "Evde neşeli, ama okulda utangaç olduğunu söylüyor.",
+        "Bunu anlatmanız iyi oldu. Dikkat edeceğim ve bir ay sonra tekrar görüşelim."
+      ],
+      "phrases": ["Çocuğum nasıl?", "Evde ne yapabilirim?", "Bunu daha yavaş söyleyebilir misiniz?", "… hakkında bir şey anlatmak istiyorum."],
+      "tip": "Okullar velilerin katılımını önemli bulur. Felemenkçeniz henüz iyi olmasa bile veli görüşmelerine gidin: dil konusunda yardım etmesi için birini getirebilir veya okulun bir tercüman ayarlayıp ayarlayamayacağını sorabilirsiniz. Evde işlerin nasıl olduğunu da söyleyin: bu öğretmene yardım eder.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-4-1",
+          "prompt": "Henüz az Felemenkçe konuşuyorsunuz. Veli görüşmesine gitmeli misiniz?",
+          "options": ["Evet, ve dil konusunda yardım etmesi için birini getirebilirsiniz.", "Hayır, bu yalnızca Hollandalılar için.", "Hayır, okul bunu önemli bulmaz."],
+          "explanation": "Okullar bütün velilerle konuşmak ister. Birini getirin veya bir tercüman sorun."
+        },
+        {
+          "id": "wegwijs-school-4-2",
+          "prompt": "'Hij gaat vooruit met rekenen.' Bu ne demek?",
+          "options": ["Matematikte daha iyi oluyor.", "Matematiği sevmiyor.", "Artık matematik dersi yok."],
+          "explanation": "Vooruitgaan daha iyi olmak demektir."
+        },
+        {
+          "id": "wegwijs-school-4-3",
+          "prompt": "Siz de henüz iyi Felemenkçe okuyamıyorsunuz. Çocuğunuza okumada nasıl yardım edersiniz?",
+          "options": ["Birlikte kendi dilimizde okuruz.", "Okumayız; bunu okul yapar.", "Yalnızca televizyon izleriz."],
+          "explanation": "Kendi dilinizde okumak da yardım eder: çocuğunuz okuduğunu anlamayı öğrenir."
+        },
+        {
+          "id": "wegwijs-school-4-4",
+          "prompt": "Öğretmen çok hızlı konuşuyor. Ne dersiniz?",
+          "options": ["Kunt u dat langzamer zeggen? (Bunu daha yavaş söyleyebilir misiniz?)", "Kunt u dat harder zeggen? (Bunu daha yüksek sesle söyleyebilir misiniz?)", "Ik ga weg. (Gidiyorum.)"],
+          "explanation": "Langzamer daha yavaş demektir."
+        }
+      ]
+    }
+  ]
+}

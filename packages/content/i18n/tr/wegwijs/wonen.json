@@ -1,0 +1,188 @@
+{
+  "unit": "wonen",
+  "title": "Konut",
+  "lead": "Komşularla tanışmak, bir onarımı bildirmek, çöpleri atmak ve kiranız hakkında bir mektubu anlamak.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Komşularla tanışmak",
+      "goal": "Komşularınıza kendinizi tanıtabilir ve sokak hakkında bir şey sorabilirsiniz.",
+      "speakers": ["Komşu", "Tesfay"],
+      "words": ["komşu (erkek, kadın)", "yandaki evde", "yeni", "kapı zilini çalmak", "nazik, iyi", "çöp kutusu (konteyner)", "toplamak", "mahalle"],
+      "dialogue": [
+        "Merhaba! Yeni komşu siz misiniz?",
+        "Evet, ben Tesfay. Geçen haftadan beri 14 numarada oturuyorum.",
+        "Sokağa hoş geldiniz! Ben Ineke. Yan evde oturuyorum.",
+        "Tanıştığımıza memnun oldum. Uzun zamandır mı burada oturuyorsunuz?",
+        "Yirmi yıldır. Bir şeye ihtiyacınız olursa kapımı çalabilirsiniz.",
+        "Çok teşekkür ederim, ne kadar naziksiniz. Çöpler ne zaman toplanıyor?",
+        "Yeşil konteyner salı günü, gri olan cuma günü.",
+        "Teşekkürler. Görüşmek üzere!"
+      ],
+      "phrases": ["Ben yeni komşunuzum.", "… numarada oturuyorum.", "Tanıştığımıza memnun oldum.", "Çöpler ne zaman toplanıyor?"],
+      "tip": "Birçok Hollandalı, yeni komşuların kendilerini kısaca tanıtmasından hoşlanır. Başkalarını düşünün: akşam geç saatte sokak genellikle sessizdir. Komşularınız sizi rahatsız mı ediyor? Önce sakin bir şekilde konuşun. Çözemezseniz komşu arabuluculuğu (buurtbemiddeling) yardım edebilir.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-1-1",
+          "prompt": "Yeni taşındınız. Komşuya ne dersiniz?",
+          "options": ["Hallo, ik ben uw nieuwe buurman. (Merhaba, ben yeni komşunuzum.)", "Hallo, waar is de huisarts? (Merhaba, aile hekimi nerede?)", "Hallo, ik ben ziek. (Merhaba, hastayım.)"],
+          "explanation": "Kendinizi yeni komşu olarak tanıtırsınız."
+        },
+        {
+          "id": "wegwijs-wonen-1-2",
+          "prompt": "'Ik woon hiernaast.' Bu ne demek?",
+          "options": ["Sizin yanınızdaki evde.", "Başka bir şehirde.", "Dükkânın üstünde."],
+          "explanation": "Hiernaast, hemen yandaki evdir."
+        },
+        {
+          "id": "wegwijs-wonen-1-3",
+          "prompt": "Çöplerin ne zaman toplandığını öğrenmek istiyorsunuz. Ne sorarsınız?",
+          "options": ["Wanneer wordt het afval opgehaald? (Çöpler ne zaman toplanıyor?)", "Waar is het afval? (Çöpler nerede?)", "Wie is het afval? (Çöpler kim?)"],
+          "explanation": "Bir zamanı 'wanneer' (ne zaman) ile sorarsınız."
+        },
+        {
+          "id": "wegwijs-wonen-1-4",
+          "prompt": "Komşularınız her akşam çok gürültü yapıyor. Önce ne yaparsınız?",
+          "options": ["Onlarla bu konuda sakin bir şekilde konuşurum.", "Hemen 112'yi ararım.", "Ben de daha yüksek sesle müzik çalarım."],
+          "explanation": "Önce sakin bir şekilde konuşun. İşe yaramazsa komşu arabuluculuğu yardım edebilir. 112 yalnızca acil durumlar içindir."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Bir onarımı bildirmek",
+      "goal": "Evinizde neyin bozuk olduğunu söyleyebilir ve bir tamircinin gelmesini ayarlayabilirsiniz.",
+      "speakers": ["Sosyal konut kuruluşu", "Nadia"],
+      "words": ["kalorifer, ısıtma", "bozuk", "çalışmıyor", "onarım", "tamirci, teknisyen", "akıtmak, sızdırmak", "ev sahibi", "evde olmak"],
+      "dialogue": [
+        "Thuis Konut Kuruluşu, ben Jeroen. Ne hakkında arıyorsunuz?",
+        "Günaydın. Kaloriferim çalışmıyor. Evde hava soğuk.",
+        "Adresiniz nedir?",
+        "Kerkstraat 5, Groningen.",
+        "Kalorifer ne zamandan beri çalışmıyor?",
+        "Dün akşamdan beri. Küçük çocuklarım var.",
+        "Yarın sabah bir tamirci gönderiyorum. Sekizle on iki arasında evde misiniz?",
+        "Evet, o saatte evdeyim. Çok teşekkür ederim."
+      ],
+      "phrases": ["… bozuk.", "… çalışmıyor.", "Su akıtıyor.", "Tamirci ne zaman geliyor?"],
+      "tip": "Kiracı mısınız? Kombi gibi büyük onarımlar ev sahibine aittir. Ampul veya musluk contası gibi küçük şeyleri kendiniz yaparsınız. Bir sorunu, küçükken bile, zamanında bildirin. Çoğu zaman bunu ev sahibinizin web sitesinden veya uygulamasından yapabilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-2-1",
+          "prompt": "Kaloriferiniz çalışmıyor. Ne dersiniz?",
+          "options": ["Mijn verwarming doet het niet. (Kaloriferim çalışmıyor.)", "Mijn verwarming is ziek. (Kaloriferim hasta.)", "Ik doe de verwarming. (Kaloriferi yapıyorum.)"],
+          "explanation": "Bir şey çalışmadığında '… doet het niet' veya '… is kapot' dersiniz."
+        },
+        {
+          "id": "wegwijs-wonen-2-2",
+          "prompt": "Tamirci 'tussen acht en twaalf' geliyor. Ne zaman evde olursunuz?",
+          "options": ["Sabah, 8.00'den 12.00'ye kadar.", "Saat 20.00'de.", "Yalnızca saat 12.00'de."],
+          "explanation": "Sekizle on iki arası: bütün sabah. Tamirci herhangi bir anda gelebilir."
+        },
+        {
+          "id": "wegwijs-wonen-2-3",
+          "prompt": "Kiralık bir evde yeni bir kombiyi kim öder?",
+          "options": ["De verhuurder. (Ev sahibi.)", "De huurder. (Kiracı.)", "De buren. (Komşular.)"],
+          "explanation": "Büyük onarımlar ev sahibine aittir; küçükleri kendiniz yaparsınız."
+        },
+        {
+          "id": "wegwijs-wonen-2-4",
+          "prompt": "Lavabonun altındaki bir borudan su geliyor. Ne dersiniz?",
+          "options": ["Er lekt water. (Su akıtıyor.)", "Er is brand. (Yangın var.)", "Het water is koud. (Su soğuk.)"],
+          "explanation": "Su olmaması gereken bir yerden geliyorsa 'Er lekt water.' dersiniz."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Çöpleri atmak",
+      "goal": "Çöplerinizin nereye gitmesi gerektiğini sorabilir ve cevabı anlayabilirsiniz.",
+      "speakers": ["Komşu", "Ali"],
+      "words": ["çöp", "cam kumbarası", "kâğıt", "kabuk", "sebze, meyve ve bahçe atığı (gft)", "büyük eşya atığı", "geri dönüşüm merkezi", "kaydettirmek, bildirmek"],
+      "dialogue": [
+        "Affedersiniz, bir şey sorabilir miyim? Camlar nereye gidiyor?",
+        "Cam, süpermarketin yanındaki cam kumbarasına gidiyor.",
+        "Ya eski gazeteler?",
+        "Kâğıt mavi konteynere gidiyor.",
+        "Ya sebze ve meyve kabukları?",
+        "Onlar yeşil konteynere gidiyor. O gft.",
+        "Bir de eski bir sandalyem var. Konteynerin yanına koyabilir miyim?",
+        "Hayır, büyük eşya atığını belediyeye bildirirsin. Ya da geri dönüşüm merkezine götürürsün.",
+        "Açıklama için teşekkürler!"
+      ],
+      "phrases": ["… nereye gidiyor?", "… hangi kutuya gidiyor?", "… ne zaman toplanıyor?", "Büyük eşya atığını nasıl bildiririm?"],
+      "tip": "Her belediyenin çöp için kendi kuralları vardır. Çöp uygulamasında veya belediyenizin web sitesinde hangi kutunun ne için olduğunu ve ne zaman boşaltıldığını görebilirsiniz. Çöpleri asla dolu bir kutunun yanına koymayın: para cezası alabilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-3-1",
+          "prompt": "Boş bir reçel kavanozu nereye gider?",
+          "options": ["In de glasbak. (Cam kumbarasına.)", "In de blauwe container. (Mavi konteynere.)", "In de groene container. (Yeşil konteynere.)"],
+          "explanation": "Kavanoz camdır. Cam, cam kumbarasına gider."
+        },
+        {
+          "id": "wegwijs-wonen-3-2",
+          "prompt": "Gft nedir?",
+          "options": ["Sebze, meyve ve bahçe atığı.", "Cam ve şişeler.", "Eski kıyafetler."],
+          "explanation": "Gft, kabuklar ve kahve telvesi gibi sebze, meyve ve bahçe atığı demektir."
+        },
+        {
+          "id": "wegwijs-wonen-3-3",
+          "prompt": "Eski bir dolabınız var. Onu ne yaparsınız?",
+          "options": ["Büyük eşya atığı olarak belediyeye bildiririm veya geri dönüşüm merkezine götürürüm.", "Konteynerin yanına koyarım.", "Cam kumbarasına atarım."],
+          "explanation": "Dolap büyük eşya atığıdır. Konteynerin yanına konamaz: bu para cezası demek olabilir."
+        },
+        {
+          "id": "wegwijs-wonen-3-4",
+          "prompt": "Kâğıdın hangi kutuya gittiğini öğrenmek istiyorsunuz. Ne sorarsınız?",
+          "options": ["In welke bak gaat papier? (Kâğıt hangi kutuya gidiyor?)", "Wanneer is het papier? (Kâğıt ne zaman?)", "Wie heeft papier? (Kimde kâğıt var?)"],
+          "explanation": "'In welke bak gaat …?' doğru kutuyu sorar."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Kiranız hakkında bir mektup",
+      "goal": "Kiranız hakkındaki bir mektuptaki önemli kelimeleri anlar ve yardım isteyebilirsiniz.",
+      "speakers": ["Hamid", "Gönüllü"],
+      "words": ["mektup", "kira", "kira artışı", "tutar", "ayda, aylık", "itiraz etmek", "katılmak, aynı fikirde olmak", "… -den önce"],
+      "dialogue": [
+        "Ev sahibimden bir mektup aldım. Pek anlamıyorum.",
+        "Bir göster. Bir kira artışıyla ilgili.",
+        "Kira artışı nedir?",
+        "1 Temmuz'dan itibaren kira yükseliyor: ayda 25 avro fazla.",
+        "Bir şey yapmam gerekiyor mu?",
+        "Katılmıyor musun? O zaman itiraz edebilirsin. Bunu 1 Temmuz'dan önce yapman gerekir.",
+        "Peki katılıyorsam?",
+        "O zaman hiçbir şey yapman gerekmez. Temmuzdan itibaren yeni tutarı öde."
+      ],
+      "phrases": ["Bu mektubu anlamıyorum.", "Ne yapmalıyım?", "Ne zamana kadar cevap verebilirim?", "Bu mektupla bana yardım edebilir misiniz?"],
+      "tip": "Bir mektubu anlamıyor musunuz? Öylece bırakmayın. Bir gönüllüden, mahalle evinden, kütüphaneden veya mahalle ekibinden yardım isteyin. Mektuptaki tarihe her zaman bakın: çoğu zaman belirli bir günden önce cevap vermeniz gerekir.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-4-1",
+          "prompt": "'Huurverhoging' ne demek?",
+          "options": ["Kira yükseliyor.", "Kira düşüyor.", "Yeni bir ev alıyorsunuz."],
+          "explanation": "Verhoging 'hoog' (yüksek) kelimesinden gelir: kira yükselir."
+        },
+        {
+          "id": "wegwijs-wonen-4-2",
+          "prompt": "Mektupta 'Reageer vóór 1 juli.' yazıyor. Ne zamana kadar cevap vermeniz gerekir?",
+          "options": ["En geç 30 Haziran'a kadar.", "1 Temmuz'dan sonra.", "1 Ağustos'ta."],
+          "explanation": "Vóór 1 juli, 1 Temmuz başlamadan önce demektir; yani en geç 30 Haziran'a kadar."
+        },
+        {
+          "id": "wegwijs-wonen-4-3",
+          "prompt": "Bir mektubu anlamıyorsunuz. Bir gönüllüye ne dersiniz?",
+          "options": ["Kunt u mij helpen met deze brief? (Bu mektupla bana yardım edebilir misiniz?)", "Ik heb geen brief. (Mektubum yok.)", "Deze brief is mooi. (Bu mektup güzel.)"],
+          "explanation": "Yardım isteyin: 'Kunt u mij helpen met deze brief?'"
+        },
+        {
+          "id": "wegwijs-wonen-4-4",
+          "prompt": "Kira artışına katılmıyorsunuz. Ne yapabilirsiniz?",
+          "options": ["Ev sahibine itiraz edebilirim.", "Kira ödemeyi bırakabilirim.", "Hiçbir şey; her zaman ödemem gerekir."],
+          "explanation": "Ev sahibine itiraz edebilirsiniz. Ama kiranızı ödemeye devam edin."
+        }
+      ]
+    }
+  ]
+}

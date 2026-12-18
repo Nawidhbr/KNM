@@ -1,0 +1,170 @@
+{
+  "unit": "instanties",
+  "title": "Belediye ve kurumlar",
+  "lead": "Belediyenin gişesinde, DigiD ile ilgili yardım, polise şikâyet ve ödeyemediğiniz bir fatura.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Belediyenin gişesinde",
+      "goal": "Ne için geldiğinizi söyleyebilir ve yanınızda ne getirmeniz gerektiğini anlayabilirsiniz.",
+      "speakers": ["Gişe görevlisi", "Mohammed"],
+      "words": ["belediye", "gişe, banko", "sıra numarası", "taşınmak", "adres", "kimlik belgesi", "oturum izni", "randevu"],
+      "dialogue": [
+        "İyi günler. Size nasıl yardımcı olabilirim?",
+        "İyi günler. Taşındım. Yeni adresimi bildirmek istiyorum.",
+        "Randevunuz var mı?",
+        "Evet, saat ikide.",
+        "Kimlik belgenizi görebilir miyim?",
+        "Buyurun, işte oturum iznim.",
+        "Teşekkürler. Kira sözleşmeniz de yanınızda mı?",
+        "Evet, işte.",
+        "Tamam. Yeni adresiniz artık kayıtlı. Evinize bir mektup gelecek."
+      ],
+      "phrases": ["… için geldim.", "Saat … da randevum var.", "Yanımda ne getirmeliyim?", "Adresimi bildirmek istiyorum."],
+      "tip": "Belediyede birçok iş için önce randevu almanız gerekir, web sitesinden veya telefonla. Her zaman geçerli bir kimlik belgesi götürün. Taşındınız mı? Yeni adresinizi beş gün içinde belediyeye bildirin. Bu çoğu zaman DigiD ile çevrimiçi de yapılabilir.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-1-1",
+          "prompt": "'Size nasıl yardımcı olabilirim?' Ne dersiniz?",
+          "options": ["Ik kom voor mijn nieuwe adres. (Yeni adresim için geldim.)", "Het gaat goed, dank u. (İyiyim, teşekkürler.)", "Ik heet de gemeente. (Benim adım belediye.)"],
+          "explanation": "Ne için geldiğinizi söyleyin: 'Ik kom voor …'"
+        },
+        {
+          "id": "wegwijs-instanties-1-2",
+          "prompt": "Belediyeye her zaman ne götürürsünüz?",
+          "options": ["Geçerli bir kimlik belgesi.", "Banka kartınızı ve PIN kodunuzu.", "Karnenizi."],
+          "explanation": "Kimlik belgeniz kim olduğunuzu gösterir. PIN kodunuzu asla kimseye vermeyin."
+        },
+        {
+          "id": "wegwijs-instanties-1-3",
+          "prompt": "Taşındınız. Yeni adresinizi ne zaman bildirirsiniz?",
+          "options": ["Beş gün içinde.", "Bir yıl sonra.", "Gerek yok."],
+          "explanation": "Bir taşınmayı beş gün içinde belediyeye bildirin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "DigiD ile ilgili yardım",
+      "goal": "Çevrimiçi halletmeniz gereken bir iş için yardım isteyebilirsiniz.",
+      "speakers": ["Kütüphane görevlisi", "Roya"],
+      "words": ["DigiD (dijital kimlik)", "giriş yapmak", "şifre", "etkinleştirme kodu", "başvurmak", "bilgisayar", "bilgi noktası", "gizli"],
+      "dialogue": [
+        "Günaydın. Vergi Dairesinde bir işi halletmem gerekiyor ama nasıl yapacağımı bilmiyorum.",
+        "O zaman doğru yerdesiniz, Dijital Devlet Bilgi Noktasında. DigiD'niz var mı?",
+        "Hayır, henüz yok.",
+        "O zaman önce birlikte ona başvuralım. Sonra etkinleştirme kodu olan bir mektup alacaksınız.",
+        "Bu ne kadar sürer?",
+        "Birkaç gün. Sonra tekrar gelin, size yardım etmeye devam ederiz.",
+        "Bunun için ödeme yapmam gerekiyor mu?",
+        "Hayır, yardım ücretsiz. Dikkat: şifreniz gizlidir. Onu asla kimseye vermeyin."
+      ],
+      "phrases": ["Bunun nasıl çalıştığını bilmiyorum.", "DigiD konusunda bana yardım edebilir misiniz?", "Şifremi unuttum.", "Yardım ücretsiz mi?"],
+      "tip": "DigiD ile Vergi Dairesi, belediye veya sağlık sigortası şirketiniz gibi devlet hizmetlerine giriş yaparsınız. Yardıma mı ihtiyacınız var? Birçok kütüphanede bir Dijital Devlet Bilgi Noktası vardır; yardım ücretsizdir. DigiD'niz ve şifreniz yalnızca sizindir: onu asla başkasına vermeyin, size yardım ettiğini söyleyen birine bile.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-2-1",
+          "prompt": "DigiD'yi ne için kullanırsınız?",
+          "options": ["Devlet hizmetlerine giriş yapmak için.", "Mağazada ödeme yapmak için.", "Trene binmek için."],
+          "explanation": "DigiD ile çevrimiçi kim olduğunuzu gösterirsiniz, örneğin Vergi Dairesinde veya belediyede."
+        },
+        {
+          "id": "wegwijs-instanties-2-2",
+          "prompt": "Biri arıyor ve size yardım etmek için DigiD şifrenizi istiyor. Ne yaparsınız?",
+          "options": ["Vermem: şifrem gizlidir.", "Veririm, çünkü yardım etmek istiyor.", "Yalnızca yarısını veririm."],
+          "explanation": "Şifrenizi asla kimseye vermeyin. Devlet de onu asla istemez."
+        },
+        {
+          "id": "wegwijs-instanties-2-3",
+          "prompt": "DigiD konusunda ücretsiz yardımı nereden alabilirsiniz?",
+          "options": ["Kütüphanedeki Dijital Devlet Bilgi Noktasından.", "Süpermarketten.", "Otobüs durağından."],
+          "explanation": "Birçok kütüphanede Dijital Devlet Bilgi Noktası size ücretsiz yardım eder."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Polise şikâyette bulunmak",
+      "goal": "Ne olduğunu, ne zaman ve nerede olduğunu söyleyebilirsiniz.",
+      "speakers": ["Polis memuru", "Bashir"],
+      "words": ["polis", "şikâyette bulunmak (aangifte)", "çalınmış", "olmak (gerçekleşmek)", "fail", "kanıt", "şasi numarası", "tanık"],
+      "dialogue": [
+        "İyi günler. Bisikletim çalındı. Şikâyette bulunmak istiyorum.",
+        "Ne kötü. Ne zaman oldu?",
+        "Dün akşam, yedi ile dokuz arasında.",
+        "Bisiklet neredeydi?",
+        "Stationsstraat'taki spor salonunun önündeydi. Kilitliydi.",
+        "Şasi numarasını biliyor musunuz? Çoğu zaman fişte yazar.",
+        "Evet, telefonumda fişin bir fotoğrafı var.",
+        "Çok iyi. Her şeyi yazıyorum. Şikâyetin bir kopyasını alacaksınız."
+      ],
+      "phrases": ["Şikâyette bulunmak istiyorum.", "… tarihinde saat … da oldu.", "… -m çalındı.", "Bir kopyasını alabilir miyim?"],
+      "tip": "Bir şeyiniz mi çalındı veya bir suçun mağduru musunuz? Polis karakolunda veya bazı durumlarda çevrimiçi şikâyette bulunun. Acil değilse 0900-8844'ü arayın. Acil durumda, biri tehlikedeyken 112'yi arayın. Hollanda'da polis herkese yardım eder; bir tercümanla kendi dilinizde şikâyette bulunabilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-3-1",
+          "prompt": "Bisikletiniz çalındı. Polis karakolunda ne dersiniz?",
+          "options": ["Ik wil aangifte doen. Mijn fiets is gestolen. (Şikâyette bulunmak istiyorum. Bisikletim çalındı.)", "Ik wil een fiets kopen. (Bir bisiklet almak istiyorum.)", "Ik wil mijn adres doorgeven. (Adresimi bildirmek istiyorum.)"],
+          "explanation": "Aangifte doen, ne olduğunu polise resmî olarak anlatmaktır."
+        },
+        {
+          "id": "wegwijs-instanties-3-2",
+          "prompt": "Bir şey çalındı, ama kimse tehlikede değil. Hangi numarayı ararsınız?",
+          "options": ["0900-8844", "112", "Aile hekiminin numarasını."],
+          "explanation": "0900-8844, acil olmadığında polistir. 112 yalnızca biri tehlikedeyken."
+        },
+        {
+          "id": "wegwijs-instanties-3-3",
+          "prompt": "Memur soruyor: 'Wanneer is het gebeurd?' Ne dersiniz?",
+          "options": ["Gisteravond om acht uur. (Dün akşam saat sekizde.)", "In de Stationsstraat. (Stationsstraat'ta.)", "Een blauwe fiets. (Mavi bir bisiklet.)"],
+          "explanation": "'Wanneer' zamanı sorar. 'Waar' yeri sorar."
+        },
+        {
+          "id": "wegwijs-instanties-3-4",
+          "prompt": "Henüz az Felemenkçe konuşuyorsunuz. Yine de şikâyette bulunabilir misiniz?",
+          "options": ["Evet, bir tercümanın yardımıyla.", "Hayır, yalnızca Felemenkçe.", "Hayır, yalnızca Hollandalılar şikâyette bulunabilir."],
+          "explanation": "Herkes şikâyette bulunabilir. Polis bir tercüman ayarlayabilir."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Ödeyemediğiniz bir fatura",
+      "goal": "Bir faturayı zamanında ödeyemeyeceğinizi söylemek için arayabilir ve bir ödeme planı isteyebilirsiniz.",
+      "speakers": ["Müşteri hizmetleri", "Farida"],
+      "words": ["fatura", "hatırlatma", "ödeme ihtarı", "ödeme planı", "taksitle", "borç", "müşteri numarası", "borç yardımı"],
+      "dialogue": [
+        "Müşteri hizmetleri, ben Lisa. Müşteri numaranız nedir?",
+        "Müşteri numaram 40 31 77. Bir hatırlatma aldım.",
+        "Görüyorum. 180 avro söz konusu.",
+        "Şu anda bir seferde ödeyemiyorum. Bir ödeme planı alabilir miyim?",
+        "Olur. Ayda ne kadar ödeyebilirsiniz?",
+        "Ayda altmış avro.",
+        "Tamam. O zaman üç taksitte ödersiniz. Anlaşmayı e-postayla alacaksınız.",
+        "Çok teşekkür ederim. Bu büyük bir rahatlama."
+      ],
+      "phrases": ["Bu faturayı zamanında ödeyemiyorum.", "Bir ödeme planı alabilir miyim?", "Ayda … avro ödeyebilirim.", "Anlaşmayı gönderebilir misiniz?"],
+      "tip": "Bir faturayı ödeyemiyor musunuz? Beklemeyin; hemen arayın. Şirketler çoğu zaman bir ödeme planı yapmaya isteklidir. Çok beklerseniz ek masraflar eklenir. Daha fazla borcunuz mu var? Belediye borç yardımıyla ücretsiz yardım eder. Mahalle ekibine sorun veya belediyenizin web sitesine bakın.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-4-1",
+          "prompt": "Bir faturayı zamanında ödeyemiyorsunuz. Ne yaparsınız?",
+          "options": ["Hemen arar ve bir ödeme planı isterim.", "Mektubu atarım.", "Bir ödeme ihtarı gelene kadar beklerim."],
+          "explanation": "Hemen arayın. Beklerseniz ek masraflar eklenir."
+        },
+        {
+          "id": "wegwijs-instanties-4-2",
+          "prompt": "Ödeme planı nedir?",
+          "options": ["Tutarı parça parça, örneğin aylık ödersiniz.", "Artık ödemeniz gerekmez.", "İki katını ödersiniz."],
+          "explanation": "Bir ödeme planıyla taksitle ödersiniz: her ay bir kısmını."
+        },
+        {
+          "id": "wegwijs-instanties-4-3",
+          "prompt": "Çok borcunuz var. Size kim ücretsiz yardım edebilir?",
+          "options": ["Belediyenin borç yardımı.", "Süpermarket.", "Otobüs şoförü."],
+          "explanation": "Belediye borçlar konusunda ücretsiz yardım eder. Mahalle ekibine sorun."
+        }
+      ]
+    }
+  ]
+}

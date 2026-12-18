@@ -1,0 +1,181 @@
+{
+  "unit": "onderweg",
+  "title": "Yolda",
+  "lead": "Trenle, otobüsle ve bisikletle: bilet almak, giriş yapmak, bir gecikmeyi anlamak ve güvenli bisiklet sürmek.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "İstasyonda",
+      "goal": "Nasıl seyahat edeceğinizi sorabilir, bilet alabilir ve giriş yapmanız gerektiğini bilirsiniz.",
+      "speakers": ["Demiryolu görevlisi", "Samira"],
+      "words": ["istasyon", "tren", "bilet", "tek yön", "gidiş-dönüş", "peron", "giriş yapmak (kart okutmak)", "çıkış yapmak (kart okutmak)", "aktarma yapmak"],
+      "dialogue": [
+        "Günaydın. Utrecht'e gitmek istiyorum. Bunu nasıl yaparım?",
+        "Buradaki otomattan bilet alabilirsiniz. Tek yön mü, gidiş-dönüş mü?",
+        "Gidiş-dönüş, lütfen. Bu akşam dönüyorum.",
+        "Banka kartınızla da giriş yapabilirsiniz. Burada, turnikelerdeki direğe tutun.",
+        "Peki vardığımda?",
+        "O zaman aynı kartla çıkış yaparsınız. Yoksa fazla ödersiniz.",
+        "Tren hangi perondan kalkıyor?",
+        "5. yoldan. Aktarma yapmanız gerekmiyor.",
+        "Çok teşekkür ederim!"
+      ],
+      "phrases": ["… -e gitmek istiyorum.", "… için bir gidiş-dönüş, lütfen.", "Tren hangi perondan kalkıyor?", "Aktarma yapmam gerekiyor mu?"],
+      "tip": "Geçerli bir bilet olmadan veya giriş yapmadan seyahat etmek yasaktır: para cezası alırsınız. Turnike açık olsa bile her zaman giriş ve çıkış yapın. Sık mı seyahat ediyorsunuz? Müşteri hizmetlerine indirimli bir abonelik sorun. NS uygulaması trenin ne zaman ve hangi yoldan kalktığını gösterir.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-1-1",
+          "prompt": "Utrecht'e gidip aynı gün dönüyorsunuz. Hangi bileti alırsınız?",
+          "options": ["Een retour. (Gidiş-dönüş.)", "Een enkele reis. (Tek yön.)", "Een abonnement voor een jaar. (Bir yıllık abonelik.)"],
+          "explanation": "Retour gidiş ve dönüştür. Enkele reis yalnızca tek yöndür."
+        },
+        {
+          "id": "wegwijs-onderweg-1-2",
+          "prompt": "Banka kartınızla seyahat ediyorsunuz. Vardığınızda ne yapmanız gerekir?",
+          "options": ["Aynı kartla çıkış yaparım.", "Hiçbir şey.", "Yeni bir bilet alırım."],
+          "explanation": "Her zaman aynı kartla çıkış yapın. Yoksa fazla ödersiniz."
+        },
+        {
+          "id": "wegwijs-onderweg-1-3",
+          "prompt": "'U moet in Amersfoort overstappen.' Bu ne demek?",
+          "options": ["Amersfoort'ta başka bir trene binersiniz.", "Amersfoort'ta inip eve gidersiniz.", "Amersfoort'ta bilet alırsınız."],
+          "explanation": "Overstappen: bir trenden inip başka bir trenle yola devam etmek."
+        },
+        {
+          "id": "wegwijs-onderweg-1-4",
+          "prompt": "Biletsiz veya giriş yapmadan seyahat ederseniz ne olur?",
+          "options": ["Para cezası alabilirsiniz.", "Hiçbir şey, izin var.", "İndirim alırsınız."],
+          "explanation": "Geçerli bir bilet olmadan seyahat etmek yasaktır. Kondüktör size para cezası verebilir."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tren gecikiyor",
+      "goal": "Bir gecikmeyle ilgili anonsu anlar ve şimdi ne yapmanız gerektiğini sorabilirsiniz.",
+      "speakers": ["Anons", "Yusuf", "Yolcu"],
+      "words": ["gecikme", "iptal edilmek", "yol (ray)", "arıza", "tren yerine otobüs", "kalkmak", "dakika, dakikalar", "bir sonraki tren"],
+      "dialogue": [
+        "10.15 Rotterdam treni yaklaşık 20 dakika gecikmeli.",
+        "Affedersiniz, ne dediler? Anlayamadım.",
+        "Rotterdam treni yirmi dakika geç.",
+        "Dikkat: tren 3. yoldan değil, 7. yoldan kalkacak.",
+        "7. yol mu? Yani başka bir perona mı gitmem gerekiyor?",
+        "Evet, merdivenden yukarı ve sonra sola. Ben de o tarafa gidiyorum.",
+        "Güzel, teşekkürler. Şimdi randevuma geç mi kalacağım?",
+        "Belki. Onları arayıp geç kalacağını söyle."
+      ],
+      "phrases": ["Ne dediler? Anlayamadım.", "Tren şimdi hangi yoldan kalkıyor?", "Başka bir tren var mı?", "Geç kalacağım, tren gecikmeli."],
+      "tip": "Gecikmeler sık olur. İstasyondaki panolara veya NS uygulamasına bakın; yolu da gösterirler. Bir randevuya geç mi kalıyorsunuz? Arayın veya bir mesaj gönderin. Uzun bir gecikmede bazen paranızı geri alabilirsiniz: ulaşım şirketinin web sitesine bakın.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-2-1",
+          "prompt": "'De trein heeft 20 minuten vertraging.' Bu ne demek?",
+          "options": ["Tren 20 dakika geç geliyor.", "Tren 20 dakika erken geliyor.", "Tren çalışmıyor."],
+          "explanation": "Vertraging, trenin planlanandan geç olduğu demektir."
+        },
+        {
+          "id": "wegwijs-onderweg-2-2",
+          "prompt": "'Tren 3. yoldan değil, 7. yoldan kalkacak.' Ne yaparsınız?",
+          "options": ["7. yola yürürüm.", "3. yolda kalırım.", "Eve giderim."],
+          "explanation": "Yol değişti. Yeni yola gidersiniz: 7. yol."
+        },
+        {
+          "id": "wegwijs-onderweg-2-3",
+          "prompt": "'De trein vervalt.' Bu ne demek?",
+          "options": ["Tren çalışmıyor (iptal).", "Tren dolu.", "Tren ücretsiz."],
+          "explanation": "Vervallen, trenin çalışmadığı demektir. Bir sonraki trene binin veya uygulamaya bakın."
+        },
+        {
+          "id": "wegwijs-onderweg-2-4",
+          "prompt": "Gecikme yüzünden aile hekimine geç kalacaksınız. Ne yaparsınız?",
+          "options": ["Aile hekimini arar ve geç kalacağımı söylerim.", "Hiçbir şey söylemem.", "Aramadan başka bir gün giderim."],
+          "explanation": "Hollanda'da bir randevuya geç kalacağınızı haber verirsiniz."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Otobüsle",
+      "goal": "Şoföre otobüsün gideceğiniz yere gidip gitmediğini ve nerede ineceğinizi sorabilirsiniz.",
+      "speakers": ["Otobüs şoförü", "Mariam"],
+      "words": ["otobüs", "otobüs durağı", "şoför", "inmek", "binmek", "durak", "düğmeye basmak", "hastane"],
+      "dialogue": [
+        "İyi günler. Bu otobüs hastaneye gidiyor mu?",
+        "Evet. Kutuya kartınızı okutun.",
+        "Nerede inmem gerekiyor?",
+        "Ziekenhuis (Hastane) durağında. Altı durak sonra.",
+        "Vardığımızda söyleyebilir misiniz?",
+        "Durağın adını ekranda görürsünüz. O zaman kırmızı düğmeye basın.",
+        "Ve o zaman otobüs duruyor mu?",
+        "Evet. Çıkış yapmayı unutmayın!"
+      ],
+      "phrases": ["Bu otobüs … -e gidiyor mu?", "Nerede inmem gerekiyor?", "Kaç durak var?", "Vardığımızda söyleyebilir misiniz?"],
+      "tip": "Otobüse genellikle önden biner ve hemen giriş yaparsınız. İnmek mi istiyorsunuz? Düğmeye zamanında basın, yoksa otobüs devam eder. Durakta otobüsün ne zaman geleceği yazar. Yürümekte zorlanan, hamile olan veya çocuk taşıyan birine yerinizi verin: bu takdir edilir.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-3-1",
+          "prompt": "Otobüsün istasyona gidip gitmediğini öğrenmek istiyorsunuz. Ne sorarsınız?",
+          "options": ["Gaat deze bus naar het station? (Bu otobüs istasyona gidiyor mu?)", "Waar is deze bus? (Bu otobüs nerede?)", "Hoe oud is deze bus? (Bu otobüs kaç yaşında?)"],
+          "explanation": "'Gaat deze bus naar …?' ile otobüsün istediğiniz yere gidip gitmediğini sorarsınız."
+        },
+        {
+          "id": "wegwijs-onderweg-3-2",
+          "prompt": "Durağınız yaklaşıyor. Ne yaparsınız?",
+          "options": ["Düğmeye zamanında basarım.", "Otobüsün kendiliğinden durmasını beklerim.", "Şoföre bağırırım."],
+          "explanation": "Düğmeye zamanında basın. Yoksa durakta bekleyen yoksa otobüs devam eder."
+        },
+        {
+          "id": "wegwijs-onderweg-3-3",
+          "prompt": "'Dat is over zes haltes.' Bu ne demek?",
+          "options": ["Altıncı durakta inersiniz.", "Altı dakika beklersiniz.", "Altı otobüs çalışıyor."],
+          "explanation": "Over zes haltes: altı duraktan sonra varırsınız."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Bisikletle",
+      "goal": "Bisiklet sürmenin en önemli kurallarını bilir ve bisikletinizi nereye park edebileceğinizi sorabilirsiniz.",
+      "speakers": ["Görevli", "Omid"],
+      "words": ["bisiklet", "bisiklet yolu", "bisiklet parkı", "kilit", "ışık", "geçiş üstünlüğü", "kaldırılmış, götürülmüş", "para cezası"],
+      "dialogue": [
+        "Beyefendi, bisikletinizi buraya koyamazsınız.",
+        "Ah, özür dilerim. Nereye koyabilirim?",
+        "Bisiklet parkına, şurada, istasyonun yanında. Orada güvende olur.",
+        "Peki burada bırakırsam?",
+        "O zaman götürülebilir. Geri almak da para tutar.",
+        "Teşekkürler. Parka koyuyorum.",
+        "Aferin. Ve hava kararınca ışığınızı unutmayın."
+      ],
+      "phrases": ["Bisikletimi nereye koyabilirim?", "Bisiklet parkı ücretsiz mi?", "Bisikletim çalındı.", "Lastiğim patladı."],
+      "tip": "Bisiklet yolu varsa bisiklet yolunda, yolun sağ tarafında gidin. Karanlıkta önde (beyaz) ve arkada (kırmızı) ışığınız olmalı. Bisiklet sürerken telefonu elde tutmak yasaktır. Bisikletinizi her zaman, tercihen iki kilitle kilitleyin. Bisikletiniz mi çalındı? Polise bildirin.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-4-1",
+          "prompt": "Hava karanlık ve bisiklete bineceksiniz. Ne yapmanız gerekir?",
+          "options": ["Ön ve arka ışığımı yakarım.", "Hızlı sürerim.", "Kaldırımda sürerim."],
+          "explanation": "Karanlıkta ışığınız olmalı: önde beyaz ve arkada kırmızı."
+        },
+        {
+          "id": "wegwijs-onderweg-4-2",
+          "prompt": "İstasyonda bisikletinizi nereye bırakırsınız?",
+          "options": ["Bisiklet parkına.", "İstasyon girişinin önüne.", "Perona."],
+          "explanation": "Bisikletinizi bisiklet parkına koyun. Yanlış yerdeki bir bisiklet götürülebilir."
+        },
+        {
+          "id": "wegwijs-onderweg-4-3",
+          "prompt": "Bisiklet sürerken telefonunuzu elinizde tutabilir misiniz?",
+          "options": ["Hayır, bu yasaktır.", "Evet, her zaman.", "Yalnızca akşamları."],
+          "explanation": "Bisikletteyken telefonu elde tutmak yasaktır. Bunun için para cezası alabilirsiniz."
+        },
+        {
+          "id": "wegwijs-onderweg-4-4",
+          "prompt": "'Mijn band is lek.' Sorun nedir?",
+          "options": ["Lastiğin havası kaçtı.", "Bisiklet çalındı.", "Işık çalışmıyor."],
+          "explanation": "Patlak bir lastikte küçük bir delik vardır: hava kaçar. Bir bisiklet tamircisi yamayabilir."
+        }
+      ]
+    }
+  ]
+}

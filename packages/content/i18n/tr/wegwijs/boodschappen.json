@@ -1,0 +1,180 @@
+{
+  "unit": "boodschappen",
+  "title": "Alışveriş",
+  "lead": "Süpermarkette ve pazarda: bir şey bulmak, ödemek, fiyat sormak ve bir şeyi geri getirmek.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Süpermarkette",
+      "goal": "Bir şeyin nerede olduğunu sorabilir ve kısa bir cevabı anlayabilirsiniz.",
+      "speakers": ["Mağaza çalışanı", "Fatima"],
+      "words": ["süpermarket", "ekmek", "süt", "pirinç", "et", "reyon (koridor)", "arkada", "indirim"],
+      "dialogue": [
+        "Affedersiniz, pirinç nerede?",
+        "4. reyonda, solda.",
+        "Teşekkürler. Helal etiniz var mı?",
+        "Evet, arkada etlerin yanında. Ambalajın üstünde 'halal' yazıyor.",
+        "Peki süt?",
+        "O, buzdolabında, peynirin yanında.",
+        "Güzel. Çok teşekkür ederim!"
+      ],
+      "phrases": ["Affedersiniz, … nerede?", "… var mı?", "… arıyorum.", "Bu indirimde mi?"],
+      "tip": "Her ürünün üzerinde içinde ne olduğu (içindekiler) ve ne zamana kadar yenebileceği yazar: 'ten minste houdbaar tot' (son tüketim tarihi, tercihen) veya 'te gebruiken tot' (son kullanma tarihi). Süpermarketin broşüründeki veya uygulamasındaki indirimlere de bakın: bu para tasarrufu sağlar. Kendi çantanızı getirin; plastik poşetler paralıdır.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-1-1",
+          "prompt": "Ekmek arıyorsunuz. Ne sorarsınız?",
+          "options": ["Pardon, waar is het brood? (Affedersiniz, ekmek nerede?)", "Pardon, wie is het brood? (Affedersiniz, ekmek kim?)", "Pardon, hoe laat is het brood? (Affedersiniz, ekmek saat kaçta?)"],
+          "explanation": "Bir yeri 'waar' (nerede) ile sorarsınız."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-2",
+          "prompt": "'In pad 4, links.' Nereye gidersiniz?",
+          "options": ["Dördüncü reyona, sol tarafa.", "Kasaya.", "Dışarı."],
+          "explanation": "Pad 4 dördüncü reyondur; links soldadır."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-3",
+          "prompt": "Bir süt kutusunda 'te gebruiken tot 12-03' yazıyor. Bu ne demek?",
+          "options": ["Sütü en geç 12 Mart'a kadar için.", "Süt 12 Mart'ta üretildi.", "Süt 12 avro."],
+          "explanation": "'Te gebruiken tot', ürünü güvenle yiyebileceğiniz veya içebileceğiniz son gündür."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Kasada",
+      "goal": "Ödeme yapabilir ve kasiyerin sorularını anlayabilirsiniz.",
+      "speakers": ["Kasiyer", "Ahmad"],
+      "words": ["kasa", "kartla ödemek", "nakit", "fiş", "çanta, poşet", "müşteri kartı", "PIN kodu", "para üstü"],
+      "dialogue": [
+        "İyi günler. Müşteri kartınız var mı?",
+        "Hayır, yok.",
+        "Poşet ister misiniz?",
+        "Hayır, teşekkürler. Kendi çantam var.",
+        "O zaman 23 avro 45. Kartla mı ödeyeceksiniz?",
+        "Evet. PIN kodumu girmem gerekiyor mu?",
+        "Hayır, kartı cihaza tutmanız yeterli. Fiş ister misiniz?",
+        "Evet, lütfen. Çok teşekkür ederim.",
+        "Buyurun. İyi günler!"
+      ],
+      "phrases": ["Kartla ödeyebilir miyim?", "Nakit ödüyorum.", "Fişi alabilir miyim?", "Hayır, teşekkürler."],
+      "tip": "Hollanda'da çoğu insan banka kartıyla öder. Fişi saklayın: bir şeyi değiştirmek veya geri vermek istediğinizde ona ihtiyacınız olur. Boş şişeleri ve kutuları süpermarkete bırakabilirsiniz: o zaman depozito paranızı (statiegeld) geri alırsınız.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-2-1",
+          "prompt": "'Wilt u pinnen?' Kasiyer ne soruyor?",
+          "options": ["Banka kartınızla ödemek isteyip istemediğinizi.", "Poşet isteyip istemediğinizi.", "Müşteri kartınız olup olmadığını."],
+          "explanation": "Pinnen, banka kartınızla ödemektir."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-2",
+          "prompt": "Poşet istemiyorsunuz. Ne dersiniz?",
+          "options": ["Nee, dank u. (Hayır, teşekkürler.)", "Ja, graag. (Evet, lütfen.)", "Alstublieft. (Buyurun.)"],
+          "explanation": "'Nee, dank u.' ile kibarca reddedersiniz."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-3",
+          "prompt": "Fişi neden saklarsınız?",
+          "options": ["Bir şeyi değiştirebilmek veya geri verebilmek için.", "Alışveriş listenizi üzerine yazmak için.", "Çünkü zorunludur."],
+          "explanation": "Fiş, bir şeyi o mağazadan aldığınızı gösterir."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-4",
+          "prompt": "Depozitolu boş şişeleri ve kutuları ne yaparsınız?",
+          "options": ["Süpermarkete bırakırım.", "Cam kumbarasına atarım.", "Büyük eşya atığıyla dışarı koyarım."],
+          "explanation": "Süpermarkete bırakın. O zaman depozitonuzu geri alırsınız."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Pazarda",
+      "goal": "Bir şeyin fiyatını sorabilir ve ne kadar istediğinizi söyleyebilirsiniz.",
+      "speakers": ["Pazarcı", "Leila"],
+      "words": ["pazar", "sebze", "meyve", "kilo", "yarım kilo", "elma", "domates", "taze"],
+      "dialogue": [
+        "Günaydın! Ne istersiniz?",
+        "Domatesler ne kadar?",
+        "Kilosu iki avro. Bugün çok taze.",
+        "Yarım kilo verin.",
+        "Başka bir şey?",
+        "Evet, bir kilo elma lütfen.",
+        "Hepsi üç avro elli.",
+        "Buyurun. Çok teşekkür ederim!"
+      ],
+      "phrases": ["… ne kadar?", "Bir kilo … verin.", "Bu kadar, teşekkürler.", "Hepsi ne kadar?"],
+      "tip": "Pazarda sebze ve meyve süpermarketten çoğu zaman daha ucuzdur, özellikle günün sonunda. Hollanda'da pazarlık olağan değildir; fiyat genellikle bir tabelada yazar. Pazarda da çoğu zaman kartla ödeyebilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-3-1",
+          "prompt": "Elmaların fiyatını öğrenmek istiyorsunuz. Ne sorarsınız?",
+          "options": ["Hoeveel kosten de appels? (Elmalar ne kadar?)", "Waar zijn de appels? (Elmalar nerede?)", "Wanneer zijn de appels? (Elmalar ne zaman?)"],
+          "explanation": "Fiyatı 'Hoeveel kost …?' ile sorarsınız."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-2",
+          "prompt": "'Anders nog iets?' Pazarcı ne soruyor?",
+          "options": ["Başka bir şey almak isteyip istemediğinizi.", "Başka türlü ödemek isteyip istemediğinizi.", "Tekrar gelip gelmeyeceğinizi."],
+          "explanation": "'Anders nog iets?' şu demektir: başka bir şey ister misiniz? Bitti mi? O zaman 'Dat is alles.' deyin."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-3",
+          "prompt": "Domatesin kilosu iki avro. Yarım kilo ne kadar tutar?",
+          "options": ["Bir avro.", "İki avro.", "Dört avro."],
+          "explanation": "Yarım kilo, bir kilonun yarısıdır; yani iki avronun yarısı: bir avro."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-4",
+          "prompt": "Hollanda'da pazarlık (daha düşük fiyat istemek) olağan mıdır?",
+          "options": ["Hayır, genellikle tabeladaki fiyatı ödersiniz.", "Evet, her zaman.", "Yalnızca süpermarkette."],
+          "explanation": "Hollanda'da fiyatlar sabittir. Pazarlık olağan değildir."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Bir şeyi geri getirmek",
+      "goal": "Satın aldığınız bir şeyde neyin yanlış olduğunu açıklayabilir ve değiştirmek veya paranızı geri almak isteyebilirsiniz.",
+      "speakers": ["Satış elemanı", "Reza"],
+      "words": ["geri getirmek", "değiştirmek", "para iadesi", "garanti", "su ısıtıcısı (kettle)", "beden", "ambalaj", "mağaza kredisi kuponu"],
+      "dialogue": [
+        "İyi günler. Geçen hafta bu su ısıtıcısını aldım. Çalışmıyor.",
+        "Ne kötü. Fişiniz hâlâ duruyor mu?",
+        "Evet, işte fiş.",
+        "Yenisiyle değiştirmek mi istersiniz, yoksa paranızı geri mi istersiniz?",
+        "Yenisini lütfen.",
+        "Tamam. Sizin için bir tane alıyorum. Evde hemen bir deneyin.",
+        "Denerim. Yardımınız için teşekkürler."
+      ],
+      "phrases": ["… çalışmıyor.", "Bunu değiştirebilir miyim?", "Paramı geri alabilir miyim?", "İşte fiş."],
+      "tip": "Bir şey bozuk mu veya düzgün çalışmıyor mu? O zaman mağaza onu tamir etmeli, değiştirmeli veya paranızı geri vermelidir: bu sizin hakkınızdır. Bozuk olmayan bir şeyi, örneğin başka bedendeki kıyafetleri değiştirmek mi istiyorsunuz? Buna çoğu zaman izin verilir, ama o zaman kuralları mağaza belirler. Bazen para yerine bir mağaza kredisi kuponu (tegoedbon) alırsınız. İnternetten alırsanız genellikle 14 gün içinde geri gönderebilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-4-1",
+          "prompt": "Yeni telefonunuz çalışmıyor. Mağaza ne yapmak zorundadır?",
+          "options": ["Tamir etmek, değiştirmek veya paranızı geri vermek.", "Hiçbir şey; zaten satın aldınız.", "Size para cezası vermek."],
+          "explanation": "Bir ürün düzgün çalışmalıdır. Çalışmıyorsa onarım, yeni ürün veya para iadesi hakkınız vardır."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-2",
+          "prompt": "Bir şeyi geri getirirken ne götürürsünüz?",
+          "options": ["Fişi.", "Pasaportunuzu.", "Belediyeden bir mektup."],
+          "explanation": "Fiş, nereden ve ne zaman satın aldığınızı gösterir."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-3",
+          "prompt": "'Ik wil dit ruilen.' Ne istiyorsunuz?",
+          "options": ["Bunun yerine başka bir ürün.", "Paranızı geri.", "Ürünü tamir ettirmek."],
+          "explanation": "Ruilen: ürünü geri verir ve başka bir tane alırsınız, örneğin başka bir beden."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-4",
+          "prompt": "İnternetten ayakkabı aldınız. Olmuyor. Genellikle ne yapabilirsiniz?",
+          "options": ["14 gün içinde geri gönderebilirim.", "Hiçbir şey.", "Polise götürürüm."],
+          "explanation": "İnternetten aldıklarınızı genellikle 14 gün içinde geri gönderebilirsiniz."
+        }
+      ]
+    }
+  ]
+}

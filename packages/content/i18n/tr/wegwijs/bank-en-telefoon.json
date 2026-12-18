@@ -1,0 +1,173 @@
+{
+  "unit": "bank-en-telefoon",
+  "title": "Banka ve telefon",
+  "lead": "Banka hesabı açmak, kartınızı kapattırmak, sahte mesajları tanımak ve bir telefon tarifesi seçmek.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Banka hesabı açmak",
+      "goal": "Bir banka hesabı açabilir ve bunun için neye ihtiyacınız olduğunu sorabilirsiniz.",
+      "speakers": ["Banka görevlisi", "Ahmad"],
+      "words": ["banka", "banka hesabı", "banka kartı", "PIN kodu (şifre)", "kimlik belgesi", "vatandaşlık hizmet numarası (BSN)", "gizli", "ayda, aylık"],
+      "dialogue": [
+        "İyi günler. Bir banka hesabı açmak istiyorum.",
+        "İyi günler. Olur. Yanınızda kimlik belgeniz var mı?",
+        "Evet, işte oturum belgem.",
+        "Teşekkürler. Vatandaşlık hizmet numaranız nedir?",
+        "Belediyeden gelen bu mektupta yazıyor.",
+        "Tamam. Banka kartınız birkaç gün içinde evinize gelecek. PIN kodu ayrı bir mektupla gelir.",
+        "Bir şey ödemem gerekiyor mu?",
+        "Hesap için her ay küçük bir tutar ödersiniz.",
+        "Peki PIN koduyla ne yapacağım?",
+        "Onu iyi ezberleyin. PIN kodunuz gizlidir: kimseye söylemeyin."
+      ],
+      "phrases": ["Bir banka hesabı açmak istiyorum.", "Yanımda ne getirmeliyim?", "Bu ayda ne kadar tutar?", "Bunu yavaşça tekrar edebilir misiniz?"],
+      "tip": "Maaş, sosyal ödenek veya devlet katkıları (toeslagen) için bir Hollanda banka hesabına ihtiyacınız vardır. Geçerli bir kimlik belgesi, örneğin oturum belgenizi, ve vatandaşlık hizmet numaranızı (BSN) götürün. Hollanda'da yasal olarak yaşayan herkesin basit bir ödeme hesabına hakkı vardır: temel ödeme hesabı (basisbetaalrekening). PIN kodunuz gizlidir: onu kartınızın üstüne yazmayın ve asla kimseye vermeyin.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-1-1",
+          "prompt": "Bir banka hesabı açarken yanınızda ne götürürsünüz?",
+          "options": ["Geçerli bir kimlik belgesi.", "Diplomanızı.", "Evinizin bir fotoğrafını."],
+          "explanation": "Banka kim olduğunuzu görmek ister. BSN'nizi de götürün."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-2",
+          "prompt": "Görevli soruyor: \"Vatandaşlık hizmet numaranız nedir?\" Ne dersiniz?",
+          "options": ["Dat staat op deze brief. (Bu mektupta yazıyor.)", "Ik woon in Utrecht. (Utrecht'te oturuyorum.)", "Mijn pincode is 1234. (PIN kodum 1234.)"],
+          "explanation": "BSN'niz örneğin oturum belgenizde veya belediyeden gelen bir mektupta yazar. PIN kodunuzu asla söylemezsiniz."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-3",
+          "prompt": "PIN kodunuzu kim bilebilir?",
+          "options": ["Yalnızca siz.", "Banka görevlisi.", "Komşularınız."],
+          "explanation": "PIN kodunuz gizlidir. Banka da onu asla istemez."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Banka kartınız kayboldu",
+      "goal": "Bankanızı arayıp kartınızın kaybolduğunu söyleyebilirsiniz.",
+      "speakers": ["Banka görevlisi", "Samira"],
+      "words": ["kayıp", "(kartı) kapattırmak", "çalınmış", "kaybetmiş (bir yerde düşürmüş)", "doğum tarihi", "yeni kart", "hemen", "ödeme"],
+      "dialogue": [
+        "Günaydın, burası banka. Size nasıl yardımcı olabilirim?",
+        "Günaydın. Banka kartım kayboldu.",
+        "Ne kötü. O zaman kartınızı hemen kapatıyoruz. Adınız ve doğum tarihiniz nedir?",
+        "Samira Haddad. 10 Mayıs 1990'da doğdum.",
+        "Teşekkürler. Kartınız şimdi kapatıldı. Artık kimse onunla ödeme yapamaz.",
+        "Yeni bir kart alacak mıyım?",
+        "Evet, birkaç gün içinde postayla gelecek. Kartınız çalındı mı?",
+        "Hayır, sanırım kaybettim.",
+        "Yine de uygulamada tanımadığınız ödemeler olup olmadığına bakın.",
+        "Bakarım. Çok teşekkür ederim."
+      ],
+      "phrases": ["Banka kartım kayboldu.", "Kartımı kapatır mısınız?", "Kartım çalındı.", "Yeni kartı ne zaman alırım?"],
+      "tip": "Banka kartınız kayboldu mu veya çalındı mı? Onu hemen kapattırın: bankanızın uygulamasında veya bankanızı arayarak. Telefon numarası bankanızın web sitesinde yazar. Kartınız çalındıysa polise de şikâyette bulunun (aangifte). Sonra kendinizin yapmadığı ödemeler olup olmadığına bakın ve bunları bankanıza bildirin.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-2-1",
+          "prompt": "Banka kartınız kayboldu. Önce ne yaparsınız?",
+          "options": ["Kartımı hemen kapattırırım.", "Bir hafta beklerim.", "Yeni bir cüzdan alırım."],
+          "explanation": "Kartınızı hemen kapattırın. O zaman başka kimse onunla ödeme yapamaz."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-2",
+          "prompt": "Bankayı arıyorsunuz. Ne dersiniz?",
+          "options": ["Mijn bankpas is kwijt. (Banka kartım kayboldu.)", "Mijn bankpas is mooi. (Banka kartım güzel.)", "Ik wil een pas kopen. (Bir kart satın almak istiyorum.)"],
+          "explanation": "\"Kwijt\", bir şeyin artık sizde olmadığı ve onu bulamadığınız demektir."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-3",
+          "prompt": "Kartınız çalındı. Nereye de şikâyette bulunursunuz?",
+          "options": ["Polise.", "Aile hekimine.", "Süpermarkete."],
+          "explanation": "Hırsızlığı polise bildirirsiniz. Kartınızı bankaya kapattırırsınız."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Garip bir mesaj",
+      "goal": "\"Bankadan\" veya \"çocuğunuzdan\" gelen sahte bir mesajı tanır ve ne yapacağınızı bilirsiniz.",
+      "speakers": ["Komşu Ellen", "Yonas"],
+      "words": ["mesaj", "kısa mesaj (SMS)", "bağlantı (link)", "tıklamak", "sahte", "dolandırıcı", "giriş kodu", "silmek"],
+      "dialogue": [
+        "Ellen, sana bir şey sorabilir miyim? Bankamdan bir SMS aldım.",
+        "İçinde ne yazıyor?",
+        "Kartımın süresi dolmuş. Bir bağlantıya tıklayıp giriş kodumu vermem gerekiyormuş.",
+        "Sakın yapma! Bu büyük ihtimalle sahte. Bir banka kodlarını asla istemez.",
+        "Ama bugün yapılması gerektiği yazıyor.",
+        "Dolandırıcılar acele etmeni ister. Bankanı kendin ara, web sitesindeki numaradan.",
+        "Peki bağlantı?",
+        "Ona tıklama. Mesajı sil.",
+        "Dün bir de WhatsApp mesajı aldım: \"Merhaba baba, bu benim yeni numaram. Para gönderebilir misin?\"",
+        "Ona da dikkat et. Çocuğunu eski numarasından ara ve doğru olup olmadığını sor.",
+        "İyi ki sordum. Çok teşekkürler!"
+      ],
+      "phrases": ["Bu mesaj gerçek mi?", "Bağlantıya tıklamıyorum.", "Bankamı kendim arıyorum.", "Kodlarımı kimseye vermiyorum."],
+      "tip": "Dolandırıcılar, bankanızdan, devletten veya bir aile üyesinden geliyormuş gibi görünen mesajlar gönderir. Bir banka PIN kodunuzu veya giriş kodlarınızı asla istemez ve bir \"güvenli hesaba\" para aktarmanızı asla istemez. Bu tür mesajlardaki bağlantılara tıklamayın. Şüpheniz mi var? Bankanızı kendiniz, web sitesindeki veya kartınızdaki numaradan arayın. Dolandırıldınız mı? Bankanızı hemen arayın ve polise şikâyette bulunun.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-3-1",
+          "prompt": "\"Bankadan\" bir SMS alıyorsunuz: bağlantıya tıklayın ve giriş kodunuzu verin. Ne yaparsınız?",
+          "options": ["Tıklamam ve bankayı kendim ararım.", "Hızlıca tıklarım, çünkü bugün yapılması gerekiyor.", "Kodu gönderirim."],
+          "explanation": "Bir banka kodlarınızı SMS, e-posta veya uygulama mesajıyla asla istemez. Şüphede bankanızı kendiniz arayın."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-2",
+          "prompt": "Bir banka PIN kodunuzu ne zaman ister?",
+          "options": ["Asla.", "Her zaman SMS ile.", "Acil olduğunda."],
+          "explanation": "PIN kodunuz yalnızca sizindir. Onu isteyen dolandırıcıdır."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-3",
+          "prompt": "Bir WhatsApp mesajı alıyorsunuz: \"Merhaba anne, bu benim yeni numaram. Para gönderebilir misin?\" Ne yaparsınız?",
+          "options": ["Çocuğumu eski numarasından ararım.", "Hemen para gönderirim.", "PIN kodumu gönderirim."],
+          "explanation": "Dolandırıcılar aileden biriymiş gibi davranır. Çocuğunuzu bildiğiniz numaradan arayın ve doğru olup olmadığını sorun."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Bir telefon tarifesi",
+      "goal": "Bir mağazada SIM kart veya tarife hakkında soru sorabilir ve ne ödediğinizi anlayabilirsiniz.",
+      "speakers": ["Satış elemanı", "Farida"],
+      "words": ["SIM kart", "abonelik, tarife", "ön ödemeli (prepaid)", "kontör (kredi)", "sözleşme", "iptal etmek", "düşünmek", "imzalamak"],
+      "dialogue": [
+        "Merhaba, yardımcı olabilir miyim?",
+        "Evet, telefonum için bir SIM kart arıyorum.",
+        "Ön ödemeli mi istersiniz, yoksa abonelik mi?",
+        "Farkı ne?",
+        "Ön ödemelide kontörü önceden ödersiniz. Abonelikte her ay ödersiniz.",
+        "Bir abonelik ne kadar?",
+        "Bu abonelik ayda on iki avro. Sözleşme bir yıl sürüyor.",
+        "Benden neye ihtiyacınız var?",
+        "Kimlik belgeniz ve banka hesabınız. Para her ay otomatik olarak hesabınızdan çekilir.",
+        "Önce düşünebilir miyim?",
+        "Tabii. Bu broşürü yanınıza alın."
+      ],
+      "phrases": ["Bir SIM kart arıyorum.", "Ayda ne kadar?", "Sözleşme ne kadar sürüyor?", "Önce düşünmek istiyorum."],
+      "tip": "Ön ödemeli hatla önceden ödersiniz ve hiçbir şeye bağlı kalmazsınız. Bir abonelik için genellikle bir kimlik belgesine ve bir Hollanda banka hesabına ihtiyacınız vardır. Ayda ne ödediğinize ve sözleşmenin ne kadar sürdüğüne dikkat edin. İlk sözleşme döneminden sonra bir aboneliği bir aylık bildirimle iptal edebilirsiniz. Anlamadığınız hiçbir şeyi imzalamayın: her zaman önce düşünebilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-4-1",
+          "prompt": "Ön ödemeli (prepaid) nedir?",
+          "options": ["Kontörü önceden ödersiniz.", "Bir yıl boyunca her ay ödersiniz.", "Aramak ücretsizdir."],
+          "explanation": "Ön ödemelide önce kontör alırsınız. Bitince yenisini alırsınız."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-2",
+          "prompt": "Mağazada abonelik hakkında ne sorarsınız?",
+          "options": ["Hoe lang duurt het contract? (Sözleşme ne kadar sürüyor?)", "Hoe lang duurt de film? (Film ne kadar sürüyor?)", "Hoe laat is het? (Saat kaç?)"],
+          "explanation": "Her zaman ayda ne ödediğinizi ve sözleşmenin ne kadar sürdüğünü sorun."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-3",
+          "prompt": "Satış elemanı hemen imzalamanızı istiyor, ama sözleşmeyi anlamıyorsunuz. Ne yaparsınız?",
+          "options": ["Önce düşünmek istediğimi söylerim.", "Yine de imzalarım.", "PIN kodumu veririm."],
+          "explanation": "Anlamadığınız hiçbir şeyi imzalamayın. Sözleşmeyi yanınıza alın ve birinden yardım isteyin."
+        }
+      ]
+    }
+  ]
+}

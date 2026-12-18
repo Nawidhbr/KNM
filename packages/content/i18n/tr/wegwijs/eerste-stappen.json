@@ -1,0 +1,187 @@
+{
+  "unit": "eerste-stappen",
+  "title": "İlk adımlar",
+  "lead": "Kendinizi tanıtmak, anlamadığınızı söylemek, yol sormak ve randevu almak.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Kendinizi tanıtmak",
+      "goal": "Adınızı, nereden geldiğinizi ve ne kadar süredir burada yaşadığınızı söyleyebilirsiniz.",
+      "speakers": ["Danışman", "Samira"],
+      "words": ["ad, isim", "adı … olmak", "… -den gelmek", "oturmak, yaşamak", "ülke", "dil", "konuşmak", "biraz"],
+      "dialogue": [
+        "Günaydın. Ben Petra. Senin adın ne?",
+        "Günaydın. Benim adım Samira.",
+        "Nerelisin, Samira?",
+        "Suriye'denim.",
+        "Ne zamandır Hollanda'da yaşıyorsun?",
+        "Üç aydır burada yaşıyorum.",
+        "Hoş geldin! Biraz Felemenkçe konuşabiliyor musun?",
+        "Biraz. Her gün öğreniyorum."
+      ],
+      "phrases": ["Benim adım …", "… -denim.", "… -de oturuyorum.", "Biraz Felemenkçe konuşuyorum."],
+      "tip": "Biriyle tanışırken birçok insan ilk adını söyler ve el sıkışır. Herkes bunu yapmaz: başını sallayıp merhaba demek de olur. Tanımadığınız birine, örneğin bir doktora veya belediyedeki birine 'u' (siz) dersiniz. Komşulara ve iş arkadaşlarına çoğu zaman 'je' (sen) dersiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-1-1",
+          "prompt": "Biri soruyor: 'Hoe heet je?' (Adın ne?) Ne dersiniz?",
+          "options": ["Ik heet Samira. (Benim adım Samira.)", "Ik kom uit Syrië. (Suriye'denim.)", "Ik woon in Zwolle. (Zwolle'de oturuyorum.)"],
+          "explanation": "'Hoe heet je?' adınızla ilgilidir. 'Ik heet …' dersiniz."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-2",
+          "prompt": "Biri soruyor: 'Waar kom je vandaan?' (Nerelisin?) İyi bir cevap hangisidir?",
+          "options": ["Ik kom uit Eritrea. (Eritre'denim.)", "Ik heet Yonas. (Benim adım Yonas.)", "Het gaat goed. (İyiyim.)"],
+          "explanation": "'Waar kom je vandaan?' ülkenizle ilgilidir. 'Ik kom uit …' dersiniz."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-3",
+          "prompt": "Henüz pek Felemenkçe konuşamıyorsunuz. Ne dersiniz?",
+          "options": ["Ik spreek een beetje Nederlands. (Biraz Felemenkçe konuşuyorum.)", "Ik woon een beetje Nederlands. (yanlış fiil: 'oturmak')", "Ik kom een beetje Nederlands. (yanlış fiil: 'gelmek')"],
+          "explanation": "Bir dili konuşursunuz (spreken): 'Ik spreek een beetje Nederlands.'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-4",
+          "prompt": "Doktora ilk kez gidiyorsunuz. Ne dersiniz?",
+          "options": ["Goedemorgen, dokter. Hoe gaat het met u? (Günaydın doktor bey. Nasılsınız? – resmî)", "Hoi! Hoe gaat het met jou? (Selam! Nasılsın? – samimi)", "Hé, jij daar! (Hey, sen oradaki!)"],
+          "explanation": "Doktor gibi tanımadığınız birine genellikle 'u' dersiniz."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Anlamıyorum",
+      "goal": "Anlamadığınızı söyleyebilir, birinden tekrar etmesini, daha yavaş söylemesini veya yazmasını isteyebilirsiniz.",
+      "speakers": ["Görevli", "Yonas"],
+      "words": ["anlamak", "tekrar etmek", "yavaş, yavaşça", "anlamına gelmek", "kelime", "yazmak, not etmek", "lütfen; buyurun", "çok teşekkür ederim"],
+      "dialogue": [
+        "İyi günler. Kimlik belgeniz yanınızda mı?",
+        "Pardon, anlamıyorum. Tekrar edebilir misiniz?",
+        "Tabii. Kimlik belgeniz var mı?",
+        "Biraz daha yavaş konuşabilir misiniz, lütfen?",
+        "Tabii. Kartınız. Oturma belgeniz.",
+        "Ha, evet. Buyurun. 'Identiteitsbewijs' ne demek?",
+        "Fotoğrafınızın ve adınızın olduğu bir kart veya pasaport.",
+        "Çok teşekkür ederim!"
+      ],
+      "phrases": ["Pardon, anlamıyorum.", "Tekrar edebilir misiniz?", "Biraz daha yavaş konuşabilir misiniz?", "… ne demek?", "Yazabilir misiniz?"],
+      "tip": "Birinden bir şeyi tekrar etmesini istemek çok normaldir. Aile hekiminde, belediyede ve diğer kurumlarda görüşmeyi takip edemiyorsanız bir tercüman da isteyebilirsiniz. Randevu alırken bunu isteyin.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-2-1",
+          "prompt": "Görevli çok hızlı konuşuyor. Ne dersiniz?",
+          "options": ["Kunt u wat langzamer praten? (Biraz daha yavaş konuşabilir misiniz?)", "Kunt u wat sneller praten? (Biraz daha hızlı konuşabilir misiniz?)", "Ik praat langzaam. (Ben yavaş konuşuyorum.)"],
+          "explanation": "Biri çok hızlı konuşuyorsa 'Kunt u wat langzamer praten?' diye sorarsınız."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-2",
+          "prompt": "'Afspraak' kelimesini bilmiyorsunuz. Ne sorarsınız?",
+          "options": ["Wat betekent 'afspraak'? ('Afspraak' ne demek?)", "Waar is 'afspraak'? ('Afspraak' nerede?)", "Hoe heet 'afspraak'? ('Afspraak'ın adı ne?)"],
+          "explanation": "Bir kelimenin ne anlama geldiğini 'Wat betekent …?' ile sorarsınız."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-3",
+          "prompt": "Soruyu iyi duymadınız. Ne dersiniz?",
+          "options": ["Kunt u dat herhalen? (Tekrar edebilir misiniz?)", "Dank u wel, tot ziens. (Teşekkürler, hoşça kalın.)", "Ik kom uit Eritrea. (Eritre'denim.)"],
+          "explanation": "'Kunt u dat herhalen?' ile birinden tekrar söylemesini istersiniz."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-4",
+          "prompt": "Bir adresi unutmak istemiyorsunuz. Ne sorarsınız?",
+          "options": ["Kunt u het opschrijven? (Yazabilir misiniz?)", "Kunt u langzamer lopen? (Daha yavaş yürüyebilir misiniz?)", "Mag ik het vergeten? (Unutabilir miyim?)"],
+          "explanation": "'Kunt u het opschrijven?' Böylece adres kâğıtta olur."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Yol sormak",
+      "goal": "Bir yerin nerede olduğunu sorabilir ve yol tariflerini anlayabilirsiniz: düz, sola, sağa.",
+      "speakers": ["Ahmed", "Yoldan geçen biri"],
+      "words": ["düz", "sola (dönmek)", "sağa (dönmek)", "trafik ışığı", "sokak", "uzak", "yakın", "yürümek"],
+      "dialogue": [
+        "Affedersiniz, bir şey sorabilir miyim? Belediye binası nerede?",
+        "Belediye binası mı? Buradan düz gidin.",
+        "Düz. Sonra?",
+        "Trafik ışığında sola dönün. O zaman sağ tarafta görürsünüz.",
+        "Uzak mı?",
+        "Hayır, yakın. Yürüyerek beş dakika.",
+        "Çok teşekkür ederim!",
+        "Rica ederim."
+      ],
+      "phrases": ["Affedersiniz, … nerede?", "Uzak mı?", "Yürüyerek ne kadar sürer?", "Haritada gösterebilir misiniz?"],
+      "tip": "Telefonunuzda yolu bir haritayla bulabilirsiniz. Otobüsle veya trenle mi gidiyorsunuz? O zaman 9292 gibi bir yolculuk planlayıcısı kullanın. Ne zaman çıktığınızı ve nerede aktarma yaptığınızı gösterir.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-3-1",
+          "prompt": "Biri 'Ga rechtdoor.' diyor. Ne yaparsınız?",
+          "options": ["Je loopt rechtdoor. (Düz yürürsünüz.)", "Je gaat naar links. (Sola gidersiniz.)", "Je gaat terug. (Geri dönersiniz.)"],
+          "explanation": "Rechtdoor şu demektir: sola veya sağa değil, dümdüz."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-2",
+          "prompt": "İstasyonu arıyorsunuz. Ne sorarsınız?",
+          "options": ["Pardon, waar is het station? (Affedersiniz, istasyon nerede?)", "Pardon, wie is het station? (Affedersiniz, istasyon kim?)", "Pardon, hoe heet het station? (Affedersiniz, istasyonun adı ne?)"],
+          "explanation": "Bir yeri 'waar' (nerede) ile sorarsınız: 'Waar is het station?'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-3",
+          "prompt": "'Het is dichtbij.' Bu ne demek?",
+          "options": ["Het is niet ver. (Uzak değil.)", "Het is heel ver. (Çok uzak.)", "Het is dicht. (Kapalı.)"],
+          "explanation": "Dichtbij, ver (uzak) kelimesinin zıttıdır. Dikkat: 'dicht' başka bir şey demektir: kapalı."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-4",
+          "prompt": "Ne kadar yürümeniz gerektiğini öğrenmek istiyorsunuz. Ne sorarsınız?",
+          "options": ["Hoe lang is het lopen? (Yürüyerek ne kadar sürer?)", "Hoe oud is het? (Kaç yaşında?)", "Hoe laat is het? (Saat kaç?)"],
+          "explanation": "'Hoe lang is het lopen?' Cevap örneğin: 'Vijf minuten.' (beş dakika)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Randevu almak",
+      "goal": "Bir gün ve saat kararlaştırabilir ve gelip gelemeyeceğinizi söyleyebilirsiniz.",
+      "speakers": ["Görevli", "Lina"],
+      "words": ["randevu", "gün", "zaman, saat", "saat (… -de)", "sabahları", "öğleden sonra", "uğramak, gelmek", "iptal etmek"],
+      "dialogue": [
+        "Ne zaman gelebilirsiniz?",
+        "Salı veya perşembe gelebilirim.",
+        "Perşembe saat onda. Olur mu?",
+        "Saat onda dersim var. Saat ikide de olur mu?",
+        "Evet, perşembe saat iki uygun.",
+        "Yani perşembe, öğleden sonra saat iki.",
+        "Aynen öyle. Perşembe görüşmek üzere!",
+        "Perşembe görüşmek üzere. Çok teşekkür ederim."
+      ],
+      "phrases": ["… günü gelebilirim.", "Saat … da olur mu?", "Bu bana uymuyor.", "Randevumu iptal etmek istiyorum."],
+      "tip": "Hollanda'da neredeyse her zaman önce randevu alırsınız ve zamanında gelirsiniz. Gelemiyor musunuz? Mümkün olduğunca çabuk, örneğin telefonla iptal edin.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-4-1",
+          "prompt": "Görevli soruyor: 'Perşembe saat onda. Olur mu?' Saat onda olmaz. Ne dersiniz?",
+          "options": ["Dat komt niet goed uit. Kan het ook om twee uur? (Bu bana uymuyor. Saat ikide de olur mu?)", "Ja, tien uur is goed. (Evet, saat on uygun.)", "Ik heet Lina. (Benim adım Lina.)"],
+          "explanation": "Uymadığını söyler ve başka bir saat önerirsiniz."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-2",
+          "prompt": "'Twee uur 's middags' saat kaçtır?",
+          "options": ["14.00 (öğleden sonra 2)", "Gece 02.00", "12.00 (öğle)"],
+          "explanation": "'s Middags öğleden sonradır. Öğleden sonra saat iki 14.00'tür."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-3",
+          "prompt": "Hastasınız ve randevunuza gidemiyorsunuz. Ne yaparsınız?",
+          "options": ["Ik bel en zeg de afspraak af. (Arar ve randevuyu iptal ederim.)", "Ik ga niet en zeg niets. (Gitmem ve hiçbir şey söylemem.)", "Ik kom een week later zonder afspraak. (Bir hafta sonra randevusuz gelirim.)"],
+          "explanation": "Gidemeyeceğiniz bir randevuyu her zaman, tercihen mümkün olduğunca çabuk iptal edin."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-4",
+          "prompt": "Salıdan (dinsdag) sonra hangi gün gelir?",
+          "options": ["Woensdag (çarşamba)", "Maandag (pazartesi)", "Vrijdag (cuma)"],
+          "explanation": "Günler: maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag (pazartesiden pazara)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "unit": "gezondheid",
+  "title": "Sağlık",
+  "lead": "Aile hekimini aramak, neyiniz olduğunu söylemek, eczaneden ilaç almak ve 112'yi aramak.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Aile hekimini aramak",
+      "goal": "Aile hekimini arayabilir, hasta olduğunuzu söyleyebilir ve randevu alabilirsiniz.",
+      "speakers": ["Asistan", "Karim"],
+      "words": ["aile hekimi", "(doktor) asistanı", "doğum tarihi", "şikâyet, belirti", "ateş", "öksürmek", "hasta", "üç buçuk"],
+      "dialogue": [
+        "De Linde Aile Hekimliği, günaydın. Size nasıl yardımcı olabilirim?",
+        "Günaydın. Bir randevu almak istiyorum. Hastayım.",
+        "Adınız ve doğum tarihiniz nedir?",
+        "Karim Haddad. On iki mayıs 1987.",
+        "Şikâyetleriniz neler?",
+        "Beş gündür ateşim var ve çok öksürüyorum.",
+        "Bu öğleden sonra saat üç buçukta gelebilir misiniz?",
+        "Evet, olur. Çok teşekkür ederim."
+      ],
+      "phrases": ["Bir randevu almak istiyorum.", "Hastayım.", "Ateşim var.", "Bugün gelebilir miyim?"],
+      "tip": "Aile hekimini tercihen sabah arayın: çoğu zaman aynı gün gidebilirsiniz. Asistan, ne kadar çabuk gelmeniz gerektiğini bilmek için şikâyetlerinizi sorar. Acil mi ve muayenehane kapalı mı? O zaman nöbetçi aile hekimini (huisartsenpost) arayın.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-1-1",
+          "prompt": "Asistan soruyor: 'Waarmee kan ik u helpen?' (Size nasıl yardımcı olabilirim?) Ne dersiniz?",
+          "options": ["Ik wil graag een afspraak maken. (Bir randevu almak istiyorum.)", "Ik woon in Leeuwarden. (Leeuwarden'de oturuyorum.)", "Ik heb een fiets. (Bir bisikletim var.)"],
+          "explanation": "Randevu için arıyorsunuz, bu yüzden bunu hemen söylersiniz."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-2",
+          "prompt": "Asistan doğum tarihinizi soruyor. Ne dersiniz?",
+          "options": ["Twaalf mei 1987. (12 Mayıs 1987.)", "Karim Haddad. (adınız)", "Vanmiddag om half vier. (Bu öğleden sonra saat 15.30.)"],
+          "explanation": "Doğum tarihiniz doğduğunuz gündür. Adınız ve doğum tarihinizle muayenehane dosyanızı bulur."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-3",
+          "prompt": "'Half vier' saat kaçtır?",
+          "options": ["15.30 (üç buçuk)", "16.30 (dört buçuk)", "14.30 (iki buçuk)"],
+          "explanation": "'Half vier' dörtten yarım saat öncedir: 15.30. Dikkat: Türkçede 'üç buçuk' dersiniz."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-4",
+          "prompt": "Asistan şikâyetlerinizi neden soruyor?",
+          "options": ["Ne kadar çabuk gelmeniz gerektiğini bilmek için.", "Merak ettiği için.", "Size bir fatura göndermek için."],
+          "explanation": "Asistan durumun ne kadar acil olduğunu değerlendirmek için eğitilmiştir. Ona söyledikleriniz gizli kalır."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Aile hekiminde",
+      "goal": "Şikâyetlerinizin ne olduğunu, ne zamandan beri olduğunu söyleyebilir ve ne yapmanız gerektiğini sorabilirsiniz.",
+      "speakers": ["Aile hekimi", "Karim"],
+      "words": ["ağrı", "boğaz", "baş", "karın", "nefes almak", "ciddi", "ilaç", "iyileşmek"],
+      "dialogue": [
+        "İyi günler, Bay Haddad. Sizin için ne yapabilirim?",
+        "Ateşim var ve öksürüyorum. Boğazım da ağrıyor.",
+        "Ne zamandan beri?",
+        "Cumadan beri. Ayrıca kötü uyuyorum.",
+        "Ciğerlerinizi dinleyeceğim. Derin nefes alır mısınız?",
+        "Ciddi mi?",
+        "Hayır, bir virüs. İyi dinlenin ve bol su için.",
+        "İlaç almam gerekiyor mu?",
+        "Parasetamol alabilirsiniz. Bir hafta sonra iyileşmezse tekrar arayın."
+      ],
+      "phrases": ["… -m ağrıyor.", "Başım ağrıyor.", "Bu … -den beri var.", "İlaç almam gerekiyor mu?", "İyileşmezse ne yapmalıyım?"],
+      "tip": "Aile hekimi çoğu zaman sorar: ne zamandan beri, ne kadar kötü ve ne denediniz? Şikâyetlerinizi önceden yazın. Randevuya birini getirebilir ve bir tercüman isteyebilirsiniz. Söyledikleriniz gizli kalır.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-2-1",
+          "prompt": "Boğazınız ağrıyor. Ne dersiniz?",
+          "options": ["Mijn keel doet pijn. (Boğazım ağrıyor.)", "Mijn keel is ziek. (Boğazım hasta.)", "Ik heb een keel. (Bir boğazım var.)"],
+          "explanation": "Felemenkçede 'Mijn … doet pijn.' dersiniz. Örneğin: 'Mijn keel doet pijn.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-2",
+          "prompt": "Aile hekimi soruyor: 'Sinds wanneer heeft u dat?' (Ne zamandan beri?) İyi bir cevap hangisidir?",
+          "options": ["Sinds vrijdag. (Cumadan beri.)", "Tot vrijdag. (Cumaya kadar.)", "Om vrijdag. (yanlış kelime)"],
+          "explanation": "'Sinds wanneer?' sorusunu 'sinds' ile cevaplarsınız: 'Sinds vrijdag.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-3",
+          "prompt": "Doktor 'Rust goed uit.' diyor. Ne yaparsınız?",
+          "options": ["Çok uyurum ve ağır çalışmam.", "Çok spor yaparım.", "Hemen işe giderim."],
+          "explanation": "Uitrusten şu demektir: dinlenmek, uyumak, ağır iş yapmamak."
+        },
+        {
+          "id": "wegwijs-gezondheid-2-4",
+          "prompt": "Aile hekimi 'Wordt het na een week niet beter, bel dan opnieuw.' diyor. Bu ne demek?",
+          "options": ["Bir hafta sonra hâlâ hastaysanız tekrar ararsınız.", "Her gün aramanız gerekir.", "Bir daha arayamazsınız."],
+          "explanation": "Opnieuw bellen tekrar aramak demektir. Bir hafta sonra iyileşmezseniz bunu yaparsınız."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Eczanede",
+      "goal": "İlaç alabilir ve nasıl kullanacağınızı sorabilirsiniz.",
+      "speakers": ["Eczane asistanı", "Amina"],
+      "words": ["eczane", "reçete", "tablet, hap", "(ilaç) almak, içmek", "günde", "yemekten sonra", "prospektüs (kullanma talimatı)", "sağlık sigortası"],
+      "dialogue": [
+        "İyi günler. İlaç almaya mı geldiniz?",
+        "Evet, aile hekimi bir reçete gönderdi. Ben Amina Yusuf.",
+        "Doğum tarihiniz nedir?",
+        "Üç mart 1995.",
+        "İşte tabletleriniz. Günde üç kez bir tablet alın, yemekten sonra.",
+        "Günde üç kez. Sütle içebilir miyim?",
+        "Tercihen suyla. Ve alkolle birlikte değil.",
+        "Ödeme yapmam gerekiyor mu?",
+        "Hayır, bunu sağlık sigortanız ödüyor."
+      ],
+      "phrases": ["İlaçlarımı almaya geldim.", "Bunu ne sıklıkla almalıyım?", "Bunu … ile birlikte kullanabilir miyim?", "Bir kez daha açıklayabilir misiniz?"],
+      "tip": "Reçeteli ilaçları eczaneden alırsınız. Parasetamol gibi bir ağrı kesiciyi drogist dükkânından veya süpermarketten de alabilirsiniz. Prospektüsü okuyun: ilacın nasıl kullanılacağı orada yazar. Emin değil misiniz? Eczaneye sorun.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-3-1",
+          "prompt": "'Neem drie keer per dag één tablet.' Bir günde kaç tablet alırsınız?",
+          "options": ["Drie (üç)", "Eén (bir)", "Zes (altı)"],
+          "explanation": "Günde üç kez bir tablet, günde üç tablet eder."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-2",
+          "prompt": "'Bijsluiter' nedir?",
+          "options": ["İlacın yanındaki, onu açıklayan bir kâğıt.", "Eczaneden bir fatura.", "Aile hekiminde bir randevu."],
+          "explanation": "Prospektüs, ilacın nasıl kullanılacağını ve nelere dikkat edileceğini söyler."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-3",
+          "prompt": "İlacı ne sıklıkla almanız gerektiğini bilmiyorsunuz. Ne sorarsınız?",
+          "options": ["Hoe vaak moet ik dit innemen? (Bunu ne sıklıkla almalıyım?)", "Hoe heet dit medicijn? (Bu ilacın adı ne?)", "Waar is de apotheek? (Eczane nerede?)"],
+          "explanation": "'Hoe vaak' kaç kez olduğunu sorar."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-4",
+          "prompt": "'Na het eten' ne demek?",
+          "options": ["Yemeği bitirdiğinizde.", "Yemekten önce.", "Yemek yerine."],
+          "explanation": "Na sonra demektir. Voor önce demektir."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "112'yi aramak",
+      "goal": "112'yi ne zaman arayacağınızı bilir ve ne olduğunu ve nerede olduğunuzu söyleyebilirsiniz.",
+      "speakers": ["Acil çağrı görevlisi", "Omar"],
+      "words": ["acil durum", "ambulans", "polis", "itfaiye", "adres", "düşmek", "nefes almak", "telefonu kapatmak"],
+      "dialogue": [
+        "112, hangi acil servise ihtiyacınız var?",
+        "Bir ambulans! Komşum düştü. Hareket etmiyor.",
+        "Adres nedir?",
+        "Stationsstraat 12, Assen.",
+        "Hâlâ nefes alıyor mu?",
+        "Evet, nefes alıyor ama konuşmuyor.",
+        "Ambulans geliyor. Yanında kalın ve telefonu kapatmayın.",
+        "Tamam. Yanında kalıyorum."
+      ],
+      "phrases": ["Bir ambulansa ihtiyacım var.", "Adres …", "Yangın var.", "Az Felemenkçe konuşuyorum. İngilizce konuşuyor musunuz?"],
+      "tip": "112'yi yalnızca birinin hayatı tehlikedeyken, yangında veya şu anda işlenen bir suçta arayın. Polise ihtiyacınız var ama acil değil mi? 0900-8844'ü arayın. 112'yi ararken önce nerede olduğunuzu söyleyin; adresinizi bilmiyorsanız bakın.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-4-1",
+          "prompt": "Komşunuz düşüyor ve düzgün nefes almıyor. Hangi numarayı ararsınız?",
+          "options": ["112", "0900-8844 (polis, acil değil)", "9292 (toplu taşıma)"],
+          "explanation": "Birinin hayatı tehlikedeyken 112'yi ararsınız."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-2",
+          "prompt": "Görevli soruyor: 'Wat is het adres?' Ne dersiniz?",
+          "options": ["Stationsstraat 12 in Assen. (adres)", "Mijn buurman is gevallen. (Komşum düştü.)", "Ik heet Omar. (Benim adım Omar.)"],
+          "explanation": "Adres sokak, ev numarası ve şehirdir. Ambulans oraya gider."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-3",
+          "prompt": "'Hang niet op' ne demek?",
+          "options": ["Görüşmeyi bitirmeyin.", "Daha sonra tekrar arayın.", "Eve gidin."],
+          "explanation": "Ophangen bir telefon görüşmesini bitirmektir. Görevli sizinle hatta kalmak istiyor."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-4",
+          "prompt": "Bisikletiniz çalındı ama bir tehlike yok. Nereyi ararsınız?",
+          "options": ["0900-8844'ü, acil olmayan polis hattını.", "112", "Aile hekimini"],
+          "explanation": "Polise ihtiyaç var ama acil değil: 0900-8844'ü arayın. 112 yalnızca acil durumlar içindir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "unit": "werk",
+  "title": "İş",
+  "lead": "İşteki ilk gününüz, hastalık bildirmek, bir iş görüşmesi ve izin istemek.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "İşteki ilk gününüz",
+      "goal": "Kendinizi iş arkadaşlarınıza tanıtabilir ve bir şeyin nasıl çalıştığını sorabilirsiniz.",
+      "speakers": ["Yönetici", "Dawit"],
+      "words": ["iş arkadaşı", "yönetici, amir", "mola", "kantin", "çalışma çizelgesi", "açıklamak", "iş kıyafeti", "başlamak"],
+      "dialogue": [
+        "Günaydın, Dawit. Hoş geldin! Ben Karin, yöneticin.",
+        "Günaydın. Burada başlamak güzel.",
+        "Bunlar iş arkadaşların, Mark ve Sanne. Bugün sana her şeyi onlar açıklayacak.",
+        "Merhaba, ben Dawit. Tanıştığımıza memnun oldum.",
+        "Mola saat on ikide, kantinde. İş kıyafetin dolabında.",
+        "Çalışma çizelgemi nerede görebilirim?",
+        "Uygulamada. Mark birazdan sana gösterecek.",
+        "Ya bir şeyi anlamazsam?",
+        "O zaman sorarsın. Biz bunu iyi buluruz."
+      ],
+      "phrases": ["Ben yeni iş arkadaşıyım.", "Bunun nasıl çalıştığını gösterebilir misin?", "Mola saat kaçta?", "Bunu bir kez daha açıklayabilir misin?"],
+      "tip": "Birçok Hollanda iş yerinde iş arkadaşları birbirine, hatta amire bile 'je' ve 'jij' (samimi sen) der. Soru sormak takdir edilir: işleri doğru yapmak istediğinizi gösterir. Zamanında gelin. İş sözleşmenizi iyice okuyun ve saklayın.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-1-1",
+          "prompt": "Yeni bir şirkette başlıyorsunuz. İş arkadaşlarınıza ne dersiniz?",
+          "options": ["Hallo, ik ben de nieuwe collega. (Merhaba, ben yeni iş arkadaşıyım.)", "Hallo, ik ben de baas. (Merhaba, ben patronum.)", "Hallo, ik ga naar huis. (Merhaba, eve gidiyorum.)"],
+          "explanation": "Kendinizi yeni iş arkadaşı olarak tanıtırsınız."
+        },
+        {
+          "id": "wegwijs-werk-1-2",
+          "prompt": "Açıklamayı tam anlamadınız. Ne yaparsınız?",
+          "options": ["Sorarım: 'Bunu bir kez daha açıklayabilir misin?'", "Hiçbir şey söylemem ve iyi gitmesini umarım.", "Eve giderim."],
+          "explanation": "Soru sormak iyidir. İş arkadaşlarınız seve seve yardım eder."
+        },
+        {
+          "id": "wegwijs-werk-1-3",
+          "prompt": "Rooster nedir?",
+          "options": ["Çalıştığınız günlerin ve saatlerin listesi.", "Kantin.", "İş kıyafetiniz."],
+          "explanation": "Çalışma çizelgesi ne zaman çalışmanız gerektiğini gösterir."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Hastalık bildirmek",
+      "goal": "Hasta olduğunuzu söylemek için işi arayabilirsiniz.",
+      "speakers": ["Yönetici", "Parisa"],
+      "words": ["hasta", "hastalık bildirmek", "iyileştiğini bildirmek", "ateş", "vardiya", "iş yeri doktoru", "geçmiş olsun", "zamanında"],
+      "dialogue": [
+        "Karin.",
+        "Günaydın, ben Parisa. Hastayım. Bugün işe gelemiyorum.",
+        "Ne kötü. Ne kadar süreceğini biliyor musun?",
+        "Hayır, henüz bilmiyorum. Ateşim var.",
+        "Tamam. Vardiyan için birini bulacağım. Yarın beni arayıp nasıl olduğunu söyler misin?",
+        "Evet, ararım.",
+        "Geçmiş olsun, Parisa!",
+        "Teşekkürler. Yarın görüşürüz."
+      ],
+      "phrases": ["Hastayım. Bugün gelemiyorum.", "Ne kadar süreceğini henüz bilmiyorum.", "Yarın tekrar ararım.", "İyileştim."],
+      "tip": "Hasta mısınız? İşvereninizi mümkün olduğunca erken, vardiyanız başlamadan önce arayın. Bir mesaj çoğu zaman yeterli değildir: şirketinizin kurallarına bakın. Hangi hastalığınız olduğunu söylemek zorunda değilsiniz. Uzun süre hastaysanız iş yeri doktoruyla (bedrijfsarts) konuşursunuz. İyileştiniz mi? O zaman iyileştiğinizi bildirin.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-2-1",
+          "prompt": "Hastasınız ve vardiyanız saat dokuzda başlıyor. Ne zaman ararsınız?",
+          "options": ["Mümkün olduğunca erken, saat dokuzdan önce.", "Saat on ikide.", "Ertesi gün."],
+          "explanation": "Vardiyanız başlamadan önce hastalığınızı bildirin. O zaman işvereniniz başka birini bulabilir."
+        },
+        {
+          "id": "wegwijs-werk-2-2",
+          "prompt": "Hangi hastalığınız olduğunu söylemek zorunda mısınız?",
+          "options": ["Hayır, zorunda değilsiniz.", "Evet, her zaman.", "Evet, ve bir fotoğraf göndermeniz gerekir."],
+          "explanation": "Hasta olduğunuzu ve yaklaşık ne kadar süreceğini söylersiniz. Neyiniz olduğunu söylemek zorunda değilsiniz."
+        },
+        {
+          "id": "wegwijs-werk-2-3",
+          "prompt": "'Beterschap!' Bunu ne zaman dersiniz?",
+          "options": ["Hasta olan birine.", "Bir doğum gününde.", "Biri yeni bir işe girdiğinde."],
+          "explanation": "Beterschap şu demektir: umarım çabuk iyileşirsin (geçmiş olsun)."
+        },
+        {
+          "id": "wegwijs-werk-2-4",
+          "prompt": "Tekrar sağlıklısınız. Ne yaparsınız?",
+          "options": ["İşe iyileştiğimi bildiririm.", "Biri arayana kadar evde kalırım.", "Hiçbir şey söylemem ve bir hafta sonra gelirim."],
+          "explanation": "İyileştiğinizde bunu bildirir ve işe geri dönersiniz."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Bir iş görüşmesi",
+      "goal": "Neler yapabildiğinizi ve daha önce ne yaptığınızı söyleyebilir ve kendiniz de bir soru sorabilirsiniz.",
+      "speakers": ["İşveren", "Hassan"],
+      "words": ["iş başvurusu yapmak", "görüşme", "deneyim", "eğitim", "özgeçmiş (cv)", "iş ilanı", "haftalık saat", "maaş"],
+      "dialogue": [
+        "Hoş geldin, Hassan. Biraz kendinden bahset.",
+        "Ben Hassan. İki yıldır Hollanda'da yaşıyorum. Suriye'de marangoz olarak çalıştım.",
+        "Kaç yıllık deneyimin var?",
+        "Sekiz yıl. Dolap, kapı ve pencere yaptım.",
+        "Güzel. Neden burada çalışmak istiyorsun?",
+        "Ahşapla çalışmayı seviyorum. Ve işte Felemenkçemi geliştirmek istiyorum.",
+        "Senin de soruların var mı?",
+        "Evet. İş haftada kaç saat? Ve ne zaman başlayabilirim?",
+        "Haftada dört gün. İşi alıp almadığını cuma günü seni arayıp söyleyeceğim."
+      ],
+      "phrases": ["… olarak … yıllık deneyimim var.", "… işinde iyiyim.", "İş haftada kaç saat?", "İşi alıp almadığımı ne zaman öğrenirim?"],
+      "tip": "Zamanında gidin ve özgeçmişinizi götürün. El sıkışın ve karşınızdakinin gözüne bakın. Neler yapabildiğinizi dürüstçe söyleyin; kendi ülkenizdeki deneyim de sayılır. Siz de bir soru sorun: ilgili olduğunuzu gösterir. İş başvurusunda yardımı belediyeden, UWV'den veya bir gönüllüden alabilirsiniz.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-3-1",
+          "prompt": "'Biraz kendinden bahset.' Ne dersiniz?",
+          "options": ["Adınızı, daha önce ne yaptığınızı ve neler yapabildiğinizi.", "Yalnızca adresinizi.", "Ne kadar para istediğinizi."],
+          "explanation": "Kısaca kim olduğunuzu, hangi deneyiminiz olduğunu ve neyde iyi olduğunuzu söyleyin."
+        },
+        {
+          "id": "wegwijs-werk-3-2",
+          "prompt": "Kendi ülkenizdeki iş deneyimi sayılır mı?",
+          "options": ["Evet, bundan bahsedin.", "Hayır, asla.", "Yalnızca Hollanda diplomanız varsa."],
+          "explanation": "Kendi ülkenizdeki deneyim neler yapabildiğinizi gösterir. Bundan bahsedin."
+        },
+        {
+          "id": "wegwijs-werk-3-3",
+          "prompt": "'Senin de soruların var mı?' İyi bir cevap hangisidir?",
+          "options": ["Hoeveel uur per week is de baan? (İş haftada kaç saat?)", "Nee, ik wil naar huis. (Hayır, eve gitmek istiyorum.)", "Waarom vraagt u dat? (Bunu neden soruyorsunuz?)"],
+          "explanation": "İşle ilgili bir soru, ilgili olduğunuzu gösterir."
+        },
+        {
+          "id": "wegwijs-werk-3-4",
+          "prompt": "Bir iş görüşmesine ne götürürsünüz?",
+          "options": ["Özgeçmişinizi.", "Kira sözleşmenizi.", "Sağlık sigortası kartınızı."],
+          "explanation": "Özgeçmişinizde eğitiminiz ve iş deneyiminiz yazılıdır."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "İzin istemek",
+      "goal": "Bir gün izin alıp alamayacağınızı veya vardiyanızı değiştirip değiştiremeyeceğinizi sorabilirsiniz.",
+      "speakers": ["Yönetici", "Amina"],
+      "words": ["izinli (işte değil)", "izin günü", "tatil", "tatil günleri", "talep etmek", "değiştirmek (takas)", "bayram", "onaylamak"],
+      "dialogue": [
+        "Karin, biraz vaktin var mı? Bir şey sormak istiyorum.",
+        "Tabii. Söyle.",
+        "Gelecek ay Ramazan Bayramı. O gün izin alabilir miyim?",
+        "Hangi tarih?",
+        "Aya bağlı. Birkaç gün önceden kesin olarak bilirim. Bunun için bir tatil günü kullanmak istiyorum.",
+        "Olur, ama o gün zaten az kişi çalışıyor. Vardiyanı bir iş arkadaşınla değiştirebilir misin?",
+        "Sanne'ye soracağım. O da gelecek hafta bir gün izin istiyor.",
+        "İyi fikir. O zaman uygulamadan da talep et, ben onaylarım."
+      ],
+      "phrases": ["Biraz vaktin var mı?", "… günü izin alabilir miyim?", "Bir tatil günü kullanmak istiyorum.", "Benimle değiştirmek ister misin?"],
+      "tip": "İzni çok önceden, tercihen birkaç hafta önceden isteyin. Tatil günleri hakkınız vardır; sözleşmeniz veya toplu iş sözleşmeniz (cao) kaç gün olduğunu söyler. Dinî bir bayram için mi izin istiyorsunuz? Zamanında isteyin. İşvereniniz bunu dikkate almaya çalışır, ama iş gerçekten bekleyemiyorsa hayır diyebilir.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-4-1",
+          "prompt": "20 Mart'ta çalışmak istemiyorsunuz. Ne sorarsınız?",
+          "options": ["Mag ik op 20 maart vrij? (20 Mart'ta izin alabilir miyim?)", "Mag ik op 20 maart werken? (20 Mart'ta çalışabilir miyim?)", "Waar is 20 maart? (20 Mart nerede?)"],
+          "explanation": "Vrij zijn çalışmamak demektir."
+        },
+        {
+          "id": "wegwijs-werk-4-2",
+          "prompt": "İzni en iyisi ne zaman istersiniz?",
+          "options": ["Birkaç hafta önceden.", "O gün.", "Sonradan."],
+          "explanation": "Zamanında isteyin. O zaman işvereniniz çizelgeyi hâlâ ayarlayabilir."
+        },
+        {
+          "id": "wegwijs-werk-4-3",
+          "prompt": "'Kun je je dienst ruilen?' Bu ne demek?",
+          "options": ["Bir iş arkadaşı sizin vardiyanızda, siz de onunkinde çalışırsınız.", "Çalışmayı bırakırsınız.", "Daha yüksek maaş alırsınız."],
+          "explanation": "Ruilen: vardiyaları değiştirirsiniz; böylece yine yeterli kişi çalışır."
+        },
+        {
+          "id": "wegwijs-werk-4-4",
+          "prompt": "Kaç tatil gününüz olduğu nerede yazar?",
+          "options": ["İş sözleşmenizde veya toplu iş sözleşmesinde.", "Banka kartınızda.", "Aile hekiminin mektubunda."],
+          "explanation": "Sözleşmeniz veya toplu iş sözleşmeniz kaç tatil gününüz olduğunu söyler."
+        }
+      ]
+    }
+  ]
+}
