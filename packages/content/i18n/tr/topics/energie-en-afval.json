@@ -1,0 +1,25 @@
+{
+  "slug": "energie-en-afval",
+  "title": "Enerji, su ve çöp",
+  "summary": "Enerji, su ve internetinizi kendiniz ayarlarsınız. Faturanızı nasıl kontrol altında tutarsınız, bir arızada ne yaparsınız ve çöpleri nasıl ayırırsınız?",
+  "sections": [
+    {
+      "heading": "Bağlantı ve arızalar",
+      "paragraphs": [
+        "Enerji şirketinizi ve internet sağlayıcınızı kendiniz seçersiniz. Önce karşılaştırın. Elektrik veya gaz arızasında ya da gaz kokusu aldığınızda ücretsiz 0800 - 9009'u ararsınız."
+      ]
+    },
+    {
+      "heading": "Enerji faturanız",
+      "paragraphs": [
+        "Her ay bir aylık taksit (termijnbedrag) ödersiniz. Fiyat mı artıyor veya daha fazla mı tüketiyorsunuz? O zaman taksidi zamanında yükseltin, yoksa yıl sonunda çok fazla ek ödeme yapmanız gerekir. Tasarruf yardım eder: kaloriferi gece kısın ve daha kısa duş alın."
+      ]
+    },
+    {
+      "heading": "Çöpleri ayırmak",
+      "paragraphs": [
+        "Sebze-meyve-bahçe atığını (gft), kâğıdı, camı ve birçok belediyede pmd'yi (plastik ve metal ambalajlar ile içecek kartonları) ayırırsınız. Geriye kalan diğer çöptür (restafval). Kuralları belediyeniz belirler. Bozuk cihazları ve eski kıyafetleri ayrıca bırakırsınız."
+      ]
+    }
+  ]
+}

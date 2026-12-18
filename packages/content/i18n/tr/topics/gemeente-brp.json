@@ -1,0 +1,20 @@
+{
+  "slug": "gemeente-brp",
+  "title": "Belediye ve değişiklikleri bildirmek",
+  "summary": "Bir taşınmayı, doğumu veya evliliği belediyeye bildirirsiniz. Bunun neden önemli olduğu.",
+  "sections": [
+    {
+      "heading": "Değişiklikleri bildirmek",
+      "paragraphs": [
+        "Belediye kimin nerede yaşadığını Kişiler Temel Kaydında (Basisregistratie Personen, BRP) tutar. Bu yüzden ailenizdeki değişiklikleri belediyeye bildirirsiniz: doğum, evlilik, birlikte yaşama, boşanma, ölüm ve taşınma.",
+        "Hanenizdeki bir değişiklik bir sosyal ödeneği veya devlet katkısını etkileyebilir. Bu yüzden bunu zamanında bildirin."
+      ]
+    },
+    {
+      "heading": "Belediye başka neler yapar?",
+      "paragraphs": [
+        "Belediyeden örneğin pasaport veya kimlik kartı istersiniz. Belediye ayrıca emlak vergisi (ozb), kanalizasyon ücreti, çöp ücreti ve park vergisi gibi belediye vergilerini de toplar."
+      ]
+    }
+  ]
+}

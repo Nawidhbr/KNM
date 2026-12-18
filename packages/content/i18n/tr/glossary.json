@@ -1,0 +1,532 @@
+{
+  "entries": [
+    {
+      "id": "vacature",
+      "plain": "iş ilanı: henüz kimsenin alınmadığı boş bir iş."
+    },
+    {
+      "id": "uitzendbureau",
+      "plain": "geçici iş bulma bürosu: sizin için başka şirketlerde iş arayan bir şirket."
+    },
+    {
+      "id": "cao",
+      "plain": "toplu iş sözleşmesi: bir sektördeki bütün çalışanlar için ücret ve iş hakkındaki anlaşmalar."
+    },
+    {
+      "id": "uitkering",
+      "plain": "sosyal ödenek: (geçici olarak) geliriniz olmadığında devletten gelen para."
+    },
+    {
+      "id": "bijstand",
+      "plain": "sosyal yardım: başka geliri olmayanlar için belediyeden gelen ödenek."
+    },
+    {
+      "id": "ww",
+      "plain": "işsizlik ödeneği: bir işten sonra işsiz kaldığınızda UWV'den gelen ödenek."
+    },
+    {
+      "id": "uwv",
+      "plain": "UWV: işsizlik, iş göremezlik ve iş arama ile ilgilenen kurum."
+    },
+    {
+      "id": "arbeidsongeschikt",
+      "plain": "iş göremez: hastalık veya engellilik nedeniyle (tam olarak) çalışamamak."
+    },
+    {
+      "id": "kvk",
+      "plain": "Ticaret Odası (KVK): şirketinizi kaydettirdiğiniz kuruluş."
+    },
+    {
+      "id": "vertrouwenspersoon",
+      "plain": "güven kişisi: işte sorunlar hakkında güven içinde konuşabileceğiniz biri."
+    },
+    {
+      "id": "vakbond",
+      "plain": "sendika: çalışanların haklarını savunan bir kuruluş."
+    },
+    {
+      "id": "ondernemingsraad",
+      "plain": "çalışan temsilcileri kurulu: personel adına yönetimle konuşan bir çalışan grubu."
+    },
+    {
+      "id": "deeltijd",
+      "plain": "yarı zamanlı: tam bir çalışma haftasından daha az saat çalışmak."
+    },
+    {
+      "id": "toeslag",
+      "plain": "devlet katkısı: geliriniz düşükken devletin masraflarınıza katkısı."
+    },
+    {
+      "id": "digid",
+      "plain": "DigiD: devlete giriş için kişisel hesabınız."
+    },
+    {
+      "id": "bsn",
+      "plain": "vatandaşlık hizmet numarası (BSN): devletteki kişisel numaranız."
+    },
+    {
+      "id": "leerplicht",
+      "plain": "zorunlu eğitim: 5 ile 16 yaş arasındaki çocukların okula gitme yükümlülüğü."
+    },
+    {
+      "id": "startkwalificatie",
+      "plain": "başlangıç yeterliliği: havo, vwo veya mbo 2. düzey ya da daha yüksek bir diploma."
+    },
+    {
+      "id": "diplomawaardering",
+      "plain": "diploma değerlendirmesi: yabancı bir diplomanın Hollanda'da ne değerinde olduğunu araştırmak."
+    },
+    {
+      "id": "omgangsvormen",
+      "plain": "görgü kuralları: insanların birbirleriyle ilişki kurma biçimleri."
+    },
+    {
+      "id": "geregistreerd-partnerschap",
+      "plain": "kayıtlı partnerlik: belediyede yapılan ve evliliğe çok benzeyen resmî bir birliktelik."
+    },
+    {
+      "id": "samenlevingscontract",
+      "plain": "birlikte yaşama sözleşmesi: evlenmeden birlikte yaşayan insanlar arasındaki anlaşmaları içeren bir sözleşme."
+    },
+    {
+      "id": "herdenken",
+      "plain": "anmak: ölmüş insanları veya önemli bir olayı birlikte hatırlamak."
+    },
+    {
+      "id": "kraambezoek",
+      "plain": "doğum ziyareti: yeni doğmuş bir bebeği görmek için yapılan ziyaret."
+    },
+    {
+      "id": "condoleren",
+      "plain": "başsağlığı dilemek: biri vefat ettiğinde üzüntünüzü paylaştığınızı göstermek."
+    },
+    {
+      "id": "vrijwilligerswerk",
+      "plain": "gönüllü çalışma: başkalarına yardım etmek için para almadan yaptığınız iş."
+    },
+    {
+      "id": "vereniging",
+      "plain": "dernek: aynı hobisi veya amacı olan insanların kulübü."
+    },
+    {
+      "id": "statushouder",
+      "plain": "oturum izni almış mülteci: mülteci olarak oturum izni almış biri."
+    },
+    {
+      "id": "huurcontract",
+      "plain": "kira sözleşmesi: kiracı ile ev sahibi arasındaki anlaşmaları içeren sözleşme."
+    },
+    {
+      "id": "verhuurder",
+      "plain": "ev sahibi: evi size kiraya veren mal sahibi."
+    },
+    {
+      "id": "borg",
+      "plain": "depozito: önceden ödediğiniz ve evi temiz ve sağlam bıraktığınızda geri aldığınız para."
+    },
+    {
+      "id": "huurcommissie",
+      "plain": "Kira Komisyonu: kira veya bakım konusunda kiracı ile ev sahibi arasındaki anlaşmazlıkta yardım eden bir kuruluş."
+    },
+    {
+      "id": "juridisch-loket",
+      "plain": "Hukuki Danışma Bürosu: ücretsiz hukuki tavsiye veren bir kuruluş."
+    },
+    {
+      "id": "woningcorporatie",
+      "plain": "sosyal konut kuruluşu: sosyal kiralık evleri kiraya veren bir kuruluş."
+    },
+    {
+      "id": "sociale-huurwoning",
+      "plain": "sosyal kiralık ev: daha düşük gelirli insanlar için, kirasının bir üst sınırı olan kiralık ev."
+    },
+    {
+      "id": "vrije-sector",
+      "plain": "serbest piyasa: normal ev sahiplerinden, kira üst sınırı olmayan kiralık evler."
+    },
+    {
+      "id": "makelaar",
+      "plain": "emlakçı: ev satın almada, satmada veya kiralamada yardım eden kişi."
+    },
+    {
+      "id": "meterstand",
+      "plain": "sayaç değeri: ne kadar elektrik, gaz veya su kullandığınızı gösteren sayaçtaki sayı."
+    },
+    {
+      "id": "termijnbedrag",
+      "plain": "aylık taksit: enerji için her ay önceden ödediğiniz tutar."
+    },
+    {
+      "id": "opzegvergoeding",
+      "plain": "fesih ücreti: sabit bir sözleşmeyi erken bitirirseniz ödediğiniz para."
+    },
+    {
+      "id": "gft",
+      "plain": "sebze, meyve ve bahçe atığı."
+    },
+    {
+      "id": "pmd",
+      "plain": "plastik ve metal ambalajlar ile içecek kartonları."
+    },
+    {
+      "id": "restafval",
+      "plain": "diğer çöp: her şeyi ayırdıktan sonra geriye kalan çöp."
+    },
+    {
+      "id": "praktijkondersteuner",
+      "plain": "aile hekimi yardımcısı (POH): aile hekimi muayenehanesinde uzun süren ve ruhsal şikâyetlerde de yardım eden bir sağlık çalışanı."
+    },
+    {
+      "id": "beroepsgeheim",
+      "plain": "tıbbi sır saklama yükümlülüğü: bir doktorun ona anlattıklarınızı gizli tutma yükümlülüğü."
+    },
+    {
+      "id": "verwijsbrief",
+      "plain": "sevk mektubu: aile hekiminden, onunla bir uzmana gidebildiğiniz mektup."
+    },
+    {
+      "id": "specialist",
+      "plain": "uzman doktor: hastanede tek bir hastalık türü veya vücudun tek bir bölümü için bir doktor."
+    },
+    {
+      "id": "recept",
+      "plain": "reçete: eczaneden ilaç aldığınız, doktordan bir kâğıt veya mesaj."
+    },
+    {
+      "id": "drogist",
+      "plain": "drogist: bakım ürünleri ve reçetesiz ilaçlar satan bir dükkân."
+    },
+    {
+      "id": "verloskundige",
+      "plain": "ebe: hamile kadınları kontrol eden ve doğumda yardım eden bir sağlık çalışanı."
+    },
+    {
+      "id": "kraamzorg",
+      "plain": "lohusa bakımı: doğumdan sonra evde anne ve bebek için yardım."
+    },
+    {
+      "id": "consultatiebureau",
+      "plain": "çocuk sağlığı merkezi: bebeklerin ve küçük çocukların büyümesinin ve gelişiminin takip edildiği ücretsiz bir yer."
+    },
+    {
+      "id": "huisartsenpost",
+      "plain": "nöbetçi aile hekimi: akşam, gece ve hafta sonu acil durumlar için aile hekimi."
+    },
+    {
+      "id": "spoedeisende-hulp",
+      "plain": "acil servis: hastanenin ciddi acil durumlar için bölümü."
+    },
+    {
+      "id": "basisverzekering",
+      "plain": "temel sigorta: temel paketteki bakım için zorunlu sağlık sigortası."
+    },
+    {
+      "id": "aanvullende-verzekering",
+      "plain": "ek sigorta: isteğe bağlı ek bir sağlık sigortası."
+    },
+    {
+      "id": "eigen-risico",
+      "plain": "kendi payı: temel paketteki bakım için her yıl önce kendinizin ödediği tutar."
+    },
+    {
+      "id": "eigen-bijdrage",
+      "plain": "kişisel katkı: bazı bakımların masraflarının her zaman kendinizin ödediği bir kısmı."
+    },
+    {
+      "id": "wmo",
+      "plain": "Wmo: evinizde yaşamaya devam edebilmeniz için belediyeden yardımla ilgili yasa ve gişe."
+    },
+    {
+      "id": "wijkteam",
+      "plain": "mahalle ekibi: bakım, para ve diğer sorunlarda yardım eden belediye ekibi."
+    },
+    {
+      "id": "machtigen",
+      "plain": "yetkilendirmek: başka birine sizin için bir işi halletme izni vermek."
+    },
+    {
+      "id": "nibud",
+      "plain": "Nibud: para hakkında açıklamalar ve ipuçları veren bağımsız bir enstitü."
+    },
+    {
+      "id": "voedselbank",
+      "plain": "gıda bankası: az parası olan insanlara ücretsiz yiyecek veren bir kuruluş."
+    },
+    {
+      "id": "ggd",
+      "plain": "GGD: bölgenin sağlık dairesi, örneğin aşılar için."
+    },
+    {
+      "id": "cjg",
+      "plain": "Gençlik ve Aile Merkezi: çocuk yetiştirme ve çocukların gelişimiyle ilgili sorular için bir yer."
+    },
+    {
+      "id": "brp",
+      "plain": "Kişiler Temel Kaydı (BRP): belediyenin bütün sakinlerin bilgilerini içeren listesi."
+    },
+    {
+      "id": "ozb",
+      "plain": "emlak vergisi (ozb): belediyenin evler ve binalar üzerinden aldığı vergi."
+    },
+    {
+      "id": "afvalstoffenheffing",
+      "plain": "çöp ücreti: çöplerin toplanması için belediyeye ödediğiniz para."
+    },
+    {
+      "id": "ind",
+      "plain": "IND: oturum izinleri ve vatandaşlığa geçiş için Göç ve Vatandaşlık Dairesi."
+    },
+    {
+      "id": "naturalisatie",
+      "plain": "vatandaşlığa geçiş: Hollanda vatandaşı olmak."
+    },
+    {
+      "id": "brutoloon",
+      "plain": "brüt ücret: vergi ve primler kesilmeden önceki ücretiniz."
+    },
+    {
+      "id": "nettoloon",
+      "plain": "net ücret: gerçekten hesabınıza gelen ücret."
+    },
+    {
+      "id": "jaaropgave",
+      "plain": "yıllık döküm: bütün bir yıl boyunca ücretinizin ve kesilen verginin özeti."
+    },
+    {
+      "id": "kinderbijslag",
+      "plain": "çocuk parası: velilere çocukların masrafları için SVB'den gelen para."
+    },
+    {
+      "id": "aangifte-politie",
+      "plain": "şikâyet, beyan (aangifte): polise veya Vergi Dairesine ne olduğunu resmî olarak bildirmek."
+    },
+    {
+      "id": "bezwaar",
+      "plain": "itiraz etmek: devletin bir kararına katılmadığınızı bildirmek."
+    },
+    {
+      "id": "ombudsman",
+      "plain": "Ulusal Ombudsman: devletle ilgili şikâyetler için bağımsız bir kurum."
+    },
+    {
+      "id": "rechtsbijstand",
+      "plain": "devlet destekli hukuki yardım: masrafının bir kısmını devletin ödediği avukat yardımı."
+    },
+    {
+      "id": "aansprakelijkheidsverzekering",
+      "plain": "kişisel sorumluluk sigortası: yanlışlıkla başkasına verdiğiniz zararı ödeyen sigorta."
+    },
+    {
+      "id": "wa-verzekering",
+      "plain": "zorunlu mali sorumluluk sigortası: arabanız veya küçük motosikletiniz için başkalarına verilen zarara karşı zorunlu sigorta."
+    },
+    {
+      "id": "opstalverzekering",
+      "plain": "bina sigortası: evin kendisine verilen zarar için sigorta."
+    },
+    {
+      "id": "staatshoofd",
+      "plain": "devlet başkanı: bir ülkenin en yüksek temsilcisi; Hollanda'da kral."
+    },
+    {
+      "id": "parlement",
+      "plain": "parlamento: Temsilciler Meclisi ve Senato birlikte."
+    },
+    {
+      "id": "tweede-kamer",
+      "plain": "Temsilciler Meclisi: parlamentonun vatandaşların doğrudan seçtiği bölümü."
+    },
+    {
+      "id": "eerste-kamer",
+      "plain": "Senato: parlamentonun yasaları bir kez daha kontrol eden bölümü."
+    },
+    {
+      "id": "minister-president",
+      "plain": "başbakan: bakanların lideri, premier de denir."
+    },
+    {
+      "id": "wetsvoorstel",
+      "plain": "yasa tasarısı: yeni bir yasa için bir plan."
+    },
+    {
+      "id": "rechtsstaat",
+      "plain": "hukuk devleti: herkesin, devletin de, yasaya uymak zorunda olduğu bir ülke."
+    },
+    {
+      "id": "trias-politica",
+      "plain": "kuvvetler ayrılığı: gücün yasama, yürütme ve yargı arasında bölünmesi."
+    },
+    {
+      "id": "hoger-beroep",
+      "plain": "istinaf: bir davayı daha yüksek bir mahkemede yeniden görülmesini sağlamak."
+    },
+    {
+      "id": "kiesrecht",
+      "plain": "seçim hakkı: oy verme ve seçilme hakkı."
+    },
+    {
+      "id": "gemeenteraad",
+      "plain": "belediye meclisi: belediyenin planları ve kuralları hakkında karar veren seçilmiş üyeler."
+    },
+    {
+      "id": "waterschap",
+      "plain": "su kurulu: setlerden ve temiz sudan sorumlu bir devlet kurumu."
+    },
+    {
+      "id": "grondwet",
+      "plain": "Anayasa: temel hakları içeren, Hollanda'nın en önemli yasası."
+    },
+    {
+      "id": "levensovertuiging",
+      "plain": "dünya görüşü: dinli veya dinsiz, hayatta inandığınız veya önemli bulduğunuz şey."
+    },
+    {
+      "id": "persoonsgegevens",
+      "plain": "kişisel bilgiler: adınız, adresiniz ve doğum tarihiniz gibi sizinle ilgili bilgiler."
+    },
+    {
+      "id": "veilig-thuis",
+      "plain": "Veilig Thuis: ev içi şiddet ve çocuk istismarı için danışma ve ihbar merkezi."
+    },
+    {
+      "id": "huwelijksdwang",
+      "plain": "zorla evlendirme: birini evlenmeye zorlamak."
+    },
+    {
+      "id": "donorregister",
+      "plain": "Bağışçı Kaydı: ölümünüzden sonra organlarınızı bağışlamak isteyip istemediğinizin yazdığı kayıt."
+    },
+    {
+      "id": "kinderopvang",
+      "plain": "çocuk bakımı: veliler çalışırken veya okurken çocuklara bakılması."
+    },
+    {
+      "id": "bso",
+      "plain": "okul dışı bakım: okul saatleri öncesinde ve sonrasında okul çağındaki çocuklara bakılması."
+    },
+    {
+      "id": "vve",
+      "plain": "okul öncesi eğitim: küçük çocuklar için, özellikle Felemenkçe konusunda ek yardım."
+    },
+    {
+      "id": "schooladvies",
+      "plain": "okul tavsiyesi: 8. sınıfta hangi ortaokulun uygun olduğuna dair tavsiye."
+    },
+    {
+      "id": "vmbo",
+      "plain": "vmbo: mbo'ya hazırlayan ortaokul."
+    },
+    {
+      "id": "havo",
+      "plain": "havo: 5 yıllık ortaokul, hbo'ya hazırlık."
+    },
+    {
+      "id": "vwo",
+      "plain": "vwo: 6 yıllık ortaokul, üniversiteye hazırlık."
+    },
+    {
+      "id": "mbo",
+      "plain": "mbo: orta mesleki eğitim, bir meslek için eğitim."
+    },
+    {
+      "id": "hbo",
+      "plain": "hbo: yüksek mesleki eğitim."
+    },
+    {
+      "id": "speciaal-onderwijs",
+      "plain": "özel eğitim: ek desteğe ihtiyacı olan çocuklar için eğitim."
+    },
+    {
+      "id": "bijzondere-school",
+      "plain": "özel okul: bir inanca veya eğitim anlayışına dayalı ders veren okul."
+    },
+    {
+      "id": "openbare-school",
+      "plain": "devlet okulu: herkes için, bir inanca dayalı olmayan okul."
+    },
+    {
+      "id": "kwalificatieplicht",
+      "plain": "yeterlilik edinme zorunluluğu: henüz başlangıç yeterliliğiniz yoksa 18 yaşına kadar okula gitme yükümlülüğü."
+    },
+    {
+      "id": "ouderbijdrage",
+      "plain": "veli katkısı: velilerin ek etkinlikler için okula verdiği gönüllü para."
+    },
+    {
+      "id": "ondertoezichtstelling",
+      "plain": "gözetim tedbiri: velilerin çocuk yetiştirmede zorunlu olarak yardım aldığı bir hâkim tedbiri."
+    },
+    {
+      "id": "duo",
+      "plain": "DUO: diğerlerinin yanında öğrenim kredisini düzenleyen Eğitim Uygulama Dairesi."
+    },
+    {
+      "id": "studiefinanciering",
+      "plain": "öğrenim kredisi: mbo, hbo veya üniversite öğrencileri için DUO'dan gelen para."
+    },
+    {
+      "id": "voc",
+      "plain": "VOC: Birleşik Doğu Hindistan Şirketi, on yedinci yüzyıldan büyük bir ticaret şirketi."
+    },
+    {
+      "id": "kolonie",
+      "plain": "sömürge: başka bir kıtada, bir ülkenin yönettiği bölge."
+    },
+    {
+      "id": "plantage",
+      "plain": "plantasyon: örneğin şeker veya kahve için büyük bir tarım işletmesi."
+    },
+    {
+      "id": "keti-koti",
+      "plain": "Keti Koti: 1 Temmuz'da köleliğin kaldırılmasının anıldığı ve kutlandığı bayram."
+    },
+    {
+      "id": "polder",
+      "plain": "polder: eskiden su olan ve setlerle kuru tutulan alçak arazi."
+    },
+    {
+      "id": "deltawerken",
+      "plain": "Delta Projesi: güneybatıda ülkeyi denize karşı koruyan barajlar ve seddeler."
+    },
+    {
+      "id": "wilhelmus",
+      "plain": "Wilhelmus: Hollanda'nın milli marşı."
+    },
+    {
+      "id": "holocaust",
+      "plain": "Holokost: Nazilerin yaklaşık altı milyon Yahudiyi öldürmesi."
+    },
+    {
+      "id": "bezetting",
+      "plain": "işgal: başka bir ülke Hollanda'da güç sahibiydi."
+    },
+    {
+      "id": "gastarbeider",
+      "plain": "misafir işçi: çalışmak için Hollanda'ya getirilen yabancı bir işçi."
+    },
+    {
+      "id": "navo",
+      "plain": "NATO (NAVO): güvenlik için Avrupa ve Kuzey Amerika ülkelerinin iş birliği."
+    },
+    {
+      "id": "zelfbeschikking",
+      "plain": "kendi kaderini tayin: kendi hayatınız ve bedeniniz hakkında kendinizin karar verebilmesi."
+    },
+    {
+      "id": "euthanasie",
+      "plain": "ötanazi: bir doktorun ağır hasta bir hastanın kendi isteği üzerine ölmesine yardım etmesi."
+    },
+    {
+      "id": "provincie",
+      "plain": "eyalet: Hollanda'nın kendi yönetimi olan on iki büyük bölümünden biri."
+    },
+    {
+      "id": "inchecken",
+      "plain": "giriş ve çıkış yapmak: yolculuğun başında ve sonunda kartınızı direğe veya okuyucuya tutmak."
+    },
+    {
+      "id": "streekvervoer",
+      "plain": "bölgesel ulaşım: bir bölgedeki otobüsler ve diğer toplu taşıma."
+    }
+  ]
+}

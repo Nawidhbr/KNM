@@ -1,0 +1,25 @@
+{
+  "slug": "schoolsysteem",
+  "title": "Hollanda okul sistemi",
+  "summary": "Çocuk bakımı ve ilkokuldan vmbo, havo, vwo ve ötesine: Hollanda'da eğitim nasıl yapılanmıştır.",
+  "sections": [
+    {
+      "heading": "0'dan 12 yaşa",
+      "paragraphs": [
+        "4 yaşından küçük çocuklar çocuk bakımına (kinderopvang) gidebilir; dil geriliği olan küçük çocuklar okul öncesi eğitim alabilir. Çocukların çoğu dört yaşında, 8 sınıfı (groep) olan ilkokula gider. 8. sınıfta bir okul tavsiyesi (schooladvies) alırlar."
+      ]
+    },
+    {
+      "heading": "İlkokuldan sonra",
+      "paragraphs": [
+        "Orta öğretimde uygulamalı eğitim (praktijkonderwijs), vmbo, havo ve vwo vardır. Sonra örneğin mbo, hbo veya üniversite gelir. Ek desteğe ihtiyacı olan öğrenciler için özel eğitim (speciaal onderwijs) vardır."
+      ]
+    },
+    {
+      "heading": "Devlet okulu ve özel okul",
+      "paragraphs": [
+        "Eğitim özgürlüğü vardır. Devlet okulları (openbaar) herkese açıktır ve bir dine dayalı ders vermez. Özel okullar (bijzonder) bir din, dünya görüşü veya eğitim anlayışına dayalı ders verir. Devlet ikisini de finanse eder."
+      ]
+    }
+  ]
+}

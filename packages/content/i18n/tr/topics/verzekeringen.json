@@ -1,0 +1,19 @@
+{
+  "slug": "verzekeringen",
+  "title": "Hangi sigortalara ihtiyacınız var?",
+  "summary": "Bazı sigortalar zorunludur, bazıları akıllıcadır. Genel bir bakış.",
+  "sections": [
+    {
+      "heading": "Zorunlu",
+      "paragraphs": [
+        "Sağlık sigortası zorunludur. Arabanız, motosikletiniz veya küçük motosikletiniz (brommer) mi var? O zaman başkalarına verdiğiniz zararı ödeyen bir zorunlu mali sorumluluk sigortanız (WA-verzekering) olmalıdır."
+      ]
+    },
+    {
+      "heading": "Akıllıca",
+      "paragraphs": [
+        "Kişisel sorumluluk sigortası (aansprakelijkheidsverzekering) zorunlu değildir, ama çok akıllıcadır: sizin veya çocuklarınızın yanlışlıkla başkasına verdiği zararı öder. İpotekli bir eviniz mi var? O zaman ipotek veren kurum genellikle bir bina sigortası (opstalverzekering) ister."
+      ]
+    }
+  ]
+}

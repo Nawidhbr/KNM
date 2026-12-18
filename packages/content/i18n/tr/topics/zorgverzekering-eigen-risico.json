@@ -1,0 +1,21 @@
+{
+  "slug": "zorgverzekering-eigen-risico",
+  "title": "Sağlık sigortası ve kendi payı",
+  "summary": "Sağlık sigortası zorunludur. Temel pakette ne var, kendi payı (eigen risico) nedir ve ne zaman sigorta değiştirebilirsiniz?",
+  "sections": [
+    {
+      "heading": "Zorunlu",
+      "paragraphs": [
+        "Hollanda'da yaşayan veya çalışan herkesin bir sağlık sigortası olmalıdır. Sağlık sigortası şirketinizi kendiniz seçersiniz ve her yıl değiştirebilirsiniz.",
+        "Temel paket (basispakket) herkes için aynıdır. İçinde diğerlerinin yanında aile hekimi bakımı, evde hemşirelik, hamilelik ve doğum bakımı ve ruh sağlığı hizmetleri vardır. Bunun yanında isteğe bağlı olarak ek sigorta yaptırabilirsiniz."
+      ]
+    },
+    {
+      "heading": "Kendi payı ve kişisel katkı",
+      "paragraphs": [
+        "Kendi payı (eigen risico), temel paketteki bazı bakımlar için önce kendinizin ödediği yıllık bir tutardır. Aile hekimine gitmek kendi payınızdan düşmez. Kendi payını taksitle ödeyebilirsiniz.",
+        "18 yaşına kadar çocuklar için diş hekimi ve fizyoterapi temel paketin içindedir. Yetişkinler bunun için ek sigorta yaptırabilir."
+      ]
+    }
+  ]
+}

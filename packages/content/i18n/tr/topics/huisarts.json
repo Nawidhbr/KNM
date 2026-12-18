@@ -1,0 +1,27 @@
+{
+  "slug": "huisarts",
+  "title": "Aile hekimi ve aile hekimi yardımcısı",
+  "summary": "Aile hekimi (huisarts), sağlık şikâyetlerinde, ruhsal şikâyetlerde de ilk başvuracağınız kişidir. Böyle işler.",
+  "sections": [
+    {
+      "heading": "İlk başvuru yeri",
+      "paragraphs": [
+        "Hasta mısınız veya sağlığınızla ilgili bir sorunuz mu var? O zaman önce aile hekimine gidersiniz. Aile hekiminizi kendiniz seçersiniz, genellikle oturduğunuz yere yakın, ve oraya kaydolursunuz.",
+        "Randevu için muayenehaneyi ararsınız veya çevrimiçi randevu alırsınız."
+      ]
+    },
+    {
+      "heading": "Aile hekimi yardımcısı",
+      "paragraphs": [
+        "Birçok aile hekiminin yanında bir aile hekimi yardımcısı (praktijkondersteuner, POH) çalışır. POH'a örneğin uzun süren şikâyetler ve ruhsal şikâyetler için başvurabilirsiniz."
+      ]
+    },
+    {
+      "heading": "Sevk, tercüman ve gizlilik",
+      "paragraphs": [
+        "Uzman bakıma mı ihtiyacınız var? O zaman aile hekimi sizi sevk eder, örneğin hastaneye veya bir psikoloğa.",
+        "Bir tercüman kullanma hakkınız vardır. Aile hekimiyle veya POH ile konuştuğunuz her şey tıbbi sır saklama yükümlülüğü kapsamındadır."
+      ]
+    }
+  ]
+}

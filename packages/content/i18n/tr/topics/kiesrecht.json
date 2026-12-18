@@ -1,0 +1,19 @@
+{
+  "slug": "kiesrecht",
+  "title": "Seçim hakkı ve seçimler",
+  "summary": "Kim oy verebilir, hangi seçimlerde ve Hollandalı olmayan biri olarak belediye meclisi için oy verebilir misiniz?",
+  "sections": [
+    {
+      "heading": "Aktif ve pasif seçim hakkı",
+      "paragraphs": [
+        "Aktif seçim hakkı oy verme hakkıdır; pasif seçim hakkı seçilme hakkıdır. 18 yaş ve üstü Hollandalıların seçim hakkı vardır."
+      ]
+    },
+    {
+      "heading": "Hangi seçimler?",
+      "paragraphs": [
+        "Belediye meclisi, eyalet meclisi (Provinciale Staten), su kurulları (waterschappen), Temsilciler Meclisi (Tweede Kamer) ve Avrupa Parlamentosu için seçimler vardır. Hollandalı olmayan biri olarak en az beş yıldır kesintisiz ve yasal olarak Hollanda'da mı yaşıyorsunuz? O zaman belediye meclisi için oy verebilirsiniz."
+      ]
+    }
+  ]
+}

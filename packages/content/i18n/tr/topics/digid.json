@@ -1,0 +1,27 @@
+{
+  "slug": "digid",
+  "title": "DigiD",
+  "summary": "DigiD ile devlete, sağlık sigortası şirketinize ve diğer kurumlara güvenle giriş yaparsınız. Onu böyle güvenle kullanırsınız.",
+  "sections": [
+    {
+      "heading": "DigiD nedir?",
+      "paragraphs": [
+        "DigiD sizin dijital kimliğinizdir. Onunla devletin web sitelerine giriş yaparsınız, örneğin Vergi Dairesi (Belastingdienst), belediye, DUO ve sağlık sigortası şirketiniz.",
+        "Hollanda'da devletle iletişimin çoğu internet üzerinden olur. Bu yüzden DigiD'ye neredeyse her zaman ihtiyacınız olur, sağlık hizmeti veya devlet katkısı (toeslagen) için başvururken de."
+      ]
+    },
+    {
+      "heading": "Güvenli kullanım",
+      "paragraphs": [
+        "DigiD'niz kişiseldir. Şifrenizi veya kodunuzu asla başkasına vermeyin; ne aileden birine ne de devletten olduğunu söyleyen birine.",
+        "Vatandaşlık hizmet numaranızı (BSN) yalnızca ona ihtiyacı olan kurumlarla paylaşın. Tercihen DigiD uygulamasını kullanın."
+      ]
+    },
+    {
+      "heading": "Yardım",
+      "paragraphs": [
+        "Yapamıyor musunuz? Birçok kütüphanede bir Dijital Devlet Bilgi Noktası (Informatiepunt Digitale Overheid) vardır. Orada DigiD ve dijital işlerde size ücretsiz yardım ederler."
+      ]
+    }
+  ]
+}

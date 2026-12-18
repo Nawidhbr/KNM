@@ -1,0 +1,25 @@
+{
+  "slug": "toeslagen",
+  "title": "Devlet katkıları ve çocuk parası",
+  "summary": "Sağlık sigortası katkısı, kira katkısı ve çocuk bakımı katkısına Dienst Toeslagen'den başvurursunuz; çocuk parasına SVB'den.",
+  "sections": [
+    {
+      "heading": "Hangi devlet katkıları var?",
+      "paragraphs": [
+        "Düşük gelirle masraflarınıza bir katkı alabilirsiniz: sağlık sigortası için sağlık sigortası katkısı (zorgtoeslag), kira için kira katkısı (huurtoeslag) ve çocuk bakımı için çocuk bakımı katkısı (kinderopvangtoeslag). Hakkınız varsa bunlara Vergi Dairesinin Dienst Toeslagen bölümünden başvurursunuz."
+      ]
+    },
+    {
+      "heading": "Değişiklikleri bildirmek",
+      "paragraphs": [
+        "Geliriniz mi değişiyor? O zaman bunu zamanında bildirin. Yoksa belki fazla katkı alırsınız ve daha sonra parayı geri ödemeniz gerekir."
+      ]
+    },
+    {
+      "heading": "Çocuk parası",
+      "paragraphs": [
+        "Çocuk parası (kinderbijslag), çocuklarınızın masraflarına bir katkıdır. Ona Sosyal Sigortalar Bankasından (Sociale Verzekeringsbank, SVB) başvurursunuz."
+      ]
+    }
+  ]
+}

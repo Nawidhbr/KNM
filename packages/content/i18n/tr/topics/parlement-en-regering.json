@@ -1,0 +1,28 @@
+{
+  "slug": "parlement-en-regering",
+  "title": "Kral, parlamento ve hükümet",
+  "summary": "Hollanda, bir kralı olan demokratik bir hukuk devletidir. Parlamento, hükümet ve hâkimler nasıl birlikte çalışır.",
+  "sections": [
+    {
+      "heading": "Kral ve parlamento",
+      "paragraphs": [
+        "Hollanda bir krallıktır. Kral Willem-Alexander'dır. Daha çok törensel bir görevi vardır.",
+        "Parlamentonun adı Staten-Generaal'dir (Genel Meclis) ve iki meclisten oluşur: Temsilciler Meclisi (Tweede Kamer, 150 üye) ve Senato (Eerste Kamer, 75 üye). Hükümetle birlikte yasaları yaparlar."
+      ]
+    },
+    {
+      "heading": "Hükümet",
+      "paragraphs": [
+        "Seçimlerden sonra siyasi partiler bir hükümet kurar. Bakanlar hükümetin bir parçasıdır. Başbakan (minister-president) bakanlara liderlik eder.",
+        "Sınav için başbakanın adını bilmeniz gerekir. Bu ad her yeni hükümetten sonra değişir: bu yüzden şu anda kim olduğuna rijksoverheid.nl sitesinden bakın."
+      ]
+    },
+    {
+      "heading": "Üç kuvvet",
+      "paragraphs": [
+        "Güç üç kuvvete bölünmüştür: yasama kuvveti (yasa yapmak), yürütme kuvveti (yasaları uygulamak) ve yargı kuvveti (hüküm vermek). Bir hâkimin kararını kabul etmeniz gerekir, ama istinafa (hoger beroep) gidebilirsiniz.",
+        "Hollanda'nın üç yönetim katmanı vardır: merkezî devlet (het Rijk), eyaletler ve belediyeler."
+      ]
+    }
+  ]
+}

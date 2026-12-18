@@ -1,0 +1,19 @@
+{
+  "slug": "openbaar-vervoer",
+  "title": "Toplu taşımayla seyahat",
+  "summary": "Yolculuğunuzu planlayın, giriş ve çıkış yapın: trenle, otobüsle, tramvayla ve metroyla böyle seyahat edersiniz.",
+  "sections": [
+    {
+      "heading": "Yolculuğunuzu planlamak",
+      "paragraphs": [
+        "9292 veya ulaşım şirketinin uygulaması gibi bir yolculuk planlayıcısıyla saat kaçta yola çıktığınızı, nerede aktarma yaptığınızı ve yolculuğun ne kadar tuttuğunu görürsünüz."
+      ]
+    },
+    {
+      "heading": "Giriş ve çıkış yapmak",
+      "paragraphs": [
+        "Yolculuğunuzun başında giriş, sonunda çıkış yaparsınız; banka kartınızla, kredi kartınızla, telefonunuzla veya bir OV kartıyla. Banka kartıyla yolculuğun parası hesabınızdan çekilir. Sık seyahat ediyorsanız bir abonelik daha ucuz olabilir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "knm-examen",
+  "title": "KNM sınavı: böyle işler",
+  "summary": "Hollanda Toplumu Bilgisi sınavı: neyin sınandığı, sınavın nasıl yapıldığı ve nasıl kaydolduğunuz.",
+  "sections": [
+    {
+      "heading": "KNM nedir?",
+      "paragraphs": [
+        "KNM, Kennis van de Nederlandse Maatschappij, yani 'Hollanda Toplumu Bilgisi' demektir. Uyum sürecindeki çoğu kişi için uyum sınavının (inburgeringsexamen) zorunlu bir parçasıdır.",
+        "Sınav, Hollanda'da topluma katılmak için bilmeniz gerekenleri ölçer: çalışma, konut, sağlık, eğitim, kurumlar, tarih ve hukuk devleti hakkında."
+      ]
+    },
+    {
+      "heading": "Sınav nasıl yapılır?",
+      "paragraphs": [
+        "Sınava bilgisayarda, DUO'nun bir sınav merkezinde girersiniz. 45 dakikanız vardır. Sorular resimli çoktan seçmeli sorulardır, sade Felemenkçe ile (A2 düzeyi).",
+        "1 Temmuz 2025'ten beri sınav yeni öğrenme hedeflerine (eindtermen) dayanır. Bunlar sekiz konuya ayrılmıştır. Ağırlık bilgidedir: Hollanda'nın nasıl işlediğini bilmek."
+      ]
+    },
+    {
+      "heading": "Kayıt, ücret ve sonuç",
+      "paragraphs": [
+        "Kaydı inburgeren.nl sitesindeki Mijn Inburgering üzerinden yaparsınız. Sınavın ücreti 50 avrodur (2026). 2021 Uyum Yasası kapsamındaki bazı iltica statüsü sahiplerinin ücretsiz deneme hakları vardır.",
+        "Sonucu sekiz hafta içinde alırsınız. Zamanında kaydolun: bazen bir yer için haftalarca beklemeniz gerekir."
+      ]
+    }
+  ]
+}
