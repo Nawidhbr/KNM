@@ -7,7 +7,7 @@ import { expect, test } from "@playwright/test";
 test("the staff page lists a plan and a presentation for every theme and part", async ({ page }) => {
   await page.goto("/nl/staff/");
   await expect(page.locator('a[href^="/nl/staff/knm/"][href$="/present/"]')).toHaveCount(8);
-  await expect(page.locator('a[href^="/nl/staff/wegwijs/"][href$="/present/"]')).toHaveCount(10);
+  await expect(page.locator('a[href^="/nl/staff/wegwijs/"][href$="/present/"]')).toHaveCount(11);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
 });
 

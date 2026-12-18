@@ -1,0 +1,1072 @@
+{
+  "id": "vrije-tijd",
+  "n": 11,
+  "title": {
+    "nl": "Vrije tijd",
+    "en": "Free time",
+    "fa-af": "اوقات فراغت"
+  },
+  "lead": {
+    "nl": "Lid worden van de bibliotheek en een sportclub, op visite gaan bij de buren en vrijwilligerswerk doen.",
+    "en": "Joining the library and a sports club, visiting the neighbours and doing volunteer work.",
+    "fa-af": "عضو شدن در کتابخانه و یک کلپ ورزشی، مهمانی رفتن نزد همسایه‌ها و کار داوطلبانه."
+  },
+  "situations": [
+    {
+      "n": 1,
+      "title": {
+        "nl": "In de bibliotheek",
+        "en": "At the library",
+        "fa-af": "در کتابخانه"
+      },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt lid worden van de bibliotheek en boeken lenen.",
+        "en": "You can join the library and borrow books.",
+        "fa-af": "می‌توانید عضو کتابخانه شوید و کتاب امانت بگیرید."
+      },
+      "picture": "book",
+      "speakers": [
+        {
+          "nl": "Medewerker bibliotheek",
+          "en": "Library employee",
+          "fa-af": "کارمند کتابخانه"
+        },
+        {
+          "nl": "Hamid",
+          "en": "Hamid",
+          "fa-af": "حمید"
+        }
+      ],
+      "words": [
+        {
+          "nl": "de bibliotheek",
+          "en": "the library",
+          "fa-af": "کتابخانه"
+        },
+        {
+          "nl": "lid worden",
+          "en": "to become a member",
+          "fa-af": "عضو شدن"
+        },
+        {
+          "nl": "de pas",
+          "en": "the card",
+          "fa-af": "کارت"
+        },
+        {
+          "nl": "lenen",
+          "en": "to borrow",
+          "fa-af": "امانت گرفتن"
+        },
+        {
+          "nl": "terugbrengen",
+          "en": "to bring back",
+          "fa-af": "پس آوردن"
+        },
+        {
+          "nl": "gratis",
+          "en": "free",
+          "fa-af": "مجانی"
+        },
+        {
+          "nl": "de cursus",
+          "en": "the course",
+          "fa-af": "کورس"
+        },
+        {
+          "nl": "drie weken",
+          "en": "three weeks",
+          "fa-af": "سه هفته"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 1,
+          "text": {
+            "nl": "Goedemorgen. Ik wil graag lid worden.",
+            "en": "Good morning. I'd like to become a member.",
+            "fa-af": "صبح بخیر. می‌خواهم عضو شوم."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Goedemorgen. Mag ik uw identiteitsbewijs zien?",
+            "en": "Good morning. May I see your proof of identity?",
+            "fa-af": "صبح بخیر. می‌توانم سند هویت شما را ببینم؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Ja, alstublieft. Mijn kinderen willen ook lid worden.",
+            "en": "Yes, here you are. My children want to join too.",
+            "fa-af": "بلی، بفرمایید. اطفالم هم می‌خواهند عضو شوند."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Dat is goed. Voor kinderen is het gratis.",
+            "en": "That's fine. For children it's free.",
+            "fa-af": "خوب است. برای اطفال مجانی است."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Hoe lang mag ik een boek houden?",
+            "en": "How long may I keep a book?",
+            "fa-af": "یک کتاب را چقدر می‌توانم نگه دارم؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Drie weken. Daarna brengt u het terug, of u verlengt het in de app.",
+            "en": "Three weeks. After that you bring it back, or you extend it in the app.",
+            "fa-af": "سه هفته. بعد آن را پس می‌آورید، یا در اپلیکیشن تمدید می‌کنید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Heeft u ook boeken in makkelijk Nederlands?",
+            "en": "Do you also have books in easy Dutch?",
+            "fa-af": "آیا کتاب‌هایی به هالندی ساده هم دارید؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Ja, daar bij het raam. En op dinsdag is er een taalcafé. Dan oefent u gratis Nederlands.",
+            "en": "Yes, over there by the window. And on Tuesday there's a language café. Then you practise Dutch for free.",
+            "fa-af": "بلی، آنجا کنار کلکین. و روز سه‌شنبه یک کافۀ زبان است. آنجا مجانی هالندی تمرین می‌کنید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Wat leuk! Dank u wel.",
+            "en": "How nice! Thank you.",
+            "fa-af": "چه خوب! تشکر."
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Ik wil graag lid worden.",
+          "en": "I'd like to become a member.",
+          "fa-af": "می‌خواهم عضو شوم."
+        },
+        {
+          "nl": "Hoe lang mag ik dit boek houden?",
+          "en": "How long may I keep this book?",
+          "fa-af": "این کتاب را چقدر می‌توانم نگه دارم؟"
+        },
+        {
+          "nl": "Heeft u boeken in makkelijk Nederlands?",
+          "en": "Do you have books in easy Dutch?",
+          "fa-af": "کتاب‌هایی به هالندی ساده دارید؟"
+        },
+        {
+          "nl": "Waar kan ik Nederlands oefenen?",
+          "en": "Where can I practise Dutch?",
+          "fa-af": "کجا می‌توانم هالندی تمرین کنم؟"
+        }
+      ],
+      "tip": {
+        "nl": "In de bibliotheek leen je boeken, ook in makkelijk Nederlands en soms in je eigen taal. Kinderen zijn bij de meeste bibliotheken gratis lid. In veel bibliotheken is een Taalhuis of een taalcafé: daar oefen je gratis Nederlands. Je kunt er ook hulp krijgen met de computer en met DigiD.",
+        "en": "At the library you borrow books, also in easy Dutch and sometimes in your own language. At most libraries children are members for free. Many libraries have a Taalhuis or a language café: there you practise Dutch for free. You can also get help there with the computer and with DigiD.",
+        "fa-af": "در کتابخانه کتاب امانت می‌گیرید، به هالندی ساده هم و گاهی به زبان خودتان. در بیشتر کتابخانه‌ها اطفال مجانی عضو هستند. در بسیاری از کتابخانه‌ها یک خانۀ زبان (Taalhuis) یا کافۀ زبان هست: آنجا مجانی هالندی تمرین می‌کنید. آنجا در کار با کمپیوتر و DigiD هم کمک می‌گیرید."
+      },
+      "knm": ["instanties-1"],
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-1-1",
+          "prompt": {
+            "nl": "Je wilt boeken lenen. Wat zeg je bij de balie?",
+            "en": "You want to borrow books. What do you say at the desk?",
+            "fa-af": "می‌خواهید کتاب امانت بگیرید. نزد میز چه می‌گویید؟"
+          },
+          "options": {
+            "nl": [
+              "Ik wil graag lid worden.",
+              "Ik wil graag betalen.",
+              "Ik wil graag een kamer."
+            ],
+            "en": [
+              "Ik wil graag lid worden. (I'd like to become a member.)",
+              "Ik wil graag betalen. (I'd like to pay.)",
+              "Ik wil graag een kamer. (I'd like a room.)"
+            ],
+            "fa-af": [
+              "Ik wil graag lid worden. (می‌خواهم عضو شوم.)",
+              "Ik wil graag betalen. (می‌خواهم پول بدهم.)",
+              "Ik wil graag een kamer. (یک اتاق می‌خواهم.)"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Om boeken te lenen word je eerst lid van de bibliotheek.",
+            "en": "To borrow books you first become a member of the library.",
+            "fa-af": "برای امانت گرفتن کتاب، اول عضو کتابخانه می‌شوید."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-2",
+          "prompt": {
+            "nl": "Wat betekent \"lenen\"?",
+            "en": "What does \"lenen\" mean?",
+            "fa-af": "«lenen» یعنی چه؟"
+          },
+          "options": {
+            "nl": [
+              "Iets een tijdje gebruiken en daarna terugbrengen.",
+              "Iets kopen.",
+              "Iets weggooien."
+            ],
+            "en": [
+              "Using something for a while and then bringing it back.",
+              "Buying something.",
+              "Throwing something away."
+            ],
+            "fa-af": [
+              "چیزی را مدتی استفاده کردن و بعد پس آوردن.",
+              "چیزی را خریدن.",
+              "چیزی را دور انداختن."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Een boek dat je leent, breng je terug of verleng je.",
+            "en": "A book you borrow, you bring back or extend.",
+            "fa-af": "کتابی را که امانت می‌گیرید، پس می‌آورید یا تمدید می‌کنید."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-3",
+          "prompt": {
+            "nl": "Waar kun je in veel bibliotheken gratis Nederlands oefenen?",
+            "en": "Where can you practise Dutch for free at many libraries?",
+            "fa-af": "در بسیاری از کتابخانه‌ها کجا می‌توانید مجانی هالندی تمرین کنید؟"
+          },
+          "options": {
+            "nl": [
+              "In het Taalhuis of het taalcafé.",
+              "Bij de kassa van de supermarkt.",
+              "Bij de huisarts."
+            ],
+            "en": [
+              "At the Taalhuis or the language café.",
+              "At the supermarket checkout.",
+              "At the GP."
+            ],
+            "fa-af": [
+              "در خانۀ زبان (Taalhuis) یا کافۀ زبان.",
+              "نزد صندوق سوپرمارکیت.",
+              "نزد داکتر خانوادگی."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Veel bibliotheken hebben een Taalhuis of taalcafé, met vrijwilligers die met je oefenen.",
+            "en": "Many libraries have a Taalhuis or language café, with volunteers who practise with you.",
+            "fa-af": "بسیاری از کتابخانه‌ها خانۀ زبان یا کافۀ زبان دارند، با داوطلبانی که با شما تمرین می‌کنند."
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": {
+        "nl": "Bij de sportclub",
+        "en": "At the sports club",
+        "fa-af": "در کلپ ورزشی"
+      },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt je kind aanmelden bij een sportclub en vragen wat het kost.",
+        "en": "You can sign your child up at a sports club and ask what it costs.",
+        "fa-af": "می‌توانید فرزندتان را در یک کلپ ورزشی ثبت‌نام کنید و بپرسید چند است."
+      },
+      "picture": "people",
+      "speakers": [
+        {
+          "nl": "Trainer",
+          "en": "Coach",
+          "fa-af": "مربی"
+        },
+        {
+          "nl": "Fatima",
+          "en": "Fatima",
+          "fa-af": "فاطمه"
+        }
+      ],
+      "words": [
+        {
+          "nl": "de sportclub",
+          "en": "the sports club",
+          "fa-af": "کلپ ورزشی"
+        },
+        {
+          "nl": "de vereniging",
+          "en": "the club, the association",
+          "fa-af": "انجمن"
+        },
+        {
+          "nl": "de training",
+          "en": "the training session",
+          "fa-af": "تمرین"
+        },
+        {
+          "nl": "de contributie",
+          "en": "the membership fee",
+          "fa-af": "حق عضویت"
+        },
+        {
+          "nl": "aanmelden",
+          "en": "to sign up",
+          "fa-af": "ثبت‌نام کردن"
+        },
+        {
+          "nl": "proberen",
+          "en": "to try",
+          "fa-af": "امتحان کردن"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "the match",
+          "fa-af": "مسابقه"
+        },
+        {
+          "nl": "helpen",
+          "en": "to help",
+          "fa-af": "کمک کردن"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 1,
+          "text": {
+            "nl": "Hallo. Mijn zoon wil graag voetballen. Kan hij lid worden?",
+            "en": "Hello. My son would like to play football. Can he become a member?",
+            "fa-af": "سلام. پسرم می‌خواهد فوتبال بازی کند. می‌تواند عضو شود؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Natuurlijk. Hoe oud is hij?",
+            "en": "Of course. How old is he?",
+            "fa-af": "البته. چند سال دارد؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Hij is negen.",
+            "en": "He's nine.",
+            "fa-af": "نه سال دارد."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Hij mag eerst twee keer gratis meetrainen. Dan weet hij of hij het leuk vindt.",
+            "en": "He may train along for free twice first. Then he'll know whether he likes it.",
+            "fa-af": "اول دو بار مجانی در تمرین شرکت می‌کند. بعد می‌داند که آیا آن را دوست دارد."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Wanneer zijn de trainingen?",
+            "en": "When are the training sessions?",
+            "fa-af": "تمرین‌ها چه وقت است؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Op woensdag om vier uur. Op zaterdag speelt hij een wedstrijd.",
+            "en": "On Wednesday at four. On Saturday he plays a match.",
+            "fa-af": "روز چهارشنبه ساعت چهار. روز شنبه یک مسابقه بازی می‌کند."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Hoeveel is de contributie?",
+            "en": "How much is the membership fee?",
+            "fa-af": "حق عضویت چند است؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Dat staat op de website. Kunt u het niet betalen? Vraag dan bij de gemeente. Die helpt vaak.",
+            "en": "It's on the website. Can't you afford it? Then ask the municipality. They often help.",
+            "fa-af": "روی ویب‌سایت نوشته است. اگر نمی‌توانید بپردازید، از شاروالی بپرسید. شاروالی اکثراً کمک می‌کند."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "En ouders helpen ook mee, bijvoorbeeld met rijden naar een wedstrijd.",
+            "en": "And parents help out too, for example by driving to a match.",
+            "fa-af": "و والدین هم کمک می‌کنند، مثلاً با رساندن اطفال به مسابقه."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Dat wil ik graag doen. Tot woensdag!",
+            "en": "I'd be happy to do that. See you Wednesday!",
+            "fa-af": "این کار را با خوشی می‌کنم. تا چهارشنبه!"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Mijn kind wil graag lid worden.",
+          "en": "My child would like to become a member.",
+          "fa-af": "فرزندم می‌خواهد عضو شود."
+        },
+        {
+          "nl": "Wanneer zijn de trainingen?",
+          "en": "When are the training sessions?",
+          "fa-af": "تمرین‌ها چه وقت است؟"
+        },
+        {
+          "nl": "Hoeveel kost het?",
+          "en": "How much does it cost?",
+          "fa-af": "چند است؟"
+        },
+        {
+          "nl": "Kan ik ergens helpen?",
+          "en": "Can I help with anything?",
+          "fa-af": "می‌توانم جایی کمک کنم؟"
+        }
+      ],
+      "tip": {
+        "nl": "Een sportclub is een vereniging. Leden betalen contributie, en veel werk wordt gedaan door vrijwilligers, ook door ouders: rijden naar wedstrijden, helpen in de kantine of de was doen. Vaak mag je eerst gratis meetrainen. Is sport te duur? Vraag bij je gemeente: veel gemeenten helpen met de kosten van sport voor kinderen, bijvoorbeeld via het Jeugdfonds Sport & Cultuur.",
+        "en": "A sports club is an association. Members pay a fee, and much of the work is done by volunteers, parents too: driving to matches, helping in the canteen or doing the washing. Often you may train along for free first. Is sport too expensive? Ask your municipality: many municipalities help with the cost of sport for children, for example through the Jeugdfonds Sport & Cultuur.",
+        "fa-af": "یک کلپ ورزشی یک انجمن (vereniging) است. اعضا حق عضویت می‌پردازند، و بسیاری از کارها را داوطلبان انجام می‌دهند، والدین هم: رساندن اطفال به مسابقه، کمک در کانتین یا شستن لباس‌ها. اکثراً اول اجازه دارید مجانی در تمرین شرکت کنید. ورزش زیاد گران است؟ از شاروالی بپرسید: بسیاری از شاروالی‌ها در هزینۀ ورزش اطفال کمک می‌کنند، مثلاً از راه صندوق جوانان برای ورزش و فرهنگ (Jeugdfonds Sport & Cultuur)."
+      },
+      "knm": ["omgangsvormen-5"],
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-2-1",
+          "prompt": {
+            "nl": "Wat is contributie?",
+            "en": "What is \"contributie\"?",
+            "fa-af": "«contributie» چیست؟"
+          },
+          "options": {
+            "nl": [
+              "Het geld dat leden van een club betalen.",
+              "Een prijs die je wint.",
+              "Een training."
+            ],
+            "en": [
+              "The money members of a club pay.",
+              "A prize you win.",
+              "A training session."
+            ],
+            "fa-af": [
+              "پولی که اعضای یک کلپ می‌پردازند.",
+              "جایزه‌ای که می‌برید.",
+              "یک تمرین."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Leden van een vereniging betalen contributie, meestal per jaar of per maand.",
+            "en": "Members of an association pay a fee, usually per year or per month.",
+            "fa-af": "اعضای یک انجمن حق عضویت می‌پردازند، معمولاً سالانه یا ماهانه."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-2",
+          "prompt": {
+            "nl": "Je wilt weten wanneer je kind kan sporten. Wat vraag je?",
+            "en": "You want to know when your child can do sport. What do you ask?",
+            "fa-af": "می‌خواهید بدانید فرزندتان چه وقت می‌تواند ورزش کند. چه می‌پرسید؟"
+          },
+          "options": {
+            "nl": [
+              "Wanneer zijn de trainingen?",
+              "Waar is het station?",
+              "Hoe heet u?"
+            ],
+            "en": [
+              "Wanneer zijn de trainingen? (When are the training sessions?)",
+              "Waar is het station? (Where is the station?)",
+              "Hoe heet u? (What is your name?)"
+            ],
+            "fa-af": [
+              "Wanneer zijn de trainingen? (تمرین‌ها چه وقت است؟)",
+              "Waar is het station? (ایستگاه کجاست؟)",
+              "Hoe heet u? (نام شما چیست؟)"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Met deze vraag hoor je op welke dagen en tijden je kind traint.",
+            "en": "With this question you hear on which days and at which times your child trains.",
+            "fa-af": "با این پرسش می‌شنوید که فرزندتان در کدام روزها و ساعت‌ها تمرین می‌کند."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-3",
+          "prompt": {
+            "nl": "Sport is te duur voor je gezin. Wat kun je doen?",
+            "en": "Sport is too expensive for your family. What can you do?",
+            "fa-af": "ورزش برای خانوادۀ شما زیاد گران است. چه می‌توانید بکنید؟"
+          },
+          "options": {
+            "nl": [
+              "Bij de gemeente vragen naar hulp.",
+              "Niet betalen en toch gaan.",
+              "Niets: sport is alleen voor rijke mensen."
+            ],
+            "en": [
+              "Ask the municipality for help.",
+              "Not pay and go anyway.",
+              "Nothing: sport is only for rich people."
+            ],
+            "fa-af": [
+              "از شاروالی کمک بخواهم.",
+              "پول ندهم و باز هم بروم.",
+              "هیچ: ورزش تنها برای مردم پولدار است."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Veel gemeenten helpen met de kosten van sport voor kinderen.",
+            "en": "Many municipalities help with the cost of sport for children.",
+            "fa-af": "بسیاری از شاروالی‌ها در هزینۀ ورزش اطفال کمک می‌کنند."
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": {
+        "nl": "Op visite",
+        "en": "Visiting",
+        "fa-af": "مهمانی"
+      },
+      "level": "A1",
+      "goal": {
+        "nl": "Je kunt een uitnodiging aannemen, een tijd afspreken en zeggen wat je wel en niet drinkt.",
+        "en": "You can accept an invitation, agree on a time and say what you do and don't drink.",
+        "fa-af": "می‌توانید یک دعوت را بپذیرید، وقت تعیین کنید و بگویید چه می‌نوشید و چه نمی‌نوشید."
+      },
+      "picture": "home",
+      "speakers": [
+        {
+          "nl": "Buurman Peter",
+          "en": "Peter, the neighbour",
+          "fa-af": "پیتر، همسایه"
+        },
+        {
+          "nl": "Amina",
+          "en": "Amina",
+          "fa-af": "آمنه"
+        }
+      ],
+      "words": [
+        {
+          "nl": "op visite gaan",
+          "en": "to go visiting",
+          "fa-af": "به مهمانی رفتن"
+        },
+        {
+          "nl": "de uitnodiging",
+          "en": "the invitation",
+          "fa-af": "دعوت"
+        },
+        {
+          "nl": "de buurman",
+          "en": "the neighbour (man)",
+          "fa-af": "همسایه (مرد)"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "the neighbour (woman)",
+          "fa-af": "همسایه (زن)"
+        },
+        {
+          "nl": "koffie",
+          "en": "coffee",
+          "fa-af": "قهوه"
+        },
+        {
+          "nl": "thee",
+          "en": "tea",
+          "fa-af": "چای"
+        },
+        {
+          "nl": "gezellig",
+          "en": "nice, cosy",
+          "fa-af": "خوش و صمیمی"
+        },
+        {
+          "nl": "op tijd",
+          "en": "on time",
+          "fa-af": "سر وقت"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 0,
+          "text": {
+            "nl": "Hoi Amina! Heb je zin om zaterdag koffie te komen drinken?",
+            "en": "Hi Amina! Would you like to come for coffee on Saturday?",
+            "fa-af": "سلام آمنه! دوست داری شنبه برای قهوه بیایی؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Graag! Hoe laat?",
+            "en": "I'd love to! What time?",
+            "fa-af": "با خوشی! ساعت چند؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Om drie uur. Is dat goed?",
+            "en": "At three. Is that all right?",
+            "fa-af": "ساعت سه. خوب است؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Ja, dat is goed. Ik drink geen koffie. Mag ik thee?",
+            "en": "Yes, that's fine. I don't drink coffee. May I have tea?",
+            "fa-af": "بلی، خوب است. من قهوه نمی‌نوشم. می‌توانم چای بنوشم؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Natuurlijk. Ik heb ook thee. Neem je je kinderen mee?",
+            "en": "Of course. I have tea too. Are you bringing your children?",
+            "fa-af": "البته. چای هم دارم. اطفالت را هم می‌آوری؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Mag dat?",
+            "en": "Is that all right?",
+            "fa-af": "اجازه است؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Ja, gezellig! Ik heb limonade voor ze.",
+            "en": "Yes, lovely! I have lemonade for them.",
+            "fa-af": "بلی، چه خوب! برایشان شربت دارم."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Dank je wel. Tot zaterdag om drie uur!",
+            "en": "Thank you. See you Saturday at three!",
+            "fa-af": "تشکر. تا شنبه ساعت سه!"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Graag! Hoe laat?",
+          "en": "I'd love to! What time?",
+          "fa-af": "با خوشی! ساعت چند؟"
+        },
+        {
+          "nl": "Ik drink geen koffie. Mag ik thee?",
+          "en": "I don't drink coffee. May I have tea?",
+          "fa-af": "قهوه نمی‌نوشم. می‌توانم چای بنوشم؟"
+        },
+        {
+          "nl": "Ik eet geen varkensvlees.",
+          "en": "I don't eat pork.",
+          "fa-af": "من گوشت خوک نمی‌خورم."
+        },
+        {
+          "nl": "Ik kom tien minuten later.",
+          "en": "I'll be ten minutes late.",
+          "fa-af": "ده دقیقه دیرتر می‌آیم."
+        }
+      ],
+      "tip": {
+        "nl": "In Nederland spreek je meestal eerst af voordat je op visite gaat, en je komt op de afgesproken tijd. Ben je later, stuur dan even een bericht. Je mag gewoon zeggen wat je niet eet of drinkt; dat is niet onbeleefd. Een bezoek is vaak kort: een uur of twee koffie of thee drinken en praten.",
+        "en": "In the Netherlands you usually make an arrangement before you go visiting, and you come at the agreed time. If you're late, send a quick message. You may simply say what you don't eat or drink; that isn't rude. A visit is often short: an hour or two of coffee or tea and talking.",
+        "fa-af": "در هالند معمولاً پیش از مهمانی رفتن اول وقت تعیین می‌کنید، و سر وقت تعیین‌شده می‌روید. اگر دیرتر می‌آیید، یک پیام کوتاه بفرستید. می‌توانید به آسانی بگویید چه چیزی نمی‌خورید یا نمی‌نوشید؛ این بی‌ادبی نیست. یک مهمانی اکثراً کوتاه است: یکی دو ساعت قهوه یا چای نوشیدن و صحبت کردن."
+      },
+      "knm": ["omgangsvormen-1", "omgangsvormen-2"],
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-3-1",
+          "prompt": {
+            "nl": "Je buurman vraagt: \"Heb je zin om zaterdag koffie te komen drinken?\" Wat zeg je?",
+            "en": "Your neighbour asks: \"Would you like to come for coffee on Saturday?\" What do you say?",
+            "fa-af": "همسایه می‌پرسد: «دوست داری شنبه برای قهوه بیایی؟» چه می‌گویید؟"
+          },
+          "options": {
+            "nl": ["Graag! Hoe laat?", "Ik ben ziek.", "Waar is de bushalte?"],
+            "en": [
+              "Graag! Hoe laat? (I'd love to! What time?)",
+              "Ik ben ziek. (I'm ill.)",
+              "Waar is de bushalte? (Where is the bus stop?)"
+            ],
+            "fa-af": [
+              "Graag! Hoe laat? (با خوشی! ساعت چند؟)",
+              "Ik ben ziek. (مریض هستم.)",
+              "Waar is de bushalte? (ایستگاه بس کجاست؟)"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Zo neem je de uitnodiging aan en vraag je meteen hoe laat je komt.",
+            "en": "This is how you accept the invitation and ask straight away what time to come.",
+            "fa-af": "این‌طور دعوت را می‌پذیرید و فوراً می‌پرسید ساعت چند بیایید."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-2",
+          "prompt": {
+            "nl": "Je drinkt geen koffie. Wat doe je?",
+            "en": "You don't drink coffee. What do you do?",
+            "fa-af": "قهوه نمی‌نوشید. چه می‌کنید؟"
+          },
+          "options": {
+            "nl": [
+              "Ik zeg het en vraag om iets anders.",
+              "Ik ga niet op visite.",
+              "Ik drink het toch, want nee zeggen is onbeleefd."
+            ],
+            "en": [
+              "I say so and ask for something else.",
+              "I don't go visiting.",
+              "I drink it anyway, because saying no is rude."
+            ],
+            "fa-af": [
+              "آن را می‌گویم و چیز دیگری می‌خواهم.",
+              "به مهمانی نمی‌روم.",
+              "باز هم می‌نوشم، چون نه گفتن بی‌ادبی است."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Je mag gewoon zeggen wat je niet drinkt of eet. Dat is niet onbeleefd.",
+            "en": "You may simply say what you don't drink or eat. That isn't rude.",
+            "fa-af": "می‌توانید به آسانی بگویید چه چیزی نمی‌نوشید یا نمی‌خورید. این بی‌ادبی نیست."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-3",
+          "prompt": {
+            "nl": "Je hebt om drie uur afgesproken, maar je bent later. Wat doe je?",
+            "en": "You agreed on three o'clock, but you'll be late. What do you do?",
+            "fa-af": "ساعت سه وقت گذاشته‌اید، ولی دیرتر می‌رسید. چه می‌کنید؟"
+          },
+          "options": {
+            "nl": [
+              "Ik stuur een bericht dat ik later kom.",
+              "Niets, dat maakt niet uit.",
+              "Ik kom de volgende dag."
+            ],
+            "en": [
+              "I send a message that I'll be late.",
+              "Nothing, it doesn't matter.",
+              "I come the next day."
+            ],
+            "fa-af": [
+              "پیامی می‌فرستم که دیرتر می‌آیم.",
+              "هیچ، مهم نیست.",
+              "روز بعد می‌آیم."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "In Nederland vinden mensen op tijd komen belangrijk. Laat het weten als je later bent.",
+            "en": "In the Netherlands people find being on time important. Let them know if you're late.",
+            "fa-af": "در هالند مردم سر وقت آمدن را مهم می‌دانند. اگر دیرتر می‌آیید، خبر بدهید."
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": {
+        "nl": "Vrijwilligerswerk",
+        "en": "Volunteer work",
+        "fa-af": "کار داوطلبانه"
+      },
+      "level": "A2",
+      "goal": {
+        "nl": "Je kunt vragen naar vrijwilligerswerk en vertellen wat je kunt en wanneer je tijd hebt.",
+        "en": "You can ask about volunteer work and say what you can do and when you have time.",
+        "fa-af": "می‌توانید دربارۀ کار داوطلبانه بپرسید و بگویید چه کاری از دستتان می‌آید و چه وقت فرصت دارید."
+      },
+      "picture": "homeheart",
+      "speakers": [
+        {
+          "nl": "Coördinator buurthuis",
+          "en": "Community centre coordinator",
+          "fa-af": "هماهنگ‌کنندۀ خانۀ محله"
+        },
+        {
+          "nl": "Karim",
+          "en": "Karim",
+          "fa-af": "کریم"
+        }
+      ],
+      "words": [
+        {
+          "nl": "het vrijwilligerswerk",
+          "en": "the volunteer work",
+          "fa-af": "کار داوطلبانه"
+        },
+        {
+          "nl": "de vrijwilliger",
+          "en": "the volunteer",
+          "fa-af": "داوطلب"
+        },
+        {
+          "nl": "het buurthuis",
+          "en": "the community centre",
+          "fa-af": "خانۀ محله"
+        },
+        {
+          "nl": "onbetaald",
+          "en": "unpaid",
+          "fa-af": "بدون مزد"
+        },
+        {
+          "nl": "koken",
+          "en": "to cook",
+          "fa-af": "آشپزی کردن"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "the experience",
+          "fa-af": "تجربه"
+        },
+        {
+          "nl": "per week",
+          "en": "per week",
+          "fa-af": "در هفته"
+        },
+        {
+          "nl": "melden",
+          "en": "to report, to let know",
+          "fa-af": "اطلاع دادن"
+        }
+      ],
+      "dialogue": [
+        {
+          "who": 1,
+          "text": {
+            "nl": "Goedemiddag. Ik wil graag vrijwilligerswerk doen.",
+            "en": "Good afternoon. I'd like to do volunteer work.",
+            "fa-af": "روز بخیر. می‌خواهم کار داوطلبانه کنم."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Wat leuk! Wat kunt u goed?",
+            "en": "How nice! What are you good at?",
+            "fa-af": "چه خوب! در چه کاری خوب هستید؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Ik kan goed koken. In mijn land werkte ik in een restaurant.",
+            "en": "I'm good at cooking. In my country I worked in a restaurant.",
+            "fa-af": "خوب آشپزی می‌کنم. در کشورم در یک رستورانت کار می‌کردم."
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Mooi. Op donderdag koken we samen voor mensen uit de buurt. Hoeveel tijd heeft u?",
+            "en": "Great. On Thursday we cook together for people from the neighbourhood. How much time do you have?",
+            "fa-af": "عالی. روز پنجشنبه با هم برای مردم محله آشپزی می‌کنیم. چقدر فرصت دارید؟"
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Eén middag per week. Krijg ik ervoor betaald?",
+            "en": "One afternoon a week. Do I get paid for it?",
+            "fa-af": "هفته‌ای یک بعد از ظهر. برای آن پول می‌گیرم؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Nee, het is onbetaald. Maar u leert mensen kennen en u spreekt veel Nederlands.",
+            "en": "No, it's unpaid. But you get to know people and you speak a lot of Dutch.",
+            "fa-af": "نخیر، بدون مزد است. ولی با مردم آشنا می‌شوید و زیاد هالندی صحبت می‌کنید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Ik heb een uitkering. Mag dat?",
+            "en": "I receive benefits. Is that allowed?",
+            "fa-af": "من کمک‌هزینه می‌گیرم. اجازه است؟"
+          }
+        },
+        {
+          "who": 0,
+          "text": {
+            "nl": "Meestal wel. Meld het wel even bij de gemeente of het UWV.",
+            "en": "Usually, yes. Do let the municipality or the UWV know.",
+            "fa-af": "معمولاً بلی. ولی به شاروالی یا UWV اطلاع دهید."
+          }
+        },
+        {
+          "who": 1,
+          "text": {
+            "nl": "Dat doe ik. Dan kom ik donderdag!",
+            "en": "I'll do that. Then I'll come on Thursday!",
+            "fa-af": "این کار را می‌کنم. پس پنجشنبه می‌آیم!"
+          }
+        }
+      ],
+      "phrases": [
+        {
+          "nl": "Ik wil graag vrijwilligerswerk doen.",
+          "en": "I'd like to do volunteer work.",
+          "fa-af": "می‌خواهم کار داوطلبانه کنم."
+        },
+        {
+          "nl": "Ik kan goed koken.",
+          "en": "I'm good at cooking.",
+          "fa-af": "خوب آشپزی می‌کنم."
+        },
+        {
+          "nl": "Ik heb één middag per week tijd.",
+          "en": "I have one afternoon a week.",
+          "fa-af": "هفته‌ای یک بعد از ظهر فرصت دارم."
+        },
+        {
+          "nl": "Wat moet ik doen?",
+          "en": "What do I have to do?",
+          "fa-af": "چه باید بکنم؟"
+        }
+      ],
+      "tip": {
+        "nl": "Vrijwilligerswerk is onbetaald werk voor anderen, bijvoorbeeld in een buurthuis, een sportclub, een school of de voedselbank. Je leert er mensen kennen, je oefent Nederlands en je doet ervaring op die je later kunt noemen als je werk zoekt. Heb je een uitkering? Dan mag je meestal vrijwilligerswerk doen, maar meld het bij de gemeente of het UWV. Vacatures voor vrijwilligers vind je bij het vrijwilligerspunt van je gemeente.",
+        "en": "Volunteer work is unpaid work for others, for example in a community centre, a sports club, a school or the food bank. You get to know people, practise Dutch and gain experience you can mention later when you look for work. Do you receive benefits? Then you may usually do volunteer work, but let the municipality or the UWV know. Vacancies for volunteers are found at your municipality's volunteer centre.",
+        "fa-af": "کار داوطلبانه کاری بدون مزد برای دیگران است، مثلاً در خانۀ محله، کلپ ورزشی، مکتب یا بانک غذا. با مردم آشنا می‌شوید، هالندی تمرین می‌کنید و تجربه‌ای پیدا می‌کنید که بعداً هنگام کاریابی می‌توانید از آن نام ببرید. کمک‌هزینه می‌گیرید؟ پس معمولاً اجازه دارید کار داوطلبانه کنید، ولی به شاروالی یا UWV اطلاع دهید. جاهای خالی کار داوطلبانه را در مرکز داوطلبان شاروالی خود پیدا می‌کنید."
+      },
+      "knm": ["omgangsvormen-5", "werk-en-inkomen-3"],
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-4-1",
+          "prompt": {
+            "nl": "Wat is vrijwilligerswerk?",
+            "en": "What is volunteer work?",
+            "fa-af": "کار داوطلبانه چیست؟"
+          },
+          "options": {
+            "nl": [
+              "Werk voor anderen waarvoor je niet betaald wordt.",
+              "Werk met een hoog loon.",
+              "Werk dat je moet doen van de rechter."
+            ],
+            "en": [
+              "Work for others that you don't get paid for.",
+              "Work with high pay.",
+              "Work a judge orders you to do."
+            ],
+            "fa-af": [
+              "کاری برای دیگران که برای آن مزد نمی‌گیرید.",
+              "کاری با معاش بالا.",
+              "کاری که قاضی شما را به آن مجبور می‌کند."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Vrijwilligers werken onbetaald, bijvoorbeeld in een buurthuis of bij een sportclub.",
+            "en": "Volunteers work unpaid, for example in a community centre or at a sports club.",
+            "fa-af": "داوطلبان بدون مزد کار می‌کنند، مثلاً در خانۀ محله یا در یک کلپ ورزشی."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-2",
+          "prompt": {
+            "nl": "Je wilt vertellen wat je goed kunt. Wat zeg je?",
+            "en": "You want to say what you're good at. What do you say?",
+            "fa-af": "می‌خواهید بگویید در چه کاری خوب هستید. چه می‌گویید؟"
+          },
+          "options": {
+            "nl": ["Ik kan goed koken.", "Ik heb honger.", "Ik ben moe."],
+            "en": [
+              "Ik kan goed koken. (I'm good at cooking.)",
+              "Ik heb honger. (I'm hungry.)",
+              "Ik ben moe. (I'm tired.)"
+            ],
+            "fa-af": [
+              "Ik kan goed koken. (خوب آشپزی می‌کنم.)",
+              "Ik heb honger. (گرسنه هستم.)",
+              "Ik ben moe. (خسته هستم.)"
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Met \"Ik kan goed …\" vertel je wat je goed kunt.",
+            "en": "With \"Ik kan goed …\" you say what you're good at.",
+            "fa-af": "با «Ik kan goed …» می‌گویید در چه کاری خوب هستید."
+          }
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-3",
+          "prompt": {
+            "nl": "Je hebt een uitkering en wilt vrijwilligerswerk doen. Wat doe je?",
+            "en": "You receive benefits and want to do volunteer work. What do you do?",
+            "fa-af": "کمک‌هزینه می‌گیرید و می‌خواهید کار داوطلبانه کنید. چه می‌کنید؟"
+          },
+          "options": {
+            "nl": [
+              "Ik meld het bij de gemeente of het UWV.",
+              "Ik zeg het tegen niemand.",
+              "Ik stop met mijn uitkering."
+            ],
+            "en": [
+              "I let the municipality or the UWV know.",
+              "I don't tell anyone.",
+              "I stop my benefits."
+            ],
+            "fa-af": [
+              "به شاروالی یا UWV اطلاع می‌دهم.",
+              "به هیچ کس نمی‌گویم.",
+              "کمک‌هزینه‌ام را قطع می‌کنم."
+            ]
+          },
+          "answer": 0,
+          "explanation": {
+            "nl": "Vrijwilligerswerk mag meestal, maar de gemeente of het UWV wil het weten.",
+            "en": "Volunteer work is usually allowed, but the municipality or the UWV wants to know.",
+            "fa-af": "کار داوطلبانه معمولاً مجاز است، ولی شاروالی یا UWV می‌خواهد از آن باخبر باشد."
+          }
+        }
+      ]
+    }
+  ]
+}
