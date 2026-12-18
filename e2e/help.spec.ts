@@ -150,3 +150,29 @@ test("Arabic is a second help language: on its own, right to left, and both can 
   await page.locator('.help-btn[data-help-switch="fa-af"]').click();
   await expect(page.locator("html")).toHaveAttribute("data-help", "ar fa-af");
 });
+
+test("Turkish: a help translation on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
+  await page.goto("/nl/study/wonen/1/");
+  await page.locator('.help-btn[data-help-switch="tr"]').click();
+  const fold = page.locator('.primer-body details.help-tr[data-help-lang="tr"]').first();
+  await expect(fold).toBeVisible();
+  await fold.locator("summary").click();
+  await expect(fold.locator(".help-text")).toHaveAttribute("lang", "tr");
+  await expect(fold.locator(".help-text")).toContainText("Oturum izni");
+
+  await page.goto("/tr/study/wonen/1/");
+  await expect(page.locator("html")).toHaveAttribute("lang", "tr");
+  await expect(page.locator("h1")).toContainText("İlk eviniz");
+  await expect(page.locator('.help-btn[data-help-switch="nl"]')).toBeVisible();
+  await page.goto("/tr/wegwijs/bank-en-telefoon/3/");
+  await expect(page.locator(".ww-dialogue")).toContainText("Ellen, mag ik je iets vragen?");
+  await expect(page.locator(".ww-dialogue")).toContainText("Bankamdan bir SMS aldım");
+  await page.goto("/tr/glossary/");
+  await expect(page.locator('#toeslag dt bdi[lang="nl"]')).toHaveText("toeslag");
+  await expect(page.locator("#toeslag dd")).toContainText("devlet katkısı");
+  await page.goto("/tr/organisations/privacy/");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/nl\/organisations\/privacy\/$/);
+  const sitemap = await (await request.get("/sitemap-0.xml")).text();
+  expect(sitemap).toContain("/tr/study/wonen/1/");
+  expect(sitemap).not.toContain("/tr/organisations/privacy/");
+});

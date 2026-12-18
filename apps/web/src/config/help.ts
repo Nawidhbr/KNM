@@ -6,7 +6,7 @@ import { LIVE_LOCALES } from "../i18n";
  * head-settings.js). The exam has none, like the real one.
  *
  * - On the Dutch pages: a translation, for learners who read Dutch with difficulty (content:
- *   packages/content/i18n/<code>/themes/): Dari and Arabic, and Tigrinya once its pages are built (live, or for review).
+ *   packages/content/i18n/<code>/themes/): Dari, Arabic and Turkish, and Tigrinya once its pages are built (live, or for review).
  * - On the pages of a translated language: the Dutch original, since the exam is in Dutch.
  */
 export interface Help {
@@ -26,6 +26,7 @@ export interface Help {
 
 const AR_NOTE = "امتحان KNM باللغة الهولندية، لذا اقرأ النص الهولندي واستعمل الترجمة للفهم فقط.";
 const TI_NOTE = "ፈተና KNM ብሆላንድኛ እዩ፡ ስለዚ ነቲ ሆላንድኛ ጽሑፍ ኣንብቡ፡ ነቲ ትርጉም ንምርዳእ ጥራይ ተጠቐሙሉ።";
+const TR_NOTE = "KNM sınavı Felemenkçedir; bu yüzden Felemenkçe metni okuyun ve çeviriyi yalnızca anlamak için kullanın.";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -43,6 +44,12 @@ export const HELP: Record<string, Help[]> = {
       noteLang: "ar", noteDir: "rtl",
     },
     {
+      code: "tr", lang: "tr", dir: "ltr", name: "Türkçe", label: "Turks",
+      note: `Türkçe yardım çevirisi: her bölümün altında «Türkçe»ye dokunun. Bu çeviri henüz incelenmedi. ${TR_NOTE}`,
+      noteChecked: `Türkçe yardım çevirisi, {by} tarafından incelendi. ${TR_NOTE}`,
+      noteLang: "tr", noteDir: "ltr",
+    },
+    {
       code: "ti", lang: "ti", dir: "ltr", name: "ትግርኛ", label: "Tigrinya",
       note: `ሓገዝ ትርጉም ብትግርኛ፡ ኣብ ትሕቲ ነፍሲ ወከፍ ክፋል «ትግርኛ» ጠውቑ። እዚ ትርጉም ገና ኣይተራእየን። ${TI_NOTE}`,
       noteChecked: `ሓገዝ ትርጉም ብትግርኛ፡ ብ{by} ተራእዩ። ${TI_NOTE}`,
@@ -55,6 +62,14 @@ export const HELP: Record<string, Help[]> = {
       note: "እቲ መበቆላዊ ሆላንድኛ ጽሑፍ፡ ኣብ ትሕቲ ነፍሲ ወከፍ ክፋል «Nederlands» ጠውቑ። ፈተና KNM ብሆላንድኛ እዩ፡ ስለዚ ሆላንድኛ ቃላት እውን ተመሃሩ።",
       noteChecked: "",
       noteLang: "ti", noteDir: "ltr",
+    },
+  ],
+  tr: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "Felemenkçe",
+      note: "Felemenkçe asıl metin: her bölümün altında «Nederlands»a dokunun. KNM sınavı Felemenkçedir, bu yüzden Felemenkçe kelimeleri de öğrenin.",
+      noteChecked: "",
+      noteLang: "tr", noteDir: "ltr",
     },
   ],
   ar: [

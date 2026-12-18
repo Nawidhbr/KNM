@@ -542,7 +542,7 @@
       },
       {
         "title": "Wegwijs: everyday Dutch",
-        "text": "{units} parts with {situations} situations: living in reception, the GP, school, work, the shop, the police and the municipality."
+        "text": "{units} parts with {situations} situations: living in reception, the GP, school, work, the shop, the bank, the police, the municipality and free time."
       },
       {
         "title": "Practising conversations",
@@ -550,7 +550,7 @@
       },
       {
         "title": "In their own language",
-        "text": "Everything in plain Dutch, with the translation beside it as help. English, Dari and Arabic now; Tigrinya and Turkish are in preparation."
+        "text": "Everything in plain Dutch, with the translation beside it as help. English, Dari, Arabic and Turkish now; Tigrinya is in preparation."
       },
       {
         "title": "For staff",
@@ -569,7 +569,7 @@
     "together": "Learning works better together. Housemates practise conversations with each other, and a group leader can do a situation with the whole group: first listen together, then the role play in pairs.",
     "accessTitle": "How residents get access",
     "access": [
-      "Every location gets its own QR code, on an A4 poster to put up, with the explanation in Dutch, English, Dari and Arabic.",
+      "Every location gets its own QR code, on an A4 poster to put up, with the explanation in Dutch, English, Dari, Arabic and Turkish.",
       "Residents scan the code with their phone, choose their language and have everything open straight away: no account, no name, no email address.",
       "As long as the licence runs, everything stays open. The app checks this by itself every week, and per location we see how often the code was opened."
     ],
@@ -715,7 +715,7 @@
     "privacy": "No account, no names, no email addresses. Progress stays on the device; per location we only count how often the code was opened.",
     "privacyTitle": "Privacy",
     "languagesTitle": "Languages",
-    "languages": "Simple Dutch, with a help translation in English, Dari and Arabic. Tigrinya and Turkish are in preparation.",
+    "languages": "Simple Dutch, with a help translation in English, Dari, Arabic and Turkish. Tigrinya is in preparation.",
     "contactTitle": "Want to know more or run a pilot?",
     "contact": "Email {email} or visit {site}.",
     "owner": "A product of AQLI."
