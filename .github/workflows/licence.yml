@@ -1,0 +1,41 @@
+# By hand only (Actions → Licence poster → Run workflow): the QR code, link and A4 poster of one location, made with
+# the production ACCESS_SECRET, so no one needs the secret on their own computer. The location must be in
+# api/_licences.js on main. The files come back as an artifact (kept 7 days): poster.pdf to print, qr.png, link.txt.
+# Needs the repository secret ACCESS_SECRET (Settings → Secrets and variables → Actions), the same value as in Vercel.
+name: Licence poster
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Location id from api/_licences.js (for example: demo)"
+        required: true
+        default: demo
+
+permissions:
+  contents: read
+
+jobs:
+  poster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Make the poster
+        env:
+          ACCESS_SECRET: ${{ secrets.ACCESS_SECRET }}
+          ID: ${{ inputs.id }}
+        run: |
+          if [ -z "$ACCESS_SECRET" ]; then echo "::error::Set the repository secret ACCESS_SECRET (the same value as in Vercel)."; exit 1; fi
+          npm run -s licence -- "$ID"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: licence-${{ inputs.id }}
+          path: out/licences/${{ inputs.id }}/
+          retention-days: 7

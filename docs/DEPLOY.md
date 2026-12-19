@@ -70,7 +70,9 @@ A prepared language whose translation a speaker still has to check can be shown 
 1. Add the location to `api/_licences.js`: an `id` (lower case, hyphens; it is printed in the QR code, so never change
    it), the organisation, the name residents know, and the licence period. Commit and push: the list is part of the
    deployed `/api/redeem`.
-2. Make the poster with the production secret: `ACCESS_SECRET=<the value in Vercel> npm run licence -- <id>`. It
+2. Make the poster with the production secret. Without a computer set up for it: GitHub → Actions → **Licence poster**
+   → Run workflow, with the location's id; the files come back as an artifact of the run (needs the repository secret
+   `ACCESS_SECRET`, the same value as in Vercel). Or locally: `ACCESS_SECRET=<the value in Vercel> npm run licence -- <id>`. It
    writes `out/licences/<id>/` (not committed): `poster.pdf` (A4, to print), `poster.png`, `qr.svg`, `qr.png` and
    `link.txt`. Scan the printed QR code once to check it opens the welcome with the location's name.
 3. To end a licence, set `until` to its last day and push; residents' access stops within about a month. To extend
