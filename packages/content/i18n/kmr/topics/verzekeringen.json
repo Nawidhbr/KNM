@@ -1,0 +1,19 @@
+{
+  "slug": "verzekeringen",
+  "title": "Kîjan sîgorte ji we re lazim in?",
+  "summary": "Hin sîgorte mecbûrî ne, hin aqilmendî ne. Nêrînek giştî.",
+  "sections": [
+    {
+      "heading": "Mecbûrî",
+      "paragraphs": [
+        "Sîgorteya tenduristiyê mecbûrî ye. Otomobîl, motor an mopeda we heye? Wê demê divê sîgorteya WA hebe, ku zirara li yên din dide."
+      ]
+    },
+    {
+      "heading": "Aqilmendî",
+      "paragraphs": [
+        "Sîgorteya berpirsiyariyê (aansprakelijkheidsverzekering) ne mecbûrî ye, lê pir aqilmendî ye: ew zirara ku hûn an zarokên we bi xeletî didin yên din dide. Xaniyekî we bi deyna xanî (hypotheek) heye? Wê demê deyndêr bi gelemperî sîgorteya avahiyê (opstalverzekering) dixwaze."
+      ]
+    }
+  ]
+}

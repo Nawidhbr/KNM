@@ -1,0 +1,532 @@
+{
+  "entries": [
+    {
+      "id": "vacature",
+      "plain": "cihê karê vala: karekî ku hîn kes jê re nehatiye girtin."
+    },
+    {
+      "id": "uitzendbureau",
+      "plain": "ajansa karê demkî: şîrketek ku li şîrketên din ji bo we li kar digere."
+    },
+    {
+      "id": "cao",
+      "plain": "peymana kolektîf a kar: lihevkirinên li ser meaş û kar ji bo hemû karkerên sektorekê."
+    },
+    {
+      "id": "uitkering",
+      "plain": "alîkariya diravî: pereyê dewletê dema ku (demkî) dahata we tune."
+    },
+    {
+      "id": "bijstand",
+      "plain": "alîkariya civakî: alîkariya şaredariyê ji bo kesê ku dahateke din tune."
+    },
+    {
+      "id": "ww",
+      "plain": "alîkariya bêkariyê (WW): alîkariya UWV dema ku hûn piştî karekî bêkar dibin."
+    },
+    {
+      "id": "uwv",
+      "plain": "UWV: dezgeha bêkarî, nexebitîn û lêgerîna karê."
+    },
+    {
+      "id": "arbeidsongeschikt",
+      "plain": "ji kar nekarîbûyî: ji ber nexweşî an seqetiyê nikarîn (bi tevahî) bixebitin."
+    },
+    {
+      "id": "kvk",
+      "plain": "Odeya Bazirganiyê (KVK): rêxistina ku hûn karsaziya xwe lê tomar dikin."
+    },
+    {
+      "id": "vertrouwenspersoon",
+      "plain": "kesê ewlehiyê: kesek li kar ku hûn dikarin bi ewlehî li ser pirsgirêkan pê re biaxivin."
+    },
+    {
+      "id": "vakbond",
+      "plain": "sendîka: rêxistinek ku ji bo karkeran radiweste."
+    },
+    {
+      "id": "ondernemingsraad",
+      "plain": "encumena karkeran: komeke karkeran ku bi navê personel bi rêveberiyê re diaxive."
+    },
+    {
+      "id": "deeltijd",
+      "plain": "nîv-demî: kêmtir saet ji hefteyeke karê tam xebitîn."
+    },
+    {
+      "id": "toeslag",
+      "plain": "alîkariya dewletê: beşdariya dewletê di lêçûnên we de dema dahata we kêm e."
+    },
+    {
+      "id": "digid",
+      "plain": "DigiD: têketina weya kesane ji bo dewletê."
+    },
+    {
+      "id": "bsn",
+      "plain": "hejmara xizmeta hemwelatî (BSN): hejmara weya kesane li cem dewletê."
+    },
+    {
+      "id": "leerplicht",
+      "plain": "mecbûriyeta xwendinê: erka zarokên 5 heta 16 salî ku biçin dibistanê."
+    },
+    {
+      "id": "startkwalificatie",
+      "plain": "bawernameya destpêkê: dîplomaya havo, vwo an mbo asta 2 an bilindtir."
+    },
+    {
+      "id": "diplomawaardering",
+      "plain": "nirxandina dîplomayê: lêkolîna ka dîplomayeke biyanî li Holandayê çi qîmet e."
+    },
+    {
+      "id": "omgangsvormen",
+      "plain": "edebên civakî: awayên ku mirov bi hev re tevdigerin."
+    },
+    {
+      "id": "geregistreerd-partnerschap",
+      "plain": "hevjîniya tomarkirî: girêdaneke fermî li şaredariyê, ku gelek dişibe zewacê."
+    },
+    {
+      "id": "samenlevingscontract",
+      "plain": "peymana jiyana hevbeş: peymanek bi lihevkirinan di navbera kesên ku bê zewac bi hev re dijîn."
+    },
+    {
+      "id": "herdenken",
+      "plain": "bîranîn: bi hev re bîranîna mirovên ku mirine an bûyereke girîng."
+    },
+    {
+      "id": "kraambezoek",
+      "plain": "serdana zayînê: serdanek ji bo dîtina pitikeke nûbûyî."
+    },
+    {
+      "id": "condoleren",
+      "plain": "serxweşî kirin: gotina ku hûn hevxem in dema kesek miriye."
+    },
+    {
+      "id": "vrijwilligerswerk",
+      "plain": "xebata dilxwazî: karê ku hûn bê pere dikin, ji bo alîkariya yên din."
+    },
+    {
+      "id": "vereniging",
+      "plain": "komele: klûbeke mirovên bi heman hobî an heman armancê."
+    },
+    {
+      "id": "statushouder",
+      "plain": "xwediyê destûra rûniştinê: kesê ku wek penaber destûra rûniştinê wergirtiye."
+    },
+    {
+      "id": "huurcontract",
+      "plain": "peymana kirê: peymana bi lihevkirinên di navbera kirêdar û xwediyê xanî de."
+    },
+    {
+      "id": "verhuurder",
+      "plain": "xwediyê xanî: xwediyê ku xanî bi kirê dide we."
+    },
+    {
+      "id": "borg",
+      "plain": "depozîto: pereyê ku hûn pêşî didin û dema xanî paqij dihêlin li we vedigere."
+    },
+    {
+      "id": "huurcommissie",
+      "plain": "Komîsyona Kirê: rêxistinek ku di nakokiya kirêdar û xwediyê xanî de li ser kirê an tamîrê alîkar e."
+    },
+    {
+      "id": "juridisch-loket",
+      "plain": "Juridisch Loket: rêxistinek ku belaş şîreta hiqûqî dide."
+    },
+    {
+      "id": "woningcorporatie",
+      "plain": "komeleya xaniyan: rêxistinek ku xaniyên kirê yên civakî bi kirê dide."
+    },
+    {
+      "id": "sociale-huurwoning",
+      "plain": "xaniyê kirê yê civakî: xaniyekî kirê bi kirêya herî zêde ya diyar, ji bo kesên bi dahata kêmtir."
+    },
+    {
+      "id": "vrije-sector",
+      "plain": "sektora azad: xaniyên kirê bê sînorê kirê, ji xwediyên xaniyan ên asayî."
+    },
+    {
+      "id": "makelaar",
+      "plain": "makler: kesek ku di kirîn, firotin an kirêkirina xaniyekî de alîkar e."
+    },
+    {
+      "id": "meterstand",
+      "plain": "hejmara sayacê: hejmara li ser sayacê ku nîşan dide we çiqas elektrîk, gaz an av bikar aniye."
+    },
+    {
+      "id": "termijnbedrag",
+      "plain": "pereya mehane: mîqdara ku hûn her meh pêşî ji bo enerjiyê didin."
+    },
+    {
+      "id": "opzegvergoeding",
+      "plain": "berdêla betalkirinê: pereyê ku hûn didin dema zûtir dev ji peymaneke sabit berdidin."
+    },
+    {
+      "id": "gft",
+      "plain": "gft: zibilê sebze, fêkî û baxçe."
+    },
+    {
+      "id": "pmd",
+      "plain": "pmd: pakêtên plastîk û metal û qutiyên vexwarinê."
+    },
+    {
+      "id": "restafval",
+      "plain": "zibilê mayî: zibilê ku dimîne piştî ku we her tişt cuda kir."
+    },
+    {
+      "id": "praktijkondersteuner",
+      "plain": "alîkarê bijîşk (POH): lênêrkerek li klînîka bijîşkê malbatê ku di gilîyên demdirêj û derûnî de jî alîkar e."
+    },
+    {
+      "id": "beroepsgeheim",
+      "plain": "nepeniya pîşeyî: erka bijîşk ku tiştê hûn dibêjin veşartî bihêle."
+    },
+    {
+      "id": "verwijsbrief",
+      "plain": "nameya şandinê: nameyek ji bijîşkê malbatê ku pê hûn dikarin biçin cem bijîşkekî pispor."
+    },
+    {
+      "id": "specialist",
+      "plain": "bijîşkê pispor: bijîşkek li nexweşxaneyê ji bo cureyek nexweşî an beşek ji laş."
+    },
+    {
+      "id": "recept",
+      "plain": "reçete: kaxez an peyamek ji bijîşk ku pê hûn dermanekî ji dermanxaneyê distînin."
+    },
+    {
+      "id": "drogist",
+      "plain": "firotgeha lênêrînê: firotgehek ji bo tiştên lênêrînê û dermanên bê reçete."
+    },
+    {
+      "id": "verloskundige",
+      "plain": "pêbiwan: lênêrkerek ku jinên ducanî kontrol dike û di zayînê de alîkar e."
+    },
+    {
+      "id": "kraamzorg",
+      "plain": "lênêrîna zayînê: alîkariya li malê piştî zayînê, ji bo dayik û pitikê."
+    },
+    {
+      "id": "consultatiebureau",
+      "plain": "navenda şopandina zarokan: cihekî belaş ku mezinbûn û pêşketina pitik û zarokên biçûk lê tê şopandin."
+    },
+    {
+      "id": "huisartsenpost",
+      "plain": "nobetxaneya bijîşkê malbatê: bijîşkê malbatê ji bo rewşên lezgîn êvarê, bi şev û di dawiya hefteyê de."
+    },
+    {
+      "id": "spoedeisende-hulp",
+      "plain": "beşa acîl: beşa nexweşxaneyê ji bo rewşên lezgîn ên giran."
+    },
+    {
+      "id": "basisverzekering",
+      "plain": "sîgorteya bingehîn: sîgorteya tenduristiyê ya mecbûrî ji bo lênêrîna pakêta bingehîn."
+    },
+    {
+      "id": "aanvullende-verzekering",
+      "plain": "sîgorteya zêde: sîgorteya tenduristiyê ya zêde ya bi dilxwazî."
+    },
+    {
+      "id": "eigen-risico",
+      "plain": "para xwe (eigen risico): mîqdara ku hûn salê pêşî bi xwe ji bo lênêrîna pakêta bingehîn didin."
+    },
+    {
+      "id": "eigen-bijdrage",
+      "plain": "beşdariya xwe: beşek ji lêçûnên hin lênêrînê ku hûn her tim bi xwe didin."
+    },
+    {
+      "id": "wmo",
+      "plain": "Wmo: qanûn û cihê alîkariya şaredariyê da ku hûn karibin li malê bimînin."
+    },
+    {
+      "id": "wijkteam",
+      "plain": "tîma taxê: tîmeke şaredariyê ku di lênêrîn, pere û pirsgirêkên din de alîkar e."
+    },
+    {
+      "id": "machtigen",
+      "plain": "wekîl kirin: destûrdana kesekî din ku tiştekî ji bo we amade bike."
+    },
+    {
+      "id": "nibud",
+      "plain": "Nibud: enstîtuyeke serbixwe ku li ser pere rave û şîretan dide."
+    },
+    {
+      "id": "voedselbank",
+      "plain": "banka xwarinê: rêxistinek ku belaş xwarinê dide kesên bi pereyê kêm."
+    },
+    {
+      "id": "ggd",
+      "plain": "GGD: xizmeta tenduristiyê ya herêmê, wek mînak ji bo derziyan."
+    },
+    {
+      "id": "cjg",
+      "plain": "CJG: cihekî ji bo pirsên li ser perwerdekirin û pêşketina zarokan."
+    },
+    {
+      "id": "brp",
+      "plain": "BRP: lîsteya şaredariyê bi agahiyên hemû niştecihan."
+    },
+    {
+      "id": "ozb",
+      "plain": "ozb: baca şaredariyê li ser xanî û avahiyan."
+    },
+    {
+      "id": "afvalstoffenheffing",
+      "plain": "xerca zibil: pereyê ku hûn ji bo hilgirtina zibil didin şaredariyê."
+    },
+    {
+      "id": "ind",
+      "plain": "IND: Dezgeha Koçberî û Hemwelatîbûnê, ji bo destûrên rûniştinê û hemwelatîbûnê."
+    },
+    {
+      "id": "naturalisatie",
+      "plain": "hemwelatîbûn: bûna holendî."
+    },
+    {
+      "id": "brutoloon",
+      "plain": "meaşê gişt: meaşê we berî ku bac û prîm jê bên birîn."
+    },
+    {
+      "id": "nettoloon",
+      "plain": "meaşê net: meaşê ku bi rastî dikeve hesabê we."
+    },
+    {
+      "id": "jaaropgave",
+      "plain": "kurteya salane: nêrînek li meaş û baca birî ya tevahiya salekê."
+    },
+    {
+      "id": "kinderbijslag",
+      "plain": "alîkariya zarokan: pereyê SVB ji bo dêûbavan, ji bo lêçûnên zarokan."
+    },
+    {
+      "id": "aangifte-politie",
+      "plain": "gilî kirin (aangifte): bi awayekî fermî ji polîs an Dezgeha Bacê re ragihandina tiştê ku qewimî."
+    },
+    {
+      "id": "bezwaar",
+      "plain": "îtiraz: ragihandina ku hûn bi biryareke dewletê re ne razî ne."
+    },
+    {
+      "id": "ombudsman",
+      "plain": "Ombudsman: dezgeheke serbixwe ji bo gilîyên li ser dewletê."
+    },
+    {
+      "id": "rechtsbijstand",
+      "plain": "alîkariya hiqûqî: alîkariya parêzerekî, beşek jê ji aliyê dewletê ve tê dayîn."
+    },
+    {
+      "id": "aansprakelijkheidsverzekering",
+      "plain": "sîgorteya berpirsiyariyê: sîgorteyek ku zirara ku hûn bi xeletî didin kesekî din dide."
+    },
+    {
+      "id": "wa-verzekering",
+      "plain": "sîgorteya WA: sîgorteya mecbûrî ji bo otomobîl an mopeda we ji bo zirara li yên din."
+    },
+    {
+      "id": "opstalverzekering",
+      "plain": "sîgorteya avahiyê: sîgorteyek ji bo zirara li xanî bi xwe."
+    },
+    {
+      "id": "staatshoofd",
+      "plain": "serokê dewletê: nûnerê herî bilind ê welatekî; li Holandayê padîşah."
+    },
+    {
+      "id": "parlement",
+      "plain": "parlamento: Meclîsa Duyem û Meclîsa Yekem bi hev re."
+    },
+    {
+      "id": "tweede-kamer",
+      "plain": "Meclîsa Duyem: beşa parlamentoyê ku hemwelatî rasterast hildibijêrin."
+    },
+    {
+      "id": "eerste-kamer",
+      "plain": "Meclîsa Yekem: beşa parlamentoyê ku qanûnan carekê din kontrol dike."
+    },
+    {
+      "id": "minister-president",
+      "plain": "serokwezîr: serokê wezîran, premier jî tê gotin."
+    },
+    {
+      "id": "wetsvoorstel",
+      "plain": "pêşnûmeya qanûnê: planek ji bo qanûneke nû."
+    },
+    {
+      "id": "rechtsstaat",
+      "plain": "dewleta hiqûqê: welatek ku divê her kes, dewlet jî, qanûnê bişopîne."
+    },
+    {
+      "id": "trias-politica",
+      "plain": "cudakirina desthilatan: parvekirina desthilatê li ser qanûndanîn, cîbicîkirin û dadweriyê."
+    },
+    {
+      "id": "hoger-beroep",
+      "plain": "îstînaf: dayîna dosyayekê ji dadgerekî bilindtir re ku ji nû ve binirxîne."
+    },
+    {
+      "id": "kiesrecht",
+      "plain": "mafê hilbijartinê: mafê dengdanê û hatina hilbijartinê."
+    },
+    {
+      "id": "gemeenteraad",
+      "plain": "meclîsa şaredariyê: endamên hilbijartî ku li ser plan û rêzikên şaredariyê biryarê didin."
+    },
+    {
+      "id": "waterschap",
+      "plain": "desteya avê: dezgeheke dewletê ku li bend û ava paqij xwedî derdikeve."
+    },
+    {
+      "id": "grondwet",
+      "plain": "Destûr: qanûna herî girîng a Holandayê, bi mafên bingehîn."
+    },
+    {
+      "id": "levensovertuiging",
+      "plain": "bawerî: tiştê ku hûn di jiyanê de bawer dikin an girîng dibînin, bi ol an bê ol."
+    },
+    {
+      "id": "persoonsgegevens",
+      "plain": "agahiyên kesane: agahiyên li ser we, wek nav, navnîşan û dîroka jidayikbûnê."
+    },
+    {
+      "id": "veilig-thuis",
+      "plain": "Veilig Thuis: cihê şîret û ragihandinê ji bo tundiya malê û îstîsmara zarokan."
+    },
+    {
+      "id": "huwelijksdwang",
+      "plain": "zewaca bi zorê: zorkirina kesekî ku bizewice."
+    },
+    {
+      "id": "donorregister",
+      "plain": "Tomara Bexşkeran: tomara ku tê de nivîsandî ye gelo hûn piştî mirina xwe dixwazin organan bidin."
+    },
+    {
+      "id": "kinderopvang",
+      "plain": "lênêrîna zarokan: lênêrîna zarokan dema dêûbav dixebitin an dixwînin."
+    },
+    {
+      "id": "bso",
+      "plain": "BSO: lênêrîna zarokên dibistanê berî û piştî demên dibistanê."
+    },
+    {
+      "id": "vve",
+      "plain": "vve: alîkariya zêde ji bo zarokên biçûk, bi taybetî bi zimanê holendî."
+    },
+    {
+      "id": "schooladvies",
+      "plain": "şîreta dibistanê: şîreta di pola 8an de ka kîjan dibistana navîn guncav e."
+    },
+    {
+      "id": "vmbo",
+      "plain": "vmbo: dibistana navîn a ku ji bo mbo amade dike."
+    },
+    {
+      "id": "havo",
+      "plain": "havo: dibistana navîn a 5 salan, amadekarî ji bo hbo."
+    },
+    {
+      "id": "vwo",
+      "plain": "vwo: dibistana navîn a 6 salan, amadekarî ji bo zanîngehê."
+    },
+    {
+      "id": "mbo",
+      "plain": "mbo: perwerdeyek ji bo pîşeyekê."
+    },
+    {
+      "id": "hbo",
+      "plain": "hbo: perwerdeya pîşeyî ya bilind."
+    },
+    {
+      "id": "speciaal-onderwijs",
+      "plain": "perwerdeya taybet: perwerde ji bo zarokên ku hewcedarê piştgiriya zêde ne."
+    },
+    {
+      "id": "bijzondere-school",
+      "plain": "dibistana taybet: dibistanek ku li ser bingeha baweriyekê an dîtineke perwerdeyê ders dide."
+    },
+    {
+      "id": "openbare-school",
+      "plain": "dibistana giştî: dibistanek ji bo her kesî, ne li ser bingeha baweriyekê."
+    },
+    {
+      "id": "kwalificatieplicht",
+      "plain": "mecbûriyeta bawernameyê: erka çûna dibistanê heta 18 saliyê heke bawernameya destpêkê tune."
+    },
+    {
+      "id": "ouderbijdrage",
+      "plain": "beşdariya dêûbavan: pereyê dilxwazî ku dêûbav ji bo çalakiyên zêde didin dibistanê."
+    },
+    {
+      "id": "ondertoezichtstelling",
+      "plain": "danîna di bin çavdêriyê de: tedbîreke dadgerî ku pê dêûbav bi mecbûrî di perwerdekirinê de alîkarî distînin."
+    },
+    {
+      "id": "duo",
+      "plain": "DUO: Dezgeha Pêkanîna Perwerdeyê, ku di nav yên din de fînansekirina xwendinê rêk dixe."
+    },
+    {
+      "id": "studiefinanciering",
+      "plain": "fînansekirina xwendinê: pereyê DUO ji bo xwendekarên mbo, hbo an zanîngehê."
+    },
+    {
+      "id": "voc",
+      "plain": "VOC: Şîrketa Yekbûyî ya Hindistana Rojhilat, şîrketeke bazirganiyê ya mezin ji sedsala hivdehan."
+    },
+    {
+      "id": "kolonie",
+      "plain": "kolonî: deverek li parzemîneke din ku ji aliyê welatekî ve dihat rêvebirin."
+    },
+    {
+      "id": "plantage",
+      "plain": "plantasyon: şîrketeke çandiniyê ya mezin, wek mînak ji bo şekir an qehweyê."
+    },
+    {
+      "id": "keti-koti",
+      "plain": "Keti Koti: cejna 1ê Tîrmehê ku rakirina koletiyê tê de tê bîranîn û pîrozkirin."
+    },
+    {
+      "id": "polder",
+      "plain": "polder: erdê nizm ku berê av bû û bi bendan zuha tê hiştin."
+    },
+    {
+      "id": "deltawerken",
+      "plain": "Karên Deltayê: bendav û astengên li başûrrojava ku welêt ji deryayê diparêzin."
+    },
+    {
+      "id": "wilhelmus",
+      "plain": "Wilhelmus: sirûda neteweyî ya Holandayê."
+    },
+    {
+      "id": "holocaust",
+      "plain": "Holokost: kuştina nêzîkî şeş mîlyon Cihûyan ji aliyê naziyan ve."
+    },
+    {
+      "id": "bezetting",
+      "plain": "dagirkerî: welatekî din desthilat li Holandayê digirt."
+    },
+    {
+      "id": "gastarbeider",
+      "plain": "karkerê mêvan: karkerek ji derveyî welêt ku ji bo xebatê anîn Holandayê."
+    },
+    {
+      "id": "navo",
+      "plain": "NATO (NAVO): hevkariya welatên Ewropa û Amerîkaya Bakur ji bo ewlehiyê."
+    },
+    {
+      "id": "zelfbeschikking",
+      "plain": "mafê biryardana li ser xwe: bi xwe biryardana li ser jiyan û laşê xwe."
+    },
+    {
+      "id": "euthanasie",
+      "plain": "ewtanazî: bijîşkek bi daxwaza nexweşekî giran alîkariya wî dike ku bimire."
+    },
+    {
+      "id": "provincie",
+      "plain": "parêzgeh: yek ji diwanzdeh beşên mezin ên Holandayê, bi rêvebiriya xwe."
+    },
+    {
+      "id": "inchecken",
+      "plain": "têketin tomar kirin (inchecken): nêzîkkirina karta xwe ya stûn an xwendekarê di destpêk û dawiya rêwîtiyê de."
+    },
+    {
+      "id": "streekvervoer",
+      "plain": "veguhestina herêmî: otobus û veguhestina giştî ya din li herêmekê."
+    }
+  ]
+}

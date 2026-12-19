@@ -1,0 +1,269 @@
+{
+  "unit": "bank-en-telefoon",
+  "title": "Bank û telefon",
+  "lead": "Vekirina hesabekî bankê, girtina karta we, naskirina peyamên sexte û hilbijartina abonetiyeke telefonê.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Vekirina hesabekî bankê",
+      "goal": "Hûn dikarin hesabekî bankê vekin û bipirsin ji bo vê çi lazim e.",
+      "speakers": ["Karmendê bankê", "Ahmad"],
+      "words": [
+        "bank",
+        "hesabê bankê",
+        "karta bankê",
+        "koda PIN",
+        "nasname",
+        "hejmara xizmeta hemwelatî (BSN)",
+        "veşartî",
+        "di mehê de"
+      ],
+      "dialogue": [
+        "Rojbaş. Ez dixwazim hesabekî bankê vekim.",
+        "Rojbaş. Dibe. Nasnameyek bi we re ye?",
+        "Erê, ev belgeya min a rûniştinê ye.",
+        "Spas. Hejmara weya xizmeta hemwelatî çi ye?",
+        "Ew li ser vê nameya şaredariyê nivîsandî ye.",
+        "Baş e. Hûn ê karta xwe ya bankê çend roj şûnde li malê bistînin. Koda PIN bi nameyeke cuda tê.",
+        "Divê ez tiştekî bidim?",
+        "Ji bo hesabê hûn mehê mîqdareke biçûk didin.",
+        "Û bi koda PIN çi bikim?",
+        "Baş bi bîr bînin. Koda weya PIN veşartî ye: ji kesî re nebêjin."
+      ],
+      "phrases": [
+        "Ez dixwazim hesabekî bankê vekim.",
+        "Divê ez çi bi xwe re bînim?",
+        "Mehê çiqas e?",
+        "Hûn dikarin hêdî dubare bikin?"
+      ],
+      "tip": "Ji bo meaş, alîkariya diravî (uitkering) an alîkariyên dewletê (toeslagen) hesabekî bankê yê holendî lazim e. Nasnameyeke derbasdar, wek belgeya xwe ya rûniştinê, û hejmara xizmeta hemwelatî (BSN) bi xwe re bînin. Her kesê ku bi qanûnî li Holandayê dijî mafê hesabekî dayînê yê sade heye: hesabê dayînê yê bingehîn (basisbetaalrekening). Koda weya PIN veşartî ye: li ser kartê nenivîsin û qet nedin kesî.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-1-1",
+          "prompt": "Dema hûn hesabekî bankê vedikin, hûn çi bi xwe re dibin?",
+          "options": [
+            "Nasnameyeke derbasdar.",
+            "Dîplomaya xwe.",
+            "Wêneyekî xaniyê xwe."
+          ],
+          "explanation": "Bank dixwaze bibîne hûn kî ne. BSN-ya xwe jî bînin."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-2",
+          "prompt": "Karmend dipirse: 'Hejmara weya xizmeta hemwelatî çi ye?' Hûn çi dibêjin?",
+          "options": [
+            "Dat staat op deze brief. (Li ser vê nameyê nivîsandî ye.)",
+            "Ik woon in Utrecht. (Ez li Utrechtê dijîm.)",
+            "Mijn pincode is 1234. (Koda min a PIN 1234 e.)"
+          ],
+          "explanation": "BSN-ya we wek mînak li ser belgeya rûniştinê an nameyeke şaredariyê ye. Koda xwe ya PIN qet nabêjin."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-3",
+          "prompt": "Kî dikare koda weya PIN bizane?",
+          "options": ["Tenê hûn.", "Karmendê bankê.", "Cîranên we."],
+          "explanation": "Koda weya PIN veşartî ye. Bank jî qet wê naxwaze."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Karta weya bankê winda bûye",
+      "goal": "Hûn dikarin telefonî banka xwe bikin û bêjin ku karta we winda bûye.",
+      "speakers": ["Karmendê bankê", "Samira"],
+      "words": [
+        "winda (kwijt)",
+        "girtin (blokkeren)",
+        "dizîn",
+        "winda bûyî (ketî)",
+        "dîroka jidayikbûnê",
+        "karta nû",
+        "yekser",
+        "dayîn"
+      ],
+      "dialogue": [
+        "Rojbaş, hûn bi bankê re diaxivin. Ez dikarim çawa alîkariya we bikim?",
+        "Rojbaş. Karta min a bankê winda bûye.",
+        "Mixabin. Wê demê em karta we yekser digirin. Nav û dîroka jidayikbûna we çi ye?",
+        "Samira Haddad. Ez di 10ê Gulana 1990an de hatime dinyayê.",
+        "Spas. Karta we niha hatiye girtin. Êdî kes nikare pê pere bide.",
+        "Ez ê karteke nû bistînim?",
+        "Erê, ew ê çend roj şûnde bi postê were. Karta we hatiye dizîn?",
+        "Na, ez difikirim ku min winda kiriye.",
+        "Lê di sepanê de binêrin ka dayînên ku hûn nas nakin hene.",
+        "Ez ê bikim. Gelek spas."
+      ],
+      "phrases": [
+        "Karta min a bankê winda bûye.",
+        "Hûn dikarin karta min bigirin?",
+        "Karta min hatiye dizîn.",
+        "Ez ê kengê karteke nû bistînim?"
+      ],
+      "tip": "Karta weya bankê winda bûye an hatiye dizîn? Yekser bidin girtin: di sepana banka xwe de an bi telefonkirina banka xwe. Hejmara telefonê li ser malpera banka we ye. Heke karta we hatiye dizîn, li polîs jî gilî bikin. Paşê binêrin ka dayînên ku we bi xwe nekirine hene, û ji banka xwe re ragihînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-2-1",
+          "prompt": "Karta weya bankê winda bûye. Hûn pêşî çi dikin?",
+          "options": [
+            "Karta xwe yekser didim girtin.",
+            "Hefteyekê disekinim.",
+            "Cizdaneke nû dikirim."
+          ],
+          "explanation": "Karta xwe yekser bidin girtin. Wê demê kesekî din nikare pê pere bide."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-2",
+          "prompt": "Hûn telefonî bankê dikin. Hûn çi dibêjin?",
+          "options": [
+            "Mijn bankpas is kwijt. (Karta min a bankê winda bûye.)",
+            "Mijn bankpas is mooi. (Karta min a bankê xweş e.)",
+            "Ik wil een pas kopen. (Ez dixwazim kartekê bikirim.)"
+          ],
+          "explanation": "«Kwijt» tê wateya ku tiştek êdî bi we re nîne û hûn nikarin bibînin."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-3",
+          "prompt": "Karta we hatiye dizîn. Hûn li ku jî radigihînin?",
+          "options": [
+            "Li polîs.",
+            "Li cem bijîşkê malbatê.",
+            "Li supermarketê."
+          ],
+          "explanation": "Dizî hûn ji polîs re radigihînin. Karta xwe hûn bi bankê didin girtin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Peyameke ecêb",
+      "goal": "Hûn peyameke sexte ya ji «bankê» an ji «zarokê we» nas dikin û dizanin çi bikin.",
+      "speakers": ["Ellen, cîran", "Yonas"],
+      "words": [
+        "peyam",
+        "SMS",
+        "girêdan (link)",
+        "pêl kirin (klikken)",
+        "sexte (nep)",
+        "xapînok (oplichter)",
+        "koda têketinê",
+        "jêbirin"
+      ],
+      "dialogue": [
+        "Ellen, ez dikarim tiştekî ji te bipirsim? SMS-ek ji banka min ji min re hat.",
+        "Çi tê de dibêje?",
+        "Dibêje ku karta min qediyaye. Divê ez pêl girêdanekê bikim û koda xwe ya têketinê bidim.",
+        "Neke! Ev bi îhtimaleke mezin sexte ye. Bank qet kodên te naxwaze.",
+        "Lê dibêje ku divê îro be.",
+        "Xapînok dixwazin tu lez bikî. Bi xwe telefonî banka xwe bike, bi hejmara li ser malperê.",
+        "Û girêdan?",
+        "Pêl nekî. Peyamê jê bibe.",
+        "Duh jî peyamek ji min re hat: «Silav bavo, ev hejmara min a nû ye. Tu dikarî pere bişînî?»",
+        "Li wê jî baldar be. Bi hejmara kevn telefonî zarokê xwe bike û bipirse ka rast e.",
+        "Baş e ku min pirsî. Gelek spas!"
+      ],
+      "phrases": [
+        "Ev peyam rast e?",
+        "Ez pêl girêdanê nakim.",
+        "Ez bi xwe telefonî banka xwe dikim.",
+        "Ez kodên xwe nadim kesî."
+      ],
+      "tip": "Xapînok peyamên ku dişibin peyameke ji banka we, dewletê an endamekî malbatê dişînin. Bank qet koda weya PIN an kodên têketinê naxwaze û qet naxwaze ku hûn pere bişînin «hesabekî ewle». Pêl girêdanên di van peyaman de nekin. Dudil in? Bi xwe telefonî banka xwe bikin, bi hejmara li ser malperê an karta we. Hûn hatine xapandin? Yekser telefonî banka xwe bikin û li polîs gilî bikin.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-3-1",
+          "prompt": "SMS-ek ji «bankê» ji we re tê: pêl girêdanê bikin û koda xwe ya têketinê bidin. Hûn çi dikin?",
+          "options": [
+            "Pêl nakim, û bi xwe telefonî bankê dikim.",
+            "Zû pêl dikim, ji ber ku divê îro be.",
+            "Kodê dişînim."
+          ],
+          "explanation": "Bank qet bi SMS, e-name an sepanê kodên we naxwaze. Dudil in, bi xwe telefonî banka xwe bikin."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-2",
+          "prompt": "Bank kengê koda weya PIN dixwaze?",
+          "options": ["Qet.", "Her tim bi SMS.", "Dema lezgîn e."],
+          "explanation": "Koda weya PIN tenê ji bo we ye. Kesê ku wê dixwaze xapînok e."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-3",
+          "prompt": "Peyameke WhatsAppê ji we re tê: «Silav dayê, ev hejmara min a nû ye. Tu dikarî pere bişînî?» Hûn çi dikin?",
+          "options": [
+            "Bi hejmara kevn telefonî zarokê xwe dikim.",
+            "Yekser pere dişînim.",
+            "Koda xwe ya PIN dişînim."
+          ],
+          "explanation": "Xapînok xwe wek endamên malbatê nîşan didin. Bi hejmara ku hûn nas dikin telefonî zarokê xwe bikin û bipirsin ka rast e."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Abonetiyeke telefonê",
+      "goal": "Hûn dikarin li firotgehekê li ser karta SIM an abonetiyekê bipirsin û fêm bikin hûn çi didin.",
+      "speakers": ["Firoşkar", "Farida"],
+      "words": [
+        "karta SIM",
+        "abonetî (abonnement)",
+        "pêşpere (prepaid)",
+        "krediya telefonê (beltegoed)",
+        "peyman",
+        "betal kirin (opzeggen)",
+        "lê fikirîn",
+        "îmze kirin"
+      ],
+      "dialogue": [
+        "Silav, ez dikarim alîkariya we bikim?",
+        "Erê, ez ji bo telefona xwe li karteke SIM digerim.",
+        "Hûn pêşpere dixwazin an abonetiyekê?",
+        "Ferq çi ye?",
+        "Bi pêşpere hûn krediya telefonê pêşî didin. Bi abonetiyekê hûn her meh didin.",
+        "Abonetiyek çiqas e?",
+        "Ev abonetî mehê diwanzdeh euro ye. Peyman salekê dom dike.",
+        "Hûn çi ji min dixwazin?",
+        "Nasnameya we û hesabê we yê bankê. Pere her meh bi xweber ji hesabê we tê kişandin.",
+        "Ez dikarim pêşî lê bifikirim?",
+        "Bê guman. Vê belavokê bi xwe re bibin."
+      ],
+      "phrases": [
+        "Ez li karteke SIM digerim.",
+        "Mehê çiqas e?",
+        "Peyman çiqas dom dike?",
+        "Ez dixwazim pêşî lê bifikirim."
+      ],
+      "tip": "Bi pêşpere (prepaid) hûn pêşî didin û hûn bi tiştekî ve girêdayî nînin. Ji bo abonetiyekê bi gelemperî nasname û hesabekî bankê yê holendî lazim e. Lê binêrin hûn mehê çiqas didin û peyman çiqas dom dike. Piştî dema peymanê ya yekem hûn dikarin abonetiyekê bi ragihandina mehekê berê betal bikin. Tiştekî ku hûn fêm nakin îmze nekin: hûn her tim dikarin pêşî lê bifikirin.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-4-1",
+          "prompt": "Pêşpere (prepaid) çi ye?",
+          "options": [
+            "Hûn krediya telefonê pêşî didin.",
+            "Hûn salekê her meh didin.",
+            "Telefonkirin belaş e."
+          ],
+          "explanation": "Bi pêşpere hûn pêşî krediyê dikirin. Dema qediya, hûn dîsa dikirin."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-2",
+          "prompt": "Hûn li firotgehê li ser abonetiyê çi dipirsin?",
+          "options": [
+            "Hoe lang duurt het contract? (Peyman çiqas dom dike?)",
+            "Hoe lang duurt de film? (Fîlm çiqas dom dike?)",
+            "Hoe laat is het? (Saet çend e?)"
+          ],
+          "explanation": "Her tim bipirsin hûn mehê çiqas didin û peyman çiqas dom dike."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-3",
+          "prompt": "Firoşkar dixwaze hûn yekser îmze bikin, lê hûn peymanê fêm nakin. Hûn çi dikin?",
+          "options": [
+            "Dibêjim ku ez dixwazim pêşî lê bifikirim.",
+            "Dîsa jî îmze dikim.",
+            "Koda xwe ya PIN didim."
+          ],
+          "explanation": "Tiştekî ku hûn fêm nakin îmze nekin. Peymanê bi xwe re bibin û ji kesekî alîkarî bixwazin."
+        }
+      ]
+    }
+  ]
+}

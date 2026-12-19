@@ -57,6 +57,8 @@ export const SITE = {
     { code: "fa-af", name: "دری", english: "Dari", dir: "rtl" },
     { code: "tr", name: "Türkçe", english: "Turkish", dir: "ltr" },
     { code: "ti", name: "ትግርኛ", english: "Tigrinya", dir: "ltr" },
+    { code: "kmr", name: "Kurdî (Kurmancî)", english: "Kurdish (Kurmanji)", dir: "ltr" },
+    { code: "ckb", name: "کوردی (سۆرانی)", english: "Kurdish (Sorani)", dir: "rtl" },
   ] as const,
 };
 

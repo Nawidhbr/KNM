@@ -1,0 +1,27 @@
+{
+  "slug": "digid",
+  "title": "DigiD",
+  "summary": "Bi DigiD hûn bi ewlehî dikevin dewletê, şîrketa sîgorteya tenduristiyê û dezgehên din. Hûn çawa bi ewlehî bikar tînin.",
+  "sections": [
+    {
+      "heading": "DigiD çi ye?",
+      "paragraphs": [
+        "DigiD nasnameya weya dîjîtal e. Bi wê hûn dikevin malperên dewletê, wek mînak Dezgeha Bacê (Belastingdienst), şaredarî, DUO û şîrketa sîgorteya tenduristiyê.",
+        "Li Holandayê gelek têkiliya bi dewletê re bi înternetê ye. Ji ber vê yekê hema her tim DigiD lazim e, ji bo xwestina lênêrîn an alîkariyên dewletê (toeslagen) jî."
+      ]
+    },
+    {
+      "heading": "Bikaranîna ewle",
+      "paragraphs": [
+        "DigiD-ya we kesane ye. Şîfre an koda xwe qet nedin kesekî din, ne endamekî malbatê û ne jî kesekî ku dibêje ji dewletê ye.",
+        "Hejmara xizmeta hemwelatî (BSN) tenê bi dezgehên ku hewce ne re parve dikin. Çêtir e sepana DigiD bikar bînin."
+      ]
+    },
+    {
+      "heading": "Alîkarî",
+      "paragraphs": [
+        "Bi ser nakevin? Gelek pirtûkxane Xaleke Agahiyê ya Dewleta Dîjîtal (Informatiepunt Digitale Overheid) hene. Li wir belaş di DigiD û karên dîjîtal de alîkariya we dikin."
+      ]
+    }
+  ]
+}

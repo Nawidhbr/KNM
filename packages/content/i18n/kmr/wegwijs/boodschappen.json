@@ -1,0 +1,284 @@
+{
+  "unit": "boodschappen",
+  "title": "Kirîna tiştan",
+  "lead": "Li supermarket û bazarê: dîtina tiştekî, dayîna pere, pirsîna bihayê û vegerandina tiştekî.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Li supermarketê",
+      "goal": "Hûn dikarin bipirsin tiştek li ku ye û bersiveke kurt fêm bikin.",
+      "speakers": ["Karmendê firotgehê", "Fatima"],
+      "words": [
+        "supermarket",
+        "nan",
+        "şîr",
+        "birinc",
+        "goşt",
+        "rêç (pad)",
+        "li paş",
+        "daxistin (aanbieding)"
+      ],
+      "dialogue": [
+        "Bibore, birinc li ku ye?",
+        "Di rêça 4an de, li çepê.",
+        "Spas. Û goştê we yê helal heye?",
+        "Erê, li paş li cem goşt. Li ser pakêtê 'halal' nivîsandî ye.",
+        "Û şîr?",
+        "Ew di sarincokê de ye, li tenişta penêr.",
+        "Baş e. Gelek spas!"
+      ],
+      "phrases": [
+        "Bibore, … li ku ye?",
+        "We … heye?",
+        "Ez li … digerim.",
+        "Ev bi daxistinê ye?"
+      ],
+      "tip": "Li ser her berhemekê nivîsandî ye ka çi tê de heye (malzeme) û heta kengê hûn dikarin bixwin: 'ten minste houdbaar tot' (herî baş heta) an 'te gebruiken tot' (bikaranîn heta). Li daxistinên di belavok an sepana supermarketê de jî binêrin: ev pere teserûf dike. Çenteyê xwe bînin; tûrikên plastîk bi pere ne.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-1-1",
+          "prompt": "Hûn li nan digerin. Hûn çi dipirsin?",
+          "options": [
+            "Pardon, waar is het brood? (Bibore, nan li ku ye?)",
+            "Pardon, wie is het brood? (Bibore, nan kî ye?)",
+            "Pardon, hoe laat is het brood? (Bibore, nan saet çend e?)"
+          ],
+          "explanation": "Hûn li ser cihekî bi 'waar' (li ku) dipirsin."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-2",
+          "prompt": "'In pad 4, links.' Hûn diçin ku?",
+          "options": ["Rêça çaran, li çepê.", "Kasê.", "Derve."],
+          "explanation": "Pad 4 rêça çaran e; links li çepê ye."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-3",
+          "prompt": "Li ser qutiyeke şîr nivîsandî ye 'te gebruiken tot 12-03'. Ev tê çi wateyê?",
+          "options": [
+            "Şîrî herî dereng heta 12ê Adarê vexwin.",
+            "Şîr di 12ê Adarê de hatiye çêkirin.",
+            "Şîr 12 euro ye."
+          ],
+          "explanation": "'Te gebruiken tot' roja dawî ye ku hûn dikarin berhemê bi ewlehî bixwin an vexwin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Li kasê",
+      "goal": "Hûn dikarin pere bidin û pirsên kasiyer fêm bikin.",
+      "speakers": ["Kasiyer", "Ahmad"],
+      "words": [
+        "kase",
+        "bi kartê dan (pinnen)",
+        "bi kaş",
+        "fîş",
+        "çente",
+        "karta xerîdar",
+        "koda PIN",
+        "pereyê vegerê"
+      ],
+      "dialogue": [
+        "Rojbaş. Karta weya xerîdar heye?",
+        "Na, min tune.",
+        "Hûn çenteyekê dixwazin?",
+        "Na, spas. Çenteyê min ê xwe heye.",
+        "Wê demê 23 euro û 45 e. Hûn dixwazin bi kartê bidin?",
+        "Erê. Divê ez koda PIN-ê xwe binivîsim?",
+        "Na, hûn dikarin kartê tenê nêzîkî cîhazê bikin. Hûn fîşê dixwazin?",
+        "Erê, ji kerema xwe. Gelek spas.",
+        "Fermo. Rojeke xweş!"
+      ],
+      "phrases": [
+        "Ez dikarim bi kartê bidim?",
+        "Ez bi kaş didim.",
+        "Ez dikarim fîşê bistînim?",
+        "Na, spas."
+      ],
+      "tip": "Li Holandayê piraniya mirovan bi karta bankê didin. Fîşê biparêzin: heke hûn dixwazin tiştekî biguherînin an vegerînin ew lazim e. Şûşe û qutiyên vala hûn dikarin li supermarketê radest bikin: wê demê depozîto (statiegeld) li we vedigere.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-2-1",
+          "prompt": "'Wilt u pinnen?' Kasiyer çi dipirse?",
+          "options": [
+            "Gelo hûn dixwazin bi karta bankê bidin.",
+            "Gelo hûn çenteyekê dixwazin.",
+            "Gelo karta weya xerîdar heye."
+          ],
+          "explanation": "Pinnen dayîna bi karta bankê ye."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-2",
+          "prompt": "Hûn çenteyekê naxwazin. Hûn çi dibêjin?",
+          "options": [
+            "Nee, dank u. (Na, spas.)",
+            "Ja, graag. (Erê, ji kerema xwe.)",
+            "Alstublieft. (Fermo.)"
+          ],
+          "explanation": "Hûn bi edeb bi 'Nee, dank u' red dikin."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-3",
+          "prompt": "Çima hûn fîşê diparêzin?",
+          "options": [
+            "Da ku hûn karibin tiştekî biguherînin an vegerînin.",
+            "Da ku lîsteya kirînê li ser binivîsin.",
+            "Ji ber ku mecbûrî ye."
+          ],
+          "explanation": "Fîş nîşan dide ku we tişt li wê firotgehê kiriye."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-4",
+          "prompt": "Hûn bi şûşe û qutiyên vala yên bi depozîto çi dikin?",
+          "options": [
+            "Li supermarketê radest dikin.",
+            "Davêjin konteynera camê.",
+            "Bi zibilê mezin re datînin."
+          ],
+          "explanation": "Li supermarketê radest bikin. Wê demê depozîtoya we li we vedigere."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Li bazarê",
+      "goal": "Hûn dikarin bipirsin tiştek çiqas e û bêjin hûn çiqas dixwazin.",
+      "speakers": ["Bazirganê bazarê", "Leila"],
+      "words": [
+        "bazar",
+        "sebze",
+        "fêkî",
+        "kîlo",
+        "nîv kîlo",
+        "sêv",
+        "bacanê sor",
+        "taze"
+      ],
+      "dialogue": [
+        "Rojbaş! Hûn çi dixwazin?",
+        "Bacanên sor çiqas in?",
+        "Kîloyê du euro. Îro pir taze ne.",
+        "Nîv kîlo bidin.",
+        "Tiştekî din?",
+        "Erê, kîloyek sêv, ji kerema xwe.",
+        "Bi hev re sê euro û pêncî ye.",
+        "Fermo. Gelek spas!"
+      ],
+      "phrases": [
+        "… çiqas e?",
+        "Kîloyek … bidin.",
+        "Ev hemû ye, spas.",
+        "Bi hev re çiqas e?"
+      ],
+      "tip": "Li bazarê sebze û fêkî pir caran ji supermarketê erzantir in, nemaze di dawiya rojê de. Bazar kirin (li bihayê nizmtir gerîn) li Holandayê ne asayî ye; biha bi gelemperî li ser tabelayekê ye. Li bazarê jî pir caran hûn dikarin bi kartê bidin.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-3-1",
+          "prompt": "Hûn dixwazin bihayê sêvan bizanin. Hûn çi dipirsin?",
+          "options": [
+            "Hoeveel kosten de appels? (Sêv çiqas in?)",
+            "Waar zijn de appels? (Sêv li ku ne?)",
+            "Wanneer zijn de appels? (Sêv kengê ne?)"
+          ],
+          "explanation": "Hûn bihayê bi 'Hoeveel kost …?' dipirsin."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-2",
+          "prompt": "'Anders nog iets?' Bazirgan çi dipirse?",
+          "options": [
+            "Gelo hûn dixwazin tiştekî din bikirin.",
+            "Gelo hûn dixwazin bi awayekî din bidin.",
+            "Gelo hûn ê dîsa werin."
+          ],
+          "explanation": "'Anders nog iets?' tê wateya: hûn bêtir dixwazin? Qediya? Wê demê bêjin: 'Dat is alles.'"
+        },
+        {
+          "id": "wegwijs-boodschappen-3-3",
+          "prompt": "Bacanên sor kîloyê du euro ne. Nîv kîlo çiqas e?",
+          "options": ["Yek euro.", "Du euro.", "Çar euro."],
+          "explanation": "Nîv kîlo nîvê kîloyekê ye, ango nîvê du euroyan: yek euro."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-4",
+          "prompt": "Gelo bazar kirin (xwestina bihayê nizmtir) li Holandayê asayî ye?",
+          "options": [
+            "Na, hûn bi gelemperî bihayê li ser tabelayê didin.",
+            "Erê, her tim.",
+            "Tenê li supermarketê."
+          ],
+          "explanation": "Li Holandayê biha sabit in. Bazar kirin ne asayî ye."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Vegerandina tiştekî",
+      "goal": "Hûn dikarin rave bikin ka çi bi tiştekî ku we kirî ye xelet e û bixwazin biguherînin an pereyê xwe vegerînin.",
+      "speakers": ["Firoşkar", "Reza"],
+      "words": [
+        "vegerandin",
+        "guhertin",
+        "pere vegerandin",
+        "garantî",
+        "kelandina avê (waterkoker)",
+        "pîvan",
+        "pakêt",
+        "kûpona krediyê"
+      ],
+      "dialogue": [
+        "Rojbaş. Min hefteya borî ev kelandina avê kirî. Naxebite.",
+        "Çi mixabin. Fîş hîn bi we re ye?",
+        "Erê, fîş li vir e.",
+        "Hûn dixwazin wê bi yeke nû biguherînin, an pereyê xwe vegerînin?",
+        "Yeke nû, ji kerema xwe.",
+        "Baş e. Ez ji we re yekê tînim. Li malê yekser biceribînin.",
+        "Ez ê bikim. Spas ji bo alîkariya we."
+      ],
+      "phrases": [
+        "… naxebite.",
+        "Ez dikarim vê biguherînim?",
+        "Ez dikarim pereyê xwe vegerînim?",
+        "Fîş li vir e."
+      ],
+      "tip": "Tiştek xera ye an baş naxebite? Wê demê divê firotgeh wê tamîr bike, biguherîne an pereyê we vegerîne: ev mafê we ye. Hûn dixwazin tiştekî ku ne xera ye biguherînin, wek cilan bi pîvaneke din? Ev pir caran dibe, lê wê demê firotgeh rêzikan diyar dike. Carinan li şûna pere hûn kûponeke krediyê distînin. Heke hûn serhêl dikirin, bi gelemperî hûn dikarin di nav 14 rojan de vegerînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-4-1",
+          "prompt": "Telefona weya nû naxebite. Divê firotgeh çi bike?",
+          "options": [
+            "Tamîr bike, biguherîne an pereyê we vegerîne.",
+            "Tiştekî; we jixwe kirî ye.",
+            "Cezayekê li we bide."
+          ],
+          "explanation": "Berhemek divê baş bixebite. Heke naxebite, mafê we yê tamîr, berhemeke nû an vegerandina pere heye."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-2",
+          "prompt": "Dema hûn tiştekî vedigerînin hûn çi dibin?",
+          "options": ["Fîşê.", "Pasaporta xwe.", "Nameyek ji şaredariyê."],
+          "explanation": "Fîş nîşan dide we li ku û kengê kiriye."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-3",
+          "prompt": "'Ik wil dit ruilen.' Hûn çi dixwazin?",
+          "options": [
+            "Li şûna vê berhemeke din.",
+            "Pereyê xwe vegerînin.",
+            "Berhemê tamîr bikin."
+          ],
+          "explanation": "Ruilen: hûn berhemê vedigerînin û yeke din distînin, wek pîvaneke din."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-4",
+          "prompt": "We serhêl pêlav kirîn. Li we nayên. Bi gelemperî hûn dikarin çi bikin?",
+          "options": [
+            "Di nav 14 rojan de vegerînin.",
+            "Tiştekî.",
+            "Bibin cem polîs."
+          ],
+          "explanation": "Tiştê ku hûn serhêl dikirin, bi gelemperî dikarin di nav 14 rojan de vegerînin."
+        }
+      ]
+    }
+  ]
+}

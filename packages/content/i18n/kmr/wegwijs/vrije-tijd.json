@@ -1,0 +1,271 @@
+{
+  "unit": "vrije-tijd",
+  "title": "Dema vala",
+  "lead": "Bûna endamê pirtûkxaneyê û klûbeke werzişê, serdana cîranan û xebata dilxwazî.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Li pirtûkxaneyê",
+      "goal": "Hûn dikarin bibin endamê pirtûkxaneyê û pirtûkan deyn bikin.",
+      "speakers": ["Karmendê pirtûkxaneyê", "Hamid"],
+      "words": [
+        "pirtûkxane",
+        "bûn endam",
+        "kart",
+        "deyn kirin",
+        "vegerandin",
+        "belaş",
+        "kurs",
+        "sê hefte"
+      ],
+      "dialogue": [
+        "Rojbaş. Ez dixwazim bibim endam.",
+        "Rojbaş. Ez dikarim nasnameya we bibînim?",
+        "Erê, fermo. Zarokên min jî dixwazin bibin endam.",
+        "Baş e. Ji bo zarokan belaş e.",
+        "Ez dikarim pirtûkekê çiqas bigirim?",
+        "Sê hefte. Paşê hûn vedigerînin, an di sepanê de dirêj dikin.",
+        "Pirtûkên we bi holendiya hêsan jî hene?",
+        "Erê, li wir li tenişta pencereyê. Û sêşemê qehwexaneya ziman (taalcafé) heye. Wê demê hûn belaş holendî dimeşqînin.",
+        "Çi xweş! Gelek spas."
+      ],
+      "phrases": [
+        "Ez dixwazim bibim endam.",
+        "Ez dikarim vê pirtûkê çiqas bigirim?",
+        "Pirtûkên we bi holendiya hêsan hene?",
+        "Ez dikarim li ku holendî bimeşqînim?"
+      ],
+      "tip": "Li pirtûkxaneyê hûn pirtûkan deyn dikin, bi holendiya hêsan jî, û carinan bi zimanê xwe. Li piraniya pirtûkxaneyan zarok belaş endam in. Gelek pirtûkxane Mala Ziman (Taalhuis) an qehwexaneya ziman hene: li wir hûn belaş holendî dimeşqînin. Li wir hûn dikarin bi komputer û DigiD jî alîkarî bistînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-1-1",
+          "prompt": "Hûn dixwazin pirtûkan deyn bikin. Hûn li gîşeyê çi dibêjin?",
+          "options": [
+            "Ik wil graag lid worden. (Ez dixwazim bibim endam.)",
+            "Ik wil graag betalen. (Ez dixwazim pere bidim.)",
+            "Ik wil graag een kamer. (Ez odeyekê dixwazim.)"
+          ],
+          "explanation": "Ji bo deynkirina pirtûkan hûn pêşî dibin endamê pirtûkxaneyê."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-2",
+          "prompt": "«Lenen» tê çi wateyê?",
+          "options": [
+            "Tiştekî demekê bikar anîn û paşê vegerandin.",
+            "Kirîna tiştekî.",
+            "Avêtina tiştekî."
+          ],
+          "explanation": "Pirtûkeke ku hûn deyn dikin, hûn vedigerînin an dirêj dikin."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-3",
+          "prompt": "Li gelek pirtûkxaneyan hûn dikarin li ku belaş holendî bimeşqînin?",
+          "options": [
+            "Li Mala Ziman (Taalhuis) an qehwexaneya ziman.",
+            "Li kasa supermarketê.",
+            "Li cem bijîşkê malbatê."
+          ],
+          "explanation": "Gelek pirtûkxane Mala Ziman an qehwexaneya ziman hene, bi dilxwazên ku bi we re dimeşqînin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Li klûba werzişê",
+      "goal": "Hûn dikarin zarokê xwe li klûbeke werzişê tomar bikin û bipirsin çiqas e.",
+      "speakers": ["Rahêner", "Fatima"],
+      "words": [
+        "klûba werzişê",
+        "komele (vereniging)",
+        "rahênan",
+        "xerca endamtiyê (contributie)",
+        "tomar kirin",
+        "ceribandin",
+        "maç",
+        "alîkarî kirin"
+      ],
+      "dialogue": [
+        "Silav. Kurê min dixwaze futbolê bilîze. Ew dikare bibe endam?",
+        "Bê guman. Ew çend salî ye?",
+        "Ew neh salî ye.",
+        "Ew dikare pêşî du caran belaş bi me re rahênanê bike. Wê demê ew dizane ka jê hez dike.",
+        "Rahênan kengê ne?",
+        "Çarşemê saet çaran. Şemiyê ew maçekê dilîze.",
+        "Xerca endamtiyê çiqas e?",
+        "Ew li ser malperê ye. Hûn nikarin bidin? Wê demê ji şaredariyê bipirsin. Ew pir caran alîkar e.",
+        "Û dêûbav jî alîkariyê dikin, wek mînak bi ajotina bo maçekê.",
+        "Ez dixwazim vê bikim. Heta çarşemê!"
+      ],
+      "phrases": [
+        "Zarokê min dixwaze bibe endam.",
+        "Rahênan kengê ne?",
+        "Çiqas e?",
+        "Ez dikarim li derekê alîkariyê bikim?"
+      ],
+      "tip": "Klûbeke werzişê komeleyek e. Endam xerca endamtiyê didin, û gelek karê ji aliyê dilxwazan ve tê kirin, ji aliyê dêûbavan ve jî: ajotina bo maçan, alîkarî li kafeteryayê an şûştina cilan. Pir caran hûn dikarin pêşî belaş rahênanê bikin. Werzîş pir biha ye? Ji şaredariya xwe bipirsin: gelek şaredarî di lêçûnên werzîşê ya zarokan de alîkar in, wek mînak bi rêya Jeugdfonds Sport & Cultuur.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-2-1",
+          "prompt": "«Contributie» çi ye?",
+          "options": [
+            "Pereyê ku endamên klûbekê didin.",
+            "Xelatek ku hûn qezenc dikin.",
+            "Rahênanek."
+          ],
+          "explanation": "Endamên komeleyekê xerca endamtiyê didin, bi gelemperî salane an mehane."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-2",
+          "prompt": "Hûn dixwazin bizanin zarokê we kengê dikare werzîşê bike. Hûn çi dipirsin?",
+          "options": [
+            "Wanneer zijn de trainingen? (Rahênan kengê ne?)",
+            "Waar is het station? (Stasyon li ku ye?)",
+            "Hoe heet u? (Navê we çi ye?)"
+          ],
+          "explanation": "Bi vê pirsê hûn dibihîzin zarokê we di kîjan roj û saetan de rahênanê dike."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-3",
+          "prompt": "Werzîş ji bo malbata we pir biha ye. Hûn dikarin çi bikin?",
+          "options": [
+            "Ji şaredariyê alîkarî bixwazin.",
+            "Nedin û dîsa jî biçin.",
+            "Tiştekî: werzîş tenê ji bo dewlemendan e."
+          ],
+          "explanation": "Gelek şaredarî di lêçûnên werzîşê ya zarokan de alîkar in."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Serdan",
+      "goal": "Hûn dikarin vexwendinekê qebûl bikin, li ser demekê li hev bikin û bêjin hûn çi vedixwin û çi venaxwin.",
+      "speakers": ["Peter, cîran", "Amina"],
+      "words": [
+        "çûn serdanê",
+        "vexwendin",
+        "cîran (mêr)",
+        "cîran (jin)",
+        "qehwe",
+        "çay",
+        "xweş, germ (gezellig)",
+        "di wextê xwe de"
+      ],
+      "dialogue": [
+        "Silav Amina! Tu dixwazî şemiyê werî qehweyê vexwî?",
+        "Bi kêfxweşî! Saet çend?",
+        "Saet sêyan. Baş e?",
+        "Erê, baş e. Ez qehweyê venaxwim. Ez dikarim çayê vexwim?",
+        "Bê guman. Çaya min jî heye. Tu zarokên xwe jî tînî?",
+        "Dibe?",
+        "Erê, xweş e! Ji bo wan limonata min heye.",
+        "Gelek spas. Heta şemiyê saet sêyan!"
+      ],
+      "phrases": [
+        "Bi kêfxweşî! Saet çend?",
+        "Ez qehweyê venaxwim. Ez dikarim çayê vexwim?",
+        "Ez goştê berazê naxwim.",
+        "Ez ê deh deqîqe dereng werim."
+      ],
+      "tip": "Li Holandayê hûn bi gelemperî berî çûna serdanê li hev dikin, û di dema ku li hev kirine de tên. Heke hûn dereng bin, peyameke kurt bişînin. Hûn dikarin bi hêsanî bêjin hûn çi naxwin an venaxwin; ev ne bêedebî ye. Serdan pir caran kurt e: saetek an du saet qehwe an çay û sohbet.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-3-1",
+          "prompt": "Cîranê we dipirse: «Tu dixwazî şemiyê werî qehweyê vexwî?» Hûn çi dibêjin?",
+          "options": [
+            "Graag! Hoe laat? (Bi kêfxweşî! Saet çend?)",
+            "Ik ben ziek. (Ez nexweş im.)",
+            "Waar is de bushalte? (Rawestgeha otobusê li ku ye?)"
+          ],
+          "explanation": "Bi vî awayî hûn vexwendinê qebûl dikin û yekser dipirsin saet çend werin."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-2",
+          "prompt": "Hûn qehweyê venaxwin. Hûn çi dikin?",
+          "options": [
+            "Dibêjim û tiştekî din dixwazim.",
+            "Naçim serdanê.",
+            "Dîsa jî vedixwim, ji ber ku na gotin bêedebî ye."
+          ],
+          "explanation": "Hûn dikarin bi hêsanî bêjin hûn çi venaxwin an naxwin. Ev ne bêedebî ye."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-3",
+          "prompt": "We li ser saet sêyan li hev kir, lê hûn ê dereng bimînin. Hûn çi dikin?",
+          "options": [
+            "Peyamekê dişînim ku ez ê dereng bim.",
+            "Tiştekî, ne girîng e.",
+            "Roja din têm."
+          ],
+          "explanation": "Li Holandayê mirov hatina di wextê xwe de girîng dibînin. Heke hûn dereng in ragihînin."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Xebata dilxwazî",
+      "goal": "Hûn dikarin li ser xebata dilxwazî bipirsin û bêjin hûn çi dikarin û kengê dema we heye.",
+      "speakers": ["Koordînatorê navenda taxê", "Karim"],
+      "words": [
+        "xebata dilxwazî",
+        "dilxwaz",
+        "navenda taxê (buurthuis)",
+        "bê pere",
+        "xwarin çêkirin",
+        "ezmûn",
+        "di hefteyê de",
+        "ragihandin"
+      ],
+      "dialogue": [
+        "Rojbaş. Ez dixwazim xebata dilxwazî bikim.",
+        "Çi xweş! Hûn di çi de baş in?",
+        "Ez dikarim baş xwarinê çêkim. Li welatê xwe ez li xwaringehekê dixebitîm.",
+        "Baş e. Pêncşemê em bi hev re ji bo mirovên taxê xwarinê çêdikin. Çiqas dema we heye?",
+        "Hefteyê piştî nîvroyekê. Ez ê ji bo vê pere bistînim?",
+        "Na, bê pere ye. Lê hûn mirovan nas dikin û gelek holendî diaxivin.",
+        "Alîkariya min a diravî (uitkering) heye. Dibe?",
+        "Bi gelemperî dibe. Lê ji şaredariyê an UWV re ragihînin.",
+        "Ez ê bikim. Wê demê ez pêncşemê têm!"
+      ],
+      "phrases": [
+        "Ez dixwazim xebata dilxwazî bikim.",
+        "Ez dikarim baş xwarinê çêkim.",
+        "Hefteyê piştî nîvroyekê dema min heye.",
+        "Divê ez çi bikim?"
+      ],
+      "tip": "Xebata dilxwazî karekî bê pere ye ji bo yên din, wek mînak li navendeke taxê, klûbeke werzişê, dibistanekê an banka xwarinê (voedselbank). Hûn mirovan nas dikin, holendî dimeşqînin û ezmûnê bi dest dixin ku paşê dema li kar digerin dikarin behs bikin. Alîkariya we ya diravî heye? Wê demê bi gelemperî hûn dikarin xebata dilxwazî bikin, lê ji şaredariyê an UWV re ragihînin. Cihên vala ji bo dilxwazan hûn li navenda dilxwazan a şaredariya xwe dibînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-4-1",
+          "prompt": "Xebata dilxwazî çi ye?",
+          "options": [
+            "Karê ji bo yên din ku hûn ji bo wê pere nastînin.",
+            "Karê bi meaşê bilind.",
+            "Karê ku dadger ferz dike."
+          ],
+          "explanation": "Dilxwaz bê pere dixebitin, wek mînak li navendeke taxê an klûbeke werzişê."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-2",
+          "prompt": "Hûn dixwazin bêjin hûn di çi de baş in. Hûn çi dibêjin?",
+          "options": [
+            "Ik kan goed koken. (Ez dikarim baş xwarinê çêkim.)",
+            "Ik heb honger. (Ez birçî me.)",
+            "Ik ben moe. (Ez westiyayî me.)"
+          ],
+          "explanation": "Bi «Ik kan goed …» hûn dibêjin hûn di çi de baş in."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-3",
+          "prompt": "Alîkariya we ya diravî heye û hûn dixwazin xebata dilxwazî bikin. Hûn çi dikin?",
+          "options": [
+            "Ji şaredariyê an UWV re radigihînim.",
+            "Ji kesî re nabêjim.",
+            "Alîkariya xwe radiwestînim."
+          ],
+          "explanation": "Xebata dilxwazî bi gelemperî dibe, lê şaredarî an UWV dixwazin bizanin."
+        }
+      ]
+    }
+  ]
+}

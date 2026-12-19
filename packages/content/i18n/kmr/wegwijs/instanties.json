@@ -1,0 +1,270 @@
+{
+  "unit": "instanties",
+  "title": "Şaredarî û dezgeh",
+  "lead": "Li gîşeya şaredariyê, alîkarî bi DigiD, gilîkirin li polîs û fatûreyek ku hûn nikarin bidin.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Li gîşeya şaredariyê",
+      "goal": "Hûn dikarin bêjin hûn ji bo çi hatine û fêm bikin divê hûn çi bînin.",
+      "speakers": ["Karmendê gîşeyê", "Mohammed"],
+      "words": [
+        "şaredarî",
+        "gîşe",
+        "bilêta rêzê",
+        "bar kirin",
+        "navnîşan",
+        "nasname",
+        "destûra rûniştinê",
+        "randevû"
+      ],
+      "dialogue": [
+        "Rojbaş. Ez dikarim çawa alîkariya we bikim?",
+        "Rojbaş. Min bar kiriye. Ez dixwazim navnîşana xwe ya nû ragihînim.",
+        "Randevûya we heye?",
+        "Erê, saet duyan.",
+        "Ez dikarim nasnameya we bibînim?",
+        "Fermo, ev destûra min a rûniştinê ye.",
+        "Spas. Peymana we ya kirê jî bi we re ye?",
+        "Erê, li vir e.",
+        "Baş e. Navnîşana we ya nû niha tomarkirî ye. Hûn ê nameyekê li malê bistînin."
+      ],
+      "phrases": [
+        "Ez ji bo … hatime.",
+        "Saet … randevûya min heye.",
+        "Divê ez çi bînim?",
+        "Ez dixwazim navnîşana xwe ragihînim."
+      ],
+      "tip": "Ji bo gelek karan li şaredariyê divê hûn pêşî randevûyekê bigirin, li ser malperê an bi telefonê. Her tim nasnameyeke derbasdar bînin. We bar kiriye? Di nav pênc rojan de navnîşana xwe ya nû ji şaredariyê re ragihînin. Ev pir caran bi DigiD serhêl jî dibe.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-1-1",
+          "prompt": "'Ez dikarim çawa alîkariya we bikim?' Hûn çi dibêjin?",
+          "options": [
+            "Ik kom voor mijn nieuwe adres. (Ez ji bo navnîşana xwe ya nû hatime.)",
+            "Het gaat goed, dank u. (Ez baş im, spas.)",
+            "Ik heet de gemeente. (Navê min şaredarî ye.)"
+          ],
+          "explanation": "Bêjin hûn ji bo çi hatine: 'Ik kom voor …'"
+        },
+        {
+          "id": "wegwijs-instanties-1-2",
+          "prompt": "Hûn her tim çi dibin şaredariyê?",
+          "options": [
+            "Nasnameyeke derbasdar.",
+            "Karta bankê û koda PIN-ê xwe.",
+            "Karneya xwe ya dibistanê."
+          ],
+          "explanation": "Nasnameya we nîşan dide hûn kî ne. Koda PIN-ê xwe qet nedin kesî."
+        },
+        {
+          "id": "wegwijs-instanties-1-3",
+          "prompt": "We bar kiriye. Hûn kengê navnîşana xwe ya nû radigihînin?",
+          "options": ["Di nav pênc rojan de.", "Piştî salekê.", "Ne lazim e."],
+          "explanation": "Barkirinê di nav pênc rojan de ji şaredariyê re ragihînin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Alîkarî bi DigiD",
+      "goal": "Hûn dikarin ji bo tiştekî ku divê serhêl amade bikin alîkarî bixwazin.",
+      "speakers": ["Karmendê pirtûkxaneyê", "Roya"],
+      "words": [
+        "DigiD (nasnameya dîjîtal)",
+        "têketin (inloggen)",
+        "şîfre",
+        "koda çalakkirinê",
+        "xwestin (aanvragen)",
+        "komputer",
+        "xala agahiyê",
+        "veşartî"
+      ],
+      "dialogue": [
+        "Rojbaş. Divê ez tiştekî li Dezgeha Bacê amade bikim, lê ez nizanim çawa.",
+        "Wê demê hûn li cihê rast in, li Xala Agahiyê ya Dewleta Dîjîtal. DigiD-ya we heye?",
+        "Na, hîn tune.",
+        "Wê demê em pêşî bi hev re wê dixwazin. Paşê hûn nameyekê bi koda çalakkirinê distînin.",
+        "Ev çiqas dikişîne?",
+        "Çend roj. Paşê dîsa werin, em ê alîkariya we bidomînin.",
+        "Divê ez ji bo vê pere bidim?",
+        "Na, alîkarî belaş e. Baldar bin: şîfreya we veşartî ye. Qet nedin kesî."
+      ],
+      "phrases": [
+        "Ez nizanim ev çawa dixebite.",
+        "Hûn dikarin bi DigiD alîkariya min bikin?",
+        "Min şîfreya xwe ji bîr kir.",
+        "Alîkarî belaş e?"
+      ],
+      "tip": "Bi DigiD hûn dikevin xizmetên dewletê, wek Dezgeha Bacê, şaredarî an şîrketa sîgorteya tenduristiyê. Alîkarî lazim e? Gelek pirtûkxane Xaleke Agahiyê ya Dewleta Dîjîtal hene; alîkarî belaş e. DigiD û şîfreya we tenê ji bo we ne: qet nedin kesekî din, ne jî kesê ku dibêje alîkariya we dike.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-2-1",
+          "prompt": "Hûn DigiD ji bo çi bikar tînin?",
+          "options": [
+            "Ji bo ketina xizmetên dewletê.",
+            "Ji bo dayîna pere li firotgehê.",
+            "Ji bo siwarbûna trênê."
+          ],
+          "explanation": "Bi DigiD hûn serhêl nîşan didin ku hûn kî ne, wek mînak li Dezgeha Bacê an şaredariyê."
+        },
+        {
+          "id": "wegwijs-instanties-2-2",
+          "prompt": "Kesek telefon dike û şîfreya we ya DigiD dixwaze da ku alîkariya we bike. Hûn çi dikin?",
+          "options": [
+            "Nadin: şîfreya we veşartî ye.",
+            "Didin, ji ber ku dixwaze alîkar be.",
+            "Tenê nîvê wê didin."
+          ],
+          "explanation": "Şîfreya xwe qet nedin kesî. Dewlet jî qet wê naxwaze."
+        },
+        {
+          "id": "wegwijs-instanties-2-3",
+          "prompt": "Hûn dikarin li ku bi DigiD alîkariya belaş bistînin?",
+          "options": [
+            "Li Xala Agahiyê ya Dewleta Dîjîtal li pirtûkxaneyê.",
+            "Li supermarketê.",
+            "Li rawestgeha otobusê."
+          ],
+          "explanation": "Li gelek pirtûkxaneyan Xala Agahiyê ya Dewleta Dîjîtal belaş alîkariya we dike."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Gilîkirin li polîs",
+      "goal": "Hûn dikarin bêjin çi qewimî, kengê û li ku.",
+      "speakers": ["Polîs", "Bashir"],
+      "words": [
+        "polîs",
+        "gilî kirin (aangifte)",
+        "dizîn",
+        "qewimîn",
+        "tawanbar",
+        "delîl",
+        "hejmara çarçoveyê (framenummer)",
+        "şahid"
+      ],
+      "dialogue": [
+        "Rojbaş. Duçerxeya min hatiye dizîn. Ez dixwazim gilî bikim.",
+        "Mixabin. Kengê qewimî?",
+        "Duh êvarê, di navbera saet heft û nehan de.",
+        "Duçerxe li ku bû?",
+        "Li ber salona werzişê li Stationsstraatê. Bi qilf bû.",
+        "Hûn hejmara çarçoveyê dizanin? Ew pir caran li ser fîşê ye.",
+        "Erê, wêneyekî fîşê li ser telefona min heye.",
+        "Pir baş. Ez her tiştî dinivîsim. Hûn ê kopiyeke gilîyê bistînin."
+      ],
+      "phrases": [
+        "Ez dixwazim gilî bikim.",
+        "Di … de saet … qewimî.",
+        "… min hatiye dizîn.",
+        "Ez dikarim kopiyekê bistînim?"
+      ],
+      "tip": "Tiştek hatiye dizîn an hûn qurbaniya tawanekê ne? Gilî bikin, li qereqola polîs an ji bo hin rewşan serhêl. Heke ne lezgîn e, telefonî 0900-8844 bikin. Di rewşa acîl de, dema kesek di xetereyê de ye, telefonî 112 bikin. Polîs li Holandayê alîkariya her kesî dike; hûn dikarin bi zimanê xwe bi wergêrekî gilî bikin.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-3-1",
+          "prompt": "Duçerxeya we hatiye dizîn. Hûn li qereqola polîs çi dibêjin?",
+          "options": [
+            "Ik wil aangifte doen. Mijn fiets is gestolen. (Ez dixwazim gilî bikim. Duçerxeya min hatiye dizîn.)",
+            "Ik wil een fiets kopen. (Ez dixwazim duçerxeyekê bikirim.)",
+            "Ik wil mijn adres doorgeven. (Ez dixwazim navnîşana xwe ragihînim.)"
+          ],
+          "explanation": "Aangifte doen bi awayekî fermî ji polîs re gotina tiştê ku qewimî ye."
+        },
+        {
+          "id": "wegwijs-instanties-3-2",
+          "prompt": "Tiştek hatiye dizîn, lê kes ne di xetereyê de ye. Hûn telefonî kîjan hejmarê dikin?",
+          "options": ["0900-8844", "112", "Hejmara bijîşkê malbatê."],
+          "explanation": "0900-8844 polîs e dema ne lezgîn e. 112 tenê dema kesek di xetereyê de ye."
+        },
+        {
+          "id": "wegwijs-instanties-3-3",
+          "prompt": "Polîs dipirse: 'Wanneer is het gebeurd?' Hûn çi dibêjin?",
+          "options": [
+            "Gisteravond om acht uur. (Duh êvarê saet heştan.)",
+            "In de Stationsstraat. (Li Stationsstraatê.)",
+            "Een blauwe fiets. (Duçerxeyeke şîn.)"
+          ],
+          "explanation": "'Wanneer' li ser demê dipirse. 'Waar' li ser cih dipirse."
+        },
+        {
+          "id": "wegwijs-instanties-3-4",
+          "prompt": "Hûn hîn kêm holendî diaxivin. Hûn dîsa jî dikarin gilî bikin?",
+          "options": [
+            "Erê, bi alîkariya wergêrekî.",
+            "Na, tenê bi holendî.",
+            "Na, tenê holendî dikarin gilî bikin."
+          ],
+          "explanation": "Her kes dikare gilî bike. Polîs dikare wergêrekî amade bike."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Fatûreyek ku hûn nikarin bidin",
+      "goal": "Hûn dikarin telefon bikin ku hûn nikarin fatûreyekê di wextê xwe de bidin û rêkxistineke dayînê bixwazin.",
+      "speakers": ["Xizmeta xerîdaran", "Farida"],
+      "words": [
+        "fatûre",
+        "bîrxistin",
+        "hişyariya dayînê",
+        "rêkxistina dayînê",
+        "bi beşan",
+        "deyn",
+        "hejmara xerîdar",
+        "alîkariya deyn"
+      ],
+      "dialogue": [
+        "Xizmeta xerîdaran, Lisa diaxive. Hejmara weya xerîdar çi ye?",
+        "Hejmara min a xerîdar 40 31 77 e. Bîrxistinek ji min re hatiye.",
+        "Ez dibînim. Li ser 180 euro ye.",
+        "Ez niha nikarim bi carekê bidim. Ez dikarim rêkxistineke dayînê bistînim?",
+        "Dibe. Hûn dikarin mehê çiqas bidin?",
+        "Mehê şêst euro.",
+        "Baş e. Wê demê hûn bi sê beşan didin. Hûn ê lihevkirinê bi e-nameyê bistînin.",
+        "Gelek spas. Ev rehetiyeke mezin e."
+      ],
+      "phrases": [
+        "Ez nikarim vê fatûreyê di wextê xwe de bidim.",
+        "Ez dikarim rêkxistineke dayînê bistînim?",
+        "Ez dikarim mehê … euro bidim.",
+        "Hûn dikarin lihevkirinê bişînin?"
+      ],
+      "tip": "Hûn nikarin fatûreyekê bidin? Nesekinin; yekser telefon bikin. Şîrket pir caran amade ne ku rêkxistineke dayînê çêkin. Heke hûn pir bisekinin, lêçûnên zêde lê tên zêdekirin. Deynên we yên din hene? Şaredarî belaş bi alîkariya deyn alîkar e. Ji tîma taxê bipirsin an li malpera şaredariya xwe binêrin.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-4-1",
+          "prompt": "Hûn nikarin fatûreyekê di wextê xwe de bidin. Hûn çi dikin?",
+          "options": [
+            "Yekser telefon dikin û rêkxistineke dayînê dixwazin.",
+            "Nameyê davêjin.",
+            "Li bendê dimînin heta hişyariyek bê."
+          ],
+          "explanation": "Yekser telefon bikin. Heke hûn bisekinin, lêçûnên zêde lê tên zêdekirin."
+        },
+        {
+          "id": "wegwijs-instanties-4-2",
+          "prompt": "Rêkxistina dayînê çi ye?",
+          "options": [
+            "Hûn mîqdarê bi beşan didin, wek mînak mehane.",
+            "Êdî ne lazim e hûn bidin.",
+            "Hûn du qat didin."
+          ],
+          "explanation": "Bi rêkxistineke dayînê hûn bi beşan didin: her meh beşek."
+        },
+        {
+          "id": "wegwijs-instanties-4-3",
+          "prompt": "Gelek deynên we hene. Kî dikare belaş alîkariya we bike?",
+          "options": [
+            "Alîkariya deyn a şaredariyê.",
+            "Supermarket.",
+            "Ajovanê otobusê."
+          ],
+          "explanation": "Şaredarî belaş di deyn de alîkar e. Ji tîma taxê bipirsin."
+        }
+      ]
+    }
+  ]
+}

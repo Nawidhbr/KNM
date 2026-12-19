@@ -1,0 +1,481 @@
+{
+  "theme": "geschiedenis-en-geografie",
+  "title": "Dîrok û erdnîgarî",
+  "lead": "Serdema Zêrîn, rabirdûya kolonyal, Şerê Cîhanê yê Duyem, parêzgeh û veguhestina giştî.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Serdema Zêrîn",
+      "situation": "Amir bi keça xwe re serdana Rijksmuseumê li Amsterdamê dike. Ew li ber tabloyeke mezin a tijî leşker disekinin.",
+      "body": [
+        "Di sedsala hivdehan de Komar (Republiek), wek ku Holanda wê demê dihat binavkirin, bi keştîvanî û bazirganiyê dewlemend bû. Keştiyan bihar, şekir, qehwe, çay û porselen ji cihên dûr dianîn. Di 1602an de Şîrketa Yekbûyî ya Hindistana Rojhilat (VOC) ji bo bazirganiya bi Asyayê re hat damezrandin. Paşê Şîrketa Hindistana Rojava (WIC) ji bo bazirganiya li dora Okyanûsa Atlantîk hat.",
+        "VOC ne tenê şîrketeke bazirganiyê bû. Wê şer jî dikir û gelek tundî li dijî xelkê Asyayê bikar dianî. Ev jî beşek ji vê demê ye.",
+        "Bi saya dewlemendiyê huner û çand geş bûn. Gelek wênesaz dixebitîn, wek Rembrandt, Johannes Vermeer û Frans Hals. Tabloya herî navdar a Rembrandt Nobedariya Şevê (De Nachtwacht) ji 1642an e. Ne tenê dewlemend, hemwelatiyên asayî jî li malê tablo hebûn.",
+        "Di wê demê de gol jî hatin zuhakirin da ku erd bê bidestxistin. Beemster li Bakurê Holandayê bi 43 aşên bayê hat valakirin û bû polder. Beemster niha di Lîsteya Mîrata Cîhanê ya UNESCOyê de ye."
+      ],
+      "remember": "Di sedsala hivdehan de Holanda bi bazirganiyê dewlemend bû. Hûn wê demê di tabloyan de, wek Nobedariya Şevê ya Rembrandt, û di polderan de wek Beemster dibînin.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-1-1",
+          "prompt": "Holanda di sedsala hivdehan de bi çi dewlemend bû?",
+          "options": [
+            "Bi petrol û gazê.",
+            "Bi keştîvanî û bazirganiyê.",
+            "Bi tûrîzmê."
+          ],
+          "explanation": "Di sedsala hivdehan de bazirganiya bi welatên derya re mezin bû. Şîrketên wek VOC ev bazirganî rêk dixist."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-2",
+          "prompt": "VOC çi bû?",
+          "options": [
+            "Şîrketeke bazirganiyê ji bo bazirganiya bi Asyayê re.",
+            "Klûbeke futbolê.",
+            "Partiyeke siyasî."
+          ],
+          "explanation": "Di 1602an de Şîrketa Yekbûyî ya Hindistana Rojhilat ji bo bazirganiya bi Asyayê re hat damezrandin. VOC bi dûr şîrketa herî mezin a wê demê bû."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-3",
+          "prompt": "Kê Nobedariya Şevê çêkir?",
+          "options": ["Vincent van Gogh.", "Piet Mondriaan.", "Rembrandt."],
+          "explanation": "Nobedariya Şevê tabloya herî navdar a Rembrandt e. Wî ew di 1642an de çêkir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-4",
+          "prompt": "Di sedsala hivdehan de kê li malê tablo hebûn?",
+          "options": [
+            "Tenê padîşah.",
+            "Hemwelatiyên asayî jî.",
+            "Kesî, tablo tenê li dêran bûn."
+          ],
+          "explanation": "Di Komarê de bi mîlyonan tablo hatin çêkirin. Ne tenê dewlemend, hemwelatiyên asayî jî li malê tablo hebûn."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-5",
+          "prompt": "Beemster çawa bû polder?",
+          "options": [
+            "Gol bi aşên bayê hat valakirin.",
+            "Meteorek ket.",
+            "Av bi xwe hilm bû."
+          ],
+          "explanation": "Ji bo zuhakirina Beemsterê bendek li dora golê hat çêkirin. Paşê 43 aşên bayê gol vala kirin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Kolonî û koletî",
+      "situation": "Di 1ê Tîrmehê de Fatima li bajêr ahengekê bi muzîkê dibîne. Cîrana wê ya bi eslê xwe Surînamî dibêje ku ev Keti Koti ye.",
+      "body": [
+        "Ji sedsala hivdehan ve Holanda li Asyayê û li dora Okyanûsa Atlantîk kolonî hebûn. Wek mînak Hindistana Holandî (niha Endonezya), Surînam û giravên li herêma Karîbê.",
+        "Bazirganên holendî mirov kirin kole û bazirganî bi wan kirin. Divê ev mirovên koleyîkirî bê meaş li plantasyonan, kanan û malan bixebitiyana. Pir caran berxwedan hebû. Tenê di 1863an de Holandayê koletî li Surînam û giravên Karîbê qedexe kir. Her sal di 1ê Tîrmehê de ev bi Keti Koti tê bîranîn û pîrozkirin, bi surînamî tê wateya 'zincîrên şikestî'.",
+        "Piştî Şerê Cîhanê yê Duyem Endonezya serbixwe bû; Holandayê ev di 1949an de nas kir. Surînam di 1975an de serbixwe bû. Giravên Karîbê Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius û Saba hîn jî beşek ji Padîşahiya Holandayê ne."
+      ],
+      "remember": "Holanda kolonî hebûn û mirov dikirin kole. Di 1863an de koletî hat rakirin; 1ê Tîrmehê Keti Koti ye.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-2-1",
+          "prompt": "Divê mirovên koleyîkirî li koloniyan çi bikirana?",
+          "options": [
+            "Bê meaş bixebitin, wek mînak li plantasyonan.",
+            "Biçin dibistanê.",
+            "Bacê berhev bikin."
+          ],
+          "explanation": "Mirovên koleyîkirî meaş nedistandin û bi zorê li plantasyonan, kanan û malan dixebitîn."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-2",
+          "prompt": "Holandayê di kîjan salê de koletî li Surînam û giravên Karîbê qedexe kir?",
+          "options": ["Di 1945an de.", "Di 1602an de.", "Di 1863an de."],
+          "explanation": "Di 1ê Tîrmeha 1863an de koletî li koloniyên Atlantîkê hat rakirin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-3",
+          "prompt": "Bi Keti Koti di 1ê Tîrmehê de çi tê bîranîn û pîrozkirin?",
+          "options": [
+            "Rojbûna padîşah.",
+            "Rakirina koletiyê.",
+            "Dawiya Şerê Cîhanê yê Duyem."
+          ],
+          "explanation": "Di 1ê Tîrmehê de bi Keti Koti, 'zincîrên şikestî', rakirina koletiyê tê bîranîn û pîrozkirin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-4",
+          "prompt": "Surînam kengê serbixwe bû?",
+          "options": [
+            "Di 1975an de.",
+            "Di 1863an de.",
+            "Surînam hîn jî kolonî ye."
+          ],
+          "explanation": "Surînam di 1975an de serbixwe bû."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-5",
+          "prompt": "Li ser giravên Karîbê, wek Curaçao û Bonaire, çi rast e?",
+          "options": [
+            "Ew girêdayî Surînamê ne.",
+            "Ew hîn jî beşek ji Padîşahiya Holandayê ne.",
+            "Ew qet ne kolonî bûn."
+          ],
+          "explanation": "Girav di sedsala hivdehan de ji aliyê Holandayê ve hatin dagirkirin û hîn jî beşek ji Padîşahiya Holandayê ne."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Jiyana bi avê re, sirûda neteweyî û al",
+      "situation": "Kofi bi otomobîlê di Zeelandê re derbas dibe. Ew bendên dirêj û bendaveke pir mezin di deryayê de dibîne.",
+      "body": [
+        "Beşeke mezin a Holandayê nizm e, carinan di bin asta deryayê de. Holendî bi sedsalan e bi xetera avê re dijîn. Ji ber vê yekê bend (dijken), polder û aşên bayê hene.",
+        "Di şeva 31ê Çileya Paşîn ber bi 1ê Sibata 1953an de di bahozeke giran de gelek bend li Zeeland, Brabanta Rojava û giravên Holandaya Başûr şikestin. Di vê karesata lehiyê de 1836 kes mirin.",
+        "Piştî karesatê Karên Deltayê (Deltawerken) hatin çêkirin: bendav û astengên lehiyê ku Başûrrojavayê Holandayê li dijî avên bilind diparêzin. Şaheser astenga lehiyê ya li Oosterscheldeyê ye.",
+        "Wilhelmus sirûda neteweyî ya Holandayê ye. Bi gelemperî em tenê benda yekem distrên. Ala Holandayê sor, spî û şîn e. Di pêşbirkên werzişê de gelek holendî porteqalî li xwe dikin, rengê malbata padîşah."
+      ],
+      "remember": "Bend, polder, aşên bayê û Karên Deltayê nîşan didin Holanda çawa bi avê re dijî. Sirûda neteweyî Wilhelmus e; al sor-spî-şîn e.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-3-1",
+          "prompt": "Di 1953an de li başûrrojavayê Holandayê çi qewimî?",
+          "options": [
+            "Erdhejeke mezin.",
+            "Karesateke lehiyê: gelek bend şikestin.",
+            "Hişkesaliyeke dirêj."
+          ],
+          "explanation": "Di şeva 31ê Çileya Paşîn ber bi 1ê Sibata 1953an de di lehiyeke bahozê de gelek bend şikestin. 1836 kes mirin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-2",
+          "prompt": "Çima Karên Deltayê hatin çêkirin?",
+          "options": [
+            "Ji bo ku rê li lehiyeke wek ya 1953an bê girtin.",
+            "Ji bo çêkirina elektrîkê ji bo bajaran.",
+            "Ji bo ku keştî zûtir biçin."
+          ],
+          "explanation": "Karên Deltayê hatin çêkirin da ku êdî rê li lehiyeke wek ya 1953an bê girtin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-3",
+          "prompt": "Bend, polder û aş çi nîşan didin?",
+          "options": [
+            "Ku Holanda gelek çiya hene.",
+            "Ku holendî ji meşê hez dikin.",
+            "Ku Holanda ji mêj ve bi xetera avê re dijî."
+          ],
+          "explanation": "Polder, aş, bend û Karên Deltayê şahidên kevneşopiyeke dirêj a jiyana bi xetera avê re ne."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-4",
+          "prompt": "Sirûda neteweyî ya Holandayê çi ye?",
+          "options": ["Wilhelmus.", "Lang zal ze leven.", "Marseillaise."],
+          "explanation": "Wilhelmus sirûda neteweyî ya fermî ya Holandayê ye. Bi gelemperî tenê benda yekem tê stran."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-5",
+          "prompt": "Ala Holandayê kîjan rengan heye?",
+          "options": [
+            "Kesk, spî û sor.",
+            "Porteqalî, spî û kesk.",
+            "Sor, spî û şîn."
+          ],
+          "explanation": "Ala Holandayê sor, spî û şîn e. Porteqalî rengê malbata padîşah e."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Şerê Cîhanê yê Duyem",
+      "situation": "Di 4ê Gulanê de saet heştê êvarê ji nişka ve li kolanê pir bêdengî ye. Dawit dipirse çima.",
+      "body": [
+        "Di 10ê Gulana 1940an de artêşa Almanyayê êrişî Holandayê kir. Piştî bombebarana Rotterdamê artêşa Holandayê teslîm bû. Holanda pênc salan dagirkirî ma.",
+        "Dagirker Cihû çewisandin. Zêdetirî sed hezar Cihûyên holendî di kampên komkirin û tunekirinê de hatin kuştin. Li seranserê Ewropayê naziyan nêzîkî şeş mîlyon Cihû kuştin. Ji vê re Holokost tê gotin. Qurbaniya herî navdar a ji Holandayê Anne Frank e; rojnivîska wê ya ji Achterhuis li seranserê cîhanê tê xwendin.",
+        "Di 5ê Gulana 1945an de artêşa Almanyayê teslîm bû û Holanda rizgar bû. Her sal di 4ê Gulanê de em hemû qurbaniyên şer bi bîr tînin, bi du deqîqe bêdengiyê saet heştê êvarê. Di 5ê Gulanê de em Roja Rizgariyê pîroz dikin: ku em di azadiyê de dijîn.",
+        "Dijminahiya Cihûyan (antîsemîtîzm) û cudakariyên din li Holandayê li gorî qanûnê qedexe ne."
+      ],
+      "remember": "Holanda ji 1940 heta 1945 dagirkirî bû. Di 4ê Gulanê de em qurbaniyan bi bîr tînin, di 5ê Gulanê de rizgariyê pîroz dikin.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-4-1",
+          "prompt": "Almanya kengê êrişî Holandayê kir?",
+          "options": [
+            "Di 10ê Gulana 1940an de.",
+            "Di 5ê Gulana 1945an de.",
+            "Di 1ê Sibata 1953an de."
+          ],
+          "explanation": "Di 10ê Gulana 1940an de artêşa Almanyayê êrişî Holandayê kir."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-2",
+          "prompt": "Holokost çi bû?",
+          "options": [
+            "Lehiyeke mezin.",
+            "Kuştina bi mîlyonan Cihûyan ji aliyê naziyan ve.",
+            "Peymaneke aştiyê."
+          ],
+          "explanation": "Di Holokostê de nêzîkî şeş mîlyon Cihû hatin kuştin, di nav wan de zêdetirî sed hezar Cihûyên holendî."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-3",
+          "prompt": "Li Holandayê di 4ê Gulanê de çi dibe?",
+          "options": [
+            "Em rojbûna padîşah pîroz dikin.",
+            "Em karnavalê pîroz dikin.",
+            "Em qurbaniyên şer bi bîr tînin."
+          ],
+          "explanation": "Di Bîranîna Neteweyî ya 4ê Gulanê de em hemû qurbaniyên şer bi hev re bi bîr tînin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-4",
+          "prompt": "Em di 5ê Gulanê de çi pîroz dikin?",
+          "options": [
+            "Rizgariya Holandayê di 1945an de.",
+            "Dawiya koletiyê.",
+            "Sala nû."
+          ],
+          "explanation": "Di 5ê Gulanê de em rizgariya Holandayê di 1945an de û jiyana di azadiyê de ji wê demê ve pîroz dikin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-5",
+          "prompt": "Gelo antîsemîtîzm li Holandayê destûr e?",
+          "options": [
+            "Erê, ev dikeve bin azadiya derbirînê.",
+            "Tenê li malê.",
+            "Na, cudakarî li gorî qanûnê qedexe ye."
+          ],
+          "explanation": "Cudakarî, ya li dijî Cihûyan jî, li gorî qanûnê qedexe ye."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Holanda piştî 1945an: koçberî û hevkarî",
+      "situation": "Mehmet ji zarokên xwe re vedibêje ku bapîrê wan di salên şêstî de ji Tirkiyeyê hat Holandayê da ku li fabrîkayekê bixebite.",
+      "body": [
+        "Piştî Şerê Cîhanê yê Duyem gelek kes hatin Holandayê. Ji Endonezyayê zêdetirî 300.000 holendî, holendiyên Hindî û Molukî hatin. Di salên heftêyî de nêzîkî 300.000 Surînamî hatin. Ji giravên Karîbê jî gelek kes hatin.",
+        "Di salên şêstî de gelek kar hebû. Holandayê karker ji welatên wek Îtalya, Spanya, Tirkiye û Fas anîn. Ji wan re 'karkerên mêvan' (gastarbeiders) dihat gotin, ji ber ku dihat fikirîn ku ew demkî dimînin. Gelek ji wan man û malbata xwe anîn. Paşê penaber û mirovên ji welatên din ên Yekîtiya Ewropayê jî hatin.",
+        "Piştî şer Holanda bi welatên din re ji nêz ve dest bi hevkariyê kir, da ku aştî û ewlehiyê biparêze. Holandayê di 1945an de alîkariya damezrandina Neteweyên Yekbûyî (NY) û di 1949an de ya NATO (NAVO) kir. Di 1951an de hevkariya Ewropî dest pê kir ku paşê bû Yekîtiya Ewropayê (YE); Holanda ji destpêkê ve tê de bû."
+      ],
+      "remember": "Ji 1945an ve mirov ji koloniyên berê, karkerên mêvan û penaber hatin Holandayê. Holanda di YE, NATO û NY de hevkariyê dike.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-5-1",
+          "prompt": "Çima ji karkerên ji welatên wek Tirkiye û Fasê re 'karkerên mêvan' dihat gotin?",
+          "options": [
+            "Ji ber ku li otêlan dixebitîn.",
+            "Ji ber ku dihat fikirîn ku ew tenê demkî dimînin.",
+            "Ji ber ku meaş nedistandin."
+          ],
+          "explanation": "Holanda li karkerên demkî digeriya, ji ber vê yekê navê 'karkerên mêvan'. Di pratîkê de gelek ji wan li Holandayê man."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-2",
+          "prompt": "Piştî Şerê Cîhanê yê Duyem gelek kesên ku hatin Holandayê ji ku dihatin?",
+          "options": [
+            "Ji koloniyên berê, wek Endonezya û Surînam.",
+            "Tenê ji Almanyayê.",
+            "Tenê ji Amerîkayê."
+          ],
+          "explanation": "Piştî şer di nav yên din de zêdetirî 300.000 kes ji Endonezyayê û di salên heftêyî de nêzîkî 300.000 Surînamî hatin Holandayê."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-3",
+          "prompt": "NATO (NAVO) çi ye?",
+          "options": [
+            "Hevkariya welatan ji bo aştî û ewlehiyê.",
+            "Bankeke holendî.",
+            "Dibistanek ji bo leşkeran."
+          ],
+          "explanation": "NATO hevkariyeke siyasî û leşkerî ya welatên Ewropa û Amerîkaya Bakur e. Holanda di 1949an de yek ji damezrîneran bû."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-4",
+          "prompt": "Neteweyên Yekbûyî kengê hatin damezrandin?",
+          "options": [
+            "Di 1602an de.",
+            "Di 1863an de.",
+            "Di 1945an de, piştî Şerê Cîhanê yê Duyem."
+          ],
+          "explanation": "NY di 1945an de, piştî Şerê Cîhanê yê Duyem, ji aliyê 51 welatan ve, di nav wan de Holanda, hatin damezrandin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-5",
+          "prompt": "Çima welatên Ewropî piştî şer dest bi hevkariyê kirin?",
+          "options": [
+            "Ji bo ku bi hev re padîşahekî hilbijêrin.",
+            "Ji bo ku rê li şerekî nû bigirin.",
+            "Ji bo ku sînoran bigirin."
+          ],
+          "explanation": "Êdî tu şerê nû li Ewropayê nebe: ev sedemê sereke yê hevkariya ku gihîşt Yekîtiya Ewropayê bû."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Azadî û mafê biryardana li ser xwe",
+      "situation": "Marco li kar dibihîze ku hevkara wî bi jineke re zewiciye. Li welatê wî yê eslî ev nabe.",
+      "body": [
+        "Bi taybetî ji salên şêstî ve gelek holendî azadiya kesane, wekheviya jin û mêr (emancipatie), tolerans û mafê biryardana li ser xwe (zelfbeschikking) pir girîng dibînin. Mafê biryardana li ser xwe tê wateya ku hûn dikarin bi xwe li ser jiyan û laşê xwe biryaran bidin.",
+        "Hûn vê di qanûnê de dibînin. Du mêr an du jin dikarin bi hev re bizewicin. Jineke ku bê plan ducanî bûye dikare kurtajê hilbijêre; ji bo vê ew wek mînak dikare biçe cem bijîşkê malbatê an klînîkeke kurtajê.",
+        "Ewtanazî (euthanasie) jî di qanûnê de rêkxistî ye. Bijîşkek dikare di rewşên taybet de alîkariya nexweşekî bike ku bimire, lê tenê heke nexweş bi xwe bixwaze û êdî tu çare ji bo êşê nemabe. Malbat nikare vê bixwaze. Divê bijîşk rêzikên hişk bişopîne.",
+        "Ne her kes li Holandayê li ser van mijaran wek hev difikire. Lê divê her kes qanûnê bişopîne û rêzê li bijartinên yên din bigire."
+      ],
+      "remember": "Zewaca hevzayendan, kurtaj û ewtanazî li Holandayê di qanûnê de rêkxistî ne. Ew li gorî girîngiya ku gelek holendî didin mafê biryardana li ser xwe ne.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-6-1",
+          "prompt": "Ji salên şêstî ve gelek holendî çi girîng dibînin?",
+          "options": [
+            "Azadiya kesane û mafê biryardana li ser xwe.",
+            "Ku dêr her tiştî diyar bike.",
+            "Ku jin li malê bimînin."
+          ],
+          "explanation": "Bi taybetî ji salên şêstî ve gelek holendî qîmeteke mezin didin azadiya kesane, wekheviya jin û mêr, tolerans û mafê biryardana li ser xwe."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-2",
+          "prompt": "Gelo du jin li Holandayê dikarin bi hev re bizewicin?",
+          "options": [
+            "Na, qedexe ye.",
+            "Tenê li Amsterdamê.",
+            "Erê, zewaca hevzayendan bi qanûnê rêkxistî ye."
+          ],
+          "explanation": "Zewaca hevzayendan li Holandayê di qanûnê de hatiye danîn."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-3",
+          "prompt": "Jinek bê plan ducanî bûye û li ser kurtajê difikire. Ew dikare biçe ku?",
+          "options": [
+            "Ti der, kurtaj qedexe ye.",
+            "Cem bijîşkê malbatê an klînîkeke kurtajê.",
+            "Tenê cem polîs."
+          ],
+          "explanation": "Kesê ku li ser kurtajê difikire dikare biçe cem bijîşkê malbatê, klînîkeke kurtajê an rêxistineke alîkariya biryardanê."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-4",
+          "prompt": "Kî dikare ewtanaziyê bixwaze?",
+          "options": ["Nexweş bi xwe.", "Malbata nexweş.", "Cîran."],
+          "explanation": "Ewtanazî tenê dema ku nexweş bi xwe bixwaze mimkun e. Malbat an heval nikarin bixwazin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-5",
+          "prompt": "Bijîşkek kengê dikare ewtanaziyê bide?",
+          "options": [
+            "Her tim, heke nexweş pîr be.",
+            "Heke malbat bixwaze.",
+            "Tenê di rewşên taybet de û heke bijîşk hemû rêzikan bişopîne."
+          ],
+          "explanation": "Ewtanazî tawan e, heta ku bijîşk hemû mercên Qanûna Ewtanaziyê bişopîne."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Parêzgeh û bajar",
+      "situation": "Joanna li Utrechtê dijî. Xwişka wê tê serdanê û dixwaze bizane parlamento li ku ye û paytext çi ye.",
+      "body": [
+        "Amsterdam paytexta Holandayê ye. Hikûmet û parlamento li Den Haagê ne. Bajarên din ên mezin Rotterdam û Utrecht in.",
+        "Holanda diwanzdeh parêzgeh hene: Groningen, Fryslân, Drenthe, Overijssel, Flevoland, Gelderland, Utrecht, Holandaya Bakur, Holandaya Başûr, Zeeland, Brabanta Bakur û Limburg. Groningen, Fryslân û Drenthe li bakur in. Zeeland li başûrrojava ye, Limburg û Brabanta Bakur li başûr in.",
+        "Her parêzgehekê rêvebiriya xwe heye. Parêzgeh wek mînak li rêyên parêzgehê, xwezayê û veguhestina herêmî (streekvervoer) xwedî derdikeve.",
+        "Bajar û deverên herî girîng ên herêma xwe nas bikin. Wê demê hûn baştir dizanin hûn li ku dikarin bijîn, bixebitin an perwerdeyekê bişopînin."
+      ],
+      "remember": "Amsterdam paytext e; hikûmet li Den Haagê ye. Holanda diwanzdeh parêzgeh hene.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-7-1",
+          "prompt": "Paytexta Holandayê çi ye?",
+          "options": ["Den Haag.", "Rotterdam.", "Amsterdam."],
+          "explanation": "Amsterdam paytexta Holandayê ye."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-2",
+          "prompt": "Hikûmet li kîjan bajarî ye?",
+          "options": ["Li Den Haagê.", "Li Amsterdamê.", "Li Utrechtê."],
+          "explanation": "Paytext Amsterdam e, lê hikûmet li Den Haagê ye."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-3",
+          "prompt": "Holanda çend parêzgeh hene?",
+          "options": ["Heşt.", "Diwanzdeh.", "Bîst."],
+          "explanation": "Holanda diwanzdeh parêzgeh hene, ji Groningenê li bakur heta Limburgê li başûr."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-4",
+          "prompt": "Kîjan parêzgeh li başûrrojavayê Holandayê, li ber deryayê ye?",
+          "options": ["Groningen.", "Zeeland.", "Drenthe."],
+          "explanation": "Zeeland li başûrrojava ye. Karên Deltayê jî li wir in."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-5",
+          "prompt": "Çima bi kêr tê ku hûn bajar û deverên herêma xwe nas bikin?",
+          "options": [
+            "Wê demê hûn baştir dizanin hûn li ku dikarin bijîn, bixebitin an bixwînin.",
+            "Ji bo ehliyetê mecbûrî ye.",
+            "Wê demê ne lazim e ku hûn bacê bidin."
+          ],
+          "explanation": "Dema hûn herêma xwe nas dikin, hûn baştir dibînin ka ji bo rûniştin, kar û perwerdeyê kîjan derfet hene."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Rêwîtî bi veguhestina giştî",
+      "situation": "Hevpeyvîneke karê Li li bajarekî din heye. Otomobîla wê tune û ew dixwaze bi trên û otobusê biçe.",
+      "body": [
+        "Li Holandayê hûn dikarin bi trên, otobus, tramway û metroyê rêwîtiyê bikin. Hûn dikarin rêwîtiya xwe berê bi plansazekî rêwîtiyê plan bikin, wek mînak 9292 an sepana şîrketa veguhestinê. Tê de hûn dibînin hûn kengê diçin, li ku diguherînin û rêwîtî çiqas e.",
+        "Belgeyên rêwîtiyê yên cuda hene. Hûn dikarin bi karta bankê, karta krediyê, telefona xwe an karta OV (OV-pas) têketin û derketinê tomar bikin (in- en uitchecken). Hûn dikarin bilêteke yekane an e-bilêtekê jî bikirin. Hûn pir rêwîtiyê dikin? Wê demê abonetiyek dikare erzantir be.",
+        "Dema dest bi rêwîtiyê dikin her tim têketinê tomar bikin û dema rêwîtiya we diqede derketinê tomar bikin. Bi karta bankê pereyê rêwîtiya we ji hesabê we tê kişandin.",
+        "Parêzgeh li veguhestina herêmî xwedî derdikeve, wek otobusên herêmê."
+      ],
+      "remember": "Rêwîtiya xwe bi plansazekî rêwîtiyê plan bikin. Di destpêkê de têketinê û di dawiya rêwîtiyê de derketinê tomar bikin.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-8-1",
+          "prompt": "Li dixwaze bizane trêna wê kengê diçe û li ku divê biguherîne. Ew çi bikar tîne?",
+          "options": [
+            "Plansazekî rêwîtiyê, wek 9292.",
+            "Pirtûka telefonê.",
+            "Malpera şaredariyê."
+          ],
+          "explanation": "Bi plansazekî rêwîtiyê wek 9292 hûn rêwîtiya xwe bi veguhestina giştî plan dikin û dikarin e-bilêtekê jî bikirin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-2",
+          "prompt": "Hûn bi çi dikarin di otobus û trênê de têketin û derketinê tomar bikin?",
+          "options": [
+            "Tenê bi pasaporta xwe.",
+            "Bi karta bankê, karta krediyê an karta OV.",
+            "Bi karta sîgorteya tenduristiyê."
+          ],
+          "explanation": "Hûn dikarin bi karta bankê, karta krediyê, telefona xwe an karta OV têketin û derketinê tomar bikin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-3",
+          "prompt": "Dema rêwîtiya we bi otobusê qediya, hûn çi dikin?",
+          "options": [
+            "Hûn derketinê tomar dikin (uitchecken).",
+            "Hûn karta xwe davêjin.",
+            "Tiştekî."
+          ],
+          "explanation": "Hûn di destpêkê de têketinê û di dawiya rêwîtiyê de derketinê tomar dikin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-4",
+          "prompt": "Li bi karta xwe ya bankê têketinê tomar dike. Ew çawa rêwîtiyê dide?",
+          "options": [
+            "Paşê nameyek ji şaredariyê tê wê.",
+            "Ew bi kaş dide ajovan.",
+            "Pere ji hesabê wê tê kişandin."
+          ],
+          "explanation": "Bi karta bankê pereyê rêwîtiya we yekser ji hesabê we tê kişandin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-5",
+          "prompt": "Kî li veguhestina herêmî, wek otobusên herêmê, xwedî derdikeve?",
+          "options": ["Padîşah.", "Parêzgeh.", "Dibistan."],
+          "explanation": "Veguhestina herêmî ya li parêzgehê erka parêzgehê ye."
+        }
+      ]
+    }
+  ]
+}

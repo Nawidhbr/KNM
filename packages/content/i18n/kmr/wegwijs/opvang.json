@@ -1,0 +1,269 @@
+{
+  "unit": "opvang",
+  "title": "Li kampê",
+  "lead": "Li gîşeya COA, ragihandina pirsgirêkekê, jiyana bi hevmalan re û hevdîtina yekem li şaredariyê.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Li gîşeya COA",
+      "goal": "Hûn dikarin li gîşeyê li ser postê bipirsin û bi şêwirmendê xwe re randevûyekê bigirin.",
+      "speakers": ["Karmendê COA", "Ahmad"],
+      "words": [
+        "gîşe",
+        "post, name",
+        "karmend",
+        "şêwirmend (begeleider)",
+        "axaftin, hevdîtin",
+        "wergêr",
+        "kart (nasname)",
+        "sibê serê sibê"
+      ],
+      "dialogue": [
+        "Rojbaş. Ji bo min post heye?",
+        "Rojbaş. Navê we çi ye, û ez dikarim karta we bibînim?",
+        "Ahmad Karimi. Fermo.",
+        "Erê, nameyek ji bo we heye. Li vir îmze bikin, ji kerema xwe.",
+        "Spas. Ez dixwazim bi şêwirmendê xwe re jî biaxivim.",
+        "Li ser çi ye?",
+        "Li ser dibistana zarokên min. Dikare wergêrek jî hebe?",
+        "Ez ji bo sibê serê sibê saet deh randevûyekê digirim, bi wergêr re.",
+        "Baş e, gelek spas."
+      ],
+      "phrases": [
+        "Ji bo min post heye?",
+        "Ez dixwazim bi şêwirmendê xwe re biaxivim.",
+        "Li ser … ye.",
+        "Dikare wergêrek jî hebe?"
+      ],
+      "tip": "Karmendên COA di jiyana li cihê kampê de alîkariya we dikin: post, randevû, odeya we, dibistana zarokên we û dîtina bijîşkekî. Nameyên xwe baş bixwînin û biparêzin. Ji bo pirsên li ser prosedûra penaberiya xwe biçin VluchtelingenWerk an parêzerê xwe, ne gîşeyê.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-1-1",
+          "prompt": "Hûn dixwazin bizanin gelo nameyek ji bo we heye. Hûn li gîşeyê çi dipirsin?",
+          "options": [
+            "Is er post voor mij? (Ji bo min post heye?)",
+            "Waar is de balie? (Gîşe li ku ye?)",
+            "Hoe laat is het? (Saet çend e?)"
+          ],
+          "explanation": "Post tê wateya nameyan. 'Is er post voor mij?' ew e ku hûn li gîşeyê dipirsin."
+        },
+        {
+          "id": "wegwijs-opvang-1-2",
+          "prompt": "Hûn hevdîtina bi şêwirmendê xwe re baş fêm nakin. Hûn çi dipirsin?",
+          "options": [
+            "Kan er een tolk bij zijn? (Dikare wergêrek hebe?)",
+            "Kan ik een fiets krijgen? (Ez dikarim duçerxeyekê bistînim?)",
+            "Is er post voor mij? (Ji bo min post heye?)"
+          ],
+          "explanation": "Wergêr axaftinê werdigerîne. Dema hûn di hevdîtineke girîng de tiştekî fêm nakin, wergêrekî bixwazin."
+        },
+        {
+          "id": "wegwijs-opvang-1-3",
+          "prompt": "Pirseke we li ser prosedûra penaberiya we heye. Hûn diçin ku?",
+          "options": [
+            "VluchtelingenWerk an parêzerê xwe.",
+            "Supermarketê.",
+            "Hevmalên xwe."
+          ],
+          "explanation": "COA di jiyana li cihê kampê de alîkar e. Ji bo prosedûra we VluchtelingenWerk û parêzerê we alîkar in."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ragihandina pirsgirêkekê li cihê kampê",
+      "goal": "Hûn dikarin bêjin çi di odeya an yekîneya we de xera ye, û li ku.",
+      "speakers": ["Karmendê COA", "Mehret"],
+      "words": [
+        "ode",
+        "yekîne (unit)",
+        "serşok",
+        "tuwalet",
+        "musluk",
+        "ava germ",
+        "ragihandin",
+        "hostayê tamîrê"
+      ],
+      "dialogue": [
+        "Silav. Di yekîneya me de ava germ tune.",
+        "Kîjan yekîne ye?",
+        "Yekîneya 12, oda 3. Serşok sar e, û musluka metbexê jî.",
+        "Ji kengê ve?",
+        "Ji duh ve.",
+        "Ez dinivîsim. Hostayê tamîrê îro tê lê dinêre.",
+        "Divê ez li malê bim?",
+        "Na, mifteya wî heye. Ew pêşî li derî dixe."
+      ],
+      "phrases": [
+        "Di yekîneya me de … xera ye.",
+        "Ava germ tune.",
+        "Yekîneya …, oda …",
+        "Kengê tê tamîrkirin?"
+      ],
+      "tip": "Tiştek di odeya an yekîneya we de xera ye? Li gîşeyê an bi awayê ku cihê we dixwaze ragihînin, û tam bêjin li ku ye: hejmara yekîne û odeya xwe. Hewl nedin bi xwe tamîr bikin, nemaze bi elektrîk an gazê. Bêhna gazê tê an şewat heye? Derkevin derve û telefonî 112 bikin.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-2-1",
+          "prompt": "Serşoka yekîneya we sar e. Hûn li gîşeyê çi dibêjin?",
+          "options": [
+            "In onze unit is er geen warm water. (Di yekîneya me de ava germ tune.)",
+            "Ik wil een nieuwe kamer. (Ez odeyeke nû dixwazim.)",
+            "Ik ga douchen. (Ez diçim xwe bişom.)"
+          ],
+          "explanation": "Bêjin çi xelet e: 'Er is geen warm water.'"
+        },
+        {
+          "id": "wegwijs-opvang-2-2",
+          "prompt": "Dema hûn tiştekî radigihînin, hûn çi lê zêde dikin?",
+          "options": [
+            "Hejmara yekîne û odeya xwe.",
+            "Dîroka xwe ya jidayikbûnê.",
+            "Serşok çend salî ye."
+          ],
+          "explanation": "Bi hejmara yekîne û odeya we hostayê tamîrê dizane divê biçe ku."
+        },
+        {
+          "id": "wegwijs-opvang-2-3",
+          "prompt": "Li metbexê bêhna gazê tê. Hûn çi dikin?",
+          "options": [
+            "Derdikevin derve û telefonî 112 dikin.",
+            "Bi xwe tamîr dikin.",
+            "Sibê diçin gîşeyê."
+          ],
+          "explanation": "Gaz xeternak e. Derkevin derve û telefonî 112 bikin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Jiyana bi hevmalan re",
+      "goal": "Hûn dikarin bi hevmalên xwe re li ser paqijkirin, metbex û bêdengiyê li hev bikin.",
+      "speakers": ["Hana", "Mariam"],
+      "words": [
+        "hevmal",
+        "paqijkirin",
+        "lîsteya paqijkirinê",
+        "metbex",
+        "firaq",
+        "dor",
+        "aram",
+        "rêzikên malê"
+      ],
+      "dialogue": [
+        "Mariam, deqeyeke te heye? Ez dixwazim li ser metbexê tiştekî li hev bikim.",
+        "Bê guman. Çi heye?",
+        "Firaq pir caran dimînin. Em lîsteyeke paqijkirinê çêkin?",
+        "Ramaneke baş e. Ez duşem û pêncşemê metbexê dikim.",
+        "Wê demê ez sêşem û înê dikim. Û serşokê bi dorê?",
+        "Baş e. Tiştekî din jî: tu dikarî êvarê piştî saet deh hinekî hêdîtir telefonê bikî? Wê demê zarokên min radizên.",
+        "Ax, bibore. Min nizanibû. Ez ê baldar bim.",
+        "Spas. Em lîsteyê li metbexê daleqînin."
+      ],
+      "phrases": [
+        "Deqeyeke te heye? Ez dixwazim tiştekî li hev bikim.",
+        "Em lîsteyekê çêkin?",
+        "Tu dikarî hinekî hêdîtir bikî?",
+        "Bibore, min nizanibû."
+      ],
+      "tip": "Li cihê kampê hûn nêzîkî hev dijîn, pir caran bi mirovên ji welatên din re. Her cihek rêzikên malê hene, wek mînak li ser bêdengiya şevê û paqijkirinê. Tiştek we aciz dike? Bi aramî û rasterast bêjin, wek ku li Holandayê asayî ye. Heke hûn bi hev re çareser nekin, ji karmendekî COA alîkarî bixwazin.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-3-1",
+          "prompt": "Firaq her tim dimînin. Hûn çi pêşniyar dikin?",
+          "options": [
+            "Zullen we een schoonmaakrooster maken? (Em lîsteyeke paqijkirinê çêkin?)",
+            "Ik ga nooit meer koken. (Ez êdî qet xwarinê çênakim.)",
+            "Ik zeg niets. (Ez tiştekî nabêjim.)"
+          ],
+          "explanation": "Bi lîsteyekê her kes dizane kengê dora wî ye."
+        },
+        {
+          "id": "wegwijs-opvang-3-2",
+          "prompt": "'De badkamer om de beurt.' Ev tê çi wateyê?",
+          "options": [
+            "Pêşî yek paqij dike, paşê yê din.",
+            "Kes serşokê paqij nake.",
+            "Hûn wê her tim bi hev re paqij dikin."
+          ],
+          "explanation": "Om de beurt: yek li dû yê din."
+        },
+        {
+          "id": "wegwijs-opvang-3-3",
+          "prompt": "Hevmalê we bi şev deng dike. Hûn pêşî çi dikin?",
+          "options": [
+            "Bi aramî jê re dibêjin.",
+            "Tiştên wî diavêjin.",
+            "Yekser telefonî polîs dikin."
+          ],
+          "explanation": "Pêşî bi aramî û rasterast bêjin. Heke bi kêr neyê, ji karmendekî COA bipirsin."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Hevdîtina yekem li şaredariyê",
+      "goal": "Hûn dikarin bêjin we berê çi kiriye û hûn çi dixwazin, da ku şaredarî bi we re planekê çêke.",
+      "speakers": ["Şêwirmend (şaredarî)", "Yonas"],
+      "words": [
+        "rêvebirê dosyayê (klantmanager)",
+        "entegrasyon (inburgering)",
+        "plan",
+        "perwerde",
+        "dîploma",
+        "pîşe",
+        "dibistana ziman",
+        "armanc"
+      ],
+      "dialogue": [
+        "Bi xêr hatî, Yonas. Îro em hev nas dikin. Paşê em bi hev re ji bo entegrasyona te planekê çêdikin.",
+        "Spas. Ez dixwazim zû holendî fêr bibim.",
+        "Baş e. Te kîjan perwerde kiriye?",
+        "Min li Erîtreyê du salan teknîk xwend. Dîplomaya min bi min re ye.",
+        "Pir baş. Tu paşê dixwazî çi bikî?",
+        "Ez dixwazim bibim elektrîkvan. Û ez dixwazim pêşî li gel dibistana ziman bixebitim.",
+        "Ez vê di plana te de dinivîsim. Ez lê dinêrim jî ka dîplomaya te li Holandayê dikare were naskirin.",
+        "Ez ê kengê bêtir bibihîzim?",
+        "Du hefte şûnde. Tu planê li malê distînî, û em bi hev re li ser diaxivin."
+      ],
+      "phrases": [
+        "Min … xwend.",
+        "Min wek … xebitî.",
+        "Ez dixwazim bibim …",
+        "Ez ê kengê bêtir bibihîzim?"
+      ],
+      "tip": "Destûra we ya rûniştinê heye û hûn ê li şaredariyekê bijîn? Wê demê şaredarî bi we re ji bo entegrasyon, kar an perwerdeya we planekê çêdike. Dîploma û kaxezên karê xwe bi xwe re bînin, yên ji welatê xwe jî. Bêjin hûn çi dikarin û çi dixwazin: wê demê plan baştir li we tê.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-4-1",
+          "prompt": "Rêvebirê dosyayê dipirse: 'We kîjan perwerde kiriye?' Hûn çi dibêjin?",
+          "options": [
+            "Ik heb twee jaar techniek gestudeerd. (Min du salan teknîk xwend.)",
+            "Ik woon in unit 12. (Ez li yekîneya 12 dijîm.)",
+            "Ik heb geen post. (Posta min tune.)"
+          ],
+          "explanation": "Bêjin we çi xwendiye û çiqas."
+        },
+        {
+          "id": "wegwijs-opvang-4-2",
+          "prompt": "Hûn çi dibin hevdîtina li şaredariyê?",
+          "options": [
+            "Dîplomayên xwe û kaxezên kar.",
+            "Tiştek.",
+            "Tenê telefona xwe."
+          ],
+          "explanation": "Bi dîploma û kaxezên we şaredarî baştir dibîne ka hûn çi dikarin."
+        },
+        {
+          "id": "wegwijs-opvang-4-3",
+          "prompt": "'Ik wil graag elektricien worden.' Hûn çi dibêjin?",
+          "options": [
+            "Hûn paşê dixwazin çi karî bikin.",
+            "Ku elektrîk ji we re lazim e.",
+            "Hûn li ku dijîn."
+          ],
+          "explanation": "'Ik wil … worden' dibêje hûn kîjan pîşeyê dixwazin. Ev di plana we de alîkar e."
+        }
+      ]
+    }
+  ]
+}

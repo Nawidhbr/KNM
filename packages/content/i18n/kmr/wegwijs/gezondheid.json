@@ -1,0 +1,302 @@
+{
+  "unit": "gezondheid",
+  "title": "Tenduristî",
+  "lead": "Telefonkirina bijîşkê malbatê, gotina ka çi heye, wergirtina dermanan ji dermanxaneyê û telefonkirina 112.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Telefonkirina bijîşkê malbatê",
+      "goal": "Hûn dikarin telefonî bijîşkê malbatê bikin, bêjin ku hûn nexweş in û randevûyekê bigirin.",
+      "speakers": ["Alîkara bijîşk", "Karim"],
+      "words": [
+        "bijîşkê malbatê",
+        "alîkara bijîşk",
+        "dîroka jidayikbûnê",
+        "gilî, nîşan",
+        "ta",
+        "kuxîn",
+        "nexweş",
+        "saet sê û nîv"
+      ],
+      "dialogue": [
+        "Klînîka bijîşkê malbatê De Linde, rojbaş. Ez dikarim çawa alîkariya we bikim?",
+        "Rojbaş. Ez dixwazim randevûyekê bigirim. Ez nexweş im.",
+        "Nav û dîroka jidayikbûna we çi ye?",
+        "Karim Haddad. Diwanzdehê Gulana 1987an.",
+        "Gilîyên we çi ne?",
+        "Pênc roj in taya min heye û ez pir dikuxim.",
+        "Hûn dikarin îro piştî nîvro saet sê û nîv werin?",
+        "Erê, dibe. Gelek spas."
+      ],
+      "phrases": [
+        "Ez dixwazim randevûyekê bigirim.",
+        "Ez nexweş im.",
+        "Taya min heye.",
+        "Ez dikarim îro werim?"
+      ],
+      "tip": "Çêtir e serê sibê telefonî bijîşkê malbatê bikin: pir caran hûn dikarin heman rojê werin. Alîkar li ser gilîyên we dipirse da ku bizane hûn çiqas zû divê werin. Lezgîn e û klînîk girtî ye? Wê demê telefonî nobetxaneya bijîşkê malbatê (huisartsenpost) bikin.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-1-1",
+          "prompt": "Alîkar dipirse: 'Waarmee kan ik u helpen?' (Ez dikarim çawa alîkariya we bikim?) Hûn çi dibêjin?",
+          "options": [
+            "Ik wil graag een afspraak maken. (Ez dixwazim randevûyekê bigirim.)",
+            "Ik woon in Leeuwarden. (Ez li Leeuwardenê dijîm.)",
+            "Ik heb een fiets. (Duçerxeyeke min heye.)"
+          ],
+          "explanation": "Hûn ji bo randevûyê telefon dikin, ji ber vê yekê yekser vê dibêjin."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-2",
+          "prompt": "Alîkar dîroka jidayikbûna we dixwaze. Hûn çi dibêjin?",
+          "options": [
+            "Twaalf mei 1987. (12ê Gulana 1987an.)",
+            "Karim Haddad. (navê we)",
+            "Vanmiddag om half vier. (Îro piştî nîvro saet 3.30.)"
+          ],
+          "explanation": "Dîroka jidayikbûnê roja ku hûn hatine dinyayê ye. Bi nav û dîroka jidayikbûnê klînîk dosyaya we dibîne."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-3",
+          "prompt": "'Half vier' saet çend e?",
+          "options": [
+            "15.30 (sê û nîv)",
+            "16.30 (çar û nîv)",
+            "14.30 (du û nîv)"
+          ],
+          "explanation": "'Half vier' nîv saet berî çaran e: 15.30. Baldar bin: bi holendî 'nîvê çaran' tê gotin."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-4",
+          "prompt": "Çima alîkar li ser gilîyên we dipirse?",
+          "options": [
+            "Da ku bizane hûn çiqas zû divê werin.",
+            "Ji ber ku meraqa wê heye.",
+            "Da ku fatûreyekê ji we re bişîne."
+          ],
+          "explanation": "Alîkar hatiye perwerdekirin ku binirxîne ka çiqas lezgîn e. Tiştê ku hûn jê re dibêjin veşartî dimîne."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Li cem bijîşkê malbatê",
+      "goal": "Hûn dikarin bêjin gilîyên we çi ne, ji kengê ve, û bipirsin divê hûn çi bikin.",
+      "speakers": ["Bijîşkê malbatê", "Karim"],
+      "words": [
+        "êş",
+        "qirik",
+        "ser",
+        "zik",
+        "bêhn kişandin",
+        "giran",
+        "derman",
+        "baş bûn"
+      ],
+      "dialogue": [
+        "Rojbaş, birêz Haddad. Ez dikarim ji bo we çi bikim?",
+        "Taya min heye û ez dikuxim. Qirika min jî diêşe.",
+        "Ji kengê ve ev we heye?",
+        "Ji înê ve. Ez xirab radizêm jî.",
+        "Ez ê guh bidim pişikên we. Hûn dikarin kûr bêhn bikişînin?",
+        "Giran e?",
+        "Na, vîrûsek e. Baş bêhna xwe vedin û gelek av vexwin.",
+        "Divê ez derman bixwim?",
+        "Parasetamol dibe. Heke piştî hefteyekê baş nebe, dîsa telefon bikin."
+      ],
+      "phrases": [
+        "… min diêşe.",
+        "Serê min diêşe.",
+        "Ji … ve ev min heye.",
+        "Divê ez derman bixwim?",
+        "Heke baş nebe divê ez çi bikim?"
+      ],
+      "tip": "Bijîşkê malbatê pir caran dipirse: ji kengê ve, çiqas giran, û we çi ceribandiye? Gilîyên xwe berê binivîsin. Hûn dikarin kesekî bi xwe re bînin randevûyê, û hûn dikarin wergêrekî bixwazin. Tiştê ku hûn dibêjin veşartî dimîne.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-2-1",
+          "prompt": "Qirika we diêşe. Hûn çi dibêjin?",
+          "options": [
+            "Mijn keel doet pijn. (Qirika min diêşe.)",
+            "Mijn keel is ziek. (Qirika min nexweş e.)",
+            "Ik heb een keel. (Qirikeke min heye.)"
+          ],
+          "explanation": "Bi holendî hûn dibêjin: 'Mijn … doet pijn.' Wek mînak: 'Mijn keel doet pijn.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-2",
+          "prompt": "Bijîşk dipirse: 'Sinds wanneer heeft u dat?' (Ji kengê ve?) Bersiveke baş çi ye?",
+          "options": [
+            "Sinds vrijdag. (Ji înê ve.)",
+            "Tot vrijdag. (Heta înê.)",
+            "Om vrijdag. (peyva şaş)"
+          ],
+          "explanation": "Hûn bersiva 'Sinds wanneer?' bi 'sinds' didin: 'Sinds vrijdag.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-3",
+          "prompt": "Bijîşk dibêje: 'Rust goed uit.' Hûn çi dikin?",
+          "options": [
+            "Gelek radizên û zêde naxebitin.",
+            "Gelek werzîşê dikin.",
+            "Zû diçin kar."
+          ],
+          "explanation": "Uitrusten tê wateya: bêhna xwe vedan, razan, karê giran nekirin."
+        },
+        {
+          "id": "wegwijs-gezondheid-2-4",
+          "prompt": "Bijîşk dibêje: 'Wordt het na een week niet beter, bel dan opnieuw.' Ev tê çi wateyê?",
+          "options": [
+            "Heke piştî hefteyekê hîn nexweş bin, hûn dîsa telefon dikin.",
+            "Divê hûn her roj telefon bikin.",
+            "Nabe ku hûn dîsa telefon bikin."
+          ],
+          "explanation": "Opnieuw bellen tê wateya dîsa telefonkirin. Hûn vê dikin heke piştî hefteyekê baş nebin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Li dermanxaneyê",
+      "goal": "Hûn dikarin dermanan bigirin û bipirsin çawa wan bikar bînin.",
+      "speakers": ["Alîkara dermanxaneyê", "Amina"],
+      "words": [
+        "dermanxane",
+        "reçete",
+        "heb",
+        "xwarin (derman)",
+        "di rojê de",
+        "piştî xwarinê",
+        "pelê agahiyê (bijsluiter)",
+        "sîgorteya tenduristiyê"
+      ],
+      "dialogue": [
+        "Rojbaş. Hûn ji bo girtina dermanan hatine?",
+        "Erê, bijîşkê malbatê reçeteyek şandiye. Ez Amina Yusuf im.",
+        "Dîroka jidayikbûna we çi ye?",
+        "Sêyê Adara 1995an.",
+        "Hebên we li vir in. Di rojê de sê caran hebekê bixwin, piştî xwarinê.",
+        "Di rojê de sê caran. Ez dikarim wan bi şîr bixwim?",
+        "Çêtir e bi avê. Û ne bi alkolê re.",
+        "Divê ez pere bidim?",
+        "Na, sîgorteya we ya tenduristiyê vê dide."
+      ],
+      "phrases": [
+        "Ez hatime dermanên xwe bigirim.",
+        "Divê ez vê çend caran bixwim?",
+        "Ez dikarim vê bi … re bikar bînim?",
+        "Hûn dikarin carekê din rave bikin?"
+      ],
+      "tip": "Dermanên bi reçeteyê hûn ji dermanxaneyê digirin. Dermanekî êşê wek parasetamol hûn dikarin li firotgeha lênêrînê (drogist) an supermarketê jî bikirin. Pelê agahiyê bixwînin: ew dibêje hûn çawa dermanî bikar tînin. Dudil in? Ji dermanxaneyê bipirsin.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-3-1",
+          "prompt": "'Neem drie keer per dag één tablet.' Hûn di rojekê de çend heban dixwin?",
+          "options": ["Drie (sê)", "Eén (yek)", "Zes (şeş)"],
+          "explanation": "Di rojê de sê caran hebek dibe sê heb di rojê de."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-2",
+          "prompt": "'Bijsluiter' çi ye?",
+          "options": [
+            "Pelekî bi dermanî re ku wî rave dike.",
+            "Fatûreyek ji dermanxaneyê.",
+            "Randevûyek bi bijîşkê malbatê re."
+          ],
+          "explanation": "Pelê agahiyê dibêje hûn çawa dermanî bikar tînin û divê li çi baldar bin."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-3",
+          "prompt": "Hûn nizanin divê dermanî çend caran bixwin. Hûn çi dipirsin?",
+          "options": [
+            "Hoe vaak moet ik dit innemen? (Divê ez vê çend caran bixwim?)",
+            "Hoe heet dit medicijn? (Navê vî dermanî çi ye?)",
+            "Waar is de apotheek? (Dermanxane li ku ye?)"
+          ],
+          "explanation": "'Hoe vaak' dipirse çend caran."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-4",
+          "prompt": "'Na het eten' tê çi wateyê?",
+          "options": [
+            "Dema we xwarin qedand.",
+            "Berî ku hûn bixwin.",
+            "Li şûna xwarinê."
+          ],
+          "explanation": "Na tê wateya piştî. Voor tê wateya berî."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Telefonkirina 112",
+      "goal": "Hûn dizanin kengê telefonî 112 bikin û dikarin bêjin çi qewimiye û hûn li ku ne.",
+      "speakers": ["Karmendê acîl", "Omar"],
+      "words": [
+        "rewşa acîl",
+        "ambûlans",
+        "polîs",
+        "agirkuj",
+        "navnîşan",
+        "ketin",
+        "bêhn kişandin",
+        "telefon girtin (qutkirin)"
+      ],
+      "dialogue": [
+        "112, kîjan xizmeta alîkariyê ji we re lazim e?",
+        "Ambûlansek! Cîranê min ket. Ew nalive.",
+        "Navnîşan çi ye?",
+        "Stationsstraat 12 li Assenê.",
+        "Ew hîn bêhnê dikişîne?",
+        "Erê, bêhnê dikişîne, lê naaxive.",
+        "Ambûlans tê. Li cem wî bimînin û telefonê negirin.",
+        "Baş e. Ez li cem wî dimînim."
+      ],
+      "phrases": [
+        "Ambûlansek ji min re lazim e.",
+        "Navnîşan … ye.",
+        "Şewat heye.",
+        "Ez kêm holendî diaxivim. Hûn îngilîzî diaxivin?"
+      ],
+      "tip": "Tenê dema ku jiyana kesekî di xetereyê de ye, ji bo şewatê an tawaneke ku niha diqewime telefonî 112 bikin. Polîs lazim e lê ne lezgîn e? Telefonî 0900-8844 bikin. Dema telefonî 112 dikin, pêşî bêjin hûn li ku ne; heke navnîşana xwe nizanin lê bigerin.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-4-1",
+          "prompt": "Cîranê we dikeve û baş bêhnê nakişîne. Hûn telefonî kîjan hejmarê dikin?",
+          "options": [
+            "112",
+            "0900-8844 (polîs, ne lezgîn)",
+            "9292 (veguhestina giştî)"
+          ],
+          "explanation": "Dema jiyana kesekî di xetereyê de ye, hûn telefonî 112 dikin."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-2",
+          "prompt": "Karmend dipirse: 'Wat is het adres?' Hûn çi dibêjin?",
+          "options": [
+            "Stationsstraat 12 in Assen. (navnîşan)",
+            "Mijn buurman is gevallen. (Cîranê min ket.)",
+            "Ik heet Omar. (Navê min Omar e.)"
+          ],
+          "explanation": "Navnîşan kolan, hejmara xanî û bajar e. Ambûlans diçe wir."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-3",
+          "prompt": "'Hang niet op' tê çi wateyê?",
+          "options": [
+            "Telefonê neqedînin.",
+            "Paşê dîsa telefon bikin.",
+            "Biçin malê."
+          ],
+          "explanation": "Ophangen qedandina telefonê ye. Karmend dixwaze li ser xetê bi we re bimîne."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-4",
+          "prompt": "Duçerxeya we hatiye dizîn, lê xetere tune. Hûn telefonî kê dikin?",
+          "options": ["0900-8844, polîs bê lezgînî.", "112", "Bijîşkê malbatê"],
+          "explanation": "Polîs lazim e lê ne lezgîn e: telefonî 0900-8844 bikin. 112 tenê ji bo rewşên acîl e."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "unit": "school",
+  "title": "Dibistan û zarok",
+  "lead": "Tomarkirina zarokê we, ragihandina nexweşiya zarokê we, fêmkirina peyameke dibistanê û axaftina bi mamoste re.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Tomarkirina zarokê we",
+      "goal": "Hûn dikarin bipirsin ka zarokê we dikare biçe dibistanekê û ji bo vê çi lazim e.",
+      "speakers": ["Rêvebirê dibistanê", "Zainab"],
+      "words": [
+        "dibistana seretayî",
+        "tomarkirin",
+        "form",
+        "pol (groep)",
+        "mamoste",
+        "li dor xwe nêrîn",
+        "mecbûriyeta xwendinê",
+        "hejmara xizmeta hemwelatî (BSN)"
+      ],
+      "dialogue": [
+        "Rojbaş. Kurê min şeş salî ye. Ew dikare were vê dibistanê?",
+        "Bi xêr hatin! Erê, di pola 3an de hîn cih heye. Navê wî çi ye?",
+        "Navê wî Yasin e. Ew hîn kêm holendî diaxive.",
+        "Ev ne pirsgirêk e. Ew ê di ziman de alîkariya zêde bistîne.",
+        "Hûn çi ji min dixwazin?",
+        "Vê formê tijî bikin. Hejmara xizmeta hemwelatî ya wî jî ji min re lazim e.",
+        "Em dikarin pêşî li dor xwe binêrin?",
+        "Bê guman. Ez sinifê nîşanî we didim."
+      ],
+      "phrases": [
+        "Zarokê min … salî ye.",
+        "Hîn cih heye?",
+        "Hûn çi ji min dixwazin?",
+        "Em dikarin li dor xwe binêrin?"
+      ],
+      "tip": "Zarok divê ji roja dibistanê ya yekem a meha piştî rojbûna xwe ya pêncan biçin dibistanê: ev mecbûriyeta xwendinê ye. Piraniya zarokan ji çar saliyê ve diçin. Hûn dikarin bi xwe dibistanekê hilbijêrin. Pêşî li dor xwe binêrin û bipirsin dibistan çawa di fêrbûna holendî de alîkar e.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-1-1",
+          "prompt": "Hûn dixwazin bizanin gelo keça we dikare were dibistanê. Hûn çi dipirsin?",
+          "options": [
+            "Is er nog plaats voor mijn dochter? (Ji bo keça min hîn cih heye?)",
+            "Waar is mijn dochter? (Keça min li ku ye?)",
+            "Hoe laat is mijn dochter? (Keça min saet çend e?)"
+          ],
+          "explanation": "'Is er nog plaats?' dipirse ka dibistan hîn dikare zarokekî qebûl bike."
+        },
+        {
+          "id": "wegwijs-school-1-2",
+          "prompt": "Zarok ji kîjan temenî divê biçe dibistanê?",
+          "options": [
+            "Ji pênc saliyê.",
+            "Ji heşt saliyê.",
+            "Ji diwanzdeh saliyê."
+          ],
+          "explanation": "Mecbûriyeta xwendinê di pênc saliyê de dest pê dike. Piraniya zarokan ji çar saliyê ve diçin dibistanê."
+        },
+        {
+          "id": "wegwijs-school-1-3",
+          "prompt": "Zarokê we hîn kêm holendî diaxive. Gelo ew dikare biçe dibistaneke seretayî ya asayî?",
+          "options": [
+            "Erê, û pir caran di ziman de alîkariya zêde distîne.",
+            "Na, divê pêşî holendî fêr bibe.",
+            "Na, qet."
+          ],
+          "explanation": "Her zarok dikare biçe dibistanê. Dibistan an sinifên ziman di fêrbûna holendî de alîkar in."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ragihandina nexweşiya zarokê we",
+      "goal": "Hûn dikarin telefonî dibistanê bikin û bêjin ku zarokê we nexweş e.",
+      "speakers": ["Nivîsgeha dibistanê", "Halima"],
+      "words": [
+        "nexweşî ragihandin",
+        "zikêş",
+        "li malê man",
+        "sinif",
+        "mamoste (jin, mêr)",
+        "amade nebûn",
+        "berî heşt û nîvan",
+        "dîsa çûna dibistanê"
+      ],
+      "dialogue": [
+        "Dibistana seretayî De Regenboog, rojbaş.",
+        "Rojbaş, ez Halima me, diya Sara.",
+        "Rojbaş. Sara di kîjan polê de ye?",
+        "Di pola 5an de, li cem mamoste Anne. Sara nexweş e. Zikê wê diêşe.",
+        "Çi mixabin. Ez ê ji mamoste Anne re bêjim. Ew îro li malê dimîne?",
+        "Erê. Heke baş bibe, ew sibê dîsa tê dibistanê.",
+        "Baş e. Ji Sara re şîfa!",
+        "Gelek spas. Bi xatirê we!"
+      ],
+      "phrases": [
+        "Ez …, diya (bavê) … me.",
+        "Zarokê min di pola … de ye.",
+        "… nexweş e û îro li malê dimîne.",
+        "Sibê … dîsa tê dibistanê."
+      ],
+      "tip": "Serê sibê berî ku dibistan dest pê bike nexweşiya zarokê xwe ragihînin: bi telefonê an bi sepana dêûbavan a dibistanê. Heke hûn vê nekin, dibistan telefonî we dike. Betlane derveyî betlaneyên dibistanê nayê destûrdan; ji bo cejneke olî hûn dikarin ji rêvebirê dibistanê destûrê bixwazin. Vê di wextê xwe de bikin.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-2-1",
+          "prompt": "Keça we nexweş e. Hûn kengê nexweşiya wê ji dibistanê re radigihînin?",
+          "options": [
+            "Serê sibê, berî ku dibistan dest pê bike.",
+            "Êvarê.",
+            "Qet; ne lazim e."
+          ],
+          "explanation": "Berî ku dibistan dest pê bike nexweşiya zarokê xwe ragihînin, da ku mamoste bizane."
+        },
+        {
+          "id": "wegwijs-school-2-2",
+          "prompt": "Dema hûn telefonî dibistanê dikin, hûn çi dibêjin?",
+          "options": [
+            "Navê xwe, navê zarokê xwe, sinif û ku zarok nexweş e.",
+            "Tenê 'silav'.",
+            "Navnîşan û hejmara telefona xwe."
+          ],
+          "explanation": "Bêjin hûn kî ne, li ser kîjan zarokî telefon dikin, kîjan sinif û çi heye."
+        },
+        {
+          "id": "wegwijs-school-2-3",
+          "prompt": "Gelo hûn dikarin bi zarokên xwe re derveyî betlaneyên dibistanê biçin betlaneyê?",
+          "options": [
+            "Na, nayê destûrdan.",
+            "Erê, her tim.",
+            "Erê, heke hûn ji kesî re nebêjin."
+          ],
+          "explanation": "Ji ber mecbûriyeta xwendinê zarokê we nikare bi hêsanî ji dibistanê dûr bimîne. Ji bo cejneke olî hûn dikarin destûrê bixwazin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Peyamek ji dibistanê",
+      "goal": "Hûn peyameke kurt a dibistanê fêm dikin û dizanin divê çi bikin.",
+      "speakers": ["Omar", "Dêûbavekî din"],
+      "words": [
+        "sepana dêûbavan",
+        "gera dibistanê",
+        "beşdariya dêûbavan",
+        "bi dilxwazî",
+        "destûr",
+        "xwarina nîvro (lunchpakket)",
+        "roja xwendina mamosteyan (studiedag)",
+        "bi xwe re birin"
+      ],
+      "dialogue": [
+        "Silav. Min di sepana dêûbavan de peyamek wergirt. Tu fêm dikî?",
+        "Bide ez binêrim. Di 14ê Hezîranê de pola 4an diçe gera dibistanê ya baxçeyê heywanan.",
+        "Divê ez ji bo vê pere bidim?",
+        "Dibistan 15 euro dixwaze. Tu nikarî bidî? Wê demê zarokê te dîsa jî dikare biçe.",
+        "Divê ew çi bi xwe re bibe?",
+        "Xwarina nîvro û tiştekî vexwarinê. Û divê tu di sepanê de destûrê bidî.",
+        "Û li vir dibêje 'studiedag op vrijdag'. Ev çi ye?",
+        "Wê demê zarok betlane ne. Mamoste kursekê dibînin."
+      ],
+      "phrases": [
+        "Tu vê peyamê fêm dikî?",
+        "Divê ez tiştekî bidim?",
+        "Divê zarokê min çi bi xwe re bibe?",
+        "Wê rojê dibistan heye?"
+      ],
+      "tip": "Dibistan bi sepanekê an e-nameyê gelek peyaman dişînin. Wan her hefte bixwînin. Beşdariya dêûbavan bi dilxwazî ye: heke hûn nikarin bidin, zarokê we dîsa jî dikare beşdarî ger û ahengan bibe. Peyamekê fêm nakin? Ji mamoste an dêûbavekî din bipirsin.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-3-1",
+          "prompt": "Hûn nikarin beşdariya dêûbavan bidin. Gelo zarokê we dikare biçe gera dibistanê?",
+          "options": [
+            "Erê, beşdarî bi dilxwazî ye.",
+            "Na, wê demê li malê dimîne.",
+            "Tenê heke hûn paşê bidin."
+          ],
+          "explanation": "Beşdarî bi dilxwazî ye. Nabe ku zarokek were dûrxistin ji ber ku dêûbav nadin."
+        },
+        {
+          "id": "wegwijs-school-3-2",
+          "prompt": "Di peyamê de dibêje: 'Vrijdag is een studiedag.' Ev tê çi wateyê?",
+          "options": [
+            "Înê ji bo zarokan dibistan tune.",
+            "Înê zarok ezmûnekê didin.",
+            "Înê divê zarok dirêjtir bimînin."
+          ],
+          "explanation": "Di studiedag de mamoste fêr dibin; zarok betlane ne."
+        },
+        {
+          "id": "wegwijs-school-3-3",
+          "prompt": "'Di sepanê de destûrê bidin.' Hûn çi dikin?",
+          "options": [
+            "Di sepanê de nîşan didin ku zarokê we dikare biçe.",
+            "Pere dişînin.",
+            "Ji bo gilîkirinê telefonî dibistanê dikin."
+          ],
+          "explanation": "Toestemming geven tê wateya gotina ku baş e."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Axaftin bi mamoste re",
+      "goal": "Hûn dikarin bipirsin zarokê we li dibistanê çawa ye û bi xwe jî tiştekî vebêjin.",
+      "speakers": ["Mamoste", "Nasrin"],
+      "words": [
+        "hevdîtina dêûbav û mamoste",
+        "karne",
+        "xwendin",
+        "hesab",
+        "pêşve çûn",
+        "rahênan",
+        "şermok",
+        "pirtûkxane"
+      ],
+      "dialogue": [
+        "Baş e ku hûn hatin. Ez dixwazim vebêjim ka Ali çawa ye.",
+        "Bi kêfxweşî. Ew çawa ye?",
+        "Baş e. Ew di hesab de pêşve diçe. Di xwendinê de hîn hinekî zehmetiyê dikişîne.",
+        "Ez li malê dikarim çi bikim?",
+        "Her roj çaryek saetê bi hev re bixwînin. Pirtûkan hûn dikarin belaş ji pirtûkxaneyê deyn bikin.",
+        "Ez bi xwe hîn baş holendî naxwînim.",
+        "Ne pirsgirêk e. Wê demê bi zimanê xwe bixwînin. Ew jî alîkar e.",
+        "Li malê ew kêfxweş e, lê ew dibêje ku li dibistanê şermok e.",
+        "Baş e ku hûn vê dibêjin. Ez ê baldar bim û em mehekê şûnde dîsa hev bibînin."
+      ],
+      "phrases": [
+        "Zarokê min çawa ye?",
+        "Ez li malê dikarim çi bikim?",
+        "Hûn dikarin hêdîtir bêjin?",
+        "Ez dixwazim li ser … tiştekî vebêjim."
+      ],
+      "tip": "Dibistan beşdariya dêûbavan girîng dibînin. Biçin hevdîtinên dêûbav û mamoste, heke holendiya we hîn ne baş be jî: hûn dikarin kesekî ji bo alîkariya ziman bi xwe re bînin, an bipirsin ka dibistan dikare wergêrekî amade bike. Her wiha bêjin li malê çawa ye: ev alîkariya mamoste dike.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-4-1",
+          "prompt": "Hûn hîn kêm holendî diaxivin. Gelo divê hûn biçin hevdîtina dêûbav û mamoste?",
+          "options": [
+            "Erê, û hûn dikarin kesekî ji bo alîkariya ziman bi xwe re bînin.",
+            "Na, ev tenê ji bo holendiyan e.",
+            "Na, ji bo dibistanê ne girîng e."
+          ],
+          "explanation": "Dibistan dixwazin bi hemû dêûbavan re biaxivin. Kesekî bînin an li ser wergêr bipirsin."
+        },
+        {
+          "id": "wegwijs-school-4-2",
+          "prompt": "'Hij gaat vooruit met rekenen.' Ev tê çi wateyê?",
+          "options": [
+            "Ew di hesab de baştir dibe.",
+            "Ew ji hesab hez nake.",
+            "Êdî hesabê wî tune."
+          ],
+          "explanation": "Vooruitgaan tê wateya baştir bûn."
+        },
+        {
+          "id": "wegwijs-school-4-3",
+          "prompt": "Hûn bi xwe hîn baş holendî naxwînin. Hûn çawa di xwendinê de alîkariya zarokê xwe dikin?",
+          "options": [
+            "Bi zimanê xwe bi hev re dixwînin.",
+            "Naxwînin; dibistan vê dike.",
+            "Tenê li televizyonê temaşe dikin."
+          ],
+          "explanation": "Xwendina bi zimanê xwe jî alîkar e: zarokê we fêr dibe tiştê ku dixwîne fêm bike."
+        },
+        {
+          "id": "wegwijs-school-4-4",
+          "prompt": "Mamoste pir bilez diaxive. Hûn çi dibêjin?",
+          "options": [
+            "Kunt u dat langzamer zeggen? (Hûn dikarin hêdîtir bêjin?)",
+            "Kunt u dat harder zeggen? (Hûn dikarin bi dengê bilindtir bêjin?)",
+            "Ik ga weg. (Ez diçim.)"
+          ],
+          "explanation": "Langzamer tê wateya kêmtir bilez."
+        }
+      ]
+    }
+  ]
+}

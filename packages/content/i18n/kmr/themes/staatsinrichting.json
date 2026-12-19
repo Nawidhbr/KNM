@@ -1,0 +1,438 @@
+{
+  "theme": "staatsinrichting",
+  "title": "Avahiya dewletê û dewleta hiqûqê",
+  "lead": "Padîşah, parlamento, cudakirina desthilatan, hilbijartin û mafên we yên bingehîn.",
+  "indexLead": "Padîşah, parlamento û hikûmet, mafê hilbijartinê, mafên bingehîn û muameleya wekhev.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Padîşah, parlamento û hikûmet",
+      "situation": "Ali li televizyonê padîşah bi wezîran re li ser derenceyên qesrekê dibîne. Ew dipirse kî li Holandayê biryaran dide.",
+      "body": [
+        "Holanda padîşahiyek e bi malbateke padîşahiyê. Padîşah serokê dewletê ye, lê desthilatên wî pir sînorkirî ne. Rola wî bi piranî merasîmî ye. Wezîr berpirsiyarê karên hikûmetê ne.",
+        "Holanda dewleteke demokratîk a hiqûqê ye. Parlamento ji du meclîsan pêk tê: Meclîsa Duyem (Tweede Kamer) û Meclîsa Yekem (Eerste Kamer). Parlamento hikûmetê kontrol dike û bi hikûmetê re qanûnan çêdike. Qanûnek tenê dema ku herdu meclîs pêşnûmeya qanûnê qebûl bikin dikeve meriyetê.",
+        "Gelek partiyên siyasî hene. Piştî hilbijartinan partiyek an çend partî bi hev re hikûmetekê ava dikin. Hikûmet ji padîşah û wezîran pêk tê. Serokwezîr (minister-president) wezîran bi rê ve dibe.",
+        "Holanda sê astên rêvebiriyê hene, her yek bi erkên xwe: dewleta navendî (het Rijk), parêzgeh (provincies) û şaredarî."
+      ],
+      "remember": "Rola padîşah bi piranî merasîmî ye. Parlamento (Meclîsa Duyem û Yekem) bi hikûmetê re qanûnan çêdike.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-1-1",
+          "prompt": "Rola padîşah li Holandayê çi ye?",
+          "options": [
+            "Ew bi tenê hemû qanûnan çêdike.",
+            "Rola wî bi piranî merasîmî ye; wezîr berpirsiyar in.",
+            "Ew serokê dadgeran e."
+          ],
+          "explanation": "Desthilatên padîşah pir sînorkirî ne. Padîşah nayê darizandin; wezîr berpirsiyar in."
+        },
+        {
+          "id": "staatsinrichting-1-2",
+          "prompt": "Parlamentoya Holandayê ji kîjan du meclîsan pêk tê?",
+          "options": [
+            "Meclîsa Duyem û Meclîsa Yekem.",
+            "Odeya Bazirganiyê û Meclîsa Duyem.",
+            "Meclîsa şaredariyê û parêzgeh."
+          ],
+          "explanation": "Parlamento ji Meclîsa Yekem û Meclîsa Duyem pêk tê."
+        },
+        {
+          "id": "staatsinrichting-1-3",
+          "prompt": "Qanûneke nû kengê dikeve meriyetê?",
+          "options": [
+            "Dema padîşah wê li televizyonê dixwîne.",
+            "Dema serokwezîr bixwaze.",
+            "Dema Meclîsa Duyem û Yekem pêşnûmeya qanûnê qebûl kirin."
+          ],
+          "explanation": "Qanûnek tenê dema ku Meclîsa Yekem û Duyem pêşnûmeyê qebûl bikin dikeve meriyetê."
+        },
+        {
+          "id": "staatsinrichting-1-4",
+          "prompt": "Kî bi hev re hikûmetê pêk tînin?",
+          "options": ["Padîşah û wezîr.", "Hemû şaredar.", "Dadger."],
+          "explanation": "Padîşah û wezîr bi hev re hikûmetê pêk tînin. Serokwezîr wezîran bi rê ve dibe."
+        },
+        {
+          "id": "staatsinrichting-1-5",
+          "prompt": "Holanda kîjan sê astên rêvebiriyê hene?",
+          "options": [
+            "Padîşah, dêr û artêş.",
+            "Dewleta navendî, parêzgeh û şaredarî.",
+            "Bakur, navîn û başûr."
+          ],
+          "explanation": "Holanda sê astên rêvebiriyê nas dike: dewleta navendî, parêzgeh û şaredarî, her yek bi erkên xwe."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Holanda di Yekîtiya Ewropayê de",
+      "situation": "Ewa ji Polonyayê tê û li seraeke şûşeyî li Westlandê dixebite. Destûra karê jê re ne lazim bû.",
+      "body": [
+        "Holanda endama Yekîtiya Ewropayê (YE) ye. Di YE de 27 welatên Ewropî bi hev re dixebitin. Wek welatekî endam, divê Holanda li gorî lihevkirin û rêzikên ku di YE de hatine çêkirin tevbigere.",
+        "Ji bo hemwelatiyan YE di nav yên din de tê wateya tevgera azad a kes û kelûpelan. Niştecihên welatên YE di bingeh de dikarin li welatên din ên YE bijîn, bixebitin û rêwîtiyê bikin. Kelûpel dikarin bê kontrolên sînor di nav YE de bên veguhestin.",
+        "Her 5 salan niştecihên YE Parlamentoya Ewropayê hildibijêrin. Endamên Parlamentoya Ewropayê beşdarî biryarên li ser qanûnên nû yên Ewropî dibin."
+      ],
+      "remember": "Holanda endama YE ye û divê rêzikên YE bişopîne. Hemwelatiyên YE di bingeh de dikarin bi azadî li welatên din ên YE bijîn, bixebitin û rêwîtiyê bikin.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-2-1",
+          "prompt": "Holanda endama YE ye. Ev ji bo qanûn û rêzikên Holandayê tê çi wateyê?",
+          "options": [
+            "Divê Holanda lihevkirin û rêzikên YE bişopîne.",
+            "Holanda dikare her tim guh nede rêzikên YE.",
+            "YE hemû qanûnên Holandayê çêdike."
+          ],
+          "explanation": "Wek welatekî endam, divê Holanda lihevkirin û rêzikên ku di YE de hatine çêkirin bi cih bîne."
+        },
+        {
+          "id": "staatsinrichting-2-2",
+          "prompt": "Ewa ji welatekî din ê YE tê. Gelo ew dikare li Holandayê bijî û bixebite?",
+          "options": [
+            "Na, qet.",
+            "Erê, di bingeh de dikare: di YE de tevgera azad a kesan heye.",
+            "Tenê heke bi holendiyekî re bizewice."
+          ],
+          "explanation": "Di nav YE de niştecih dikarin hêsantir koç bikin û rêwîtiyê bikin. Di bingeh de tevgera azad a kesan heye."
+        },
+        {
+          "id": "staatsinrichting-2-3",
+          "prompt": "Çend welat di YE de bi hev re dixebitin?",
+          "options": ["12.", "193.", "27."],
+          "explanation": "Di YE de 27 welatên Ewropî bi hev re dixebitin."
+        },
+        {
+          "id": "staatsinrichting-2-4",
+          "prompt": "Hilbijartinên Parlamentoya Ewropayê çend caran çêdibin?",
+          "options": ["Her sal.", "Her 5 salan.", "Qet; endam tên tayînkirin."],
+          "explanation": "Her 5 salan niştecihên Yekîtiya Ewropayê endamên Parlamentoya Ewropayê hildibijêrin."
+        },
+        {
+          "id": "staatsinrichting-2-5",
+          "prompt": "Feydeyeke YE ji bo kelûpelan çi ye?",
+          "options": [
+            "Kelûpel dikarin bê kontrolên sînor di nav YE de bên veguhestin.",
+            "Kelûpel li her derê bihatir dibin.",
+            "Nabe ku hûn êdî tiştekî ji derveyî welêt bikirin."
+          ],
+          "explanation": "Di nav YE de kelûpel dikarin bê kontrolên sînor li her derê bên veguhestin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Cudakirina desthilatan",
+      "situation": "Dadger di nakokiya Samir û kardêrê wî yê berê de biryar da. Samir bi biryarê re ne razî ye.",
+      "body": [
+        "Di dewleteke hiqûqê de divê her kes qanûnê bişopîne: hemwelatî, rêxistin û dewlet. Ji bo ku kesek an komek desthilateke zêde bi dest nexe, desthilat li ser sê hêzan hatiye parvekirin. Ji vê re cudakirina desthilatan an trias politica tê gotin.",
+        "Hêza qanûndanînê qanûnan çêdike: hikûmet û parlamento bi hev re. Hêza cîbicîkirinê qanûnan pêk tîne û rêvebiriyê dike: hikûmet, bi wezîran. Hêza dadwerî di nakokiyên li ser rêzikan de biryarê dide: dadger.",
+        "Dadger serbixwe ne. Divê hûn biryara dadger qebûl bikin. Hûn pê re ne razî ne? Wê demê hûn bi gelemperî dikarin îstînaf (hoger beroep) bikin. Dadgerekî bilindtir, wek mînak li dadgeha îstînafê, dosyayê ji nû ve dinirxîne."
+      ],
+      "remember": "Desthilat parvekirî ye: qanûndanîn (çêkirina qanûnan), cîbicîkirin (rêvebirin) û dadwerî (dadkirin). Hûn bi dadger re ne razî ne? Îstînaf bikin.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-3-1",
+          "prompt": "Çima li Holandayê desthilat li ser sê hêzan hatiye parvekirin?",
+          "options": [
+            "Da ku kes desthilateke zêde bi dest nexe.",
+            "Da ku bêtir karmend hebin.",
+            "Ji ber ku padîşah jê hez dike."
+          ],
+          "explanation": "Bi cudakirina desthilatan kesek an komek hemû desthilatê bi dest naxe. Ev di dewleteke hiqûqê de girîng e."
+        },
+        {
+          "id": "staatsinrichting-3-2",
+          "prompt": "Hêza dadwerî çi dike?",
+          "options": [
+            "Qanûnan çêdike.",
+            "Di nakokiyên li ser rêzikan de biryarê dide.",
+            "Bacê berhev dike."
+          ],
+          "explanation": "Hêza dadwerî, dadger, di nakokiyên li ser rêzikan de biryarê dide."
+        },
+        {
+          "id": "staatsinrichting-3-3",
+          "prompt": "Kî bi hev re hêza qanûndanînê pêk tînin?",
+          "options": ["Dadger û polîs.", "Şaredarî.", "Hikûmet û parlamento."],
+          "explanation": "Parlamento erkeke qanûndanînê heye û bi hikûmetê re qanûnan çêdike."
+        },
+        {
+          "id": "staatsinrichting-3-4",
+          "prompt": "Samir bi biryara dadger re ne razî ye. Ew bi gelemperî dikare çi bike?",
+          "options": [
+            "Guh nede biryarê.",
+            "Îstînaf bike.",
+            "Cezayê li dadger bide."
+          ],
+          "explanation": "Hûn bi biryarekê re ne razî ne? Bi gelemperî hûn dikarin îstînaf bikin. Dadgerekî bilindtir dosyayê ji nû ve dinirxîne."
+        },
+        {
+          "id": "staatsinrichting-3-5",
+          "prompt": "Di dewleteke hiqûqê de kî divê qanûnê bişopînin?",
+          "options": [
+            "Tenê hemwelatî.",
+            "Her kes: hemwelatî, rêxistin û dewlet.",
+            "Tenê biyanî."
+          ],
+          "explanation": "Di dewleteke hiqûqê de divê her kes li gorî qanûnê tevbigere: hemwelatî, rêxistin û dewlet."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Mafê hilbijartinê û hilbijartin",
+      "situation": "Mariam heft sal in bi qanûnî li Holandayê dijî, lê hemwelatiya wê tirkî ye. Ew karta dengdanê ji bo hilbijartinên meclîsa şaredariyê distîne.",
+      "body": [
+        "Mafê hilbijartinê (kiesrecht) mafê hilbijartin û hilbijartinê ye. Mafê hilbijartinê yê çalak mafê dengdanê ye. Mafê hilbijartinê yê pasîf mafê ku hûn xwe berbijêr bikin û werin hilbijartin e. Holendiyên 18 salî û mezintir mafê hilbijartinê hene.",
+        "Hilbijartinên cuda hene: ji bo meclîsa şaredariyê, Meclîsa Parêzgehê (Provinciale Staten), desteyên avê (waterschappen), Meclîsa Duyem û Parlamentoya Ewropayê. Carinan referandûm heye.",
+        "Hûn ne holendî ne, lê herî kêm pênc salan bê navber bi qanûnî li Holandayê dijîn? Wê demê hûn dikarin beşdarî hilbijartinên meclîsa şaredariyê bibin. Meclîsa şaredariyê li ser plan û rêzikên şaredariya we biryarê dide, wek mînak li ser zibil, trafîk û avakirina xaniyan.",
+        "Bi dengdanê hûn bandorê li biryarên ku tên dayîn dikin."
+      ],
+      "remember": "Mafê hilbijartinê yê çalak dengdan e, yê pasîf hatina hilbijartinê ye. Piştî pênc salên rûniştina qanûnî hûn wek ne-holendî dikarin ji bo meclîsa şaredariyê deng bidin.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-4-1",
+          "prompt": "Mafê hilbijartinê yê çalak çi ye?",
+          "options": [
+            "Mafê dengdanê.",
+            "Mafê hatina hilbijartinê.",
+            "Mecbûriyeta çûna salona werzişê."
+          ],
+          "explanation": "Mafê hilbijartinê mafê hilbijartinê (çalak) û hatina hilbijartinê (pasîf) e."
+        },
+        {
+          "id": "staatsinrichting-4-2",
+          "prompt": "Mafê hilbijartinê yê pasîf çi ye?",
+          "options": [
+            "Mafê ku di hilbijartinan de li malê bimînin.",
+            "Mafê hatina hilbijartinê.",
+            "Mafê dengdanê ji bo kesekî din."
+          ],
+          "explanation": "Mafê hilbijartinê yê pasîf mafê hatina hilbijartinê ye, wek mînak wek endamê meclîsê."
+        },
+        {
+          "id": "staatsinrichting-4-3",
+          "prompt": "Mariam ne holendî ye, lê heft sal in bi qanûnî li Holandayê dijî. Ew dikare ji bo kîjan hilbijartinê deng bide?",
+          "options": [
+            "Ji bo Meclîsa Duyem.",
+            "Ji bo tu hilbijartinê.",
+            "Ji bo meclîsa şaredariyê."
+          ],
+          "explanation": "Ne-holendiyên ku herî kêm pênc salan bê navber bi qanûnî li Holandayê dimînin, mafê dengdanê ji bo hilbijartinên meclîsa şaredariyê hene."
+        },
+        {
+          "id": "staatsinrichting-4-4",
+          "prompt": "Li Holandayê kîjan hilbijartin heye?",
+          "options": [
+            "Hilbijartina padîşah.",
+            "Hilbijartina desteyên avê.",
+            "Hilbijartina dadgeran."
+          ],
+          "explanation": "Ji bo şaredarî, parêzgeh, desteyên avê, Meclîsa Duyem û Parlamentoya Ewropayê hilbijartin hene, û carinan referandûm."
+        },
+        {
+          "id": "staatsinrichting-4-5",
+          "prompt": "Meclîsa şaredariyê li ser çi biryarê dide?",
+          "options": [
+            "Li ser plan û rêzikên şaredariyê, wek zibil û avakirina xaniyan.",
+            "Li ser şer û aştiyê.",
+            "Li ser qanûnên Ewropî."
+          ],
+          "explanation": "Meclîsa şaredariyê li ser plan û rêzikên şaredariyê biryarê dide, wek mînak li ser zibil, trafîk û avakirina xaniyan."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Wekhevî, azadiya derbirînê û ol",
+      "situation": "Li rojbûnekê apê Leila dibêje ku ne lazim e keç bixwînin. Leila dixwaze bibe bijîşk.",
+      "body": [
+        "Jin û mêr li ber qanûnê wekhev in û divê wekhev bên muamelekirin. Derfetên wan ên wekhev hene ku xwe pêş bixin, wek mînak bi xwendin û xebatê.",
+        "Qanûn azadiya derbirînê diparêze: hûn dikarin raya xwe bêjin bêyî ku dewlet we rawestîne. Lê sînor hene. Nabe ku hûn tiştekî bêjin an binivîsin ku li gorî qanûnê qedexe ye, wek gefxwarin an bangkirina ji bo tundî an nefretê. Û tiştê ku hûn dibêjin dikare ji bo yên din birîndar be.",
+        "Li Holandayê azadiya olî heye. Her kes dikare bi xwe olek an baweriyekê hilbijêre, an bê bawerî be, û vê nîşan bide. Dewlet destwerdanê li karên navxweyî yên civakên olî nake, heta ku ew qanûnê dişopînin.",
+        "Qanûnên dewletê li ser rêzikên olekê an kevneşopiyekê ne."
+      ],
+      "remember": "Mêr û jin wekhev in. Hûn dikarin raya xwe bêjin û ola xwe hilbijêrin, lê qanûna dewletê her tim pêşî tê.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-5-1",
+          "prompt": "Leila dixwaze bibe bijîşk. Gelo wek jin derfetên wê wek mêrekî ne?",
+          "options": [
+            "Na, mêr pêşî tên.",
+            "Erê, jin û mêr wekhev in û derfetên wan wekhev in.",
+            "Tenê heke malbata wê razî be."
+          ],
+          "explanation": "Destûr cudahiya li ser bingeha zayendê qedexe dike. Jin û mêr derfetên wekhev hene, wek mînak bi perwerde û kar."
+        },
+        {
+          "id": "staatsinrichting-5-2",
+          "prompt": "Azadiya derbirînê tê çi wateyê?",
+          "options": [
+            "Hûn dikarin her tiştî bêjin, gefan jî.",
+            "Hûn dikarin raya xwe bêjin bêyî ku dewlet we rawestîne, di nav sînorên qanûnê de.",
+            "Tenê siyasetmedar dikarin raya xwe bêjin."
+          ],
+          "explanation": "Xala 7 ya Destûrê azadiya we ya derbirîna rayê diparêze. Lê nabe ku hûn tiştekî ku qanûn qedexe dike bêjin an binivîsin."
+        },
+        {
+          "id": "staatsinrichting-5-3",
+          "prompt": "Kesek li ser înternetê dibêje ku ew dixwaze zirarê bide holendiyekî navdar. Gelo ev dikeve bin azadiya derbirînê?",
+          "options": [
+            "Na, gefxwarin li gorî qanûnê qedexe ye.",
+            "Erê, li ser înternetê her tişt dibe.",
+            "Erê, heke bi henek bibêje."
+          ],
+          "explanation": "Azadiya derbirînê sînorên xwe hene: nabe ku hûn tiştekî ku qanûn qedexe dike bêjin an binivîsin, wek gefxwarinê."
+        },
+        {
+          "id": "staatsinrichting-5-4",
+          "prompt": "Azadiya olî tê çi wateyê?",
+          "options": [
+            "Divê her kes heman olê hebe.",
+            "Tenê xiristiyan dikarin ola xwe nîşan bidin.",
+            "Her kes dikare bi xwe olek an baweriyekê hilbijêre."
+          ],
+          "explanation": "Xala 6 ya Destûrê: mafê her kesî heye ku ol an baweriya xwe bi azadî bîne ziman."
+        },
+        {
+          "id": "staatsinrichting-5-5",
+          "prompt": "Rêzikeke olî bi qanûneke Holandayê re li hev nakeve. Kîjan pêşî tê?",
+          "options": [
+            "Rêzika olî.",
+            "Qanûna dewletê.",
+            "Tiştê ku malbat biryar dide."
+          ],
+          "explanation": "Qanûnên dewletê li ser yên ol û kevneşopiyê ne."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Qedexeya cudakariyê û nepenî",
+      "situation": "Hasan li şîrketekê serlêdanê dike. Ew dibihîze ku ew 'çêtir e biyanî nebin' dixwazin. Şîrket kopiyeke pasaporta wî jî dixwaze.",
+      "body": [
+        "Xala 1 ya Destûrê (Grondwet) dibêje: her kesê li Holandayê divê di rewşên wekhev de wekhev bê muamelekirin. Cudakarî ji ber ol, bawerî, raya siyasî, nijad, zayend, seqetî, meyla zayendî an ji ber her sedemekê din nayê destûrdan.",
+        "Li dijî we cudakarî tê kirin an hûn tên dûrxistin? Ji nivîsgeheke dijî-cudakariyê (Discriminatie.nl, bi telefonê jî) an ji polîs re ragihînin.",
+        "Qanûn nepeniya we jî diparêze. Bi dewlet û rêxistinên din re tenê agahiyên kesane yên ku ji bo karê wan lazim in parve bikin. Rêxistinek kopiyeke nasnameya we dixwaze? Wê demê bipirsin çima lazim e û BSN-ya xwe nexwendbar bikin.",
+        "Hûn her tim dikarin bipirsin ka rêxistinek kîjan agahiyan li ser we digire. Ji vê re mafê dîtinê (recht op inzage) tê gotin. Agahiyên we ne rast in? Wê demê hûn dikarin bixwazin ku bên guhertin."
+      ],
+      "remember": "Cudakarî qedexe ye (xala 1 ya Destûrê); ragihînin. Tenê agahiyên lazim parve bikin, û hûn her tim dikarin agahiyên xwe bibînin.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-6-1",
+          "prompt": "Di xala 1 ya Destûrê de çi heye?",
+          "options": [
+            "Ku divê her kes di rewşên wekhev de wekhev bê muamelekirin û cudakarî nayê destûrdan.",
+            "Ku padîşah her tim heq e.",
+            "Ku divê her kes bacê bide."
+          ],
+          "explanation": "Xala 1: hemû kesên li Holandayê di rewşên wekhev de wekhev tên muamelekirin. Cudakarî nayê destûrdan."
+        },
+        {
+          "id": "staatsinrichting-6-2",
+          "prompt": "Di serlêdanekê de ji ber eslê wî li dijî Hasan cudakarî tê kirin. Ew dikare vê li ku ragihîne?",
+          "options": [
+            "Li nivîsgeheke dijî-cudakariyê an polîs.",
+            "Li banka xwarinê.",
+            "Ti der; ev asayî ye."
+          ],
+          "explanation": "Hema her şaredarî nivîsgeheke dijî-cudakariyê (Discriminatie.nl) heye. Hûn dikarin cudakariyê ji polîs re jî ragihînin."
+        },
+        {
+          "id": "staatsinrichting-6-3",
+          "prompt": "Xwediyek xanî naxwaze xanî bi kirê bide Ingrid ji ber ku ew lezbiyen e. Ma dibe?",
+          "options": [
+            "Erê, xwediyê xanî dikare hilbijêre.",
+            "Na, cudakarî ji ber meyla zayendî nayê destûrdan.",
+            "Tenê li bajarên mezin nabe."
+          ],
+          "explanation": "Xala 1 ya Destûrê di nav yên din de cudakariya ji ber meyla zayendî qedexe dike."
+        },
+        {
+          "id": "staatsinrichting-6-4",
+          "prompt": "Rêxistinek kopiyeke nasnameya we dixwaze. Hûn dikarin pêşî çi bipirsin?",
+          "options": [
+            "Tiştekî; divê hûn her tim bidin.",
+            "Pere.",
+            "Çima kopî lazim e."
+          ],
+          "explanation": "Rêxistina ku kopiyê dixwaze divê rave bike çima lazim e. Pir caran hejmara belgeyê bes e."
+        },
+        {
+          "id": "staatsinrichting-6-5",
+          "prompt": "Hûn dixwazin bizanin rêxistinek kîjan agahiyan li ser we digire. Hûn dikarin vê bipirsin?",
+          "options": [
+            "Erê, ev mafê dîtinê ye.",
+            "Na, ev veşartî ye.",
+            "Tenê heke hûn parêzer bin."
+          ],
+          "explanation": "Hûn dikarin ji rêxistinekê bipirsin ka ew kîjan agahiyên kesane yên we bikar tîne. Ne rast in, hûn dikarin bixwazin ku bên guhertin."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Laşê we, tundî û mafê biryardana li ser xwe",
+      "situation": "Cîrana Fatma pir caran diqîre û Fatma dengê lêdanan dibihîze. Zarok digirîn. Fatma nizane çi bike.",
+      "body": [
+        "Qanûn laşê we diparêze. Her cureyê tundî û nêzîkbûna nexwestî tawan e. Ev di nav malbatê de jî derbas dibe: tundiya malê, kuştina ji bo namûsê, lêdana zarokan û sinetkirina keçan tawan in. Tundiya li kolanê jî tawan e.",
+        "Hûn qurbanî an şahidê tundiya malê an îstîsmara zarokan in, an hûn guman dikin? Wê demê telefonî Veilig Thuis bikin: 0800-2000, belaş û şev û roj vekirî. Hûn dikarin nenas bimînin. Hûn di xetera yekser de ne? Telefonî 112 bikin.",
+        "Jin mafê biryardana li ser xwe (zelfbeschikkingsrecht) hene: ew dikarin bi xwe li ser laş û jiyana xwe biryarê bidin. Wek mînak bi kê re dizewicin. Zewaca bi zorê tawan e. Jineke ku bê plan ducanî bûye dikare bi xwe kurtajê hilbijêre.",
+        "Her kesê ji 18 saliyê ku li Holandayê dijî, di Tomara Bexşkeran (Donorregister) de ye. Hûn tiştekî tijî nakin? Wê demê li tenişta navê we 'îtiraza li dijî bexşkirina organan tune' tê nivîsîn û organên we piştî mirina we dikarin biçin nexweşekî. Hûn vê naxwazin, an tenê beşek jê? Wê demê vê di Tomara Bexşkeran de binivîsin."
+      ],
+      "remember": "Tundî, li malê jî, tawan e; telefonî Veilig Thuis bikin (0800-2000). Jin bi xwe li ser laşê xwe biryarê didin. Hûn tiştekî tijî nakin, hûn bexşkerê organan in.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-7-1",
+          "prompt": "Fatma guman dike ku cîranên wê zarokên xwe îstîsmar dikin. Ew dikare ji bo şîretê telefonî kê bike?",
+          "options": [
+            "Veilig Thuis (0800-2000).",
+            "Dezgeha Bacê.",
+            "Kesî; ev karê wan e."
+          ],
+          "explanation": "Di (gumana) tundiya malê û îstîsmara zarokan de hûn dikarin belaş û şev û roj telefonî Veilig Thuis bikin: 0800-2000."
+        },
+        {
+          "id": "staatsinrichting-7-2",
+          "prompt": "Kîjan ji van kiryaran li Holandayê tawan e?",
+          "options": [
+            "Hembêzkirina zarokê xwe.",
+            "Sinetkirina keçekê.",
+            "Şandina zarokê xwe nav nivînan."
+          ],
+          "explanation": "Qanûn yekparebûna laş diparêze. Sinetkirina keçan, kuştina ji bo namûsê, tundiya malê û lêdana zarokan tawan in."
+        },
+        {
+          "id": "staatsinrichting-7-3",
+          "prompt": "We di Tomara Bexşkeran de tiştek tijî nekiriye. Wê demê li tenişta navê we çi tê nivîsîn?",
+          "options": [
+            "Ne bexşker.",
+            "Tiştek; hûn tê de nînin.",
+            "Îtiraza li dijî bexşkirina organan tune."
+          ],
+          "explanation": "Heke hûn bijarekê tijî nekin, li tenişta navê we 'îtiraza li dijî bexşkirina organan tune' tê nivîsîn."
+        },
+        {
+          "id": "staatsinrichting-7-4",
+          "prompt": "Hûn naxwazin piştî mirina xwe organan bidin. Hûn çi dikin?",
+          "options": [
+            "Hûn bijara xwe di Tomara Bexşkeran de dinivîsin.",
+            "Tiştekî; ev qet bê pirsîn nabe.",
+            "Hûn ji cîranan re dibêjin."
+          ],
+          "explanation": "Di Tomara Bexşkeran de hûn bijara xwe tijî dikin, serhêl an bi postê. Hûn dikarin tomar bikin ku hûn naxwazin an tenê bi beşekê bexşker bin."
+        },
+        {
+          "id": "staatsinrichting-7-5",
+          "prompt": "Mafê biryardana li ser xwe yê jinan tê çi wateyê?",
+          "options": [
+            "Mêrê wê li ser laşê wê biryarê dide.",
+            "Malbata wê hildibijêre ew bi kê re dizewice.",
+            "Ew bi xwe li ser laş û jiyana xwe biryarê dide."
+          ],
+          "explanation": "Jin bi xwe li ser jiyan û laşê xwe biryarê didin, wek mînak bi kê re dizewicin. Zewaca bi zorê tawan e."
+        }
+      ]
+    }
+  ]
+}

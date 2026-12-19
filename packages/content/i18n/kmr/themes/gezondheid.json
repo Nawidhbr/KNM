@@ -1,0 +1,379 @@
+{
+  "theme": "gezondheid",
+  "title": "Tenduristî û lênêrîna tenduristiyê",
+  "lead": "Bijîşkê malbatê, dermanxane, rewşa lezgîn, sîgorteya tenduristiyê û para xwe (eigen risico).",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Bijîşkê malbatê",
+      "situation": "Samira nû bar kiriye. Çend hefte ne serê wê diêşe û baş xew nake, lê hîn bijîşkê wê yê malbatê tune.",
+      "body": [
+        "Bijîşkê malbatê (huisarts) dema hûn nexweş in an pirseke we li ser tenduristiya we heye, cihê we yê pêşîn e. Hûn bi xwe bijîşkekî malbatê hildibijêrin, bi gelemperî li taxa xwe, û xwe li wir tomar dikin. Bijîşkê malbatê dikare we red bike, wek mînak heke hûn pir dûr dijîn. Hûn nikarin bijîşkekî malbatê bibînin? Şîrketa sîgorteya tenduristiyê alîkariya we dike ku bigerin.",
+        "Tomarkirin ne mecbûrî ye, lê aqilmendî ye: wê demê her tim bijîşkekî we heye dema hûn hewcedarê lênêrînê ne, û tenduristiya we di dosyayeke bijîşkî de ye. Ji bo randevûyê hûn telefonî klînîkê dikin an randevûyê serhêl digirin.",
+        "Li cem gelek bijîşkên malbatê alîkarê bijîşk (praktijkondersteuner, POH) dixebite. Hûn dikarin bi gilîyên derûnî jî biçin cem bijîşkê malbatê an POH, wek xemgînî, stres an xewa xirab.",
+        "Tiştê ku hûn bi bijîşkê malbatê an POH re dipeyivin, veşartî ye: ji vê re nepeniya pîşeyî ya bijîşkî (beroepsgeheim) tê gotin. Ew tenê dikarin bi destûra we wê bi kesên din re parve bikin. Hûn hîn baş holendî naaxivin? Mafê we heye ku wergêrekî bikar bînin."
+      ],
+      "remember": "Xwe li cem bijîşkekî malbatê tomar bikin. Hûn dikarin bi gilîyên laşî û derûnî biçin wir, û tiştê ku hûn dibêjin veşartî dimîne.",
+      "quiz": [
+        {
+          "id": "gezondheid-1-1",
+          "prompt": "Kî bijîşkê we yê malbatê hildibijêre?",
+          "options": [
+            "Şaredarî.",
+            "Kardêrê we.",
+            "Hûn bi xwe bijîşkekî malbatê hildibijêrin."
+          ],
+          "explanation": "Bi gelemperî hûn azad in ku bi xwe bijîşkekî malbatê hilbijêrin û bijîşkê malbatê biguherînin jî."
+        },
+        {
+          "id": "gezondheid-1-2",
+          "prompt": "Bijîşkekî malbatê naxwaze Samirayê wek nexweşeke nû qebûl bike. Sedem dikare çi be?",
+          "options": [
+            "Ew ji klînîkê pir dûr dijî.",
+            "Navê wê yê biyanî heye.",
+            "Ew qet nexweş nebûye."
+          ],
+          "explanation": "Bijîşkê malbatê dikare di hin rewşan de nexweşekî nû red bike, wek mînak heke kesek pir dûr dijî."
+        },
+        {
+          "id": "gezondheid-1-3",
+          "prompt": "Samira ji çend hefteyan ve xemgîn û bi stres e. Ew dikare biçe ku?",
+          "options": [
+            "Tenê polîs.",
+            "Bijîşkê malbatê an alîkarê bijîşk.",
+            "Ti der: ji bo vê lênêrîn tune."
+          ],
+          "explanation": "Bi gilîyên derûnî jî hûn dikarin biçin cem bijîşkê malbatê an alîkarê bijîşk (POH)."
+        },
+        {
+          "id": "gezondheid-1-4",
+          "prompt": "Gelo bijîşkê malbatê dikare bê destûra we ji kardêrê we re bêje we çi heye?",
+          "options": [
+            "Erê, heke kardêr bixwaze.",
+            "Erê, ev asayî ye.",
+            "Na, nepeniya pîşeyî ya bijîşkî heye."
+          ],
+          "explanation": "Tiştê ku hûn bi bijîşkê malbatê re dipeyivin, di bin nepeniya pîşeyî ya bijîşkî de ye. Ew tenê bi destûra we dikare bi kesên din re bê parvekirin."
+        },
+        {
+          "id": "gezondheid-1-5",
+          "prompt": "Hûn hîn baş holendî naaxivin û randevûya we li cem bijîşkê malbatê heye. Hûn dikarin çi bikin?",
+          "options": [
+            "Wergêrekî bikar bînin.",
+            "Tiştekî nakin: divê hûn holendî biaxivin.",
+            "Tenê pusûleyekê bi xwe re bibin."
+          ],
+          "explanation": "Mafê we heye ku li cem bijîşkê malbatê wergêrekî bikar bînin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Şandin û dermanxane",
+      "situation": "Pedro çend meh in ji çoka xwe diêşe. Ew dixwaze biçe cem bijîşkekî pispor li nexweşxaneyê.",
+      "body": [
+        "Ji bo lênêrîna pispor, wek li nexweşxaneyê, bi gelemperî nameya şandinê (verwijsbrief) ji bijîşkê malbatê lazim e. Ev ji bo gelek lênêrîna derûnî jî derbas dibe. Bijîşkê malbatê tenê dema ku ji aliyê bijîşkî ve lazim be we dişîne. Bijîşkê malbatê naxwaze we bişîne? Wê demê divê ew rave bike çima.",
+        "Hûn bê nameya şandinê ya derbasdar diçin cem bijîşkekî pispor? Wê demê dibe ku divê hûn dermankirinê bi xwe bidin.",
+        "Dermanên bi reçeteyê hûn tenê bi reçeteyeke (recept) bijîşk distînin. Hûn wan ji dermanxaneyê digirin. Dermansaz rave dike hûn çawa wan bikar tînin û li dermanên din ên ku hûn digirin dinêre.",
+        "Ji bo hin dermanan reçete ne lazim e, wek parasetamol an piraniya dermanên li dijî alerjiya polenê. Hûn wan li firotgeha lênêrînê (drogist) an li firotgehên din jî dikirin."
+      ],
+      "remember": "Ji bo bijîşkekî pispor bi gelemperî nameya şandinê ji bijîşkê malbatê lazim e. Dermanên bi reçeteyê hûn ji dermanxaneyê digirin.",
+      "quiz": [
+        {
+          "id": "gezondheid-2-1",
+          "prompt": "Pedro dixwaze biçe cem bijîşkekî pispor li nexweşxaneyê. Bi gelemperî çi lazim e?",
+          "options": [
+            "Nameyek ji şaredariyê.",
+            "Nameya şandinê ji bijîşkê malbatê.",
+            "Tiştek, ew dikare rasterast biçe."
+          ],
+          "explanation": "Ji bo lênêrîna pispor, wek li nexweşxaneyan, nameya şandinê ji bijîşkê malbatê lazim e."
+        },
+        {
+          "id": "gezondheid-2-2",
+          "prompt": "Heke hûn bê nameya şandinê biçin cem bijîşkekî pispor, çi dikare bibe?",
+          "options": [
+            "Dibe ku divê hûn dermankirinê bi xwe bidin.",
+            "Polîs cezayê li we dide.",
+            "Sîgorteya tenduristiyê ya we disekine."
+          ],
+          "explanation": "Bê nameya şandinê ya derbasdar dibe ku divê hûn dermankirinê bi xwe bidin, an tenê bi şandina rast werin dermankirin."
+        },
+        {
+          "id": "gezondheid-2-3",
+          "prompt": "Bijîşkê malbatê dermanekî bi reçeteyê ji Pedro re dinivîse. Ew wî ji ku digire?",
+          "options": [
+            "Ji supermarketê.",
+            "Ji firotgeha lênêrînê (drogist).",
+            "Ji dermanxaneyê."
+          ],
+          "explanation": "Dermanên bi reçeteyê hûn tenê ji dermanxaneyê dikirin, bi reçeteyeke bijîşkê (malbatê) xwe."
+        },
+        {
+          "id": "gezondheid-2-4",
+          "prompt": "Serê we diêşe û hûn parasetamol dixwazin. Reçete lazim e?",
+          "options": [
+            "Erê, her tim ji bijîşkê malbatê.",
+            "Na, hûn wê li firotgeha lênêrînê an firotgehên din jî dikirin.",
+            "Erê, ji bijîşkê pispor."
+          ],
+          "explanation": "Ji bo dermanên xwe-lênêrînê wek parasetamol reçete ne lazim e. Ew li firotgeha lênêrînê û firotgehên din jî tên firotin."
+        },
+        {
+          "id": "gezondheid-2-5",
+          "prompt": "Dema hûn dermanekî digirin, dermansaz çi dike?",
+          "options": [
+            "Ew rave dike hûn çawa wî bikar tînin.",
+            "Ew teşxîseke nû datîne.",
+            "Ew we dişîne nexweşxaneyê."
+          ],
+          "explanation": "Dermansaz rave dike hûn çawa dermanan bikar tînin û li dermanên din ên ku hûn bikar tînin dinêre."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Bijîşkê diranan, ducanîbûn û pitika we",
+      "situation": "Lina bi zarokê xwe yê yekem ducanî ye. Kurê wê yê 6 salî qet neçûye cem bijîşkê diranan.",
+      "body": [
+        "Li Holandayê hûn bi rêkûpêk ji bo kontrolê diçin cem bijîşkê diranan an paqijkerê devê (mondhygiënist), heke êşa we tune be jî. Hûn bi xwe bijîşkekî diranan hildibijêrin û xwe li wir tomar dikin. Ji bo zarokên heta 18 salî sîgorteya bingehîn kontrol û dermankirina li cem bijîşkê diranan dide.",
+        "Hûn ducanî ne? Wê demê hûn lênêrînê ji pêbiwanekê (verloskundige) distînin. Ew di dema ducanîbûnê de we kontrol dike û di zayînê de alîkariyê dike. Lênêrîna pêbiwanê di pakêta bingehîn de ye.",
+        "Piştî zayînê hûn li malê lênêrîna zayînê (kraamzorg) distînin. Wê di wextê xwe de, hîn di dema ducanîbûnê de, amade bikin. Lênêrîna zayînê jî di pakêta bingehîn de ye, lê hûn ji bo her saetê beşdariyeke xwe didin.",
+        "Pitika we çêbû? Wê demê hûn zayînê li şaredariyê radigihînin. Paşê hûn vexwendinekê ji navenda şopandina zarokan (consultatiebureau) distînin. Li wir bijîşkekî zarokan û hemşîreyek mezinbûn û pêşketina zarokê we dişopînin. Zarokê we li wir derziyên parastinê jî distîne. Navenda şopandinê belaş e."
+      ],
+      "remember": "Bi rêkûpêk biçin cem bijîşkê diranan. Di ducanîbûnê de pêbiwan alîkariyê dike, piştî zayînê lênêrîna zayînê û navenda şopandina zarokan.",
+      "quiz": [
+        {
+          "id": "gezondheid-3-1",
+          "prompt": "Li Holandayê hûn kengê diçin cem bijîşkê diranan?",
+          "options": [
+            "Tenê dema diranê we diêşe.",
+            "Bi rêkûpêk, ji bo kontrolê.",
+            "Qet, bijîşkê malbatê vê dike."
+          ],
+          "explanation": "Çûyîna bi rêkûpêk a cem bijîşkê diranan an paqijkerê devê li Holandayê asayî ye."
+        },
+        {
+          "id": "gezondheid-3-2",
+          "prompt": "Kurê Linayê yê 6 salî ji bo kontrolê diçe cem bijîşkê diranan. Kî vê dide?",
+          "options": [
+            "Sîgorteya bingehîn.",
+            "Dibistan.",
+            "Lina her tim her tiştî bi xwe dide."
+          ],
+          "explanation": "Ji bo zarokên heta 18 salî sîgorteya bingehîn kontrol û dermankirina li cem bijîşkê diranan dide."
+        },
+        {
+          "id": "gezondheid-3-3",
+          "prompt": "Lina ducanî ye. Bi gelemperî kî di dema ducanîbûnê de wê kontrol dike?",
+          "options": ["Bijîşkê diranan.", "Dermansaz.", "Pêbiwan."],
+          "explanation": "Di dema ducanîbûnê de hûn lênêrîna pêbiwanê distînin. Ew di pakêta bingehîn de ye."
+        },
+        {
+          "id": "gezondheid-3-4",
+          "prompt": "Navenda şopandina zarokan (consultatiebureau) çi dike?",
+          "options": [
+            "Ew dersên ajotinê dide.",
+            "Ew pêşketina zarokê we dişopîne û derziyan dike.",
+            "Ew cilên pitikan difiroşe."
+          ],
+          "explanation": "Li navenda şopandinê bijîşkekî zarokan û hemşîreyek pêşketina zarokê we dişopînin. Pitika we li wir derziyan jî distîne."
+        },
+        {
+          "id": "gezondheid-3-5",
+          "prompt": "Pitika Linayê çêbû û li şaredariyê hat ragihandin. Paşê ew çi distîne?",
+          "options": [
+            "Vexwendinekê ji navenda şopandina zarokan.",
+            "Fatûreyekê ji şaredariyê.",
+            "Bangekê ji polîs."
+          ],
+          "explanation": "Piştî ku hûn zayînê radigihînin, hûn vexwendinekê ji navenda şopandinê distînin, wek mînak ji bo derziyên zarokê we."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Rewşa lezgîn: nobetxaneya bijîşkê malbatê û 112",
+      "situation": "Êvara şemiyê ye. Kurê Karim ê biçûk taya wî bilind e û pir digirî. Klînîka bijîşkê malbatê girtî ye.",
+      "body": [
+        "Bijîşkê we yê malbatê girtî ye û nikare heta roja karê ya din bisekine? Wê demê êvarê, bi şev û di dawiya hefteyê de hûn telefonî nobetxaneya bijîşkê malbatê (huisartsenpost) dikin. Li wir ew dibêjin gelo divê hûn werin an çêtir e ku paşê randevûyekê li cem bijîşkê xwe yê malbatê bigirin.",
+        "Berî ku hûn biçin beşa acîl a nexweşxaneyê, her tim pêşî telefonî nobetxaneya bijîşkê malbatê bikin. Lênêrîna bijîşkê malbatê û nobetxaneyê nakeve bin para xwe (eigen risico). Ji bo beşa acîl hûn para xwe didin.",
+        "Jiyana kesekî di xetereyê de ye? Wê demê yekser telefonî 112 bikin. Wek mînak di qezayeke giran de, heke kesek êdî bêhna xwe nakişîne an di şewatê de.",
+        "112 ambûlansê naşîne? Wê demê hûn dibihîzin hûn dikarin biçin ku, wek mînak klînîkeke bijîşkê malbatê li nêzîk."
+      ],
+      "remember": "Derveyî demên kar hûn telefonî nobetxaneya bijîşkê malbatê dikin. Di xetera jiyanê de hûn telefonî 112 dikin.",
+      "quiz": [
+        {
+          "id": "gezondheid-4-1",
+          "prompt": "Kurê Karim ê biçûk êvara şemiyê taya wî bilind e. Bijîşkê malbatê girtî ye. Karim çi dike?",
+          "options": [
+            "Ew telefonî nobetxaneya bijîşkê malbatê dike.",
+            "Ew bê telefonkirin heta duşemê disekine.",
+            "Ew ji bo teşxîsê diçe dermanxaneyê."
+          ],
+          "explanation": "Klînîka bijîşkê malbatê girtî ye û nikare bisekine? Wê demê hûn telefonî nobetxaneya bijîşkê malbatê dikin."
+        },
+        {
+          "id": "gezondheid-4-2",
+          "prompt": "Hûn êvarê dixwazin biçin beşa acîl, lê ne xetera jiyanê ye. Hûn pêşî çi dikin?",
+          "options": [
+            "Hûn rasterast diçin wir.",
+            "Hûn pêşî telefonî nobetxaneya bijîşkê malbatê dikin.",
+            "Hûn telefonî şaredariyê dikin."
+          ],
+          "explanation": "Berî ku biçin beşa acîl her tim pêşî bi nobetxaneya bijîşkê malbatê re têkilî daynin, ji bilî di xetera jiyanê de."
+        },
+        {
+          "id": "gezondheid-4-3",
+          "prompt": "Gelo ji bo nobetxaneya bijîşkê malbatê hûn para xwe (eigen risico) didin?",
+          "options": [
+            "Erê, her tim.",
+            "Tenê di dawiya hefteyê de.",
+            "Na, ew nakeve bin para xwe."
+          ],
+          "explanation": "Ji bo serdana nobetxaneya bijîşkê malbatê ne lazim e ku hûn para xwe bidin."
+        },
+        {
+          "id": "gezondheid-4-4",
+          "prompt": "Hûn li kolanê dibînin kesek dikeve û êdî bêhna xwe nakişîne. Hûn çi dikin?",
+          "options": [
+            "Hûn yekser telefonî 112 dikin.",
+            "Hûn sibê telefonî bijîşkê malbatê dikin.",
+            "Hûn telefonî nobetxaneyê dikin û disekinin."
+          ],
+          "explanation": "Di rewşeke ku jiyanê dixe xetereyê de hûn yekser telefonî 112 dikin."
+        },
+        {
+          "id": "gezondheid-4-5",
+          "prompt": "Hûn kengê telefonî 112 dikin?",
+          "options": [
+            "Di serma de.",
+            "Dema hûn randevûyekê li cem bijîşkê malbatê dixwazin.",
+            "Dema jiyana kesekî di xetereyê de ye."
+          ],
+          "explanation": "112 ji bo rewşên ku jiyanê dixin xetereyê ye. Ji bo pirsgirêkên kêmtir lezgîn hûn bi bijîşkê malbatê an nobetxaneyê re têkilî datînin."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Sîgorteya tenduristiyê",
+      "situation": "Oksana tê Holandayê dijî. Cîraneke wê dibêje ku divê ew sîgorteya tenduristiyê girê bide.",
+      "body": [
+        "Her kesê ku li Holandayê dijî an dixebite, divê sîgorteya bingehîn (basisverzekering) hebe. Bi wê hûn ji bo lênêrîna pakêta bingehîn sîgortekirî ne, wek bijîşkê malbatê, nexweşxane, dermanxane, lênêrîna ducanîbûn û zayînê û lênêrîna tenduristiya derûnî. Dewlet diyar dike ku çi di pakêta bingehîn de ye. Ji bo zarokên heta 18 salî hûn jî sîgorteya bingehîn girê didin; ew prîm nadin.",
+        "Hûn bi xwe şîrketa sîgorteya tenduristiyê hildibijêrin. Şîrketa sîgorteyê nikare we ji bo sîgorteya bingehîn red bike. Hûn dikarin salê carekê biguherînin: sîgorteya xwe ya kevn berî 1ê Çileya Paşîn betal bikin.",
+        "Sîgorteya zêde (aanvullende verzekering) bi dilê we ye. Ew wek mînak ji bo bijîşkê diranan dema hûn 18 salî an mezintir in, an ji bo fîzyoterapiyê bi kêr tê.",
+        "Ji 18 saliyê hûn para xwe (eigen risico) didin: lêçûnên pêşîn ên gelek lênêrîna pakêta bingehîn hûn bi xwe didin. Ji bo bijîşkê malbatê hûn para xwe nadin. Li cem gelek şîrketên sîgorteyê hûn dikarin para xwe bi beşan bidin. Beşdariya xwe (eigen bijdrage) tiştekî din e: beşek ji lêçûnên hin lênêrînê ku hûn her tim bi xwe didin."
+      ],
+      "remember": "Sîgorteya bingehîn mecbûrî ye, sîgorteya zêde ne. Ji bo bijîşkê malbatê hûn para xwe nadin.",
+      "quiz": [
+        {
+          "id": "gezondheid-5-1",
+          "prompt": "Gelo divê Oksana sîgorteya tenduristiyê girê bide heke li Holandayê dijî?",
+          "options": [
+            "Na, bi dilê wê ye.",
+            "Tenê heke nexweş be.",
+            "Erê, sîgorteya bingehîn mecbûrî ye."
+          ],
+          "explanation": "Kesê ku li Holandayê dijî an dixebite, divê sîgorteya bingehîn girê bide."
+        },
+        {
+          "id": "gezondheid-5-2",
+          "prompt": "Li ser sîgorteya zêde çi rast e?",
+          "options": [
+            "Bi dilê we ye.",
+            "Ji bo her kesî mecbûrî ye.",
+            "Tenê ji bo zarokan e."
+          ],
+          "explanation": "Sîgorteya bingehîn mecbûrî ye, sîgorteya zêde ne. Bi wê hûn xwe ji bo lênêrîna ku sîgorteya bingehîn nade zêde sîgorte dikin."
+        },
+        {
+          "id": "gezondheid-5-3",
+          "prompt": "Para xwe (eigen risico) çi ye?",
+          "options": [
+            "Ceza dema hûn dereng diçin cem bijîşk.",
+            "Mîqdara ku hûn pêşî bi xwe ji bo lênêrîna pakêta bingehîn didin.",
+            "Prîma ku kardêrê we dide."
+          ],
+          "explanation": "Para xwe mîqdareke mecbûrî ye: hûn pêşî beşek ji lêçûnên lênêrîna pakêta bingehîn bi xwe didin. Paşê şîrketa sîgorteyê dide."
+        },
+        {
+          "id": "gezondheid-5-4",
+          "prompt": "Oksana diçe cem bijîşkê malbatê. Gelo ji bo vê para xwe dide?",
+          "options": [
+            "Erê, her tim.",
+            "Tenê di randevûya yekem de.",
+            "Na, ji bo lênêrîna bijîşkê malbatê para xwe tune."
+          ],
+          "explanation": "Ji bo lênêrîna bijîşkê malbatê, li nobetxaneyê jî, hûn para xwe nadin."
+        },
+        {
+          "id": "gezondheid-5-5",
+          "prompt": "Hûn çend caran dikarin derbasî şîrketeke din a sîgorteya tenduristiyê bibin?",
+          "options": ["Salê carekê.", "Qet.", "Tenê dema hûn bar dikin."],
+          "explanation": "Hûn dikarin salê carekê biguherînin. Hûn sîgorteya xwe ya bingehîn a kevn berî 1ê Çileya Paşîn betal dikin."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Amadekirina lênêrînê: fatûre, DigiD û alîkariya şaredariyê",
+      "situation": "Birêz Haddad pîr e û bi tenê dijî. Ew êdî nikare baş bi xwe malê paqij bike. Ew dixwaze fatûreyên xwe yên lênêrînê serhêl bibîne jî.",
+      "body": [
+        "Lênêrker bi gelemperî fatûreyê rasterast ji şîrketa sîgorteya we re dişîne. Hûn dikarin fatûreyan li 'qada min' (mijn omgeving) ya serhêl a şîrketa sîgorteyê bibînin. Tiştek ne rast e? Ji şîrketa sîgorteyê re ragihînin. Fatûreyek tê we bi xwe? Wê demê hûn wê didin şîrketa sîgorteyê, pir caran bi rêya malper an sepanê.",
+        "Gelek karên lênêrînê hûn dîjîtal amade dikin. Ji bo têketina şîrketa sîgorteyê an dîtina agahiyên tenduristiya xwe, pir caran DigiD lazim e. Bi tenê nabe? Bi DigiD Machtigen kesekî din dikare alîkariya we bike. Ew bi DigiD-ya xwe dikeve; hûn agahiyên xwe yên têketinê qet nadin.",
+        "Ji bo ku hûn karibin li malê bimînin, wek di karê malê de, alîkarî lazim e? Wê demê biçin cihê Wmo (Wmo-loket) an tîma taxê ya civakî (wijkteam) ya şaredariya xwe. Şaredarî bi we re lêkolîn dike ka çi lazim e.",
+        "Şaredarî di pirsgirêkên din de jî alîkar e, wek mînak di deyn de an heke hûn tenê ne. Alîkariya şaredariyê di deyn de belaş e."
+      ],
+      "remember": "Fatûreyên lênêrînê hûn serhêl li cem şîrketa sîgorteyê dibînin, pir caran bi DigiD. Ji bo alîkariya li malê an di deyn de hûn diçin şaredarî an tîma taxê.",
+      "quiz": [
+        {
+          "id": "gezondheid-6-1",
+          "prompt": "Hûn li 'qada min' a şîrketa sîgorteyê dermankirinekê dibînin ku qet nehatiye kirin. Hûn çi dikin?",
+          "options": [
+            "Tiştekî nakin, bê guman rast e.",
+            "Hûn ji şîrketa sîgorteyê re radigihînin.",
+            "Hûn telefonî 112 dikin."
+          ],
+          "explanation": "Li ser fatûreya we ya li 'qada min' çewtî hene? Ji şîrketa sîgorteyê re ragihînin. Ew lêkolîn dike."
+        },
+        {
+          "id": "gezondheid-6-2",
+          "prompt": "Bi gelemperî hûn li ku dikarin fatûreyên xwe yên lênêrînê bibînin?",
+          "options": [
+            "Serhêl, li 'qada min' a şîrketa sîgorteya tenduristiyê.",
+            "Tenê li avahiya şaredariyê.",
+            "Di rojnameyê de."
+          ],
+          "explanation": "Lênêrker bi gelemperî fatûreyê ji şîrketa sîgorteyê re dişîne. Paşê hûn dikarin wê bi rêya 'qada min' li malpera şîrketa sîgorteyê bibînin."
+        },
+        {
+          "id": "gezondheid-6-3",
+          "prompt": "Birêz Haddad dixwaze keça wî di amadekirina serhêl a karên lênêrînê de alîkariya wî bike. Ew çawa bi ewlehî vê dike?",
+          "options": [
+            "Ew şîfreya xwe ya DigiD dide wê.",
+            "Ew şîfreya xwe li ser kaxezekê li tenişta komputerê dinivîse.",
+            "Ew bi DigiD Machtigen destûrê dide wê."
+          ],
+          "explanation": "Bi DigiD Machtigen hûn dikarin destûrê bidin kesekî ku alîkariya we bike. Ew kes bi DigiD-ya xwe dikeve; hûn agahiyên xwe yên têketinê nadin."
+        },
+        {
+          "id": "gezondheid-6-4",
+          "prompt": "Birêz Haddad êdî nikare bi xwe mala xwe paqij bike. Ew dikare li ku alîkarî bixwaze?",
+          "options": [
+            "Li cihê Wmo an tîma taxê ya şaredariyê.",
+            "Li Dezgeha Bacê.",
+            "Li dermanxaneyê."
+          ],
+          "explanation": "Cihê Wmo an tîma taxê ya civakî ya şaredariya we li ser alîkariya li malê agahî dide û di daxwazê de alîkar e."
+        },
+        {
+          "id": "gezondheid-6-5",
+          "prompt": "Deynên we hene û hûn nizanin çawa wan çareser bikin. Kî dikare belaş alîkariya we bike?",
+          "options": ["Bijîşkê malbatê.", "Şaredarî.", "Supermarket."],
+          "explanation": "Şaredarî belaş alîkariya niştecihan dikin ku deynên xwe çareser bikin, wek mînak bi şêwirmendiya budceyê an rêkxistina deyn."
+        }
+      ]
+    }
+  ]
+}

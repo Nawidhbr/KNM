@@ -1,0 +1,359 @@
+{
+  "theme": "onderwijs-en-opvoeding",
+  "title": "Perwerde û perwerdekirina zarokan",
+  "lead": "Sîstema dibistanê, mecbûriyeta xwendinê, lênêrîna zarokan, dêûbav û dibistan, alîkariya perwerdekirinê û lêçûnên dibistanê.",
+  "indexLead": "Sîstema dibistanê, mecbûriyeta xwendinê, lênêrîna zarokan, rola dêûbavan û lêçûnên dibistanê.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Sîstema dibistanê ya Holandayê",
+      "situation": "Mustafa keçeke wî ya 3 salî û kurekî wî yê 11 salî heye. Ew dixwaze bizane kîjan dibistan hene û kurê wî çawa diçe dibistana navîn.",
+      "body": [
+        "Zarokên ji 4 salî biçûktir dikarin biçin navenda lênêrîna zarokan (kinderopvang). Zarokekî biçûk di ziman de zehmetiyê dikişîne? Wê demê ew dikare perwerdeya pêşdibistanê (voorschoolse educatie) bistîne. Hûn bi gelemperî bi rêya navenda şopandina zarokan (consultatiebureau) pê dihesin.",
+        "Piraniya zarokan dema 4 salî ne diçin dibistana seretayî (basisschool). Dibistana seretayî 8 pol (groepen) hene. Di pola 8an de zarokê we şîreta dibistanê (schooladvies) distîne. Bi wê şîretê hûn zarokê xwe li dibistana navîn tomar dikin.",
+        "Di perwerdeya navîn de cureyên dibistanan ên cuda hene: perwerdeya pratîk (praktijkonderwijs), vmbo, havo û vwo. Paşê ciwan dikarin fêrbûnê bidomînin, wek mînak li mbo, hbo an zanîngehê. Ji bo perwerdeyeke paşê dibe ku mercên wergirtinê hebin.",
+        "Zarokek hewcedarê piştgiriya pispor e ku dibistaneke asayî nikare bide? Wê demê perwerdeya taybet (speciaal onderwijs) heye, wek mînak ji bo zarokên kor an ker an bi astengiya zihnî."
+      ],
+      "remember": "Piştî dibistana seretayî (8 pol) zarokê we şîreta dibistanê ji bo perwerdeya pratîk, vmbo, havo an vwo distîne. Ji bo zarokên hewcedarê piştgiriya zêde perwerdeya taybet heye.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-1-1",
+          "prompt": "Keça Mustafa ya 3 salî di zimanê holendî de zehmetiyê dikişîne. Çi dikare alîkariya wê bike?",
+          "options": [
+            "Perwerdeya pêşdibistanê.",
+            "Vwo.",
+            "Fînansekirina xwendinê."
+          ],
+          "explanation": "Perwerdeya pêşdibistanê ji bo zarokên biçûk ên 2,5 heta 4 salî ye ku dibe ku di ziman de li paş bin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-2",
+          "prompt": "Xwendekar kengê şîreta dibistanê ji bo dibistana navîn distîne?",
+          "options": [
+            "Di pola 1ê de.",
+            "Di pola 8an de.",
+            "Piştî îmtîhana dawî."
+          ],
+          "explanation": "Xwendekar di pola 8an a dibistana seretayî de şîreta dibistanê distînin. Ji bo wergirtina li dibistana navîn ew lazim e."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-3",
+          "prompt": "Di perwerdeya navîn de kîjan cureyên dibistanan hene?",
+          "options": [
+            "Tenê gymnasium.",
+            "Baxçeya zarokan û lîstikgeha zarokên biçûk.",
+            "Perwerdeya pratîk, vmbo, havo û vwo."
+          ],
+          "explanation": "Di perwerdeya navîn de cureyên dibistanan ên cuda hene: perwerdeya pratîk, vmbo, havo û vwo."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-4",
+          "prompt": "Zarokek ker e û hewcedarê piştgiriyeke taybet e ku dibistaneke asayî nikare bide. Wê demê çi heye?",
+          "options": [
+            "Tiştek; zarok li malê dimîne.",
+            "Perwerdeya taybet.",
+            "Tenê dersên alîkar."
+          ],
+          "explanation": "Perwerdeya taybet ji bo xwendekarên hewcedarê piştgiriya pispor e, wek mînak xwendekarên ker an kêm-bihîstok."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-5",
+          "prompt": "Piraniya zarokan di kîjan temenî de diçin dibistana seretayî?",
+          "options": ["Di 4 saliyê de.", "Di 7 saliyê de.", "Di 12 saliyê de."],
+          "explanation": "Piraniya zarokan dema 4 salî ne diçin dibistanê. Mecbûriyeta xwendinê tenê dema 5 salî dibin dest pê dike."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Hilbijartina dibistanê û mecbûriyeta xwendinê",
+      "situation": "Malbata Bakri dixwaze di Gulanê de sê hefteyan biçe cem malbatê li derveyî welêt. Zarokên wan ên 7 û 15 salî diçin dibistanê.",
+      "body": [
+        "Li Holandayê azadiya perwerdeyê heye. Dibistanên giştî (openbare scholen) hene: ew ji bo her kesî vekirî ne û ne li ser bingeha olekê ders didin. Dibistanên taybet (bijzondere scholen) jî hene: ew li ser bingeha olekê, baweriyekê an dîtineke perwerdeyê ders didin, wek dibistaneke xiristiyanî, îslamî an montessorî. Dewlet ji bo herdu cureyan pere dide.",
+        "Zarokên ji 5 heta 16 salî di bin mecbûriyeta xwendinê (leerplicht) de ne: divê ew biçin dibistanê. Dêûbav divê zarokê xwe li dibistanekê tomar bikin û piştrast bikin ku bi rastî diçe. Dêûbavên ku zarokê xwe yê di bin mecbûriyetê de li malê dihêlin, tawanbar in.",
+        "Ciwanên 16 û 17 salî yên bê bawernameya destpêkê (startkwalificatie) di bin mecbûriyeta bawernameyê (kwalificatieplicht) de ne. Bawernameya destpêkê herî kêm dîplomaya havo, vwo an mbo asta 2 ye. Heta ku wê bistînin, divê ew biçin dibistanê.",
+        "Betlaneyên ku dibistan diyar dike ji bo her kesî ne. Nabe ku hûn zarokekî di bin mecbûriyeta xwendinê de derveyî betlaneyên dibistanê bibin betlaneyê; wê demê dibe ku hûn cezayekê bistînin. Tenê heke hûn ji ber karê xwe di tu betlaneya dibistanê de nikarin biçin, hûn dikarin ji rêveber destûrê bixwazin."
+      ],
+      "remember": "Zarokên 5 heta 16 salî di bin mecbûriyeta xwendinê de ne, ji 16 heta 18 di bin mecbûriyeta bawernameyê de. Hûn di betlaneyên dibistanê de diçin betlaneyê.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-2-1",
+          "prompt": "Dibistaneke taybet (bijzondere school) çi ye?",
+          "options": [
+            "Dibistanek ku tenê ji bo zarokên dewlemend e.",
+            "Dibistanek ku li ser bingeha olekê, baweriyekê an dîtineke perwerdeyê ders dide.",
+            "Dibistanek bê mamoste."
+          ],
+          "explanation": "Dibistanên taybet li ser bingeha olekê, baweriyekê an dîtineke perwerdeyê ders didin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-2",
+          "prompt": "Kî ji bo dibistanên giştî û yên taybet jî pere dide?",
+          "options": ["Dewlet.", "Tenê dêûbav.", "Dêr an mizgeft."],
+          "explanation": "Dewlet ji bo herdu cureyên perwerdeyê pere dide, heke dibistan bi mercan re lihevhatî bin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-3",
+          "prompt": "Zarok ji kîjan temenî heta kîjan temenî di bin mecbûriyeta xwendinê de ne?",
+          "options": [
+            "Ji 2 heta 10 salî.",
+            "Ji 5 heta 16 salî.",
+            "Ji 12 heta 21 salî."
+          ],
+          "explanation": "Hemû zarokên di navbera 5 û 16 salî de ku li Holandayê dijîn, di bin mecbûriyeta xwendinê de ne, zarokên bi hemwelatiyeke din jî."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-4",
+          "prompt": "Xortekî 16 salî hîn dîplomaya havo, vwo an mbo 2 tune. Gelo ew dikare dev ji dibistanê berde û tam-dem bixebite?",
+          "options": [
+            "Erê, ji 16 saliyê her tim dibe.",
+            "Erê, heke dêûbavên wî razî bin.",
+            "Na, heta ku bawernameya destpêkê bistîne an bibe 18 salî ew di bin mecbûriyeta bawernameyê de ye."
+          ],
+          "explanation": "Ciwanên di navbera 16 û 18 salî de yên bê bawernameya destpêkê di bin mecbûriyeta bawernameyê de ne. Ew nikarin tam-dem bixebitin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-5",
+          "prompt": "Malbata Bakri dixwaze bi zarokên xwe yên di bin mecbûriyetê de di Gulanê de, derveyî betlaneya dibistanê, sê hefteyan biçe betlaneyê. Ma dibe?",
+          "options": [
+            "Erê, heke kartekê ji dibistanê re bişînin.",
+            "Erê, sê hefte her tim dibe.",
+            "Na, nabe; dibe ku ceza bistînin."
+          ],
+          "explanation": "Nabe ku hûn zarokekî di bin mecbûriyetê de derveyî betlaneyên dibistanê bibin betlaneyê. Dibe ku hûn ceza bistînin. Tenê bi îstîsna ji ber karê we rêveber herî zêde 10 rojan destûr dide."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Lênêrîna zarokan û perwerdeya zayendî li dibistanê",
+      "situation": "Joyce dîsa dest bi kar dike. Divê kurê wê yê 2 salî biçe navenda lênêrînê û keça wê ya 6 salî piştî dibistanê were lênêrîn.",
+      "body": [
+        "Lênêrîna zarokan (kinderopvang) ji bo zarokên ku hîn naçin dibistanê heye, û lênêrîna derveyî dibistanê (bso) ji bo zarokên dibistanê berî û piştî demên dibistanê û di betlaneyan de.",
+        "Lênêrîna zarokan bi pere ye. Hûn dixebitin, dixwînin an bi mecbûrî entegrasyonê dişopînin? Û zarokê we diçe navendeke lênêrînê ya tomarkirî? Wê demê hûn dikarin alîkariya lênêrîna zarokan (kinderopvangtoeslag) bistînin, beşdariyek di lêçûnan de.",
+        "Perwerdeya pêşdibistanê (vve) ji bo zarokên biçûk ên 2,5 heta 4 salî ye ku dibe ku (di ziman de) li paş bin. Şaredarî diyar dike ka kîjan zarok wê distînin. Agahiyê hûn bi rêya navenda şopandina zarokan û malpera şaredariya xwe distînin.",
+        "Dibistanên seretayî û navîn mecbûr in ku li ser têkilî, zayendîtî û cihêrengiya zayendî ders bidin. Zarok wek mînak li ser hevaltî, diyarkirina sînoran û tevgera bi rêz bi mirovên cuda re fêr dibin. Ders li gorî temen in. Teftîşa Perwerdeyê (Inspectie van het Onderwijs) vê kontrol dike."
+      ],
+      "remember": "Ji bo lênêrînê hûn dikarin alîkariya lênêrîna zarokan bistînin; li ser vve hûn li navenda şopandinê û şaredariyê bêtir dibihîzin. Perwerdeya zayendî beşeke mecbûrî ya perwerdeyê ye.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-3-1",
+          "prompt": "Divê keça Joyce ya 6 salî piştî dibistanê were lênêrîn. Ew dikare biçe ku?",
+          "options": [
+            "Lênêrîna derveyî dibistanê (bso).",
+            "Mbo.",
+            "Navenda şopandina zarokan."
+          ],
+          "explanation": "Lênêrîna derveyî dibistanê (bso) ji bo zarokên dibistanê ye, berî û piştî demên dibistanê."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-2",
+          "prompt": "Joyce dixebite û kurê wê diçe navendeke lênêrînê ya tomarkirî. Ew dikare çi bixwaze?",
+          "options": [
+            "Alîkariya zarokan li dibistanê.",
+            "Alîkariya diravî li UWV.",
+            "Alîkariya lênêrîna zarokan (kinderopvangtoeslag)."
+          ],
+          "explanation": "Zarokê we diçe navendeke tomarkirî an bso û hûn dixebitin? Wê demê dibe ku hûn alîkariya lênêrîna zarokan bistînin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-3",
+          "prompt": "Bi gelemperî hûn li ku dibihîzin ka zarokê we yê biçûk dikare perwerdeya pêşdibistanê bistîne?",
+          "options": [
+            "Li Dezgeha Bacê.",
+            "Li navenda şopandina zarokan.",
+            "Li polîs."
+          ],
+          "explanation": "Navenda şopandina zarokan ji we re dibêje gelo zarokê we ji bo perwerdeya pêşdibistanê guncav e. Şaredarî mercan diyar dike."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-4",
+          "prompt": "Gelo dibistan divê li ser têkilî û zayendîtiyê ders bidin?",
+          "options": [
+            "Na, ev tenê ji bo dêûbavan e.",
+            "Tenê li zanîngehê.",
+            "Erê, dibistanên seretayî û navîn mecbûr in."
+          ],
+          "explanation": "Ji ber armancên bingehîn ên neteweyî dibistan mecbûr in ku bala xwe bidin perwerdeya têkilî û zayendî."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-5",
+          "prompt": "Dersên perwerdeya zayendî wek mînak li ser çi ne?",
+          "options": [
+            "Li ser hevaltî, diyarkirina sînoran û rêzgirtina ji mirovên cuda.",
+            "Li ser ajotina otomobîlê.",
+            "Li ser dayîna bacê."
+          ],
+          "explanation": "Ew li ser hevaltî, evîndarî, diyarkirina sînor û daxwazan û tevgera bi mirovên ji we cuda re jî ne."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Dêûbav, zarok û dibistan",
+      "situation": "Kurê Bilal (10 salî) bi topê camekê li cem cîranan dişkîne. Hefteyek şûnde Bilal vexwendinekê ji bo axaftinê bi mamosteyê re distîne.",
+      "body": [
+        "Dêûbav berpirsiyarê tevgera zarokên xwe ne. Zarokekî ji 14 salî biçûktir zirarê dide? Wê demê dêûbav berpirsiyar in. Zarok 14 an 15 salî ye, wê demê ew bi xwe berpirsiyar e, lê carinan dêûbav jî. Zarokekî ji 16 salî biçûktir cezayekê distîne, wek mînak di trafîkê de? Wê demê dêûbav wê didin. Sîgorteya berpirsiyariyê dikare zirarê bide.",
+        "Dibistan hêvî dikin ku dêûbav bi pêşketina zarokê xwe re têkildar bin. Hevdîtinên di navbera mamoste û dêûbavan de hene, wek mînak li ser encam û tevgera zarokê we. Biçin wan.",
+        "Dibistanek dikare ji we hêvî bike ku hûn dibistanê li ser tiştên girîng ên li malê agahdar bikin, ku hûn li malê cihekî aram ji bo karê malê peyda bikin û ku hûn baş bi dibistanê re hevkariyê bikin.",
+        "Dêûbav dikarin bi dilxwazî li dibistanê alîkariyê jî bikin, wek mînak di gerek dibistanê de an wek dêûbavê xwendinê. Hûn dixwazin li ser siyaseta dibistanê beşdarî biryaran bibin? Wê demê bibin endamê encumena dêûbavan an encumena beşdariyê."
+      ],
+      "remember": "Dêûbav berpirsiyarê zirara zarokên ji 14 salî biçûktir in. Biçin hevdîtinên bi mamoste re û bi dibistanê re hevkariyê bikin.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-4-1",
+          "prompt": "Kurê Bilal 10 salî ye û bi xeletî camekê dişkîne. Kî berpirsiyarê zirarê ye?",
+          "options": ["Kes.", "Dibistan.", "Bilal, dêûbav."],
+          "explanation": "Zarokê we ji 14 salî biçûktir e? Wê demê berpirsiyarî li ser dêûbavan e. Sîgorteya berpirsiyariyê pir caran dikare zirarê bide."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-2",
+          "prompt": "Zarokekî 13 salî ji ber ajotina duçerxeyê bê ronahî cezayekê distîne. Kî wê dide?",
+          "options": ["Dêûbav.", "Şaredarî.", "Firotgeha duçerxeyan."],
+          "explanation": "Zarokê we ji 16 salî biçûktir e û cezayekê distîne, wek mînak ji bo binpêkirineke sivik a trafîkê? Wê demê dêûbav divê wê bide."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-3",
+          "prompt": "Mamosteya kurê Bilal wî ji bo axaftinê vedixwîne. Ji Bilal çi tê hêvîkirin?",
+          "options": [
+            "Ku ew neyê; dibistan karê mamosteyê ye.",
+            "Ku ew were û li ser pêşketina kurê xwe biaxive.",
+            "Ku ew parêzerekî bi xwe re bîne."
+          ],
+          "explanation": "Dibistan hêviya têkildarbûna dêûbavan dikin. Hevdîtin di navbera mamoste û dêûbavan de li ser pêşketina zarok hene."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-4",
+          "prompt": "Dibistanek dikare ji dêûbavan çi hêvî bike?",
+          "options": [
+            "Ku ew karê malê ji bo zarokê xwe bikin.",
+            "Ku ew dibistanê li ser tiştên girîng ên li malê agahdar bikin.",
+            "Ku ew pere bidin mamoste."
+          ],
+          "explanation": "Dibistanek dikare hêvî bike ku hûn dibistanê li ser pêşketinên girîng ên li malê agahdar bikin û cihekî aram ji bo karê malê peyda bikin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-5",
+          "prompt": "Dêûbav çawa dikarin bi dilxwazî li dibistana seretayî alîkariyê bikin?",
+          "options": [
+            "Bi çûna gerek dibistanê an bûna dêûbavê xwendinê.",
+            "Bi guhertina notan.",
+            "Bi dersdayînê li şûna mamoste."
+          ],
+          "explanation": "Li dibistana seretayî hûn wek mînak dikarin bi gerên dibistanê re biçin an bibin dêûbavê xwendinê."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Alîkarî di perwerdekirina zarokan de",
+      "situation": "Keça Aisha (12 salî) li malê pir caran hêrs e, xirab radizê û naxwaze êdî biçe dibistanê. Aisha êdî nizane çi bike.",
+      "body": [
+        "Perwerdekirina zarokan her tim ne hêsan e. Pirs an pirsgirêkên we di perwerdekirinê de, li malê an li dibistanê hene? Wê demê gelek cih hene ku hûn dikarin biçin: Navenda Ciwan û Malbatê (CJG), tîma taxê ya civakî an tîma ciwanan a şaredariyê, bijîşkê malbatê û dibistan.",
+        "CJG di pirsên li ser perwerdekirin û pêşketina zarokê we de alîkar e, wek mînak di pirsgirêkên xew an xwarinê an tevgera dijwar de. Tîma taxê ya civakî dikare demkî alîkariyê bike û alîkariya ciwanan a girantir jî amade bike. Ji şaredariya xwe bipirsin hûn dikarin biçin kîjan tîmê.",
+        "Pêşketina zarokekî bi giranî di xetereyê de ye û alîkariya dilxwazî bi kêr nayê? Wê demê Encumena Parastina Zarokan (Raad voor de Kinderbescherming) dikare lêkolînê bike. Tenê di xemên giran de Encumen ji dadgerê zarokan tedbîrekê dixwaze. Dadgerê zarokan biryarê dide, wek mînak li ser danîna di bin çavdêriyê de (ondertoezichtstelling): wê demê dêûbav bi mecbûrî di perwerdekirinê de alîkariyê distînin."
+      ],
+      "remember": "Ji bo alîkariya perwerdekirinê hûn diçin CJG, tîma taxê, bijîşkê malbatê an dibistanê. Parastina zarokan tenê di xemên giran de, bi rêya dadgerê, destwerdanê dike.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-5-1",
+          "prompt": "Pirsên Aisha li ser tevgera keça wê hene. Ew dikare her tim biçe ku?",
+          "options": [
+            "Navenda Ciwan û Malbatê an tîma taxê ya civakî.",
+            "Dezgeha Bacê.",
+            "IND."
+          ],
+          "explanation": "Li CJG û tîma taxê ya civakî an tîma ciwanan hûn her tim dikarin bi pirsên li ser perwerdekirin û tevgerê biçin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-2",
+          "prompt": "Kîjan ji van jî dikare di pirsgirêkên perwerdekirinê de alîkariya dêûbavan bike?",
+          "options": ["Şêwirmendê bacê.", "Bijîşkê malbatê.", "Makler."],
+          "explanation": "Dêûbav dikarin li dezgehên wek şaredarî, lênêrîna ciwanan, bijîşkê malbatê û dibistanê alîkarî bistînin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-3",
+          "prompt": "Tîma taxê ya civakî dikare çi bike?",
+          "options": [
+            "Tenê cezayan bide.",
+            "Zarokê we ji dibistanê derxe.",
+            "Demkî alîkariyê bike û heke lazim be alîkariya girantir amade bike."
+          ],
+          "explanation": "Tîma taxê ya civakî dikare piştgiriya demkî bide û alîkariya girantir jî amade dike."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-4",
+          "prompt": "Parastina zarokan kengê destwerdanê dike?",
+          "options": [
+            "Dema zarokek karneyeke xirab distîne.",
+            "Di xemên giran de, dema alîkariya dilxwazî bi kêr nayê.",
+            "Her tim dema dêûbav jê vediqetin."
+          ],
+          "explanation": "Alîkariya dilxwazî bandor nake û pêşketina zarok bi giranî di xetereyê de ye? Wê demê Encumena Parastina Zarokan dikare ji dadgerê zarokan tedbîrekê bixwaze."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-5",
+          "prompt": "Kî biryar dide ka zarokek dikeve bin çavdêriyê?",
+          "options": ["Dadgerê zarokan.", "Cîran.", "Mamoste."],
+          "explanation": "Dadgerê zarokan biryar dide gelo tedbîreke parastina zarokan, wek danîna di bin çavdêriyê de, lazim e."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Lêçûnên dibistan û xwendinê",
+      "situation": "Dahata Monique kêm e. Kurê wê diçe dibistana navîn û dibistan ji bo gereke dibistanê pere dixwaze. Keça wê dibe 18 salî û diçe mbo.",
+      "body": [
+        "Dibistan û xwendin lêçûnên xwe hene, wek mînak ji bo amûrên fêrbûnê, lêçûnên rêwîtiyê, xerca dibistanê an dersê, û beşdariyeke dilxwazî ya dêûbavan (ouderbijdrage) ji bo çalakiyên zêde.",
+        "Beşdariya dêûbavan ji bo çalakiyên zêde, wek gereke dibistanê an rojeke werzişê, bi dilxwazî ye. Ne lazim e ku hûn bidin û ne jî rave bikin çima. Zarokê we dîsa jî dikare beşdar bibe. Ji bo lêçûnên din hûn dikarin ji dibistanê kêmkirin an lêborînê bixwazin.",
+        "Dahata we kêm e? Wê demê ji bo lêçûnên dibistan, xwendin, lênêrîn an lênêrîna zarokan rêkxistin hene. Şaredarî wek mînak alîkar e dema ku zarok ji ber kêmpereyiyê nikarin beşdar bibin. Ji şaredariya xwe bipirsin.",
+        "Hûn 18 salî an mezintir in û tam-dem vmbo, havo an vwo dixwînin? Wê demê hûn dikarin beşdariya ji bo xwendekaran (tegemoetkoming scholieren) bistînin. Hûn li mbo, hbo an zanîngehê dixwînin? Wê demê hûn dikarin fînansekirina xwendinê (studiefinanciering) bistînin. Herduyan hûn li DUO (Dienst Uitvoering Onderwijs) dixwazin, bi rêya Mijn DUO bi DigiD-ya xwe."
+      ],
+      "remember": "Beşdariya dêûbavan bi dilxwazî ye. Bi dahata kêm şaredarî dikare alîkar be. Fînansekirina xwendinê û beşdariya ji bo xwendekaran hûn li DUO dixwazin.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-6-1",
+          "prompt": "Dema zarokê we diçe dibistanê, dibe ku hûn rastî kîjan lêçûnan bên?",
+          "options": [
+            "Amûrên fêrbûnê, lêçûnên rêwîtiyê û beşdariya dêûbavan.",
+            "Tu; dibistan her tim bi tevahî belaş e.",
+            "Tenê meaşê mamoste."
+          ],
+          "explanation": "Perwerde lêçûnên xwe hene, wek xerca dibistanê, beşdariyeke dilxwazî ya dêûbavan, amûrên fêrbûnê û lêçûnên rêwîtiyê."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-2",
+          "prompt": "Monique nikare beşdariya dilxwazî ya dêûbavan ji bo gera dibistanê bide. Gelo kurê wê dikare biçe?",
+          "options": [
+            "Na, tenê zarokên ku didin diçin.",
+            "Erê, zarokên dêûbavên ku nadin her tim dikarin beşdar bibin.",
+            "Tenê heke ew nameyekê bi sedemê binivîse."
+          ],
+          "explanation": "Beşdariya dilxwazî ya dêûbavan ne mecbûrî ye. Zarokên dêûbavên ku nadin her tim dikarin beşdar bibin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-3",
+          "prompt": "Dahata Monique kêm e û ew bi zehmetî dikare werzîş û tiştên dibistanê ji bo zarokên xwe bide. Ew dikare li ku alîkarî bixwaze?",
+          "options": ["Li şaredariyê.", "Li IND.", "Li polîs."],
+          "explanation": "Şaredarî dikarin alîkar bin dema ku zarok ji ber kêmpereyiya dêûbavan nikarin bi hevtemenên xwe re beşdar bibin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-4",
+          "prompt": "Keça Monique diçe mbo. Ew fînansekirina xwendinê li ku dixwaze?",
+          "options": ["Li dibistanê.", "Li şaredariyê.", "Li DUO."],
+          "explanation": "Hûn li mbo, hbo an zanîngehê tomarkirî ne? Wê demê hûn dikarin fînansekirina xwendinê li DUO bixwazin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-5",
+          "prompt": "Xwendekarekî 18 salî tam-dem li havo ye. Ew dikare kîjan rêkxistina DUO bixwaze?",
+          "options": [
+            "Alîkariya lênêrîna zarokan.",
+            "Beşdariya ji bo xwendekaran (tegemoetkoming scholieren).",
+            "Alîkariya bêkariyê (WW)."
+          ],
+          "explanation": "Hûn tam-dem vmbo, havo an vwo dixwînin û 18 salî an mezintir in? Wê demê hûn dikarin beşdariya ji bo xwendekaran bistînin. Hûn wê bi rêya Mijn DUO dixwazin."
+        }
+      ]
+    }
+  ]
+}

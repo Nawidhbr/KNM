@@ -1,0 +1,432 @@
+{
+  "theme": "werk-en-inkomen",
+  "title": "Kar û dahat",
+  "lead": "Li Holandayê tê payîn ku hûn bi qasî ku dikarin dahata xwe bi xwe qezenc bikin. Di vê mijarê de hûn fêr dibin hûn çawa li kar digerin, di peymana we de çi heye, hûn çi dikin dema karê we tune, hûn dikarin li dijî cudakariyê çi bikin û hûn çawa karsaziyeke xwe dest pê dikin.",
+  "indexLead": "Li kar gerîn, peymana we, alîkariya diravî, cudakarî li kar û karsaziyeke xwe.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Li kar gerîn û serlêdan",
+      "situation": "Samira dixwaze li supermarketekê bixebite. Ew hîn nizane çawa cihekî karê vala (vacature) bibîne.",
+      "body": [
+        "Vacature karekî vala ye. Gelek kar li ser înternetê, di malperên karan de ne. Hûn dikarin xwe li ajansa karê demkî (uitzendbureau) jî tomar bikin. Ajansa karê demkî li şîrketekê ji bo we li kar digere.",
+        "Ji malbat, heval û cîranan re jî bêjin ku hûn li kar digerin. Ev tora we ya xwe ye. Gelek kes bi rêya kesekî ku nas dikin kar dibînin.",
+        "Dema hûn serlêdanê dikin, hûn bi gelemperî CV û nameya serlêdanê dişînin. Carinan hûn formeke serhêl tijî dikin. CV kurteyeke xwendin û ezmûna karê we ye.",
+        "Divê hûn xwe ji bo hevpeyvîna karê amade bikin. Kardêr bi gelemperî hez dikin ku hûn bi xwe jî çend pirsan bikin, wek mînak li ser kar an demên kar. Kardêr dikare mercan deyne, wek mînak hûn çiqas baş holendî diaxivin."
+      ],
+      "remember": "Bi sê awayan bi hev re bigerin: serhêl, bi rêya ajansa karê demkî û bi rêya tora xwe. Xwe ji bo her hevpeyvînê amade bikin û bi xwe jî pirsan bikin.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-1-1",
+          "prompt": "Ajansa karê demkî (uitzendbureau) çi dike?",
+          "options": [
+            "Ew ji bo we li şîrketekê li kar digere.",
+            "Ew alîkariya diravî ya we dide.",
+            "Ew dîplomaya we kontrol dike."
+          ],
+          "explanation": "Hûn xwe li ajansa karê demkî tomar dikin. Paşê ajans ji bo we li şîrketekê li kar digere. Alîkariya diravî hûn ji UWV an şaredariyê distînin."
+        },
+        {
+          "id": "werk-en-inkomen-1-2",
+          "prompt": "Dema hûn serlêdanê dikin, hûn bi gelemperî çi dişînin?",
+          "options": [
+            "Pasaport û karta bankê ya xwe.",
+            "CV û nameya serlêdanê.",
+            "Peymana kirê ya xwe."
+          ],
+          "explanation": "Di serlêdanê de hûn bi gelemperî CV û nameyekê dişînin, an formeke serhêl tijî dikin. Pasaporta xwe hûn tenê dema ku kar distînin nîşan didin."
+        },
+        {
+          "id": "werk-en-inkomen-1-3",
+          "prompt": "Tora we ya xwe çi ye?",
+          "options": [
+            "Girêdana înternetê ya li malê.",
+            "Kesên ku hûn nas dikin, wek malbat, heval û cîran.",
+            "Malperek bi karên vala."
+          ],
+          "explanation": "Tora we ew kes in ku hûn nas dikin. Ji wan re bêjin ku hûn li kar digerin: gelek kes bi vî awayî kar dibînin."
+        },
+        {
+          "id": "werk-en-inkomen-1-4",
+          "prompt": "Hevpeyvîneke karê we heye. Kardêr bi gelemperî ji çi hez dikin?",
+          "options": [
+            "Ku hûn tiştekî napirsin.",
+            "Ku hûn bê amadekarî tên.",
+            "Ku hûn bi xwe çend pirsan li ser kar dikin."
+          ],
+          "explanation": "Kardêr bi gelemperî qîmet didin ku hûn li ser kar an mercên kar pirsan bikin. Ev nîşan dide ku hûn eleqedar in."
+        },
+        {
+          "id": "werk-en-inkomen-1-5",
+          "prompt": "Gelo kardêr dikare li ser holendiya we mercan deyne?",
+          "options": [
+            "Erê, kardêr dikare li ser zimanê we mercan deyne.",
+            "Na, ev her tim cudakarî ye.",
+            "Tenê heke hûn li cem dewletê dixebitin."
+          ],
+          "explanation": "Kardêr dikare li ser tiştên ku hûn dikarin mercan deyne, li ser jêhatiyên ziman û têkiliyê jî. Ji ber vê yekê fêrbûna holendiyeke baş alîkar e."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Derfetên we, dîplomaya we û perwerde",
+      "situation": "Yonas li welatê xwe elektrîkvan bû. Ew dixwaze bizane gelo dîplomaya wî li Holandayê qîmeta wê heye.",
+      "body": [
+        "Derfeta we ya karê bi gelek tiştan ve girêdayî ye: xwendina we, ezmûna karê we, kengê hûn dikarin bixebitin, motîvasyona we û hûn çiqas baş holendî diaxivin.",
+        "Dîplomayeke we ya ji derveyî welêt heye? Wê demê hûn dikarin bidin lêkolîn ka li Holandayê qîmeta wê çi ye. Ji vê re nirxandina dîplomayê (diplomawaardering) tê gotin. Ji bo vê hûn dikarin biçin Nirxandina Navneteweyî ya Dîplomayan (IDW).",
+        "Fêrbûn piştî dibistanê naqede. Bi kursekê an perwerdeyekê (bijscholing) derfetên we yên karê mezintir dibin.",
+        "Kesên di entegrasyonê de dikarin xwe bi Modula Bazara Kar û Beşdariyê (MAP) an bi perwerdeyê ji bo kar amade bikin. Lê divê hûn bi xwe jî hewl bidin ku dahatekê qezenc bikin."
+      ],
+      "remember": "Dîplomaya xwe ya biyanî li IDW bidin nirxandin û fêrbûnê bidomînin: ziman, perwerde û ezmûn bi hev re derfeta we ya karê mezin dikin.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-2-1",
+          "prompt": "Hûn li ku derê didin lêkolîn ka dîplomaya we ya biyanî li Holandayê çi qîmet e?",
+          "options": [
+            "Li Dezgeha Bacê.",
+            "Li Nirxandina Navneteweyî ya Dîplomayan (IDW).",
+            "Li cem bijîşkê malbatê."
+          ],
+          "explanation": "IDW lê dinêre ka dîplomayeke biyanî li Holandayê çi qîmet e. Bi vê hûn dikarin nîşan bidin ku hûn çi dikarin."
+        },
+        {
+          "id": "werk-en-inkomen-2-2",
+          "prompt": "Çi bandorê li derfeta we ya karê dike?",
+          "options": [
+            "Tenê temenê we.",
+            "Tenê cihê ku hûn lê dijîn.",
+            "Di nav yên din de xwendin, ezmûna kar û holendiya we."
+          ],
+          "explanation": "Xwendin, ezmûna kar, amadebûn, motîvasyon û holendiya we hemû rolekê dilîzin."
+        },
+        {
+          "id": "werk-en-inkomen-2-3",
+          "prompt": "Çima perwerdeya zêde girîng e?",
+          "options": [
+            "Ew derfetên we li bazara kar mezin dike.",
+            "Ji bo her kesê ji 40 salî mezintir mecbûrî ye.",
+            "Hûn bi wê her tim meaşê zêdetir distînin."
+          ],
+          "explanation": "Bi perwerdeya zêde hûn tiştên nû fêr dibin. Bi vî awayî derfetên we yên karê mezintir dibin."
+        },
+        {
+          "id": "werk-en-inkomen-2-4",
+          "prompt": "Kesên di entegrasyonê de bi çi dikarin xwe ji bo kar amade bikin?",
+          "options": [
+            "Bi ehliyeta ajotinê.",
+            "Bi Modula Bazara Kar û Beşdariyê (MAP) an perwerdeyê.",
+            "Bi sîgorteya tenduristiyê."
+          ],
+          "explanation": "MAP û perwerde alîkariya we dikin ku hûn xwe ji bo karê li Holandayê amade bikin."
+        },
+        {
+          "id": "werk-en-inkomen-2-5",
+          "prompt": "Kî divê hewl bide ku dahatekê qezenc bike?",
+          "options": ["Tenê şaredarî.", "Tenê hevjînê we.", "Hûn bi xwe."],
+          "explanation": "Li Holandayê tê payîn ku hûn bi xwe hewl bidin dahatekê qezenc bikin. Alîkarî heye, lê ji we dest pê dike."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Bê kar: UWV an şaredarî",
+      "situation": "Karim du salan li fabrîkayekê xebitî. Peymana wî diqede. Ew nizane divê li ku alîkarî bixwaze.",
+      "body": [
+        "Holanda torekê ewlehiyê heye ji bo kesên ku nikarin kar bibînin an nikarin (bi tevahî) bixebitin. Wek mînak alîkariya bêkariyê (WW), alîkariya civakî (bijstand), alîkariya nexebitînê û alîkariyên dewletê (toeslagen) hene.",
+        "We berê xebitiye û hûn bêkar an ji kar nekarîbûyî (arbeidsongeschikt) dibin? Wê demê yekser bi UWV re têkilî daynin. Hûn xwe li wir tomar dikin û alîkariya diravî (uitkering) dixwazin.",
+        "We hîn li Holandayê nexebitiye? Wê demê hûn yekser bi şaredariyê re têkilî datînin. Li wir hûn wek mînak alîkariya civakî dixwazin.",
+        "Bi alîkariya diravî mafên we û erkên we hene. Di bingeh de divê hûn karê ku ji we re tê pêşkêşkirin qebûl bikin. Û divê hûn ragihînin dema dahata we diguhere, ji ber ku ev dikare bandorê li alîkariya we bike. Hûn dikarin bi şaredarî an UWV re li ser perwerdeyê jî biaxivin."
+      ],
+      "remember": "We xebitiye: biçin UWV. We hîn nexebitiye: biçin şaredariyê. Yekser bikin û guhertinên dahata xwe her tim ragihînin.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-3-1",
+          "prompt": "Karim du salan xebitî û bêkar dibe. Ew yekser diçe ku?",
+          "options": ["UWV.", "Odeya Bazirganiyê.", "Bijîşkê malbatê."],
+          "explanation": "Kesê ku berê xebitiye û bêkar dibe, yekser xwe li UWV tomar dike û li wir alîkariya diravî dixwaze."
+        },
+        {
+          "id": "werk-en-inkomen-3-2",
+          "prompt": "Lina qet li Holandayê nexebitiye û dahata wê tune. Ew li ku alîkarî dixwaze?",
+          "options": [
+            "Li UWV.",
+            "Li şaredariyê.",
+            "Li cem kardêrê cîranê xwe."
+          ],
+          "explanation": "Bê rabirdûya kar hûn diçin şaredariyê. Li wir hûn dikarin wek mînak alîkariya civakî bixwazin."
+        },
+        {
+          "id": "werk-en-inkomen-3-3",
+          "prompt": "Alîkariya we ya diravî heye û karek ji we re tê pêşkêşkirin. Di bingeh de çi derbas dibe?",
+          "options": [
+            "Hûn her tim dikarin red bikin.",
+            "Divê hûn kar qebûl bikin.",
+            "Divê hûn pêşî alîkariya xwe rawestînin."
+          ],
+          "explanation": "Bi alîkariya diravî erkên we jî hene. Yek ji wan ew e ku hûn di bingeh de karê pêşkêşkirî qebûl dikin."
+        },
+        {
+          "id": "werk-en-inkomen-3-4",
+          "prompt": "Hûn alîkariya civakî distînin û hûn hefteyê çend saetan dest bi kar dikin. Hûn çi dikin?",
+          "options": [
+            "Tiştekî nakin, çend saet ne girîng e.",
+            "Hûn ragihînin, ji ber ku dahata we diguhere.",
+            "Hûn heta dawiya salê li bendê dimînin."
+          ],
+          "explanation": "Guhertineke dahata we dikare bandorê li alîkariya we bike. Ji ber vê yekê hûn wê her tim di wextê xwe de ragihînin."
+        },
+        {
+          "id": "werk-en-inkomen-3-5",
+          "prompt": "Alîkariya civakî (bijstand) çi ye?",
+          "options": [
+            "Toreke ewlehiyê ji bo kesên ku tevî hewldanên xwe dahata wan tune.",
+            "Meaşekî zêde ji bo her kesî.",
+            "Sîgorteyek ku hûn bi xwe girê didin."
+          ],
+          "explanation": "Alîkariya civakî toreke ewlehiyê ya (demkî) ya şaredariyê ye ji bo kesê ku tevî hewldanên xwe dahata wî tune."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Peymana karê we",
+      "situation": "Ahmed li embarekê kar dîtiye. Peymanek ji bo îmzekirinê jê re tê dayîn.",
+      "body": [
+        "Di peymana kar (arbeidsovereenkomst) de mafên we û erkên we û kardêrê we hene. Wek mînak demên kar, meaş, betlane û çi dibe dema hûn nexweş in.",
+        "Li gelek sektoran peymaneke kolektîf a kar (cao) heye. Di wê de lihevkirin ji bo hemû karkerên wê sektorê hene. Li gel vê hûn dikarin bi xwe bi kardêrê xwe re li ser mercên karê xwe danûstandinê bikin.",
+        "Cureyên peymanên cuda hene: peymana daîmî, peymana demkî û peymana bi rêya ajansa karê demkî. Xebata nîv-demî (deeltijd), ango kêmtir saet ji hefteyeke tam, li Holandayê pir heye.",
+        "Kardêrê we dikare binirxîne ka hûn çawa dixebitin. Ji bo vê pir caran hevpeyvîneke nirxandinê heye. Hûn dikarin xwe ji bo wê amade bikin."
+      ],
+      "remember": "Berî îmzekirinê peymana xwe bixwînin: mafên we û erkên we tê de ne. Lê binêrin ka ji bo sektora we cao heye.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-4-1",
+          "prompt": "Di peymana kar de çi heye?",
+          "options": [
+            "Mafên û erkên karker û kardêr.",
+            "Tenê navnîşana şîrketê.",
+            "Agahiyên we yên bijîşkî."
+          ],
+          "explanation": "Peymana we mafên û erkên we û kardêrê we vedibêje, wek demên kar, meaş û betlane."
+        },
+        {
+          "id": "werk-en-inkomen-4-2",
+          "prompt": "Cao çi ye?",
+          "options": [
+            "Cezayeke kardêr.",
+            "Lihevkirinên li ser mercên kar ji bo hemû karkerên sektorekê.",
+            "Kursek ji bo karkerên nû."
+          ],
+          "explanation": "Peymana kolektîf a kar (cao) lihevkirinên ji bo hemû karkerên sektorekê dihewîne, wek li ser meaş û betlaneyê."
+        },
+        {
+          "id": "werk-en-inkomen-4-3",
+          "prompt": "Di sektora we de cao heye. Gelo dîsa jî hûn dikarin bi xwe bi kardêrê xwe re danûstandinê bikin?",
+          "options": [
+            "Na, ev qedexe ye.",
+            "Tenê heke peymaneke we ya daîmî hebe.",
+            "Erê, dikarin."
+          ],
+          "explanation": "Ji cao cuda, mafê we heye ku bi kardêrê xwe re li ser mercên karê xwe danûstandinê bikin."
+        },
+        {
+          "id": "werk-en-inkomen-4-4",
+          "prompt": "Li Holandayê kîjan cureyê peymanê heye?",
+          "options": [
+            "Tenê peymanên daîmî.",
+            "Daîmî, demkî û bi rêya ajansa karê demkî.",
+            "Tenê peymanên salekê."
+          ],
+          "explanation": "Peymaneke we ya daîmî, demkî an bi rêya ajansa karê demkî dikare hebe."
+        },
+        {
+          "id": "werk-en-inkomen-4-5",
+          "prompt": "Li Holandayê çi pir heye?",
+          "options": [
+            "Xebata nîv-demî.",
+            "Xebata bê peyman.",
+            "Heft rojan di hefteyê de xebat."
+          ],
+          "explanation": "Gelek kes li Holandayê nîv-demî dixebitin: kêmtir saet ji hefteyeke karê tam."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Beşdarbûn li kar û bordroya meaşê",
+      "situation": "Fatma li şîrketeke mezin dixebite. Hevkarek jê dipirse gelo ew dixwaze bibe endama sendîkayê.",
+      "body": [
+        "Karker dikarin li ser şîrketa xwe beşdarî biryaran bibin. Encumena karkeran (ondernemingsraad, OR) bi navê karkeran bi rêveberiyê re diaxive. Li dibistanan jê re encumena beşdariyê (medezeggenschapsraad) tê gotin. Komeleya personelê jî şêweyekî beşdariya karkeran e.",
+        "Sendîka (vakbond) ji bo maf û berjewendiyên karkeran radiweste. Sendîka bi kardêran re cao jî girê didin.",
+        "Kardêrê we bac û prîmên sîgorteyê ji meaşê we dibire û dide dewletê. Ji ber vê yekê mîqdara ku hûn distînin ji ya di peymanê de kêmtir e."
+      ],
+      "remember": "Bi rêya encumena karkeran û sendîkayê karker bandor dikin. Bac û prîm berî ku hûn meaşê xwe bistînin jê tên birîn.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-5-1",
+          "prompt": "Encumena karkeran (OR) çi dike?",
+          "options": [
+            "Ew meaşan dide.",
+            "Ew bi navê karkeran bi rêveberiyê re diaxive.",
+            "Ew li xerîdarên nû digere."
+          ],
+          "explanation": "Encumena karkeran nûneriya karkeran dike û bi rêveberiyê re li ser şîrketê diaxive."
+        },
+        {
+          "id": "werk-en-inkomen-5-2",
+          "prompt": "Sendîka çi dike?",
+          "options": [
+            "Ew ji bo maf û berjewendiyên karkeran radiweste.",
+            "Ew ehliyeta ajotinê dide.",
+            "Ew baca şaredariyê berhev dike."
+          ],
+          "explanation": "Sendîka ji bo karkeran radiweste û bi kardêran re cao girê dide."
+        },
+        {
+          "id": "werk-en-inkomen-5-3",
+          "prompt": "Kî bi hev re cao girê didin?",
+          "options": [
+            "Şaredarî û polîs.",
+            "Sendîka û kardêr.",
+            "Bijîşkê malbatê û dermanxane."
+          ],
+          "explanation": "Sendîka bi kardêran re li ser cao danûstandinê dikin."
+        },
+        {
+          "id": "werk-en-inkomen-5-4",
+          "prompt": "Çima hûn ji meaşê di peymana xwe de kêmtir li ser hesabê xwe distînin?",
+          "options": [
+            "Ji ber ku kardêrê we bac û prîman dibire.",
+            "Ji ber ku bank pere digire.",
+            "Ji ber ku sendîka parekê distîne."
+          ],
+          "explanation": "Kardêrê we bac û prîman ji meaşê we dibire û dide dewletê. Ya ku dimîne ji we re tê dayîn."
+        },
+        {
+          "id": "werk-en-inkomen-5-5",
+          "prompt": "Navê encumena ku li dibistanê bi navê personel û dêûbavan beşdarî biryaran dibe çi ye?",
+          "options": [
+            "Meclîsa şaredariyê.",
+            "Meclîsa Duyem.",
+            "Encumena beşdariyê (medezeggenschapsraad)."
+          ],
+          "explanation": "Li dibistanan navê encumena beşdariyê medezeggenschapsraad e. Li şîrketan ev encumena karkeran e."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Cudakarî li kar",
+      "situation": "Hamid gelek serlêdanan dike, lê qet nayê vexwendin. Hevkarek li ser eslê wî henekan dike.",
+      "body": [
+        "Cudakarî li bazara kar û li kar li Holandayê bi qanûnê qedexe ye. Ev ji bo kardêran û ji bo hevkaran derbas dibe.",
+        "Hûn difikirin ku li dijî we cudakarî tê kirin? Wê demê hûn dikarin alîkarî bixwazin. Li kar hûn dikarin biçin cem kesê ewlehiyê (vertrouwenspersoon). Hûn dikarin biçin sendîkayê jî, an rêxistineke ku ji bo mafên wekhev dixebite, wek nivîsgeheke dijî-cudakariyê an Desteya Mafên Mirovan (College voor de Rechten van de Mens)."
+      ],
+      "remember": "Cudakarî li kar qedexe ye, ji aliyê hevkaran ve jî. Hûn ne tenê ne: kesê ewlehiyê, sendîka û nivîsgeha dijî-cudakariyê alîkar in.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-6-1",
+          "prompt": "Gelo cudakarî li kar qedexe ye?",
+          "options": [
+            "Na, tenê li cem dewletê.",
+            "Erê, ji aliyê kardêran û hevkaran ve.",
+            "Tenê heke li ser kaxezê be."
+          ],
+          "explanation": "Cudakarî li kar bi qanûnê qedexe ye, hem ji aliyê kardêr hem ji aliyê hevkaran ve."
+        },
+        {
+          "id": "werk-en-inkomen-6-2",
+          "prompt": "Li kar hûn dikarin biçin cem kê heke hûn difikirin ku li dijî we cudakarî tê kirin?",
+          "options": [
+            "Cem kesê ewlehiyê.",
+            "Dezgeha Bacê.",
+            "Komeleya xaniyan."
+          ],
+          "explanation": "Gelek rêxistinan kesê ewlehiyê heye. Hûn dikarin bi ewlehî bi wî re li ser cudakariyê biaxivin."
+        },
+        {
+          "id": "werk-en-inkomen-6-3",
+          "prompt": "Kîjan rêxistin ji bo mafên wekhev dixebite?",
+          "options": ["Odeya Bazirganiyê.", "UWV.", "Desteya Mafên Mirovan."],
+          "explanation": "Desteya Mafên Mirovan û nivîsgehên dijî-cudakariyê ji bo muameleya wekhev dixebitin."
+        },
+        {
+          "id": "werk-en-inkomen-6-4",
+          "prompt": "Hevkarek her tim li ser eslê we henekên birîndar dike. Kîjan rast e?",
+          "options": [
+            "Divê hûn qebûl bikin, tenê henek e.",
+            "Hûn dikarin alîkarî bixwazin, ji ber ku cudakariya hevkaran jî qedexe ye.",
+            "Tenê kardêrê we dikare li dijî we cudakariyê bike."
+          ],
+          "explanation": "Cudakariya ji aliyê hevkaran ve jî qedexe ye. Hûn dikarin ji kesê ewlehiyê an sendîkayê alîkarî bixwazin."
+        },
+        {
+          "id": "werk-en-inkomen-6-5",
+          "prompt": "Gelo sendîka dikare di cudakariya li kar de alîkariya we bike?",
+          "options": [
+            "Erê, sendîka ji bo mafên karkeran radiweste.",
+            "Na, sendîka tenê li ser meaşê ye.",
+            "Tenê heke hûn deh sal in endam in."
+          ],
+          "explanation": "Sendîka ji bo mafên karkeran radiweste, di cudakariyê de jî."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Destpêkirina karsaziyeke xwe",
+      "situation": "Ali dixwaze dikaneke xwe ya porbirînê veke. Niha alîkariya wî ya civakî heye.",
+      "body": [
+        "Hûn dixwazin karsaziyeke xwe dest pê bikin? Wê demê divê hûn xwe li Odeya Bazirganiyê (KVK) tomar bikin. Ev mecbûrî ye. Li KVK hûn dikarin ji bo destpêkirina karsaziya xwe alîkarî jî bistînin.",
+        "Alîkariya we ya diravî heye? Dema hûn xwe li KVK tomar dikin, mafê we yê alîkariyê di bingeh de diqede. Ji ber vê yekê pêşî bi şaredariyê an bi dezgeha ku alîkariya we dide re biaxivin.",
+        "Wek karsaz hûn gelek tiştan bi xwe amade dikin. Kardêrekî we tune ku teqawîdî û sîgorteyê ji bo we amade bike. Teqawîdiyeke zêde û sîgorteya nexebitînê hûn dikarin bi xwe girê bidin."
+      ],
+      "remember": "Karsaziyeke xwe: tomarkirina li KVK mecbûrî ye. Bi alîkariya diravî hûn pêşî bi şaredarî an UWV re diaxivin.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-7-1",
+          "prompt": "Dema hûn karsaziyeke xwe dest pê dikin, divê hûn xwe li ku tomar bikin?",
+          "options": [
+            "Li Odeya Bazirganiyê (KVK).",
+            "Li cem bijîşkê malbatê.",
+            "Li komeleya xaniyan."
+          ],
+          "explanation": "Tomarkirina li KVK mecbûrî ye dema hûn karsaziyekê dest pê dikin."
+        },
+        {
+          "id": "werk-en-inkomen-7-2",
+          "prompt": "Alîkariya Ali ya diravî heye û ew dixwaze karsaziyekê dest pê bike. Ew pêşî çi dike?",
+          "options": [
+            "Ew yekser xwe tomar dike û tiştekî nabêje.",
+            "Ew bi şaredarî an dezgeha ku alîkariya wî dide re diaxive.",
+            "Ew ji cîranên xwe dipirse."
+          ],
+          "explanation": "Bi tomarkirina li KVK mafê alîkariyê di bingeh de diqede. Ji ber vê yekê berê şêwirîn aqilmendî ye."
+        },
+        {
+          "id": "werk-en-inkomen-7-3",
+          "prompt": "Kî teqawîdiya karsazekî serbixwe amade dike?",
+          "options": ["Kardêr.", "Sendîka.", "Karsaz bi xwe."],
+          "explanation": "Karsazekî serbixwe kardêrekî wî tune. Teqawîdiyeke zêde û sîgorteya nexebitînê hûn bi xwe amade dikin."
+        },
+        {
+          "id": "werk-en-inkomen-7-4",
+          "prompt": "Ji bo destpêkirina karsaziyekê hûn li ku dikarin alîkarî bistînin?",
+          "options": ["Li KVK.", "Li polîs.", "Li dermanxaneyê."],
+          "explanation": "Odeya Bazirganiyê alîkariya karsazên ku dixwazin karsaziyekê dest pê bikin dike."
+        },
+        {
+          "id": "werk-en-inkomen-7-5",
+          "prompt": "Di bingeh de çi bi alîkariya we tê dema hûn xwe li KVK tomar dikin?",
+          "options": [
+            "Ew bilindtir dibe.",
+            "Mafê we yê alîkariyê diqede.",
+            "Tiştek naguhere."
+          ],
+          "explanation": "Dema hûn dibin karsaz, mafê we yê alîkariyê di bingeh de diqede. Ji ber vê yekê pêşî şêwir bikin."
+        }
+      ]
+    }
+  ]
+}

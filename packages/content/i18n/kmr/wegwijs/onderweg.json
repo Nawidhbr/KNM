@@ -1,0 +1,290 @@
+{
+  "unit": "onderweg",
+  "title": "Li rê",
+  "lead": "Bi trên, otobus û duçerxeyê: kirîna bilêtê, tomarkirina têketinê, fêmkirina derengmanê û ajotina bi ewle ya duçerxeyê.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Li stasyonê",
+      "goal": "Hûn dikarin bipirsin çawa rêwîtiyê bikin, bilêtekê bikirin û dizanin ku divê têketinê tomar bikin.",
+      "speakers": ["Karmendê trênê", "Samira"],
+      "words": [
+        "stasyon",
+        "trên",
+        "bilêt",
+        "çûn tenê",
+        "çûn û hatin",
+        "platform",
+        "têketin tomar kirin",
+        "derketin tomar kirin",
+        "guhertin (trên)"
+      ],
+      "dialogue": [
+        "Rojbaş. Ez dixwazim biçim Utrechtê. Ez çawa bikim?",
+        "Hûn dikarin li vir ji makîneyê bilêtekê bikirin. Çûn tenê an çûn û hatin?",
+        "Çûn û hatin, ji kerema xwe. Ez îşev vedigerim.",
+        "Hûn dikarin bi karta xwe ya bankê jî têketinê tomar bikin. Wê nêzîkî stûnê bikin, li vir li cem dergehan.",
+        "Û dema ez digihîjim?",
+        "Wê demê hûn bi heman kartê derketinê tomar dikin. Wekî din hûn zêde didin.",
+        "Trên ji kîjan platformê diçe?",
+        "Ji rêya 5an. Ne lazim e hûn biguherînin.",
+        "Gelek spas!"
+      ],
+      "phrases": [
+        "Ez dixwazim biçim …",
+        "Bilêteke çûn û hatinê bo …, ji kerema xwe.",
+        "Trên ji kîjan platformê diçe?",
+        "Divê ez biguherînim?"
+      ],
+      "tip": "Rêwîtiya bê bilêteke derbasdar an bê tomarkirina têketinê nayê destûrdan: hûn ê cezayekê bistînin. Her tim têketin û derketinê tomar bikin, heke dergeh vekirî be jî. Hûn pir rêwîtiyê dikin? Li xizmeta xerîdaran li ser abonetiyeke bi daxistin bipirsin. Sepana NS nîşan dide trên kengê diçe û ji kîjan rêyê.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-1-1",
+          "prompt": "Hûn diçin Utrechtê û heman rojê vedigerin. Hûn kîjan bilêtê dikirin?",
+          "options": [
+            "Een retour. (Çûn û hatin.)",
+            "Een enkele reis. (Çûn tenê.)",
+            "Een abonnement voor een jaar. (Abonetiya salekê.)"
+          ],
+          "explanation": "Retour çûn û hatin e. Enkele reis tenê çûn e."
+        },
+        {
+          "id": "wegwijs-onderweg-1-2",
+          "prompt": "Hûn bi karta bankê rêwîtiyê dikin. Dema digihîjin divê hûn çi bikin?",
+          "options": [
+            "Bi heman kartê derketinê tomar bikin.",
+            "Tiştekî.",
+            "Bilêteke nû bikirin."
+          ],
+          "explanation": "Her tim bi heman kartê derketinê tomar bikin. Wekî din hûn zêde didin."
+        },
+        {
+          "id": "wegwijs-onderweg-1-3",
+          "prompt": "'U moet in Amersfoort overstappen.' Ev tê çi wateyê?",
+          "options": [
+            "Li Amersfoortê hûn li trêneke din siwar dibin.",
+            "Li Amersfoortê hûn peya dibin û diçin malê.",
+            "Li Amersfoortê hûn bilêtekê dikirin."
+          ],
+          "explanation": "Overstappen: ji trênekê peya bûn û bi trêneke din rêwîtiyê domandin."
+        },
+        {
+          "id": "wegwijs-onderweg-1-4",
+          "prompt": "Heke hûn bê bilêt an bê tomarkirina têketinê rêwîtiyê bikin çi dibe?",
+          "options": [
+            "Hûn dikarin cezayekê bistînin.",
+            "Tiştek, dibe.",
+            "Hûn daxistinê distînin."
+          ],
+          "explanation": "Rêwîtiya bê bilêteke derbasdar nayê destûrdan. Kontrolker dikare cezayekê bide we."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Trên dereng dimîne",
+      "goal": "Hûn ragihandineke li ser derengmanê fêm dikin û dikarin bipirsin niha divê çi bikin.",
+      "speakers": ["Ragihandin", "Yusuf", "Rêwî"],
+      "words": [
+        "derengman",
+        "betal bûn",
+        "rê (spoor)",
+        "arîze",
+        "otobus li şûna trênê",
+        "çûn (ji stasyonê)",
+        "deqîqe",
+        "trêna din"
+      ],
+      "dialogue": [
+        "Trêna Rotterdamê ya saet 10.15 nêzîkî 20 deqîqe dereng e.",
+        "Bibore, wan çi got? Min fêm nekir.",
+        "Trêna Rotterdamê bîst deqîqe derengtir e.",
+        "Baldar bin: trên ne ji rêya 3an, lê ji rêya 7an diçe.",
+        "Rêya 7an? Yanî divê ez biçim platformeke din?",
+        "Erê, ji derenceyan hilkişin û paşê ber bi çepê. Ez jî diçim wî alî.",
+        "Baş e, spas. Ma ez ê niha ji randevûya xwe dereng bimînim?",
+        "Dibe. Telefonî wan bike ku tu dereng î."
+      ],
+      "phrases": [
+        "Wan çi got? Min fêm nekir.",
+        "Trên niha ji kîjan rêyê diçe?",
+        "Trêneke din heye?",
+        "Ez dereng im, trên dereng ma."
+      ],
+      "tip": "Derengman pir caran dibe. Li tabelayên stasyonê an sepana NS binêrin; ew rêyê jî nîşan didin. Ji randevûyekê dereng in? Telefon bikin an peyamekê bişînin. Di derengmaneke dirêj de carinan hûn dikarin pere vegerînin: li malpera şîrketa veguhestinê binêrin.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-2-1",
+          "prompt": "'De trein heeft 20 minuten vertraging.' Ev tê çi wateyê?",
+          "options": [
+            "Trên 20 deqîqe derengtir tê.",
+            "Trên 20 deqîqe zûtir tê.",
+            "Trên naçe."
+          ],
+          "explanation": "Vertraging tê wateya ku trên ji plansaziyê derengtir e."
+        },
+        {
+          "id": "wegwijs-onderweg-2-2",
+          "prompt": "'Trên ne ji rêya 3an, lê ji rêya 7an diçe.' Hûn çi dikin?",
+          "options": [
+            "Hûn dimeşin rêya 7an.",
+            "Hûn li rêya 3an dimînin.",
+            "Hûn diçin malê."
+          ],
+          "explanation": "Rê guheriye. Hûn diçin rêya nû: rêya 7an."
+        },
+        {
+          "id": "wegwijs-onderweg-2-3",
+          "prompt": "'De trein vervalt.' Ev tê çi wateyê?",
+          "options": ["Trên naçe.", "Trên tijî ye.", "Trên belaş e."],
+          "explanation": "Vervallen tê wateya ku trên naçe. Trêna din bigirin an li sepanê binêrin."
+        },
+        {
+          "id": "wegwijs-onderweg-2-4",
+          "prompt": "Ji ber derengmanê hûn ê li cem bijîşkê malbatê dereng bimînin. Hûn çi dikin?",
+          "options": [
+            "Hûn telefonî bijîşk dikin ku hûn ê dereng bin.",
+            "Tiştekî nabêjin.",
+            "Bê telefon rojeke din diçin."
+          ],
+          "explanation": "Li Holandayê hûn ragihînin dema ku hûn ê ji randevûyekê dereng bimînin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Bi otobusê",
+      "goal": "Hûn dikarin ji ajovan bipirsin gelo otobus diçe cihê we û divê li ku peya bibin.",
+      "speakers": ["Ajovanê otobusê", "Mariam"],
+      "words": [
+        "otobus",
+        "rawestgeha otobusê",
+        "ajovan",
+        "peya bûn",
+        "siwar bûn",
+        "rawestgeh",
+        "pêl bişkokê kirin",
+        "nexweşxane"
+      ],
+      "dialogue": [
+        "Rojbaş. Ev otobus diçe nexweşxaneyê?",
+        "Erê. Li cem qutîkê têketinê tomar bikin.",
+        "Divê ez li ku peya bibim?",
+        "Li rawestgeha Ziekenhuis. Ew şeş rawestgeh şûnde ye.",
+        "Hûn dikarin bêjin dema em gihîştin?",
+        "Hûn navê rawestgehê li ser ekranê dibînin. Wê demê pêl bişkoka sor bikin.",
+        "Û wê demê otobus disekine?",
+        "Erê. Ji bîr nekin derketinê tomar bikin!"
+      ],
+      "phrases": [
+        "Ev otobus diçe …?",
+        "Divê ez li ku peya bibim?",
+        "Çend rawestgeh e?",
+        "Hûn dikarin bêjin dema em gihîştin?"
+      ],
+      "tip": "Di otobusê de hûn bi gelemperî ji pêş siwar dibin û yekser têketinê tomar dikin. Hûn dixwazin peya bibin? Di wextê xwe de pêl bişkokê bikin, wekî din otobus berdewam dike. Li rawestgehê nivîsandî ye otobus kengê tê. Cihê xwe bidin kesekî ku bi zehmetî dimeşe, ducanî ye an zarokekî hildigire: ev tê qîmetdan.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-3-1",
+          "prompt": "Hûn dixwazin bizanin gelo otobus diçe stasyonê. Hûn çi dipirsin?",
+          "options": [
+            "Gaat deze bus naar het station? (Ev otobus diçe stasyonê?)",
+            "Waar is deze bus? (Ev otobus li ku ye?)",
+            "Hoe oud is deze bus? (Ev otobus çend salî ye?)"
+          ],
+          "explanation": "Bi 'Gaat deze bus naar …?' hûn dipirsin gelo otobus diçe cihê ku hûn dixwazin."
+        },
+        {
+          "id": "wegwijs-onderweg-3-2",
+          "prompt": "Rawestgeha we nêzîk dibe. Hûn çi dikin?",
+          "options": [
+            "Di wextê xwe de pêl bişkokê dikin.",
+            "Li bendê dimînin heta otobus bi xwe bisekine.",
+            "Bang li ajovan dikin."
+          ],
+          "explanation": "Di wextê xwe de pêl bişkokê bikin. Wekî din heke kes li rawestgehê nesekine, otobus berdewam dike."
+        },
+        {
+          "id": "wegwijs-onderweg-3-3",
+          "prompt": "'Dat is over zes haltes.' Ev tê çi wateyê?",
+          "options": [
+            "Hûn li rawestgeha şeşan peya dibin.",
+            "Hûn şeş deqîqeyan disekinin.",
+            "Şeş otobus diçin."
+          ],
+          "explanation": "Over zes haltes: piştî şeş rawestgehan hûn gihîştin."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Bi duçerxeyê",
+      "goal": "Hûn rêzikên sereke yên ajotina duçerxeyê dizanin û dikarin bipirsin hûn dikarin duçerxeya xwe li ku deynin.",
+      "speakers": ["Çavdêr", "Omid"],
+      "words": [
+        "duçerxe",
+        "rêya duçerxeyan",
+        "parkgeha duçerxeyan",
+        "qilf",
+        "ronahî",
+        "pêşanî (voorrang)",
+        "hatiye rakirin",
+        "ceza"
+      ],
+      "dialogue": [
+        "Birêz, hûn nikarin duçerxeya xwe li vir deynin.",
+        "Ax, bibore. Ez dikarim li ku deynim?",
+        "Li parkgeha duçerxeyan, li wir li cem stasyonê. Li wir ew ewle ye.",
+        "Û heke ez wê li vir bihêlim?",
+        "Wê demê dibe ku were rakirin. Wê demê vegerandina wê bi pere ye.",
+        "Spas. Ez wê dixim parkgehê.",
+        "Baş e. Û dema tarî ye ronahiya xwe ji bîr nekin."
+      ],
+      "phrases": [
+        "Ez dikarim duçerxeya xwe li ku deynim?",
+        "Parkgeha duçerxeyan belaş e?",
+        "Duçerxeya min hatiye dizîn.",
+        "Lastîka min qul bûye."
+      ],
+      "tip": "Li cihê ku rêya duçerxeyan heye li ser wê biajon, û li aliyê rastê yê rêyê. Di tariyê de divê ronahiyek li pêş (spî) û li paş (sor) hebe. Girtina telefonê di destê we de dema ajotina duçerxeyê nayê destûrdan. Duçerxeya xwe her tim qilf bikin, çêtir e bi du qilfan. Duçerxe hatiye dizîn? Ji polîs re ragihînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-4-1",
+          "prompt": "Tarî ye û hûn ê duçerxeyê biajon. Divê hûn çi bikin?",
+          "options": [
+            "Ronahiyên pêş û paş vêxin.",
+            "Bilez biajon.",
+            "Li ser peyarêyê biajon."
+          ],
+          "explanation": "Di tariyê de divê ronahiyên we hebin: spî li pêş û sor li paş."
+        },
+        {
+          "id": "wegwijs-onderweg-4-2",
+          "prompt": "Hûn duçerxeya xwe li stasyonê li ku dihêlin?",
+          "options": [
+            "Li parkgeha duçerxeyan.",
+            "Li ber deriyê stasyonê.",
+            "Li ser platformê."
+          ],
+          "explanation": "Duçerxeya xwe bixin parkgeha duçerxeyan. Duçerxeyek li cihê şaş dikare were rakirin."
+        },
+        {
+          "id": "wegwijs-onderweg-4-3",
+          "prompt": "Gelo hûn dikarin dema ajotina duçerxeyê telefona xwe di destê xwe de bigirin?",
+          "options": ["Na, nayê destûrdan.", "Erê, her tim.", "Tenê êvarê."],
+          "explanation": "Girtina telefonê li ser duçerxeyê nayê destûrdan. Hûn dikarin ji bo vê cezayekê bistînin."
+        },
+        {
+          "id": "wegwijs-onderweg-4-4",
+          "prompt": "'Mijn band is lek.' Çi heye?",
+          "options": [
+            "Bayê lastîkê derketiye.",
+            "Duçerxe hatiye dizîn.",
+            "Ronahî naxebite."
+          ],
+          "explanation": "Lastîkeke qulbûyî qulikeke biçûk heye: ba derdikeve. Tamîrkerê duçerxeyan dikare wê bipîne."
+        }
+      ]
+    }
+  ]
+}

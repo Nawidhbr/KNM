@@ -1,0 +1,304 @@
+{
+  "unit": "eerste-stappen",
+  "title": "Gavên yekem",
+  "lead": "Xwe dan nasîn, gotina ku hûn fêm nakin, pirsîna rê û girtina randevûyê.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Xwe dan nasîn",
+      "goal": "Hûn dikarin navê xwe bêjin, hûn ji ku tên û çiqas e li vir dijîn.",
+      "speakers": ["Şêwirmend", "Samira"],
+      "words": [
+        "nav",
+        "navê … bûn (heten)",
+        "ji … hatin",
+        "jiyan, rûniştin (li derekê)",
+        "welat",
+        "ziman",
+        "axaftin",
+        "hinekî"
+      ],
+      "dialogue": [
+        "Rojbaş. Ez Petra me. Navê te çi ye?",
+        "Rojbaş. Navê min Samira ye.",
+        "Tu ji ku derê yî, Samira?",
+        "Ez ji Sûriyeyê me.",
+        "Tu çiqas e li Holandayê dijî?",
+        "Sê meh in ez li vir dijîm.",
+        "Bi xêr hatî! Tu hinekî holendî diaxivî?",
+        "Hinekî. Ez her roj fêr dibim."
+      ],
+      "phrases": [
+        "Navê min … ye.",
+        "Ez ji … me.",
+        "Ez li … dijîm.",
+        "Ez hinekî holendî diaxivim."
+      ],
+      "tip": "Dema hûn kesekî nas dikin, gelek kes navê xwe yê pêşîn dibêjin û destê hev digirin. Ne her kes vê dike: serê xwe hejandin û silavkirin jî baş e. Ji kesekî ku hûn nas nakin re, wek bijîşk an kesekî li şaredariyê, hûn 'u' (hûn, bi rêz) dibêjin. Ji cîran û hevkaran re hûn pir caran 'je' (tu) dibêjin.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-1-1",
+          "prompt": "Kesek dipirse: 'Hoe heet je?' (Navê te çi ye?) Hûn çi dibêjin?",
+          "options": [
+            "Ik heet Samira. (Navê min Samira ye.)",
+            "Ik kom uit Syrië. (Ez ji Sûriyeyê me.)",
+            "Ik woon in Zwolle. (Ez li Zwolleyê dijîm.)"
+          ],
+          "explanation": "'Hoe heet je?' li ser navê we ye. Hûn dibêjin: 'Ik heet …'."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-2",
+          "prompt": "Kesek dipirse: 'Waar kom je vandaan?' (Tu ji ku derê yî?) Bersiveke baş çi ye?",
+          "options": [
+            "Ik kom uit Eritrea. (Ez ji Erîtreyê me.)",
+            "Ik heet Yonas. (Navê min Yonas e.)",
+            "Het gaat goed. (Ez baş im.)"
+          ],
+          "explanation": "'Waar kom je vandaan?' li ser welatê we ye. Hûn dibêjin: 'Ik kom uit …'."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-3",
+          "prompt": "Hûn hîn zêde holendî naaxivin. Hûn çi dibêjin?",
+          "options": [
+            "Ik spreek een beetje Nederlands. (Ez hinekî holendî diaxivim.)",
+            "Ik woon een beetje Nederlands. (lêkera şaş: 'jiyan')",
+            "Ik kom een beetje Nederlands. (lêkera şaş: 'hatin')"
+          ],
+          "explanation": "Hûn zimanekî diaxivin (spreken): 'Ik spreek een beetje Nederlands.'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-4",
+          "prompt": "Hûn cara yekem diçin cem bijîşk. Hûn çi dibêjin?",
+          "options": [
+            "Goedemorgen, dokter. Hoe gaat het met u? (Rojbaş, bijîşk. Hûn çawa ne? – bi rêz)",
+            "Hoi! Hoe gaat het met jou? (Silav! Tu çawa yî? – nefermî)",
+            "Hé, jij daar! (Hey, tu yê li wir!)"
+          ],
+          "explanation": "Ji kesekî ku hûn nas nakin re, wek bijîşk, hûn bi gelemperî 'u' dibêjin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ez fêm nakim",
+      "goal": "Hûn dikarin bêjin ku hûn fêm nakin û bixwazin ku kesek dubare bike, hêdîtir bêje an binivîse.",
+      "speakers": ["Karmend", "Yonas"],
+      "words": [
+        "fêmkirin",
+        "dubarekirin",
+        "hêdî",
+        "wate dan",
+        "peyv",
+        "nivîsandin",
+        "ji kerema xwe; fermo",
+        "gelek spas"
+      ],
+      "dialogue": [
+        "Rojbaş. Nasnameya we bi we re ye?",
+        "Bibore, ez fêm nakim. Hûn dikarin dubare bikin?",
+        "Bê guman. Nasnameya we heye?",
+        "Hûn dikarin hinekî hêdîtir biaxivin, ji kerema xwe?",
+        "Erê. Karta we. Belgeya rûniştina we.",
+        "Ax, erê. Fermo. 'Identiteitsbewijs' tê çi wateyê?",
+        "Ew kartek an pasaportek e bi wêne û navê we.",
+        "Gelek spas!"
+      ],
+      "phrases": [
+        "Bibore, ez fêm nakim.",
+        "Hûn dikarin dubare bikin?",
+        "Hûn dikarin hinekî hêdîtir biaxivin?",
+        "… tê çi wateyê?",
+        "Hûn dikarin binivîsin?"
+      ],
+      "tip": "Pir asayî ye ku hûn ji kesekî bixwazin ku tiştekî dubare bike. Li cem bijîşkê malbatê, şaredariyê û rêxistinên din hûn dikarin wergêrekî jî bixwazin heke hûn nikarin axaftinê bişopînin. Dema randevûyê digirin wê bixwazin.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-2-1",
+          "prompt": "Karmend pir bilez diaxive. Hûn çi dibêjin?",
+          "options": [
+            "Kunt u wat langzamer praten? (Hûn dikarin hêdîtir biaxivin?)",
+            "Kunt u wat sneller praten? (Hûn dikarin bileztir biaxivin?)",
+            "Ik praat langzaam. (Ez hêdî diaxivim.)"
+          ],
+          "explanation": "Heke kesek pir bilez diaxive, hûn dipirsin: 'Kunt u wat langzamer praten?'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-2",
+          "prompt": "Hûn peyva 'afspraak' nizanin. Hûn çi dipirsin?",
+          "options": [
+            "Wat betekent 'afspraak'? ('Afspraak' tê çi wateyê?)",
+            "Waar is 'afspraak'? ('Afspraak' li ku ye?)",
+            "Hoe heet 'afspraak'? (Navê 'afspraak' çi ye?)"
+          ],
+          "explanation": "Hûn bi 'Wat betekent …?' dipirsin ka peyvek tê çi wateyê."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-3",
+          "prompt": "We pirs baş nebihîst. Hûn çi dibêjin?",
+          "options": [
+            "Kunt u dat herhalen? (Hûn dikarin dubare bikin?)",
+            "Dank u wel, tot ziens. (Gelek spas, bi xatirê we.)",
+            "Ik kom uit Eritrea. (Ez ji Erîtreyê me.)"
+          ],
+          "explanation": "Bi 'Kunt u dat herhalen?' hûn dixwazin ku kesek dîsa bêje."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-4",
+          "prompt": "Hûn naxwazin navnîşanekê ji bîr bikin. Hûn çi dipirsin?",
+          "options": [
+            "Kunt u het opschrijven? (Hûn dikarin binivîsin?)",
+            "Kunt u langzamer lopen? (Hûn dikarin hêdîtir bimeşin?)",
+            "Mag ik het vergeten? (Ez dikarim ji bîr bikim?)"
+          ],
+          "explanation": "'Kunt u het opschrijven?' Wê demê navnîşan li ser kaxezê bi we re ye."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Pirsîna rê",
+      "goal": "Hûn dikarin bipirsin ka tiştek li ku ye û rêgotinan fêm bikin: rast, çep, rast.",
+      "speakers": ["Ahmed", "Rêwiyek"],
+      "words": [
+        "rasterast (pêş de)",
+        "ber bi çepê",
+        "ber bi rastê",
+        "ronahiya trafîkê",
+        "kolan",
+        "dûr",
+        "nêzîk",
+        "meşîn"
+      ],
+      "dialogue": [
+        "Bibore, ez dikarim tiştekî ji we bipirsim? Avahiya şaredariyê li ku ye?",
+        "Avahiya şaredariyê? Ji vir rasterast herin.",
+        "Rasterast. Û paşê?",
+        "Li ronahiya trafîkê ber bi çepê herin. Wê demê hûn wê li aliyê rastê dibînin.",
+        "Dûr e?",
+        "Na, nêzîk e. Pênc deqîqe bi meşê.",
+        "Gelek spas!",
+        "Ser seran."
+      ],
+      "phrases": [
+        "Bibore, … li ku ye?",
+        "Dûr e?",
+        "Bi meşê çiqas e?",
+        "Hûn dikarin li ser nexşeyê nîşan bidin?"
+      ],
+      "tip": "Li ser telefona xwe hûn dikarin bi nexşeyê rê bibînin. Hûn bi otobus an trênê diçin? Wê demê plansazekî rêwîtiyê wek 9292 bikar bînin. Ew nîşan dide hûn kengê diçin û li ku diguherînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-3-1",
+          "prompt": "Kesek dibêje: 'Ga rechtdoor.' Hûn çi dikin?",
+          "options": [
+            "Je loopt rechtdoor. (Hûn rasterast dimeşin.)",
+            "Je gaat naar links. (Hûn diçin çepê.)",
+            "Je gaat terug. (Hûn vedigerin.)"
+          ],
+          "explanation": "Rechtdoor tê wateya: ne çep ne rast, lê rasterast pêş de."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-2",
+          "prompt": "Hûn li stasyonê digerin. Hûn çi dipirsin?",
+          "options": [
+            "Pardon, waar is het station? (Bibore, stasyon li ku ye?)",
+            "Pardon, wie is het station? (Bibore, stasyon kî ye?)",
+            "Pardon, hoe heet het station? (Bibore, navê stasyonê çi ye?)"
+          ],
+          "explanation": "Hûn li ser cihekî bi 'waar' (li ku) dipirsin: 'Waar is het station?'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-3",
+          "prompt": "'Het is dichtbij.' Ev tê çi wateyê?",
+          "options": [
+            "Het is niet ver. (Ne dûr e.)",
+            "Het is heel ver. (Pir dûr e.)",
+            "Het is dicht. (Girtî ye.)"
+          ],
+          "explanation": "Dichtbij dijberê ver (dûr) e. Baldar bin: 'dicht' tiştekî din e: girtî."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-4",
+          "prompt": "Hûn dixwazin bizanin divê çiqas bimeşin. Hûn çi dipirsin?",
+          "options": [
+            "Hoe lang is het lopen? (Bi meşê çiqas e?)",
+            "Hoe oud is het? (Çend salî ye?)",
+            "Hoe laat is het? (Saet çend e?)"
+          ],
+          "explanation": "'Hoe lang is het lopen?' Bersiv wek mînak ev e: 'Vijf minuten.' (pênc deqîqe)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Randevû girtin",
+      "goal": "Hûn dikarin li ser roj û demekê li hev bikin û bêjin gelo hûn dikarin werin.",
+      "speakers": ["Karmend", "Lina"],
+      "words": [
+        "randevû",
+        "roj",
+        "dem",
+        "saet",
+        "serê sibê",
+        "piştî nîvro",
+        "hatin serdanê",
+        "betalkirin"
+      ],
+      "dialogue": [
+        "Hûn kengê dikarin werin?",
+        "Ez dikarim roja sêşemê an pêncşemê.",
+        "Pêncşemê saet deh. Dibe?",
+        "Saet deh dersa min heye. Dikare saet du jî be?",
+        "Erê, pêncşemê saet du baş e.",
+        "Yanî pêncşemê, saet duyê piştî nîvro.",
+        "Tam. Heta pêncşemê!",
+        "Heta pêncşemê. Gelek spas."
+      ],
+      "phrases": [
+        "Ez dikarim roja …",
+        "Dikare saet … jî be?",
+        "Ev bi min re nayê.",
+        "Ez dixwazim randevûya xwe betal bikim."
+      ],
+      "tip": "Li Holandayê hûn hema her tim pêşî randevûyê digirin û di wextê xwe de tên. Hûn nikarin werin? Zûtirîn betal bikin, wek mînak bi telefonê.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-4-1",
+          "prompt": "Karmend dipirse: 'Pêncşemê saet deh. Dibe?' Hûn saet deh nikarin. Hûn çi dibêjin?",
+          "options": [
+            "Dat komt niet goed uit. Kan het ook om twee uur? (Ev bi min re nayê. Dikare saet du jî be?)",
+            "Ja, tien uur is goed. (Erê, saet deh baş e.)",
+            "Ik heet Lina. (Navê min Lina ye.)"
+          ],
+          "explanation": "Hûn dibêjin ku guncav nîne û demeke din pêşniyar dikin."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-2",
+          "prompt": "'Twee uur 's middags' saet çend e?",
+          "options": [
+            "14.00 (saet duyê piştî nîvro)",
+            "02.00 (saet duyê şevê)",
+            "12.00 (nîvro)"
+          ],
+          "explanation": "'s Middags piştî nîvro ye. Saet duyê piştî nîvro 14.00 e."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-3",
+          "prompt": "Hûn nexweş in û nikarin biçin randevûya xwe. Hûn çi dikin?",
+          "options": [
+            "Ik bel en zeg de afspraak af. (Ez telefon dikim û randevûyê betal dikim.)",
+            "Ik ga niet en zeg niets. (Ez naçim û tiştekî nabêjim.)",
+            "Ik kom een week later zonder afspraak. (Ez hefteyek şûnde bê randevû têm.)"
+          ],
+          "explanation": "Randevûya ku hûn nikarin biçin her tim betal bikin, çêtir e zûtirîn."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-4",
+          "prompt": "Piştî sêşemê (dinsdag) kîjan roj tê?",
+          "options": ["Woensdag (çarşem)", "Maandag (duşem)", "Vrijdag (în)"],
+          "explanation": "Roj ev in: maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag (duşem heta yekşem)."
+        }
+      ]
+    }
+  ]
+}

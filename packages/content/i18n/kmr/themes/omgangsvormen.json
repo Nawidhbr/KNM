@@ -1,0 +1,372 @@
+{
+  "theme": "omgangsvormen",
+  "title": "Edebên civakî, nirx û norm",
+  "lead": "Randevû girtin, awayên jiyana bi hev re, cejn û bûyerên malbatî.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Mirov çawa bi hev re tevdigerin?",
+      "situation": "Fatima demeke kurt e li nivîsgehekê dixebite. Hevkarek jê re dibêje: 'Plana te bi min baş nayê.' Fatima ji vê dicemide.",
+      "body": [
+        "Li Holandayê gelek kes rasterast dibêjin ka ew çi difikirin. Her wiha dema ku tiştekî baş nabînin jî. Ev bi gelemperî ne bi niyeta bêedebiyê ye. Pir caran ew sedemê jî rave dikin.",
+        "Edebên civakî (omgangsvormen) ew awa ne ku mirov bi hev re tevdigerin. Ew li her derê ne wek hev in. Ew li gorî kom, herêm û nifşê cuda dibin. Li kar carinan ji klûbeke werzişê an malbatê cudatir e.",
+        "Hûn nizanin çi asayî ye? Wê demê lê binêrin ka yên din çawa dikin, an bipirsin. Piraniya mirovan hez dikin ku hûn bipirsin."
+      ],
+      "remember": "Gotinên rasterast li Holandayê pir caran bi niyeta dilsoziyê ne. Hûn nizanin çi guncav e? Li dora xwe binêrin an bipirsin.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-1-1",
+          "prompt": "Hevkarek dibêje: 'Ez vê ramanê baş nabînim.' Li Holandayê bi gelemperî çi rast e?",
+          "options": [
+            "Ew dixwaze bi we re şer bike.",
+            "Ew bi dilsozî dibêje ka çi difikire.",
+            "Ew dixwaze hûn ji kar bên avêtin."
+          ],
+          "explanation": "Gelek kes li Holandayê rasterast dibêjin ka çi difikirin. Ev bi gelemperî bi niyeta dilsoziyê ye, ne bêedebî."
+        },
+        {
+          "id": "omgangsvormen-1-2",
+          "prompt": "Gelo edebên civakî li her derê Holandayê wek hev in?",
+          "options": [
+            "Erê, her kes bi heman awayî dike.",
+            "Na, tenê jin û mêr cuda dikin.",
+            "Na, li gorî kom, herêm û nifşê cuda ne."
+          ],
+          "explanation": "Edebên civakî dikarin li gorî koma civakî, herêm, nifş û çînê cuda bibin."
+        },
+        {
+          "id": "omgangsvormen-1-3",
+          "prompt": "Hûn li ahengekê ne û nizanin çi asayî ye. Çêtir e hûn çi bikin?",
+          "options": [
+            "Lê binêrin ka yên din çawa dikin an bipirsin.",
+            "Yekser biçin.",
+            "Tiştê ku li welatê xwe yê berê dikirin bikin."
+          ],
+          "explanation": "Nêrîn û pirsîn awayê herî baş e ku hûn fêr bibin çi asayî ye. Holendî hez dikin ku hûn bipirsin."
+        },
+        {
+          "id": "omgangsvormen-1-4",
+          "prompt": "Çima gelek holendî rasterast dibêjin ku tiştekî baş nabînin?",
+          "options": [
+            "Ji ber ku dilsozî ji bo gelek kesan girîng e.",
+            "Ji ber ku ev rêzikeke dewletê ye.",
+            "Ji ber ku dema wan a axaftinê tune."
+          ],
+          "explanation": "Gelek holendî dilsoziyê girîng dibînin. Ji ber vê yekê ew rasterast dibêjin çi difikirin, pir caran bi sedemê re."
+        },
+        {
+          "id": "omgangsvormen-1-5",
+          "prompt": "Hûn cara yekem diçin klûbeke werzişê. Hûn çawa edebên wir herî baş fêr dibin?",
+          "options": [
+            "Bi xwendina pirtûkekê li ser welatê xwe.",
+            "Bi pirsîna ji mirovên klûbê û nêrîna ka ew çawa dikin.",
+            "Bi telefonkirina şaredariyê."
+          ],
+          "explanation": "Her komek edebên xwe hene. Hûn wan herî baş ji mirovên wê komê bi xwe fêr dibin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Randevû girtin û di wextê xwe de hatin",
+      "situation": "Youssef sibê saet 10.00 randevûyeke wî li şaredariyê heye. Îşev ew nexweş dikeve.",
+      "body": [
+        "Li Holandayê hûn bi gelemperî berê randevûyekê (afspraak) digirin. Hûn vê li cem bijîşkê malbatê, li şaredariyê û li dezgehên din dikin. Li kar jî hûn pir caran civînekê berê plan dikin. Gelek kes ajandayekê bikar tînin.",
+        "Randevûyê hûn pir caran serhêl, bi rêya malperek an sepanekê digirin. Hûn dikarin telefon jî bikin. Bi hevkaran re hûn bi hev re demekê diyar dikin.",
+        "Gelek kes girîng dibînin ku hûn di wextê xwe de werin. Hûn nikarin werin? Wê demê zûtirîn randevûyê betal bikin. Gelek kes vê bi edeb û girîng dibînin."
+      ],
+      "remember": "Pêşî randevûyê bigirin, di wextê xwe de werin û heke nikarin werin di wextê xwe de betal bikin.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-2-1",
+          "prompt": "Youssef sibê randevûyeke wî li şaredariyê heye, lê ew nexweş e. Ew çi dike?",
+          "options": [
+            "Ew rojekê şûnde bê randevû diçe.",
+            "Ew li malê dimîne û tiştekî nabêje.",
+            "Ew zûtirîn randevûyê betal dike."
+          ],
+          "explanation": "Hûn nikarin werin, di wextê xwe de betal bikin. Gelek kes li Holandayê vê girîng dibînin."
+        },
+        {
+          "id": "omgangsvormen-2-2",
+          "prompt": "Hûn dixwazin bi bijîşkê malbatê re li ser gilîyekê biaxivin. Ne lezgîn e. Hûn çi dikin?",
+          "options": [
+            "Hûn pêşî randevûyekê digirin.",
+            "Hûn kengê ku ji we re guncav be diçin.",
+            "Hûn li bendê dimînin heta bijîşk telefonî we bike."
+          ],
+          "explanation": "Li cem bijîşkê malbatê û dezgehan hûn berê randevûyê digirin, wek mînak serhêl an bi telefonê."
+        },
+        {
+          "id": "omgangsvormen-2-3",
+          "prompt": "Saet 14.00 hevpeyvîneke karê we heye. Hûn kengê li wir in?",
+          "options": [
+            "Nêzîkî 14.30, ne girîng e.",
+            "Saet 14.00 an çend deqîqe berê.",
+            "Dema we kirîna xwarinê qedand."
+          ],
+          "explanation": "Gelek holendî girîng dibînin ku hûn di wextê xwe de werin, nemaze di hevpeyvîneke karê de."
+        },
+        {
+          "id": "omgangsvormen-2-4",
+          "prompt": "Çima hûn di wextê xwe de randevûyê betal dikin heke nikarin biçin?",
+          "options": [
+            "Ji ber ku gelek kes vê girîng û bi edeb dibînin.",
+            "Ji ber ku polîs kontrol dike.",
+            "Ne lazim e, ji kesî re ne girîng e."
+          ],
+          "explanation": "Gelek kes li Holandayê qîmet didin hatina di wextê xwe de û betalkirina randevûyan di wextê xwe de."
+        },
+        {
+          "id": "omgangsvormen-2-5",
+          "prompt": "Hûn dixwazin bi hevkarekî re li ser karê xwe biaxivin. Çi asayî ye?",
+          "options": [
+            "Hûn di nav civîna wî de dikevin hundir.",
+            "Hûn li bendê dimînin heta ew bi xwe were cem we.",
+            "Hûn berê demekê diyar dikin."
+          ],
+          "explanation": "Li kar jî asayî ye ku berê randevûyekê bigirin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Jiyana bi hev re, zewac û hevjîniya tomarkirî",
+      "situation": "Sanne û Mark pênc sal in bi hev re dijîn. Ew nezewicî ne û du zarokên wan hene. Cîranên wan Peter û Ali zewicî ne.",
+      "body": [
+        "Li Holandayê mirov bi awayên cuda bi hev re dijîn. Gelek cot bê zewac bi hev re dijîn. Ev pir caran tê dîtin.",
+        "Du kes dikarin bizewicin an hevjîniyeke tomarkirî (geregistreerd partnerschap) çêkin. Herdu jî di qanûnê de rêkxistî ne û gelek dişibin hev. Wê demê bi xweber mafên we û erkên we li hember hev hene, wek erka ku hûn li hev xwedî derkevin.",
+        "Çend cudahî hene. Di zewacê de hevjîn 'erê' didin hev. Kesê zewicî ku dixwaze jêveqete, divê her tim biçe dadgehê.",
+        "Du mêr an du jin jî dikarin bizewicin an hevjîniyeke tomarkirî çêkin. Ev jî di qanûnê de rêkxistî ye.",
+        "Du kes bê zewac an hevjînî bi hev re dijîn? Wê demê bi xweber mafên wan û erkên wan li hember hev tune. Ew dikarin lihevkirinan di peymana jiyana hevbeş (samenlevingscontract) de binivîsin."
+      ],
+      "remember": "Jiyana bi hev re, zewac û hevjîniya tomarkirî hemû li Holandayê asayî ne, ji bo du mêr an du jinan jî.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-3-1",
+          "prompt": "Sanne û Mark bi hev re dijîn, lê nezewicî ne. Çi rast e?",
+          "options": [
+            "Ev li Holandayê pir tê dîtin.",
+            "Ev li Holandayê qedexe ye.",
+            "Ev tenê bi destûra şaredariyê dibe."
+          ],
+          "explanation": "Jiyana bi hev re ya bê zewac li Holandayê pir tê dîtin."
+        },
+        {
+          "id": "omgangsvormen-3-2",
+          "prompt": "Gelo du jin li Holandayê dikarin bi hev re bizewicin?",
+          "options": [
+            "Na, tenê mêrek û jinek dikarin bizewicin.",
+            "Erê, ev di qanûnê de rêkxistî ye.",
+            "Tenê heke li Amsterdamê dijîn."
+          ],
+          "explanation": "Li Holandayê hevjînên ji heman zayendê jî dikarin bizewicin an hevjîniyeke tomarkirî çêkin."
+        },
+        {
+          "id": "omgangsvormen-3-3",
+          "prompt": "Çi gelek dişibe zewacê?",
+          "options": ["Peymana kirê.", "Peymana kar.", "Hevjîniya tomarkirî."],
+          "explanation": "Zewac û hevjîniya tomarkirî gelek dişibin hev. Tenê çend cudahî hene."
+        },
+        {
+          "id": "omgangsvormen-3-4",
+          "prompt": "Kîjan cudahî di navbera zewac û hevjîniya tomarkirî de heye?",
+          "options": [
+            "Di zewacê de hûn 'erê' didin hev.",
+            "Di hevjîniyê de nabe ku zarokên we hebin.",
+            "Hevjînî di qanûnê de rêkxistî nîne."
+          ],
+          "explanation": "Di zewacê de hevjîn 'erê' didin hev; di hevjîniya tomarkirî de ne lazim e."
+        },
+        {
+          "id": "omgangsvormen-3-5",
+          "prompt": "Ahmed û Lina bê zewac bi hev re dijîn. Ew çawa dikarin lihevkirinên li ser pere û tiştên xwe binivîsin?",
+          "options": [
+            "Di cao de.",
+            "Di peymana jiyana hevbeş de.",
+            "Li cem bijîşkê malbatê."
+          ],
+          "explanation": "Kesê ku bê zewac an hevjînî bi hev re dijî, dikare lihevkirinan di peymana jiyana hevbeş de binivîse."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Cejn û rojên bîranînê",
+      "situation": "4ê Gulanê ye, saet heştê êvarê. Rania li kolanê dimeşe. Ji nişka ve gelek kes disekinin û li her derê bêdengî ye.",
+      "body": [
+        "Holanda cejnên fermî hene. Ew Sersal (1ê Çileya Paşîn), Îniya Pîroz (Goede Vrijdag), Paskalya (Pasen), Roja Padîşah (Koningsdag), Roja Rizgariyê (Bevrijdingsdag, 5ê Gulanê), Roja Hilkişînê (Hemelvaartsdag), Pentekost (Pinksteren) û Noel (25 û 26ê Kanûnê) ne. Di 31ê Kanûnê de gelek kes Sala Kevn û ya Nû (Oud en Nieuw) pîroz dikin.",
+        "Cejn her tim ne rojeke betlaneyê ye. Gelo hûn betlane ne, di cao an peymana karê we de nivîsandî ye.",
+        "Di Roja Padîşah de, 27ê Nîsanê, Holanda rojbûna padîşah pîroz dike. 27ê Nîsanê dikeve yekşemê? Wê demê Roja Padîşah rojekê berê ye.",
+        "Di 4ê Gulanê de em qurbaniyên Şerê Cîhanê yê Duyem û şer û mîsyonên aşitiyê yên paşê bi bîr tînin. Saet 20.00 li her derê du deqîqe bêdengî ye. Di 5ê Gulanê de, Roja Rizgariyê, em pîroz dikin ku Holanda di 1945an de rizgar bû.",
+        "Cejnên din ji bo hin koman girîng in. Bi Sinterklaas, di 5ê Kanûnê de, zarok diyariyan distînin. Her wiha di nav yên din de Karnaval, Cejna Remezanê (Suikerfeest) û Keti Koti hene. Di Keti Koti de, 1ê Tîrmehê, mirov rakirina koletiyê ya li Surînam û Antîlên Holandî di 1863an de bi bîr tînin û pîroz dikin."
+      ],
+      "remember": "Di 4ê Gulanê de saet 20.00 hûn du deqîqe bêdeng in. Di 5ê Gulanê de em azadiyê pîroz dikin.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-4-1",
+          "prompt": "4ê Gulanê ye, saet 20.00. Li seranserê Holandayê çi dibe?",
+          "options": [
+            "Fîşek tên berdan.",
+            "Firotgeh ji bo ahengekê vedibin.",
+            "Du deqîqe bêdengî ye."
+          ],
+          "explanation": "Di 4ê Gulanê de saet 20.00 li her derê du deqîqe bêdengî ye da ku qurbaniyên şer bên bîranîn."
+        },
+        {
+          "id": "omgangsvormen-4-2",
+          "prompt": "Holanda di 5ê Gulanê de çi pîroz dike?",
+          "options": [
+            "Rizgariya 1945an.",
+            "Rojbûna padîşah.",
+            "Destpêka havînê."
+          ],
+          "explanation": "Di 5ê Gulanê de, Roja Rizgariyê, em pîroz dikin ku Holanda di 1945an de rizgar bû."
+        },
+        {
+          "id": "omgangsvormen-4-3",
+          "prompt": "Em di Roja Padîşah de çi pîroz dikin?",
+          "options": ["Dawiya şer.", "Rojbûna padîşah.", "Sala nû."],
+          "explanation": "Roja Padîşah cejna neteweyî ye ku rojbûna padîşah tê de tê pîrozkirin, di 27ê Nîsanê de."
+        },
+        {
+          "id": "omgangsvormen-4-4",
+          "prompt": "Mirov di Keti Koti de, 1ê Tîrmehê, çi bi bîr tînin û pîroz dikin?",
+          "options": [
+            "Rakirina koletiyê.",
+            "Rizgariya 1945an.",
+            "Rojbûna padîşah."
+          ],
+          "explanation": "Di Keti Koti de mirov rakirina koletiyê ya li Surînam û Antîlên Holandî di 1863an de bi bîr tînin."
+        },
+        {
+          "id": "omgangsvormen-4-5",
+          "prompt": "Gelo cejneke fermî ji bo karkeran her tim rojeke betlaneyê ye?",
+          "options": [
+            "Erê, ev di qanûnê de ye.",
+            "Erê, lê tenê ji bo kesên li cem dewletê dixebitin.",
+            "Na, ev di cao an peymana we de ye."
+          ],
+          "explanation": "Qanûnek tune ku dibêje cejn rojeke betlaneyê ye. Cao an peymana kar vê rêk dixe."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Komele û xebata dilxwazî",
+      "situation": "Kofi nû li bajarekî nû dijî. Ew hîn hema kesî nas nake û dixwaze mirovan nas bike.",
+      "body": [
+        "Li Holandayê gelek komele û rêxistin çalak in. Bifikirin li klûbên werzişê, komeleyên muzîkê, navendên taxê û rêxistinên ku alîkariya mirovan dikin.",
+        "Xebata dilxwazî (vrijwilligerswerk) karek e ku hûn bê pere û bê mecbûrî dikin. Hûn wê ji bo yên din an ji bo civakê dikin. Wek mînak ji bo kesekî tenê, ji bo klûbeke werzişê an ji bo stargeheke heywanan.",
+        "Endambûna komeleyekê an kirina xebata dilxwazî alîkariya we dike ku mirovan nas bikin. Bi vî awayî hûn toreke civakî ava dikin.",
+        "Xebata dilxwazî hûn li şaredariya xwe, li navendeke dilxwazan an li rêxistina ku hûn dixwazin alîkariyê lê bikin dibînin."
+      ],
+      "remember": "Bibin endamê komeleyekê an xebata dilxwazî bikin: bi vî awayî hûn mirovan nas dikin.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-5-1",
+          "prompt": "Kofi dixwaze li bajarê xwe yê nû mirovan nas bike. Çi dikare alîkar be?",
+          "options": [
+            "Bûna endamê komeleyekê an kirina xebata dilxwazî.",
+            "Li bendê mayîn heta şaredarî wî vexwîne.",
+            "Tenê serhêl bi hevalên xwe yên kevn re axaftin."
+          ],
+          "explanation": "Xebata dilxwazî û çalakbûna di komeleyan de alîkar in ku toreke civakî ava bibe."
+        },
+        {
+          "id": "omgangsvormen-5-2",
+          "prompt": "Xebata dilxwazî çi ye?",
+          "options": [
+            "Kar bi rêya ajansa karê demkî.",
+            "Karê ku hûn bê pere û bê mecbûrî ji bo yên din dikin.",
+            "Karê ku dadger li ser we ferz dike."
+          ],
+          "explanation": "Xebata dilxwazî hûn bê pere û bê mecbûrî dikin, ji bo yên din an ji bo civakê."
+        },
+        {
+          "id": "omgangsvormen-5-3",
+          "prompt": "Hûn dikarin xebata dilxwazî li ku bibînin?",
+          "options": [
+            "Li Dezgeha Bacê.",
+            "Tenê li polîs.",
+            "Li şaredariyê an navendeke dilxwazan."
+          ],
+          "explanation": "Li şaredariya xwe, navendeke dilxwazan an rêxistina ku hûn dixwazin alîkariyê lê bikin bipirsin."
+        },
+        {
+          "id": "omgangsvormen-5-4",
+          "prompt": "Kîjan ji van komele ye?",
+          "options": ["Klûbeke futbolê.", "UWV.", "Şaredarî."],
+          "explanation": "Klûbeke werzişê, wek klûbeke futbolê, komele ye. UWV û şaredarî dezgehên dewletê ne."
+        },
+        {
+          "id": "omgangsvormen-5-5",
+          "prompt": "Çalakbûna di komeleyekê de bi taybetî çi dide we?",
+          "options": [
+            "Alîkariyeke diravî ya bilindtir.",
+            "Destûra rûniştinê.",
+            "Têkiliyên nû û toreke civakî."
+          ],
+          "explanation": "Bi rêya komele û xebata dilxwazî hûn mirovan nas dikin û torekê ava dikin."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Rojbûn, zayîn, dawet û mirin",
+      "situation": "Keça cîrana Maria dibe deh salî. Maria li ahenga rojbûnê hatiye vexwendin.",
+      "body": [
+        "Di rojbûnê de hûn xwediyê rojbûnê pîroz dikin. Li Holandayê hûn pir caran malbat û mêvanên din jî pîroz dikin: 'Pîroz be ji bo keça te!'",
+        "Piştî zayîna pitikekê hûn pir caran kartekê distînin. Paşê hûn dikarin ji bo dîtina pitikê biçin serdana zayînê (kraambezoek). Çêtir e pêşî telefon bikin. Di serdana zayînê de hûn pir caran nanê hişk bi 'muisjes' (şekirên rengîn ên anîsonê) distînin: şîn ji bo kur, pembe ji bo keç.",
+        "Kesek di îmtîhanekê de derbas bûye? Wê demê hûn wî an wê pîroz dikin.",
+        "Zewac bi awayekî fermî li şaredariyê tê girêdan. Hin kes li gel vê merasîmeke olî jî dikin.",
+        "Kesek dimire? Wê demê malbat pir caran agahiyekê di rojnameyê de diweşîne an karta şînê dişîne. Piştî cenazeyê pir caran qehwe û kek heye. Wê demê hûn dikarin serxweşiyê li malbatê bikin."
+      ],
+      "remember": "Di rojbûnê de malbatê jî pîroz bikin, û berî ku biçin serdana zayînê pêşî telefon bikin.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-6-1",
+          "prompt": "Hûn li rojbûna cîrana xwe ne. Mêrê wê li tenişta wê ye. Hûn pir caran çi jê re dibêjin?",
+          "options": [
+            "'Serê te sax be.'",
+            "'Pîroz be ji bo jina te!'",
+            "'Cejnên xweş.'"
+          ],
+          "explanation": "Li Holandayê di rojbûnê de hûn ne tenê xwediyê rojbûnê, malbatê jî pîroz dikin."
+        },
+        {
+          "id": "omgangsvormen-6-2",
+          "prompt": "Pitikek ji hevkarê we re çêbû. Hûn dixwazin pitikê bibînin. Çi bi edeb e?",
+          "options": [
+            "Pêşî telefon bikin ka guncav e.",
+            "Di nîvê şevê de biçin.",
+            "Bêyî ku tiştekî bêjin, hefteyekê her roj biçin."
+          ],
+          "explanation": "Bi edeb e ku berî serdana zayînê pêşî telefon bikin."
+        },
+        {
+          "id": "omgangsvormen-6-3",
+          "prompt": "Dema hûn diçin serdana zayînê, pir caran çi distînin?",
+          "options": ["Oliebollen.", "Pepernoten.", "Nanê hişk bi 'muisjes'."],
+          "explanation": "Di serdana zayînê de hûn pir caran nanê hişk bi 'muisjes' distînin: şîn ji bo kur, pembe ji bo keç."
+        },
+        {
+          "id": "omgangsvormen-6-4",
+          "prompt": "Li Holandayê zewac bi awayekî fermî li ku tê girêdan?",
+          "options": ["Li şaredariyê.", "Li polîs.", "Li cem bijîşkê malbatê."],
+          "explanation": "Zewac bi awayekî fermî li şaredariyê tê girêdan. Li gel vê merasîmeke olî dikare hebe."
+        },
+        {
+          "id": "omgangsvormen-6-5",
+          "prompt": "Bavê hevkarê we miriye. Çi asayî ye?",
+          "options": [
+            "Hûn hevkarê xwe pîroz dikin.",
+            "Hûn serxweşiyê li hevkarê xwe dikin, wek mînak bi kartekê.",
+            "Hûn tiştekî li ser nabêjin."
+          ],
+          "explanation": "Di mirinê de hûn serxweşiyê li malbatê dikin, wek mînak bi kartekê an piştî cenazeyê."
+        }
+      ]
+    }
+  ]
+}

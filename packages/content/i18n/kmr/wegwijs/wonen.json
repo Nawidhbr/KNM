@@ -1,0 +1,308 @@
+{
+  "unit": "wonen",
+  "title": "Xanî",
+  "lead": "Nasîna cîranan, ragihandina tamîrekê, avêtina zibil û fêmkirina nameyekê li ser kirêya we.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Nasîna cîranan",
+      "goal": "Hûn dikarin xwe bi cîranên xwe bidin nasîn û tiştekî li ser kolanê bipirsin.",
+      "speakers": ["Cîran", "Tesfay"],
+      "words": [
+        "cîran (mêr, jin)",
+        "li tenişt",
+        "nû",
+        "zengilê derî lêdan",
+        "dilovan, baş",
+        "konteynera zibil",
+        "hilgirtin",
+        "tax"
+      ],
+      "dialogue": [
+        "Silav! Hûn cîranê nû ne?",
+        "Erê, ez Tesfay im. Ji hefteya borî ve ez li hejmara 14 dijîm.",
+        "Bi xêr hatin kolanê! Ez Ineke me. Ez li tenişt dijîm.",
+        "Bi nasîna we kêfxweş im. Hûn ji mêj ve li vir dijîn?",
+        "Bîst sal in. Heke tiştek ji we re lazim be, hûn dikarin zengilê min lê bidin.",
+        "Gelek spas, hûn pir dilovan in. Zibil kengê tê hilgirtin?",
+        "Konteynera kesk sêşemê, ya gewr înê.",
+        "Spas. Bi xatirê we!"
+      ],
+      "phrases": [
+        "Ez cîranê we yê nû me.",
+        "Ez li hejmara … dijîm.",
+        "Bi nasîna we kêfxweş im.",
+        "Zibil kengê tê hilgirtin?"
+      ],
+      "tip": "Gelek holendî hez dikin ku cîranên nû bi kurtî xwe bidin nasîn. Hesabê yên din bikin: dereng êvarê kolan bi gelemperî aram e. Cîranên we we aciz dikin? Pêşî bi aramî li ser biaxivin. Heke hûn çareser nekin, navbeynkariya taxê (buurtbemiddeling) dikare alîkar be.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-1-1",
+          "prompt": "We nû bar kiriye. Hûn ji cîran re çi dibêjin?",
+          "options": [
+            "Hallo, ik ben uw nieuwe buurman. (Silav, ez cîranê we yê nû me.)",
+            "Hallo, waar is de huisarts? (Silav, bijîşkê malbatê li ku ye?)",
+            "Hallo, ik ben ziek. (Silav, ez nexweş im.)"
+          ],
+          "explanation": "Hûn xwe wek cîranê nû didin nasîn."
+        },
+        {
+          "id": "wegwijs-wonen-1-2",
+          "prompt": "'Ik woon hiernaast.' Ev tê çi wateyê?",
+          "options": [
+            "Di xaniyê li tenişta we de.",
+            "Li bajarekî din.",
+            "Li ser firotgehê."
+          ],
+          "explanation": "Hiernaast xaniyê rasterast li tenişta vî xanî ye."
+        },
+        {
+          "id": "wegwijs-wonen-1-3",
+          "prompt": "Hûn dixwazin bizanin zibil kengê tê hilgirtin. Hûn çi dipirsin?",
+          "options": [
+            "Wanneer wordt het afval opgehaald? (Zibil kengê tê hilgirtin?)",
+            "Waar is het afval? (Zibil li ku ye?)",
+            "Wie is het afval? (Zibil kî ye?)"
+          ],
+          "explanation": "Hûn li ser demekê bi 'wanneer' (kengê) dipirsin."
+        },
+        {
+          "id": "wegwijs-wonen-1-4",
+          "prompt": "Cîranên we her êvar pir deng dikin. Hûn pêşî çi dikin?",
+          "options": [
+            "Bi aramî bi wan re li ser diaxivin.",
+            "Yekser telefonî 112 dikin.",
+            "Bi xwe muzîkê bilindtir lêdixin."
+          ],
+          "explanation": "Pêşî bi aramî biaxivin. Heke bi kêr neyê, navbeynkariya taxê dikare alîkar be. 112 tenê ji bo rewşên acîl e."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ragihandina tamîrekê",
+      "goal": "Hûn dikarin bêjin çi di xaniyê we de xera ye û serdana hostayekî amade bikin.",
+      "speakers": ["Komeleya xaniyan", "Nadia"],
+      "words": [
+        "germkirin",
+        "xera",
+        "naxebite",
+        "tamîr",
+        "hosta",
+        "dilop kirin (lekken)",
+        "xwediyê xanî",
+        "li malê bûn"
+      ],
+      "dialogue": [
+        "Komeleya xaniyan Thuis, Jeroen diaxive. Li ser çi ye?",
+        "Rojbaş. Germkirina min naxebite. Li malê sar e.",
+        "Navnîşana we çi ye?",
+        "Kerkstraat 5 li Groningenê.",
+        "Ji kengê ve germkirin naxebite?",
+        "Ji duh êvarê ve. Zarokên min ên biçûk hene.",
+        "Ez sibê serê sibê hostayekî dişînim. Hûn di navbera heşt û diwanzdehan de li malê ne?",
+        "Erê, wê demê ez li malê me. Gelek spas."
+      ],
+      "phrases": [
+        "… xera ye.",
+        "… naxebite.",
+        "Av dilop dike.",
+        "Hosta kengê tê?"
+      ],
+      "tip": "Hûn bi kirê dijîn? Tamîrên mezin, wek kazana germkirinê, yên xwediyê xanî ne. Tiştên biçûk, wek lempeyekê an lastîka musluxê, hûn bi xwe dikin. Pirsgirêkekê di wextê xwe de ragihînin, hîn dema ku biçûk e. Pir caran hûn dikarin vê li ser malper an sepana xwediyê xanî bikin.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-2-1",
+          "prompt": "Germkirina we naxebite. Hûn çi dibêjin?",
+          "options": [
+            "Mijn verwarming doet het niet. (Germkirina min naxebite.)",
+            "Mijn verwarming is ziek. (Germkirina min nexweş e.)",
+            "Ik doe de verwarming. (Ez germkirinê dikim.)"
+          ],
+          "explanation": "Dema tiştek naxebite, hûn dibêjin '… doet het niet' an '… is kapot'."
+        },
+        {
+          "id": "wegwijs-wonen-2-2",
+          "prompt": "Hosta 'tussen acht en twaalf' tê. Hûn kengê li malê ne?",
+          "options": [
+            "Serê sibê, ji 8.00 heta 12.00.",
+            "Saet 20.00.",
+            "Tenê saet 12.00."
+          ],
+          "explanation": "Di navbera heşt û diwanzdehan de: tevahiya serê sibê. Hosta dikare her kêliyê were."
+        },
+        {
+          "id": "wegwijs-wonen-2-3",
+          "prompt": "Di xaniyekî kirê de kî kazaneke nû dide?",
+          "options": [
+            "De verhuurder. (Xwediyê xanî.)",
+            "De huurder. (Kirêdar.)",
+            "De buren. (Cîran.)"
+          ],
+          "explanation": "Tamîrên mezin yên xwediyê xanî ne; yên biçûk hûn bi xwe dikin."
+        },
+        {
+          "id": "wegwijs-wonen-2-4",
+          "prompt": "Av ji borîyeke di bin lavaboyê de tê. Hûn çi dibêjin?",
+          "options": [
+            "Er lekt water. (Av dilop dike.)",
+            "Er is brand. (Şewat heye.)",
+            "Het water is koud. (Av sar e.)"
+          ],
+          "explanation": "Dema av ji cihekî ku nabe derdikeve, hûn dibêjin: 'Er lekt water.'"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Avêtina zibil",
+      "goal": "Hûn dikarin bipirsin zibilê we divê biçe ku û bersivê fêm bikin.",
+      "speakers": ["Cîran", "Ali"],
+      "words": [
+        "zibil",
+        "konteynera camê",
+        "kaxez",
+        "qalik",
+        "gft (zibilê sebze, fêkî û baxçe)",
+        "zibilê mezin",
+        "navenda vezivirandinê",
+        "tomarkirin (aanmelden)"
+      ],
+      "dialogue": [
+        "Bibore, ez dikarim tiştekî ji we bipirsim? Cam divê biçe ku?",
+        "Cam dikeve konteynera camê, li tenişta supermarketê.",
+        "Û rojnameyên kevn?",
+        "Kaxez dikeve konteynera şîn.",
+        "Û qalikên sebze û fêkiyan?",
+        "Ew dikevin konteynera kesk. Ew gft ye.",
+        "Kursiyeke min a kevn jî heye. Dikare li tenişta konteynerê bimîne?",
+        "Na, zibilê mezin hûn li şaredariyê tomar dikin. An hûn wî dibin navenda vezivirandinê.",
+        "Spas ji bo ravekirinê!"
+      ],
+      "phrases": [
+        "… divê biçe ku?",
+        "… dikeve kîjan qutiyê?",
+        "… kengê tê hilgirtin?",
+        "Ez çawa zibilê mezin tomar dikim?"
+      ],
+      "tip": "Her şaredariyekê rêzikên xwe yên zibil hene. Di sepana zibil an li ser malpera şaredariya we de hûn dibînin kîjan qutî ji bo çi ye û kengê tê valakirin. Zibil qet li tenişta qutiyeke tijî deynin: dibe ku hûn cezayekê bistînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-3-1",
+          "prompt": "Şûşeyeke vala ya mirebayê diçe ku?",
+          "options": [
+            "In de glasbak. (Konteynera camê.)",
+            "In de blauwe container. (Konteynera şîn.)",
+            "In de groene container. (Konteynera kesk.)"
+          ],
+          "explanation": "Şûşe cam e. Cam dikeve konteynera camê."
+        },
+        {
+          "id": "wegwijs-wonen-3-2",
+          "prompt": "Gft çi ye?",
+          "options": [
+            "Zibilê sebze, fêkî û baxçe.",
+            "Cam û şûşe.",
+            "Cilên kevn."
+          ],
+          "explanation": "Gft tê wateya zibilê sebze, fêkî û baxçe, wek qalik û tilpê qehweyê."
+        },
+        {
+          "id": "wegwijs-wonen-3-3",
+          "prompt": "Dolabeke we ya kevn heye. Hûn çi pê dikin?",
+          "options": [
+            "Wek zibilê mezin li şaredariyê tomar dikin, an dibin navenda vezivirandinê.",
+            "Li tenişta konteynerê datînin.",
+            "Davêjin konteynera camê."
+          ],
+          "explanation": "Dolab zibilê mezin e. Nabe li tenişta konteynerê were danîn: ev dikare cezayekê bîne."
+        },
+        {
+          "id": "wegwijs-wonen-3-4",
+          "prompt": "Hûn dixwazin bizanin kaxez dikeve kîjan qutiyê. Hûn çi dipirsin?",
+          "options": [
+            "In welke bak gaat papier? (Kaxez dikeve kîjan qutiyê?)",
+            "Wanneer is het papier? (Kaxez kengê ye?)",
+            "Wie heeft papier? (Kaxez kê heye?)"
+          ],
+          "explanation": "'In welke bak gaat …?' li qutiya rast dipirse."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Nameyek li ser kirêya we",
+      "goal": "Hûn peyvên sereke di nameyeke li ser kirêya xwe de fêm dikin û dikarin alîkarî bixwazin.",
+      "speakers": ["Hamid", "Dilxwaz"],
+      "words": [
+        "name",
+        "kirê",
+        "zêdekirina kirê",
+        "mîqdar",
+        "di mehê de",
+        "îtiraz kirin",
+        "razî bûn",
+        "berî"
+      ],
+      "dialogue": [
+        "Nameyeke min ji xwediyê xanî heye. Ez baş fêm nakim.",
+        "Bide ez binêrim. Li ser zêdekirina kirê ye.",
+        "Zêdekirina kirê çi ye?",
+        "Ji 1ê Tîrmehê kirê bilindtir dibe: di mehê de 25 euro zêdetir.",
+        "Divê ez tiştekî bikim?",
+        "Tu ne razî yî? Wê demê tu dikarî îtiraz bikî. Divê berî 1ê Tîrmehê be.",
+        "Û heke ez razî bim?",
+        "Wê demê ne lazim e tu tiştekî bikî. Ji Tîrmehê mîqdara nû bide."
+      ],
+      "phrases": [
+        "Ez vê nameyê fêm nakim.",
+        "Divê ez çi bikim?",
+        "Heta kengê ez dikarim bersiv bidim?",
+        "Hûn dikarin di vê nameyê de alîkariya min bikin?"
+      ],
+      "tip": "Nameyekê fêm nakin? Nehêlin ku bimîne. Ji dilxwazekî, navenda taxê, pirtûkxaneyê an tîma taxê alîkarî bixwazin. Her tim li dîroka di nameyê de binêrin: pir caran divê hûn berî rojeke diyar bersiv bidin.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-4-1",
+          "prompt": "'Huurverhoging' tê çi wateyê?",
+          "options": [
+            "Kirê bilind dibe.",
+            "Kirê kêm dibe.",
+            "Hûn xaniyekî nû distînin."
+          ],
+          "explanation": "Verhoging ji 'hoog' (bilind) tê: kirê bilind dibe."
+        },
+        {
+          "id": "wegwijs-wonen-4-2",
+          "prompt": "Di nameyê de dibêje: 'Reageer vóór 1 juli.' Divê hûn heta kengê bersiv bidin?",
+          "options": [
+            "Herî dereng heta 30ê Hezîranê.",
+            "Piştî 1ê Tîrmehê.",
+            "Di 1ê Tebaxê de."
+          ],
+          "explanation": "Vóór 1 juli tê wateya berî ku 1ê Tîrmehê dest pê bike, ango herî dereng heta 30ê Hezîranê."
+        },
+        {
+          "id": "wegwijs-wonen-4-3",
+          "prompt": "Hûn nameyekê fêm nakin. Hûn ji dilxwazekî re çi dibêjin?",
+          "options": [
+            "Kunt u mij helpen met deze brief? (Hûn dikarin di vê nameyê de alîkariya min bikin?)",
+            "Ik heb geen brief. (Nameya min tune.)",
+            "Deze brief is mooi. (Ev name xweş e.)"
+          ],
+          "explanation": "Alîkarî bixwazin: 'Kunt u mij helpen met deze brief?'"
+        },
+        {
+          "id": "wegwijs-wonen-4-4",
+          "prompt": "Hûn bi zêdekirina kirê re ne razî ne. Hûn dikarin çi bikin?",
+          "options": [
+            "Li cem xwediyê xanî îtiraz bikin.",
+            "Dayîna kirê rawestînin.",
+            "Tiştekî; divê hûn her tim bidin."
+          ],
+          "explanation": "Hûn dikarin li cem xwediyê xanî îtiraz bikin. Lê dayîna kirêya xwe bidomînin."
+        }
+      ]
+    }
+  ]
+}

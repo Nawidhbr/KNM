@@ -1,0 +1,563 @@
+{
+  "theme": "instanties",
+  "title": "Dezgeh",
+  "lead": "DigiD, şaredarî, bac û alîkariyên dewletê, polîs, alîkariya hiqûqî û sîgorte.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Karên dîjîtal bi dewletê re",
+      "situation": "Ahmed nameyekê distîne: divê ew tiştekî li şaredariyê amade bike. Di nameyê de dibêje ku ev bi DigiD serhêl dibe.",
+      "body": [
+        "Têkiliya bi dewletê re li Holandayê bi gelemperî dîjîtal e. Hûn karan serhêl amade dikin, wek mînak li şaredarî, Dezgeha Bacê (Belastingdienst) û UWV. Pir caran hûn randevûyê jî serhêl digirin. Nameyên dewletê dikarin bikevin Sindoqa Peyaman (Berichtenbox) ya MijnOverheid.",
+        "Ji bo têketinê hûn DigiD-ya xwe bikar tînin. Bi wê hûn nîşan didin ku hûn kî ne. Agahiyên xwe yên têketinê yên DigiD qet nedin kesekî din. Kesek dixwaze alîkariya we bike? Wê demê hûn dikarin wî/wê wekîl bikin (machtigen); ew bi DigiD-ya xwe dikeve.",
+        "Hejmara xizmeta hemwelatî (BSN) hejmara we ya kesane li cem dewletê ye. Bi baldarî pê re tevbigerin. Kopiyeke nasnameya xwe bi hêsanî nedin. Divê bidin? Wê demê BSN-ya xwe li ser kopiyê nexwendbar bikin.",
+        "Bi dîjîtal baş nabe? Li Xala Agahiyê ya Dewleta Dîjîtal (Informatiepunt Digitale Overheid), pir caran li pirtûkxaneyê, hûn belaş alîkarî distînin. Hûn dikarin belaş telefonî DigiHulplijn jî bikin."
+      ],
+      "remember": "Têkiliya bi dewletê re bi gelemperî dîjîtal e, bi DigiD. Agahiyên xwe yên têketinê qet parve nekin û li Xala Agahiyê ya Dewleta Dîjîtal alîkarî bixwazin.",
+      "quiz": [
+        {
+          "id": "instanties-1-1",
+          "prompt": "Li Holandayê têkiliya bi dewletê re bi gelemperî çawa ye?",
+          "options": [
+            "Dîjîtal, wek mînak bi rêya malperekê.",
+            "Tenê bi rêya rojnameyê.",
+            "Tenê bi çûyîna wir."
+          ],
+          "explanation": "Agahiyên dezgehên dewletê û têkiliya bi wan re bi gelemperî dîjîtal in."
+        },
+        {
+          "id": "instanties-1-2",
+          "prompt": "Hûn DigiD ji bo çi bikar tînin?",
+          "options": [
+            "Ji bo dayîna pereyan li firotgehê.",
+            "Ji bo ku serhêl nîşan bidin hûn kî ne, wek mînak li cem dewletê.",
+            "Ji bo telefonkirinê."
+          ],
+          "explanation": "Bi DigiD-ya xwe hûn nîşan didin ku hûn kî ne dema hûn li ser înternetê tiştekî amade dikin, wek mînak li cem dewletê an di lênêrînê de."
+        },
+        {
+          "id": "instanties-1-3",
+          "prompt": "Cîranek dixwaze di formeke serhêl de alîkariya we bike. Ew şîfreya we ya DigiD dixwaze. Hûn çi dikin?",
+          "options": [
+            "Hûn şîfreya xwe nadin; lê hûn dikarin wî wekîl bikin.",
+            "Hûn şîfreya xwe didin wî.",
+            "Hûn şîfreyê li ser derî dinivîsin."
+          ],
+          "explanation": "Ne lazim e ku hûn agahiyên xwe yên têketinê yên DigiD bidin. Kesê ku alîkariya we dike, bi DigiD Machtigen bi DigiD-ya xwe dikeve."
+        },
+        {
+          "id": "instanties-1-4",
+          "prompt": "Şîrketek kopiyeke nasnameya we dixwaze. Heke divê hûn bidin, hûn çi dikin?",
+          "options": [
+            "Hûn BSN-ya xwe li ser kopiyê nexwendbar dikin.",
+            "Hûn nasnameya xwe ya resen didin.",
+            "Hûn koda PIN-ê xwe li ser dinivîsin."
+          ],
+          "explanation": "Kopiyeke ewle çêkin: hejmara xizmeta hemwelatî nexwendbar bikin û li ser binivîsin ku kopî ji bo kê ye û dîrok."
+        },
+        {
+          "id": "instanties-1-5",
+          "prompt": "Ji bo Ahmed dijwar e ku serhêl tiştekî li şaredariyê amade bike. Ew dikare li ku belaş alîkarî bistîne?",
+          "options": [
+            "Li bankekê, bi pere.",
+            "Ti der.",
+            "Li Xala Agahiyê ya Dewleta Dîjîtal, wek mînak li pirtûkxaneyê."
+          ],
+          "explanation": "Xala Agahiyê ya Dewleta Dîjîtal alîkariya we dike ku xizmetên dîjîtal ên wek şaredarî, UWV û Dezgeha Bacê bikar bînin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Alîkarî di pere, tenduristî û perwerdekirina zarokan de",
+      "situation": "Sara jêveqetiyaye û bi du zarokan re bi tenê dijî. Di dawiya mehê de ji bo kirîna xwarinê pere nemaye. Kurê wê li dibistanê pir caran hêrs e.",
+      "body": [
+        "Ji bilî dewletê gelek rêxistin hene ku dikarin alîkariya we bikin. Nibud li ser pere û budceya malê agahiyên serbixwe û şîretên pratîk dide.",
+        "Pereyê we ji bo xwarinê tune? Banka xwarinê (voedselbank) belaş xwarinê dide kesên ku hewce ne. Deynên we hene? Wê demê hûn dikarin ji bo alîkariya deyn biçin şaredariyê.",
+        "GGD li tenduristiya her kesî li herêmekê xwedî derdikeve, wek mînak bi derziyan û bijîşkê ciwanan. Pirsên we li ser perwerdekirin an tevgera zarokê we hene? Wê demê biçin Navenda Ciwan û Malbatê (CJG) an tîma taxê ya civakî (wijkteam). Ew dikarin alîkariya ciwanan jî amade bikin.",
+        "Xebatkarên civakî, rêxistinên refahê û şêwirmendên civakî jî di pirsên li ser pere, rêzik û forman de alîkar in. Ji bo pirsên hiqûqî Juridisch Loket heye."
+      ],
+      "remember": "Hûn ne tenê ne: Nibud, banka xwarinê, GGD, tîma taxê, xebata civakî û Juridisch Loket dikarin alîkar bin.",
+      "quiz": [
+        {
+          "id": "instanties-2-1",
+          "prompt": "Sara dixwaze baştir bi pereyê xwe re tevbigere. Kîjan rêxistin li ser vê şîretên serbixwe dide?",
+          "options": ["Nibud.", "IND.", "RDW."],
+          "explanation": "Nibud li ser darayiya malê lêkolînê dike û agahî û şîretên pratîk dide."
+        },
+        {
+          "id": "instanties-2-2",
+          "prompt": "Pereyê Sarayê ji bo xwarinê nemaye. Kî dikare bi xwarina belaş alîkariya wê bike?",
+          "options": ["Dezgeha Bacê.", "Banka xwarinê.", "Bijîşkê malbatê."],
+          "explanation": "Banka xwarinê belaş xwarina tendurist dide kesên ku hewcedarê alîkariya zêde ne."
+        },
+        {
+          "id": "instanties-2-3",
+          "prompt": "Sara ji tevgera kurê xwe xemgîn e. Ew dikare biçe ku?",
+          "options": [
+            "Supermarketê.",
+            "Noterê.",
+            "Navenda Ciwan û Malbatê an tîma taxê ya civakî."
+          ],
+          "explanation": "Li CJG û tîma taxê ya civakî hûn her tim dikarin bi pirsên li ser perwerdekirin, tevger û pêşketinê biçin."
+        },
+        {
+          "id": "instanties-2-4",
+          "prompt": "GGD ji bo çi ye?",
+          "options": [
+            "Ji bo tenduristiya her kesî li herêmekê.",
+            "Ji bo berhevkirina bacê.",
+            "Ji bo dayîna dersên ajotinê."
+          ],
+          "explanation": "GGD li ser tenduristiya giştî dixebitin: tenduristiya hemû mirovên herêmekê."
+        },
+        {
+          "id": "instanties-2-5",
+          "prompt": "Sara ji bo tijîkirina formên alîkariya dewletê (toeslag) hewcedarê alîkariyê ye. Ew dikare biçe ku?",
+          "options": [
+            "Tenê cem parêzerekî.",
+            "Cem xizmetkarên civakî, wek rêxistinên refahê û şêwirmendên civakî.",
+            "Cem polîs."
+          ],
+          "explanation": "Ji bo alîkariya li ser toeslagen hûn dikarin biçin xaleke alîkariyê ya li taxê, wek rêxistinên refahê, şêwirmendên civakî û tîmên taxê."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Şaredarî: agahiyên we û bacên şaredariyê",
+      "situation": "Yasmin û Daan dest bi jiyana bi hev re dikin. Ew bar dikin bajarekî din. Mehek şûnde fatûreyeke bacê ji şaredariyê tê wan.",
+      "body": [
+        "Şaredarî agahiyên we di Tomara Bingehîn a Kesan (BRP) de digire. Tiştek di malbat an mala we de diguhere? Wê demê hûn wê radigihînin. Wek mînak zayîn, zewac, jiyana bi hev re, jêveqetîn, mirin, barkirin an çûna derveyî welêt.",
+        "Barkirinê hûn ji şaredariya ku hûn diçin lê dijîn re radigihînin, herî dereng 5 roj piştî ku we bar kir. Zayînê hûn li şaredariya ku zarok lê çêbûye radigihînin, di nav 3 rojên kar de. Hûn nezewicî ne û ne hevjînê tomarkirî ne? Wê demê bav an hevjîn zarokê li şaredariyê nas dike (erkennen).",
+        "Baldar bin: guhertinek di mala we de dikare bandorê li alîkariya diravî an alîkariya dewletê bike. Ji ber vê yekê li wir jî di wextê xwe de ragihînin.",
+        "Şaredarî bac jî distîne, wek baca milkê nelivok (ozb), baca parkkirinê û baca kûçikan. Li gel vê hûn xercan didin, wek xerca zibil (afvalstoffenheffing) û xerca kanalîzasyonê. Mîqdar ji şaredariyekê bo şaredariyekê cuda ye."
+      ],
+      "remember": "Guhertinên mala xwe ji şaredariyê re ragihînin (BRP). Şaredarî bacên xwe distîne, wek xerca zibil.",
+      "quiz": [
+        {
+          "id": "instanties-3-1",
+          "prompt": "Yasmin bar dike bajarekî din. Ew kengê ji şaredariya nû re radigihîne?",
+          "options": [
+            "Herî dereng 5 roj piştî barkirinê.",
+            "Di nav salekê de.",
+            "Ne lazim e."
+          ],
+          "explanation": "Barkirina xwe ji şaredariya ku hûn diçin lê dijîn re ragihînin, herî dereng 5 roj piştî barkirinê."
+        },
+        {
+          "id": "instanties-3-2",
+          "prompt": "Pitikek çêbû. Hûn zayînê li ku radigihînin?",
+          "options": [
+            "Li nexweşxaneyê.",
+            "Li şaredariya ku zarok lê çêbûye.",
+            "Li Dezgeha Bacê."
+          ],
+          "explanation": "Hûn zayînê li şaredariya ku zarok lê çêbûye radigihînin, di nav 3 rojên kar de."
+        },
+        {
+          "id": "instanties-3-3",
+          "prompt": "Yasmin alîkariya diravî distîne û bi Daan re dest bi jiyana bi hev re dike. Çima divê ew vê ji dezgeha alîkariyê re jî ragihîne?",
+          "options": [
+            "Ji ber ku wê demê ahengek jê re tê kirin.",
+            "Ne lazim e.",
+            "Ji ber ku dikare bandorê li alîkariya wê bike."
+          ],
+          "explanation": "Guhertinên di pêkhateya malê de dikarin bandorê li alîkariyên diravî bikin."
+        },
+        {
+          "id": "instanties-3-4",
+          "prompt": "Şaredarî kîjan bacê distîne?",
+          "options": [
+            "Baca dahatê.",
+            "Baca milkê nelivok (ozb).",
+            "BTW (baca nirxê zêdekirî)."
+          ],
+          "explanation": "Ozb, baca parkkirinê û baca kûçikan mînakên bacên şaredariyê ne."
+        },
+        {
+          "id": "instanties-3-5",
+          "prompt": "Hûn xerca zibil (afvalstoffenheffing) ji bo çi didin?",
+          "options": [
+            "Ji bo hilgirtin û pêvajoya zibil ji aliyê şaredariyê ve.",
+            "Ji bo sîgorteya tenduristiyê.",
+            "Ji bo veguhestina giştî."
+          ],
+          "explanation": "Xerca zibil xerceke şaredariyê ye. Şaredarî vî pereyî ji bo lêçûnên zibil bikar tîne."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Belge, rûniştin û hemwelatîbûn",
+      "situation": "Abebe zêdetirî pênc salan e li Holandayê dijî. Ew dixwaze bibe hemwelatiyê Holandayê. Ew nû di îmtîhana ajotinê de jî derbas bûye.",
+      "body": [
+        "Pasaport an nasnameyê hûn li şaredariya ku hûn lê tomarkirî ne dixwazin. Divê hûn bi xwe vê bikin. Hemwelatiya we ya holendî tune lê destûra we ya rûniştinê heye? Wê demê bi hin mercan hûn dikarin pasaporta biyaniyan bistînin, ew jî li şaredariyê.",
+        "Hûn di îmtîhana ajotinê de derbas bûne? Wê demê hûn ehliyeta xwe li şaredariyê dixwazin. Hûn tenê piştî ku ehliyetê wergirtin dikarin ajotinê bikin.",
+        "Ji bo destûra rûniştinê hûn diçin IND (Dezgeha Koçberî û Hemwelatîbûnê). Cureyên cuda yên destûra rûniştinê hene, wek mînak ji bo jiyana li cem hevjînê xwe, ji bo kar an ji bo xwendinê. Kîjan lazim e, bi rewşa we ve girêdayî ye.",
+        "Hûn 5 sal an zêdetir bi qanûnî li Holandayê dijîn? Wê demê hûn dikarin li şaredariya xwe daxwaza hemwelatîbûnê (naturalisatie) bikin. Hûn dibin hemwelatiyê Holandayê? Wê demê ji 18 saliyê bi gelemperî divê hûn dev ji hemwelatiya xwe ya din berdin. Îstîsna hene."
+      ],
+      "remember": "Pasaport, nasname û ehliyetê hûn li şaredariyê dixwazin. Destûra rûniştinê hûn li IND amade dikin; hemwelatîbûnê hûn li şaredariyê dixwazin.",
+      "quiz": [
+        {
+          "id": "instanties-4-1",
+          "prompt": "Hûn pasaport an nasnameyê li ku dixwazin?",
+          "options": [
+            "Li polîs.",
+            "Li postexaneyê.",
+            "Li şaredariya ku hûn lê tomarkirî ne."
+          ],
+          "explanation": "Hûn pasaport an nasnameyê bi xwe li şaredariya ku hûn lê tomarkirî ne dixwazin."
+        },
+        {
+          "id": "instanties-4-2",
+          "prompt": "Abebe di îmtîhana ajotinê de derbas bû. Ew ehliyeta xwe li ku dixwaze?",
+          "options": ["Li şaredariyê.", "Li dibistana ajotinê.", "Li IND."],
+          "explanation": "Piştî îmtîhana ajotinê hûn karta ehliyetê li şaredariyê dixwazin. Hûn tenê piştî wergirtina wê dikarin ajotinê bikin."
+        },
+        {
+          "id": "instanties-4-3",
+          "prompt": "Kîjan rêxistin li ser destûrên rûniştinê ye?",
+          "options": ["UWV.", "IND.", "GGD."],
+          "explanation": "Destûrên rûniştinê hûn li IND dixwazin. Kîjan destûr lazim e, bi rewşa we ve girêdayî ye."
+        },
+        {
+          "id": "instanties-4-4",
+          "prompt": "Abebe zêdetirî pênc salan bi qanûnî li Holandayê dijî û dixwaze bibe hemwelatiyê Holandayê. Ew vê li ku dixwaze?",
+          "options": [
+            "Li cem kardêrê xwe.",
+            "Li Meclîsa Duyem.",
+            "Li şaredariya xwe."
+          ],
+          "explanation": "Hûn 5 sal an zêdetir bi qanûnî li Holandayê dijîn? Wê demê hûn dikarin li şaredariya xwe daxwaza hemwelatîbûnê bikin."
+        },
+        {
+          "id": "instanties-4-5",
+          "prompt": "Abebe 35 salî ye û bi hemwelatîbûnê dibe holendî. Bi gelemperî divê ew bi hemwelatiya xwe ya din çi bike?",
+          "options": [
+            "Tiştekî nake, ew her tim herduyan diparêze.",
+            "Dev jê berde.",
+            "Wê bide zarokên xwe."
+          ],
+          "explanation": "Hûn 18 salî an mezintir in? Wê demê piştî hemwelatîbûnê di bingeh de divê hûn dev ji hemwelatiya xwe ya din berdin. Îstîsna hene."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Meaş û bac",
+      "situation": "Katarzyna bordroya xwe ya meaşê ya yekem distîne. Mîqdara li ser hesabê wê yê bankê ji meaşê di peymana wê de kêmtir e.",
+      "body": [
+        "Ji kardêrê xwe hûn bordroya meaşê (loonstrook) distînin, pir caran dîjîtal. Li ser wê nivîsandî ye ka meaşê we çawa pêk tê. Meaşê gişt (brutoloon) meaşê berî birînan e. Kardêrê we baca meaşê û prîman jê dibire. Ya ku dimîne meaşê net (nettoloon) e: ew dikeve hesabê we.",
+        "Di destpêka salê de hûn kurteya salane (jaaropgave) bi meaşê xwe û baca birî ya sala borî distînin. Kurteyên xwe yên salane û bordroyan herî kêm 5 salan biparêzin: Dezgeha Bacê dikare heta ewqas paş ve bacê bixwaze.",
+        "Pir caran divê hûn daxuyaniya baca dahatê bikin; bi gelemperî ji bo vê vexwendinek ji Dezgeha Bacê tê we. Piştî daxuyaniyê carinan divê hûn bacê zêde bidin, lê carinan pere li we vedigere.",
+        "Alîkariyê di daxuyaniya xwe de hûn dikarin bistînin, wek mînak li BelastingTelefoon, bi randevûyekê li Dezgeha Bacê an li hin pirtûkxaneyan. Bi pereyê bacê dewlet di nav yên din de perwerde, lênêrîn, rê û bend, polîs û dadgehan dide."
+      ],
+      "remember": "Net, gişt e kêmî bac û prîm. Kurteyên xwe yên salane herî kêm 5 salan biparêzin û dema Dezgeha Bacê bixwaze daxuyaniyê bikin.",
+      "quiz": [
+        {
+          "id": "instanties-5-1",
+          "prompt": "Ferqa meaşê gişt û net çi ye?",
+          "options": [
+            "Net meaş e piştî birîna bac û prîman.",
+            "Net her tim ji gişt bilindtir e.",
+            "Ferq tune."
+          ],
+          "explanation": "Ji meaşê we yê gişt bacên meaşê tên birîn. Ya ku dimîne meaşê we yê net e."
+        },
+        {
+          "id": "instanties-5-2",
+          "prompt": "Çêtir e hûn kurteya xwe ya salane çiqas biparêzin?",
+          "options": [
+            "Hefteyekê.",
+            "Herî kêm 5 salan.",
+            "Hûn dikarin yekser bavêjin."
+          ],
+          "explanation": "Dezgeha Bacê dikare heta 5 salan paş ve bacê bixwaze. Ji ber vê yekê belgeyên xwe herî kêm 5 salan biparêzin."
+        },
+        {
+          "id": "instanties-5-3",
+          "prompt": "Piştî ku we daxuyaniya baca dahatê kir, carinan çi dibe?",
+          "options": [
+            "Hûn her tim cezayekê distînin.",
+            "Hûn karê xwe winda dikin.",
+            "Pere li we vedigere an divê hûn zêde bidin."
+          ],
+          "explanation": "Piştî daxuyaniyê hûn biryara bacê distînin. Carinan divê hûn bacê bidin, carinan pere li we vedigere."
+        },
+        {
+          "id": "instanties-5-4",
+          "prompt": "Katarzyna di daxuyaniya bacê de alîkarî dixwaze. Ew wek mînak dikare biçe ku?",
+          "options": [
+            "Cem bijîşkê malbatê.",
+            "Hin pirtûkxaneyan.",
+            "Banka xwarinê."
+          ],
+          "explanation": "Hin pirtûkxane di karên dîjîtal ên dewletê de alîkar in, wek mînak di daxuyaniya bacê de."
+        },
+        {
+          "id": "instanties-5-5",
+          "prompt": "Dewlet pereyê bacê ji bo çi xerc dike?",
+          "options": [
+            "Ji bo perwerde, lênêrîn, rê û polîs.",
+            "Tenê ji bo malbata padîşah.",
+            "Ji bo meaşên şîrketan."
+          ],
+          "explanation": "Bi pereyê bacê Holanda di nav yên din de rêvebirin, rê û bend, lênêrîna tenduristiyê, polîs, xizmetên civakî û perwerdeyê dide."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Alîkariyên dewletê û alîkariya zarokan",
+      "situation": "Rania nîv-demî dixebite û xaniyekî kirê yê civakî bi kirê girtiye. Keçeke wê ya du salî heye ku diçe navenda lênêrîna zarokan.",
+      "body": [
+        "Dahata we kêm an navîn e? Wê demê dibe ku hûn alîkariyeke dewletê (toeslag) bistînin: beşdariyek di lêçûnên sîgorteya tenduristiyê (zorgtoeslag), kirê (huurtoeslag), lênêrîna zarokan (kinderopvangtoeslag) an zarokên we (kindgebonden budget). Alîkarî ji Dezgeha Alîkariyan (Dienst Toeslagen) tên, ku beşek ji Dezgeha Bacê ye.",
+        "Hûn alîkariyê bi xwe dixwazin, serhêl bi Mijn toeslagen û DigiD-ya xwe. Tenê carekê lazim e ku hûn alîkariyekê bixwazin; heke hûn bi mercan re lihevhatî bimînin, ew bi xwe berdewam dike.",
+        "Alîkarî pêşpereyek e li ser bingeha dahata we ya pêşbînîkirî. Dahata we diguhere? Wê demê bi xwe di wextê xwe de ragihînin. Wekî din dibe ku paşê divê hûn pere vegerînin.",
+        "Alîkariya zarokan (kinderbijslag) tiştekî din e: hûn wê ji Banka Sîgorteya Civakî (SVB) distînin. Piştî ragihandina zayînê SVB nameyekê ji we re dişîne ka hûn çawa alîkariya zarokan dixwazin."
+      ],
+      "remember": "Alîkariyên dewletê hûn li Dezgeha Alîkariyan dixwazin. Dahateke cuda di wextê xwe de ragihînin. Alîkariya zarokan hûn ji SVB distînin.",
+      "quiz": [
+        {
+          "id": "instanties-6-1",
+          "prompt": "Kîjan alîkarî beşdariyek di lêçûnên kirê de ye?",
+          "options": [
+            "Alîkariya kirê (huurtoeslag).",
+            "Alîkariya lênêrînê (zorgtoeslag).",
+            "Alîkariya zarokan (kinderbijslag)."
+          ],
+          "explanation": "Alîkariyên dewletê beşdariyek in di lêçûnên sîgorteya tenduristiyê, zarokan, kirê û lênêrîna zarokan de. Ji bo kirê alîkariya kirê heye."
+        },
+        {
+          "id": "instanties-6-2",
+          "prompt": "Hûn çawa alîkariyekê dixwazin?",
+          "options": [
+            "Şaredarî bi xweber vê dike.",
+            "Hûn wê bi xwe dixwazin, serhêl bi Mijn toeslagen.",
+            "Kardêrê we wê dixwaze."
+          ],
+          "explanation": "Alîkariyekê hûn bi Mijn toeslagen dixwazin. Tenê carekê lazim e; paşê heke hûn bi mercan re lihevhatî bimînin berdewam dike."
+        },
+        {
+          "id": "instanties-6-3",
+          "prompt": "Rania saetên zêdetir distîne û dê zêdetir qezenc bike. Divê ew çi bike?",
+          "options": [
+            "Tiştekî nake, kes pê nahese.",
+            "Alîkariya xwe rawestîne û qet dîsa nexwaze.",
+            "Dahata xwe ya nû di wextê xwe de ragihîne."
+          ],
+          "explanation": "Alîkarî pêşpereyek e li ser dahata we ya pêşbînîkirî. Dahata we diguhere? Wê demê bi xwe ragihînin."
+        },
+        {
+          "id": "instanties-6-4",
+          "prompt": "Rania alîkariyekê distîne. Gelo divê ew her sal dîsa bixwaze?",
+          "options": [
+            "Erê, her sal dîsa.",
+            "Na, heke bi mercan re lihevhatî bimîne, berdewam dike.",
+            "Erê, her meh."
+          ],
+          "explanation": "Tenê carekê lazim e ku hûn alîkariyekê bixwazin. Ew di sala nû de bi xwe berdewam dike."
+        },
+        {
+          "id": "instanties-6-5",
+          "prompt": "Hûn alîkariya zarokan li kîjan rêxistinê dixwazin?",
+          "options": [
+            "Li Banka Sîgorteya Civakî (SVB).",
+            "Li dibistanê.",
+            "Li IND."
+          ],
+          "explanation": "Piştî ku zarokê we li şaredariyê hat ragihandin, SVB nameyekê ji we re dişîne ka hûn çawa alîkariya zarokan dixwazin."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Polîs",
+      "situation": "Pieter tê malê û dibîne ku diz ketine malê. Laptopa wî winda ye.",
+      "body": [
+        "Polîs mirovan diparêze, çavdêriyê dike û piştrast dike ku her kes qanûnê dişopîne. Divê hûn talîmatên polîs bişopînin.",
+        "Hûn dikarin ji polîs alîkarî bixwazin, wek mînak di aciziyê (overlast), qeza, dizî, ketina malê, tundî, xapandin an cudakariyê de. Di rewşa lezgîn de hûn telefonî 112 dikin.",
+        "Hûn qurbanî an şahidê tawanekê ne? Wê demê hûn dikarin gilî (aangifte) an ragihandinekê bikin. Bi gilîkirinê hûn dixwazin ku tawanbar were darizandin. Di hin tawanên giran de, wek kuştin, divê hûn gilî bikin.",
+        "Her kesê ji 14 saliyê û mezintir divê karibe nasnameyeke derbasdar nîşan bide dema polîs bixwaze. Ne lazim e ku hûn wê her tim bi xwe re hilgirin, lê di pratîkê de lazim e. Heke hûn nikarin nîşan bidin, dibe ku cezayê pereyan bistînin."
+      ],
+      "remember": "Talîmatên polîs bişopînin û nasnameya xwe bi xwe re hilgirin. Di tawanekê de hûn gilî dikin.",
+      "quiz": [
+        {
+          "id": "instanties-7-1",
+          "prompt": "Polîsek dibêje ku divê hûn dev ji ajotina duçerxeyê li ser peyarêyê berdin. Hûn çi dikin?",
+          "options": [
+            "Hûn tiştê ku polîs dibêje dikin.",
+            "Hûn berdewam diajon.",
+            "Hûn nîqaş dikin û guh nadin."
+          ],
+          "explanation": "Divê hûn talîmatên polîs bişopînin."
+        },
+        {
+          "id": "instanties-7-2",
+          "prompt": "Diz ketin mala Pieter û laptopa wî hat dizîn. Ew dikare çi bike?",
+          "options": [
+            "Tiştekî, polîs di vê de alîkar nîne.",
+            "Li cem polîs gilî bike.",
+            "Nameyekê ji şaredariyê re bişîne."
+          ],
+          "explanation": "Hûn qurbaniya tawanekê ne, wek ketina malê? Wê demê hûn dikarin li cem polîs gilî an ragihandinekê bikin."
+        },
+        {
+          "id": "instanties-7-3",
+          "prompt": "Hûn kengê mecbûr in ku gilî bikin?",
+          "options": [
+            "Di duçerxeyeke dizîn de.",
+            "Di şerekî bi cîranan re de.",
+            "Di tawaneke giran de, wek kuştin."
+          ],
+          "explanation": "Di hin rewşan de hûn mecbûr in ku gilî bikin, wek mînak di kuştinê de."
+        },
+        {
+          "id": "instanties-7-4",
+          "prompt": "Ji kîjan temenî divê hûn karibin nasnameyekê nîşanî polîs bidin?",
+          "options": ["Ji 14 saliyê.", "Ji 21 saliyê.", "Ji 65 saliyê."],
+          "explanation": "Her kesê ji 14 saliyê û mezintir divê karibe nasnameyeke derbasdar nîşan bide dema polîs bixwaze."
+        },
+        {
+          "id": "instanties-7-5",
+          "prompt": "Li kolanê li dijî we cudakarî tê kirin û çêr li we tên kirin. Hûn dikarin ji polîs alîkarî bixwazin?",
+          "options": [
+            "Na, polîs ne ji bo vê ye.",
+            "Tenê heke hûn birîndar bin.",
+            "Erê, polîs di cudakariyê de jî alîkar e."
+          ],
+          "explanation": "Hûn dikarin di nav yên din de di aciziyê, qeza, dizî, tundî, xapandin û cudakariyê de alîkariya polîs bixwazin."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Gilî, îtiraz û alîkariya hiqûqî",
+      "situation": "Şaredarî daxwaza Omar a ji bo alîkariya civakî ya taybet red dike. Ew difikire ku ev ne rast e. Li gîşeyê jî bi bêedebî pê re hat tevgerîn.",
+      "body": [
+        "Hûn bi biryareke dewletê re ne razî ne? Wê demê hûn dikarin li cem rêxistina ku biryar daye îtiraz (bezwaar) bikin. Divê di nav 6 hefteyan de be. Di îtiraza xwe de hûn rave dikin çima hûn ne razî ne.",
+        "Bi we re xirab hat tevgerîn an li dijî we cudakarî hat kirin ji aliyê dewletê ve, wek şaredarî, UWV an polîs? Wê demê pêşî li cem wê rêxistinê gilîyekê bikin. Hûn ji awayê ku gilîya we hat çareserkirin ne razî ne? Wê demê hûn dikarin belaş biçin Ombudsmanê Neteweyî an ombudsmanê şaredariya xwe.",
+        "Gendelî li cem dewlet û polîs qedexe û tawan e. Karmendek an polîsek nikare pere an diyariyan qebûl bike da ku tiştekî ji bo we amade bike.",
+        "Ji bo şîreta hiqûqî hûn dikarin biçin Juridisch Loket an parêzerekî. Dahata we kêm e? Wê demê hûn dikarin alîkariya hiqûqî ya bi destekê (rechtsbijstand) bistînin. Hûn beşdariyeke xwe didin ku bi dahat û samana we ve girêdayî ye."
+      ],
+      "remember": "Îtirazê hûn di nav 6 hefteyan de dikin. Gilîyekê pêşî li cem rêxistinê bi xwe, paşê li ombudsman. Alîkariya hiqûqî hûn li Juridisch Loket an parêzerekî distînin.",
+      "quiz": [
+        {
+          "id": "instanties-8-1",
+          "prompt": "Omar bi biryara şaredariyê re ne razî ye. Ew dikare çi bike?",
+          "options": [
+            "Îtiraz bike, di nav 6 hefteyan de.",
+            "Tiştekî, biryar her tim dawî ye.",
+            "Pere bide karmend."
+          ],
+          "explanation": "Li dijî biryareke dewletê hûn dikarin li cem rêxistina ku biryar daye îtiraz bikin, di nav 6 hefteyan de."
+        },
+        {
+          "id": "instanties-8-2",
+          "prompt": "Omar li şaredariyê gilîyek kir, lê ji çareserkirinê ne razî ye. Ew paşê dikare biçe ku?",
+          "options": [
+            "Supermarketê.",
+            "Ombudsmanê Neteweyî an ombudsmanê şaredariyê.",
+            "Ti der."
+          ],
+          "explanation": "Hûn ji çareserkirina gilîya xwe ne razî ne? Wê demê hûn dikarin biçin Ombudsmanê Neteweyî an ombudsmanê şaredariya xwe."
+        },
+        {
+          "id": "instanties-8-3",
+          "prompt": "Karmendek dibêje ku destûra we zûtir amade dibe heke hûn 100 euro bidin wî. Çi rast e?",
+          "options": [
+            "Li Holandayê ev asayî ye.",
+            "Heke hûn bi edeb bipirsin, dibe.",
+            "Ev gendelî ye û tawan e."
+          ],
+          "explanation": "Gendelî li cem dewlet û polîs qedexe û tawan e."
+        },
+        {
+          "id": "instanties-8-4",
+          "prompt": "Pirsgirêkeke we ya hiqûqî heye û hûn şîretê dixwazin. Hûn dikarin biçin ku?",
+          "options": [
+            "Dermanxaneyê.",
+            "Juridisch Loket an parêzerekî.",
+            "Dezgeha Bacê."
+          ],
+          "explanation": "Ji bo alîkariya hiqûqî hûn dikarin biçin Juridisch Loket an parêzerekî."
+        },
+        {
+          "id": "instanties-8-5",
+          "prompt": "Dahata Omar kêm e û parêzerek jê re lazim e. Çi rast e?",
+          "options": [
+            "Ew dikare alîkariya hiqûqî ya bi destek bistîne û beşdariyeke li gorî dahata xwe bide.",
+            "Divê ew parêzer her tim bi tevahî bi xwe bide.",
+            "Kesên bi dahata kêm nikarin parêzer bigirin."
+          ],
+          "explanation": "Hûn nikarin alîkariya hiqûqî bidin? Wê demê hûn dikarin alîkariya hiqûqî ya bi destek bistînin. Hûn hema her tim beşdariyeke xwe didin ku bi dahat û samana we ve girêdayî ye."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Sîgorte",
+      "situation": "Kurê Lucas ê biçûk li mala hevalan bi xeletî televizyoneke biha davêje erdê. Heval dipirsin kî zirarê dide.",
+      "body": [
+        "Li Holandayê asayî ye ku hûn xwe li dijî hin rîskan sîgorte bikin. Hin sîgorte mecbûrî ne. Sîgorteya tenduristiyê mecbûrî ye. Otomobîl, motor an mopeda we heye? Wê demê divê sîgorteya WA (WA-verzekering) hebe; ew zirara ku hûn bi wesayîta xwe didin kesekî din dide. Ji bo otomobîlê hûn baca wesayîtan jî didin.",
+        "Sîgorteya berpirsiyariyê (aansprakelijkheidsverzekering) ji bo kesan ne mecbûrî ye, lê pir aqilmendî ye. Ew zirara ku hûn an zarokên we bi xeletî didin kesekî din dide. Ev zirar dikare pir bilind bibe.",
+        "Xaniyekî we yê xwe bi deyna xanî (hypotheek) heye? Wê demê deyndêr bi gelemperî sîgorteya avahiyê (opstalverzekering) dixwaze. Ew zirara li xanî bi xwe dide, wek ji agir an bahozê. Sîgorteya tiştên malê (inboedelverzekering) zirara li tiştên we dide.",
+        "Sîgorteyê hûn li şîrketeke sîgorteyê girê didin, pir caran serhêl. Zirara we heye? Wê demê zû ji şîrketa sîgorteyê re ragihînin, bi wêne û fîşan. Rewşa we diguhere, wek bi jiyana bi hev re an zarokekî? Wê demê sîgorteyên xwe biguherînin."
+      ],
+      "remember": "Sîgorteya tenduristiyê û sîgorteya WA ji bo otomobîla we mecbûrî ne. Sîgorteya berpirsiyariyê ne mecbûrî ye, lê aqilmendî ye.",
+      "quiz": [
+        {
+          "id": "instanties-9-1",
+          "prompt": "Ji bo her kesê ku li Holandayê dijî an dixebite kîjan sîgorte mecbûrî ye?",
+          "options": [
+            "Sîgorteya rêwîtiyê.",
+            "Sîgorteya tenduristiyê.",
+            "Sîgorteya tiştên malê."
+          ],
+          "explanation": "Sîgorteya tenduristiyê mecbûrî ye."
+        },
+        {
+          "id": "instanties-9-2",
+          "prompt": "Kurê Lucas ê biçûk bi xeletî televizyona hevalan dişkîne. Kîjan sîgorte vê dide?",
+          "options": [
+            "Sîgorteya berpirsiyariyê.",
+            "Sîgorteya tenduristiyê.",
+            "Sîgorteya avahiyê ya Lucas."
+          ],
+          "explanation": "Sîgorteya berpirsiyariyê ya kesan zirara ku hûn bi xeletî didin kesekî din dide."
+        },
+        {
+          "id": "instanties-9-3",
+          "prompt": "Gelo sîgorteya berpirsiyariyê ji bo kesan mecbûrî ye?",
+          "options": [
+            "Erê, polîs kontrol dike.",
+            "Erê, ji 65 saliyê.",
+            "Na, lê aqilmendî ye."
+          ],
+          "explanation": "Sîgorteya berpirsiyariyê ne mecbûrî ye, lê aqilmendî ye ku hebe."
+        },
+        {
+          "id": "instanties-9-4",
+          "prompt": "Nadia otomobîlekê dikire. Divê kîjan sîgorte hebe?",
+          "options": [
+            "Tu; sîgorte bi dilê we ye.",
+            "Sîgorteya WA.",
+            "Tenê sîgorteya rêwîtiyê."
+          ],
+          "explanation": "Ji bo otomobîl, motor an mopeda xwe divê sîgorteya WA hebe."
+        },
+        {
+          "id": "instanties-9-5",
+          "prompt": "Hûn xaniyekî bi deyna xanî dikirin. Bank bi gelemperî kîjan sîgorteyê dixwaze?",
+          "options": [
+            "Sîgorteya avahiyê (opstalverzekering).",
+            "Sîgorteya rêwîtiyê.",
+            "Sîgorteya cenazeyê."
+          ],
+          "explanation": "Sîgorteya avahiyê bi qanûnê ne mecbûrî ye, lê deyndêrê we dikare bixwaze ku hûn wê girê bidin."
+        }
+      ]
+    }
+  ]
+}

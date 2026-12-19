@@ -1,0 +1,367 @@
+{
+  "theme": "wonen",
+  "title": "Xanî û rûniştin",
+  "lead": "Peydakirina xaniyekî, mafên we wek kirêdar, enerjî û av, û cudakirina zibilê.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Xaniyê we yê yekem û peymana kirê",
+      "situation": "Hamid destûra rûniştinê (verblijfsvergunning) heye. Ew hîn di kampa penaberan (azc) de dijî û li benda xaniyekî ye.",
+      "body": [
+        "Penaberên bi destûra rûniştinê (statushouders) xaniyê xwe yê yekem bi gelemperî bi rêya şaredariyê (gemeente) distînin. Şaredarî mecbûr in ku ji bo penaberên bi destûra rûniştinê cihê rûniştinê peyda bikin. Hûn dikarin bi xwe jî li xanî bigerin, wek mînak bi rêya malbat an hevalan. Hûn wek koçberê malbatê tên cem hevjînê xwe? Wê demê hûn pir caran di xaniyê wî an wê de dijîn.",
+        "Hûn xaniyekî bi kirê digirin? Wê demê hûn peymana kirê (huurcontract) distînin. Di wê de lihevkirinên di navbera we û xwediyê xanî (verhuurder) de hene. Wek mînak kirê çiqas e, hûn kengê didin, depozîto (borg) çiqas e û ji bo niştecihan kîjan rêzik derbas dibin. Xwediyê xanî divê peymana kirê bi nivîskî amade bike.",
+        "Berî ku hûn îmze bikin, peymana kirê baş bixwînin. Tiştekî fêm nakin? Wê demê alîkarî bixwazin, wek mînak ji şaredariya xwe an ji Nivîsgeha Şêwirmendiya Hiqûqî (Juridisch Loket).",
+        "Bazara xaniyan li her derê ne yek e. Dema li benda xaniyekî kirê li her şaredariyekê cuda ye."
+      ],
+      "remember": "Berî îmzekirinê peymana kirê ya xwe baş bixwînin: kirê, depozîto û lihevkirinên bi xwediyê xanî re tê de hene.",
+      "quiz": [
+        {
+          "id": "wonen-1-1",
+          "prompt": "Hamid penaberê bi destûra rûniştinê ye û hîn di kampa penaberan de dijî. Bi gelemperî kî xaniyê wî yê yekem peyda dike?",
+          "options": ["Polîs.", "Şaredarî.", "Kardêrê wî."],
+          "explanation": "Şaredarî mecbûr in ku ji bo penaberên bi destûra rûniştinê cihê rûniştinê yê guncav peyda bikin."
+        },
+        {
+          "id": "wonen-1-2",
+          "prompt": "Di peymana kirê de çi heye?",
+          "options": [
+            "Lihevkirinên di navbera we û xwediyê xanî de, wek kirê.",
+            "Meaş û demên karê we.",
+            "Sîgorteya tenduristiyê ya we."
+          ],
+          "explanation": "Di peymana kirê de lihevkirinên di navbera kirêdar û xwediyê xanî de hene, wek kirê, depozîto û dîroka destpêkê."
+        },
+        {
+          "id": "wonen-1-3",
+          "prompt": "Gelo xwediyê xanî divê peymana kirê bi nivîskî amade bike?",
+          "options": [
+            "Na, lihevkirineke devkî bes e.",
+            "Tenê heke kirêdar bixwaze.",
+            "Erê, peymana kirê divê bi nivîskî be."
+          ],
+          "explanation": "Xwediyê xanî divê peymaneke kirê ya nivîskî amade bike."
+        },
+        {
+          "id": "wonen-1-4",
+          "prompt": "Gelo dema li benda xaniyekî kirê li her derê Holandayê wek hev e?",
+          "options": [
+            "Na, li her şaredariyekê cuda ye.",
+            "Erê, li her derê tam salek e.",
+            "Erê, hikûmet vê ji bo tevahiya welêt diyar dike."
+          ],
+          "explanation": "Bazara xaniyan ji şaredariyekê bo şaredariyekê cuda ye. Ji ber vê yekê dema li bendê li her derê cuda ye."
+        },
+        {
+          "id": "wonen-1-5",
+          "prompt": "Hûn peymana kirê distînin, lê beşekê jê fêm nakin. Hûn çi dikin?",
+          "options": [
+            "Hûn yekser îmze dikin; bê guman rast e.",
+            "Berî îmzekirinê alîkarî dixwazin, wek mînak ji şaredariyê an Juridisch Loket.",
+            "Hûn îmze nakin û tiştekî ji xwediyê xanî re nabêjin."
+          ],
+          "explanation": "Pirsên we li ser peymana kirê hene? Hûn dikarin biçin şaredariya xwe, Juridisch Loket an Komîsyona Kirê (Huurcommissie)."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Mafên we wek kirêdar",
+      "situation": "Germkirina xaniyê kirê yê Olgayê ji çend hefteyan ve xera ye. Xwediyê xanî tiştekî nake.",
+      "body": [
+        "Wek kirêdar erkên we hene. Hûn kirê di wextê xwe de didin û hûn baş li xanî xwedî derdikevin. Tamîrên biçûk hûn bi xwe dikin, wek kursiyekî nû yê tuwaletê an lastîkeke nû di musluxê de.",
+        "Mafên we jî hene. Xwediyê xanî divê xanî biparêze û tamîr bike. Tamîrên mezin yên xwediyê xanî ne, wek kazaneke nû ya germkirinê (cv-ketel) an boyaxkirina derve. Xwediyê xanî nikare bê sedem bikeve xaniyê we.",
+        "Parastina kirê (huurbescherming) we heye: xwediyê xanî nikare bi hêsanî peymana kirê biqedîne. Hûn li dijî cudakarî û tirsandina ji aliyê xwediyê xanî ve jî parastî ne.",
+        "Zêdekirina kirê ne rast e? Wê demê hûn dikarin li cem xwediyê xanî îtiraz bikin. Hûn bi hev re li hev nayên, wek mînak li ser kirê an tamîrê? Wê demê di piraniya rewşan de hûn dikarin biçin Komîsyona Kirê (Huurcommissie). Ji bo şîretan hûn dikarin biçin şaredariya xwe an Juridisch Loket jî."
+      ],
+      "remember": "Tamîrên mezin yên xwediyê xanî ne. Hûn li hev nayên? Ji Komîsyona Kirê, şaredariyê an Juridisch Loket alîkarî bixwazin.",
+      "quiz": [
+        {
+          "id": "wonen-2-1",
+          "prompt": "Kazana germkirinê ya xaniyê we yê kirê bi tevahî xera bûye. Kî ya nû dide?",
+          "options": ["Hûn wek kirêdar.", "Şaredarî.", "Xwediyê xanî."],
+          "explanation": "Tamîrên mezin, wek kazaneke nû, li ser hesabê xwediyê xanî ne."
+        },
+        {
+          "id": "wonen-2-2",
+          "prompt": "Lastîkeke nû ji bo musluxa we lazim e. Kî vê dike?",
+          "options": ["Hûn wek kirêdar.", "Xwediyê xanî.", "Şîrketa avê."],
+          "explanation": "Lênêrîna rojane, wek lastîka musluxê, kirêdar bi xwe dike."
+        },
+        {
+          "id": "wonen-2-3",
+          "prompt": "Zêdekirineke kirê tê we ku li gorî we ne rast e. Hûn dikarin çi bikin?",
+          "options": [
+            "Dayîna kirê rawestînin.",
+            "Li cem xwediyê xanî îtiraz bikin.",
+            "Telefonî polîs bikin."
+          ],
+          "explanation": "Li dijî zêdekirina kirê hûn dikarin li cem xwediyê xanî îtiraz bikin. Dayînê ranewestînin: dayîna kirê di wextê xwe de erka we ye."
+        },
+        {
+          "id": "wonen-2-4",
+          "prompt": "Hûn û xwediyê xanî li ser tamîrê li hev nayên. Bi gelemperî hûn dikarin biçin ku?",
+          "options": ["Dezgeha Bacê.", "UWV.", "Komîsyona Kirê."],
+          "explanation": "Di nakokiyeke li ser kirê, zêdekirina kirê an tamîrê de, di piraniya rewşan de hûn dikarin pêşî biçin Komîsyona Kirê."
+        },
+        {
+          "id": "wonen-2-5",
+          "prompt": "Gelo xwediyê xanî dikare bê sedem bikeve xaniyê we?",
+          "options": [
+            "Erê, mala wî ye.",
+            "Na, mafê we heye ku bê tengasî bijîn.",
+            "Erê, heke mifteya wî hebe."
+          ],
+          "explanation": "Wek kirêdar mafê we heye ku bê tengasî di xanî de bijîn. Xwediyê xanî nikare bê sedem bikeve hundir."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Li xaniyekî din gerîn",
+      "situation": "Nadia û mêrê wê apartmaneke biçûk bi kirê girtine. Zarokê wan ê duyem tê û ew xaniyekî mezintir dixwazin.",
+      "body": [
+        "Sê cureyên xaniyan hene: xaniyên kirê yên civakî, xaniyên kirê yên sektora azad û xaniyên firotinê.",
+        "Xaniyên kirê yên civakî ji bo kesên bi dahata kêmtir in û kirêya wan a herî zêde diyar e. Hûn wan ji komeleyeke xaniyan (woningcorporatie) bi kirê digirin. Ji bo vê divê hûn pêşî xwe wek lêgerînerê xanî tomar bikin. Vê zû bikin: pir caran divê hûn demeke dirêj li bendê bin.",
+        "Komeleyên xaniyan mercan datînin, wek mînak li ser dahata we û mezinahiya malbata we. Xaniyekî kirê yê sektora azad hûn bo nimûne bi rêya maklerekî (makelaar) an di reklaman de dibînin. Kirîna xaniyekî pir caran bi rêya maklerekî ye.",
+        "Li xaniyekî bigerin ku li gorî rewş û dahata we ye. Şaredariya we li ser xwediyên xaniyan ên derdora we agahî dide."
+      ],
+      "remember": "Xwe zû wek lêgerînerê xanî tomar bikin: dema li benda xaniyekî kirê yê civakî pir caran dirêj e.",
+      "quiz": [
+        {
+          "id": "wonen-3-1",
+          "prompt": "Li Holandayê sê cureyên xaniyan kîjan in?",
+          "options": [
+            "Xaniyên bajêr, xaniyên gund û çandinî.",
+            "Tenê xaniyên kirê yên şaredariyê.",
+            "Kirêya civakî, sektora azad û xaniyên firotinê."
+          ],
+          "explanation": "Hûn dikarin xaniyekî bi kirêya civakî, sektora kirê ya azad an bi kirîna xaniyekî bistînin."
+        },
+        {
+          "id": "wonen-3-2",
+          "prompt": "Heke hûn xaniyekî kirê yê civakî dixwazin, hûn pêşî çi dikin?",
+          "options": [
+            "Hûn xwe li cem komeleyeke xaniyan tomar dikin.",
+            "Hûn pere didin maklerekî.",
+            "Hûn nameyekê ji padîşah re dişînin."
+          ],
+          "explanation": "Ji bo xaniyekî kirê yê civakî divê hûn xwe li cem komeleyeke xaniyan an rêxistineke din a ku xaniyên wiha pêşkêş dike tomar bikin."
+        },
+        {
+          "id": "wonen-3-3",
+          "prompt": "Çima hûn xwe zû wek lêgerînerê xanî tomar dikin?",
+          "options": [
+            "Ji ber ku paşê nabe ku hûn xwe tomar bikin.",
+            "Ji ber ku pir caran divê hûn demeke dirêj li benda xaniyekî bin.",
+            "Ji ber ku wê demê hûn kirê nadin."
+          ],
+          "explanation": "Dema li benda xaniyekî kirê yê civakî pir caran dirêj e. Çiqas zûtir xwe tomar bikin, ewqas baştir."
+        },
+        {
+          "id": "wonen-3-4",
+          "prompt": "Ji bo xaniyekî kirê yê civakî kî dikare li ser dahata we mercan deyne?",
+          "options": [
+            "Supermarket.",
+            "Dibistana zarokên we.",
+            "Komeleya xaniyan."
+          ],
+          "explanation": "Komeleyên xaniyan dikarin li ser dahata we û mezinahiya malbata we mercan deynin."
+        },
+        {
+          "id": "wonen-3-5",
+          "prompt": "Hûn li ku derê li ser xwediyên xaniyan ên derdora xwe agahî dibînin?",
+          "options": [
+            "Li şaredariyê.",
+            "Li cem bijîşkê malbatê.",
+            "Li sendîkayê."
+          ],
+          "explanation": "Şaredarî li ser xaniyên kirê û xwediyên xaniyan ên derdora we agahî dide."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Enerjî, av û înternet amade kirin",
+      "situation": "Tesfay mifteya xaniyê xwe yê nû distîne. Hîn înternet tune û ew nizane kî elektrîka wî dabîn dike.",
+      "body": [
+        "Dema hûn xaniyekî distînin, hûn bi xwe girêdana enerjî, av û înternetê amade dikin. Hûn bi xwe dabînkerê enerjiyê û dabînkerê înternetê hildibijêrin. Berî ku peymanekê girê bidin, pêşî dabînkerên cuda bidin ber hev.",
+        "Dema peymana we dest pê dike, hûn pir caran hejmarên sayacan (meterstanden) didin dabînker. Hûn wan li ser sayacên elektrîk, gaz û avê dixwînin.",
+        "Elektrîk an gaz qut bûye, an bêhna gazê tê? Wê demê telefonî hejmara belaş a qutbûnê 0800 - 9009 bikin. Înterneta we naxebite? Wê demê telefonî dabînkerê înternetê bikin.",
+        "Tiştek li malê xera dibe? Tamîrê di wextê xwe de amade bikin. Di xaniyekî kirê de hûn tamîrên mezin ji xwediyê xanî re ragihînin; tamîrên biçûk hûn bi xwe dikin."
+      ],
+      "remember": "Enerjî, av û înterneta xwe bi xwe amade bikin. Di qutbûna elektrîk an gazê de, an heke bêhna gazê tê, belaş telefonî 0800 - 9009 bikin.",
+      "quiz": [
+        {
+          "id": "wonen-4-1",
+          "prompt": "Hûn xaniyekî nû distînin. Kî girêdana enerjî û înternetê amade dike?",
+          "options": [
+            "Şaredarî her tim vê dike.",
+            "Hûn bi xwe vê dikin.",
+            "Cîranên we vê dikin."
+          ],
+          "explanation": "Hûn bi xwe berpirsiyarê girêdana enerjî, av û înternetê ne."
+        },
+        {
+          "id": "wonen-4-2",
+          "prompt": "Di kolana we de elektrîk qut bûye. Hûn telefonî kîjan hejmarê dikin?",
+          "options": [
+            "112.",
+            "Hejmara şaredariyê.",
+            "Hejmara qutbûnê 0800 - 9009."
+          ],
+          "explanation": "Ji bo qutbûna elektrîk an gazê hûn telefonî Hejmara Neteweyî ya Qutbûnê ya belaş 0800 - 9009 dikin."
+        },
+        {
+          "id": "wonen-4-3",
+          "prompt": "Peymana weya nû ya enerjiyê dest pê dike. Hûn pir caran çi didin dabînker?",
+          "options": [
+            "Hejmarên sayacên xwe.",
+            "Bordroya meaşê xwe.",
+            "Dîplomaya xwe."
+          ],
+          "explanation": "Hûn hejmarên sayacan dixwînin û didin dabînker."
+        },
+        {
+          "id": "wonen-4-4",
+          "prompt": "Hûn çawa dabînkerê enerjiyê hildibijêrin?",
+          "options": [
+            "Şaredarî ji bo we hildibijêre.",
+            "Hûn her tim firoşkarê ku li derî dixe digirin.",
+            "Hûn pêşî dabînker û peymanên cuda didin ber hev."
+          ],
+          "explanation": "Aqilmendî ye ku berî girêdana peymanê dabînker û peymanên enerjiyê bidin ber hev."
+        },
+        {
+          "id": "wonen-4-5",
+          "prompt": "Li malê bêhna gazê tê. Hûn çi dikin?",
+          "options": [
+            "Hûn telefonî hejmara qutbûnê 0800 - 9009 dikin.",
+            "Hûn radizên û sibê lê dinêrin.",
+            "Hûn li bendê dimînin heta xwediyê xanî rojekê bê."
+          ],
+          "explanation": "Bêhna gazê tê? Wê demê yekser telefonî hejmara belaş a qutbûnê 0800 - 9009 bikin."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Fatûreya enerjiyê û teserûf",
+      "situation": "Ana di dawiya salê de fatûreya dabînkerê xwe yê enerjiyê distîne. Divê ew gelek pere zêde bide.",
+      "body": [
+        "Enerjî û av bi pere ne, û biha dikarin biguherin, carinan pir. Li ser fatûreya enerjiyê hûn dibînin we çiqas bikar aniye û ew çiqas e: lêçûnên sabit, lêçûnên bikaranînê û bac.",
+        "Hûn her meh mîqdareke sabit didin: pereya mehane (termijnbedrag). Hûn ji ya ku difikirîn zêdetir bikar tînin, an biha bilind dibe? Wê demê pereya mehane di wextê xwe de zêde bikin. Bi vî awayî di dawiya salê de ne lazim e ku hûn ji nişka ve gelek pere zêde bidin.",
+        "Peymanên bi tarîfeya sabit û bi tarîfeya guherbar hene. Bi tarîfeya sabit biha heta dawiya peymanê wek xwe dimîne. Bi tarîfeya guherbar dabînker dikare bihayê bilind an nizm bike. Dema peymanan jî cuda ye. Hûn peymaneke sabit zûtir diqedînin? Wê demê hûn pir caran berdêla betalkirinê (opzegvergoeding) didin.",
+        "Teserûf ji bo jîngehê û ji bo cizdanê we baş e. Wek mînak germkirinê bi roj li 19 pileyan û bi şev li 15 pileyan deynin. Ji 5 deqîqeyan dirêjtir xwe neşon û cilên xwe di germahiyeke nizmtir de bişon."
+      ],
+      "remember": "Pereya mehane di wextê xwe de biguherînin û enerjiyê teserûf bikin: ev rê li fatûreyeke bilind digire.",
+      "quiz": [
+        {
+          "id": "wonen-5-1",
+          "prompt": "Divê Ana di dawiya salê de gelek pere zêde bide. Wê çawa dikaribû rê li vê bigire?",
+          "options": [
+            "Bi nedayîna hejmarên sayacan.",
+            "Bi zêdekirina pereya mehane di wextê xwe de.",
+            "Bi venekirina fatûreyê."
+          ],
+          "explanation": "Hûn zêdetir bikar tînin an biha bilind dibe? Pereya mehane di wextê xwe de zêde bikin. Wê demê paşê ne lazim e ku ji nişka ve gelek pere zêde bidin."
+        },
+        {
+          "id": "wonen-5-2",
+          "prompt": "Ferqa tarîfeya sabit û guherbar çi ye?",
+          "options": [
+            "Bi tarîfeya sabit biha wek xwe dimîne; bi tarîfeya guherbar dikare biguhere.",
+            "Tarîfeya sabit her tim belaş e.",
+            "Ferq tune."
+          ],
+          "explanation": "Bi tarîfeya sabit biha heta dawiya peymanê naguhere. Bi tarîfeya guherbar dabînker dikare bihayê biguherîne."
+        },
+        {
+          "id": "wonen-5-3",
+          "prompt": "Kîjan şîret ji bo teserûfa enerjiyê alîkar e?",
+          "options": [
+            "Di zivistanê de tevahiya rojê pencereyan vekirî hiştin.",
+            "Dirêjtir xwe şûştin.",
+            "Bi şev germkirinê nizmtir kirin."
+          ],
+          "explanation": "Bi şev germkirinê nizmtir bikin, wek mînak 15 pile. Ev enerjî û pere teserûf dike."
+        },
+        {
+          "id": "wonen-5-4",
+          "prompt": "Çima teserûfa enerjî û avê baş e?",
+          "options": [
+            "Ji ber ku xwediyê xanî ferz dike.",
+            "Ji ber ku wê demê enerjî belaş dibe.",
+            "Ji bo jîngehê baştir e û fatûreya we kêm dibe."
+          ],
+          "explanation": "Bikaranîna bi teserûf a enerjî û avê ji bo jîngehê baştir e û fatûreya we nizm dihêle."
+        },
+        {
+          "id": "wonen-5-5",
+          "prompt": "Li ser fatûreya enerjiyê hûn çi dibînin?",
+          "options": [
+            "Bikaranîna we û ew çiqas e.",
+            "Kirêya we.",
+            "Sîgorteya tenduristiyê ya we."
+          ],
+          "explanation": "Li ser fatûreya enerjiyê bikaranîna we û lêçûn hene: lêçûnên sabit, lêçûnên bikaranînê û bac."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Cudakirina zibilê",
+      "situation": "Yusuf şûşeyeke vala ya mirebayê, rojnameyên kevn û qalikên sebzeyan hene. Ew nizane her tişt divê bikeve kîjan qutiyê.",
+      "body": [
+        "Li Holandayê em zibilê xwe ji hev cuda dikin. Kaxez, cam, plastîk û pîl bi piranî dikarin dîsa bên bikaranîn. Ev madeyên xav, enerjî û pere teserûf dike. Bi vî awayî ji bo jîngehê baştir e.",
+        "Qutî an tûrikên cuda hene: ji bo zibilê sebze, fêkî û baxçe (gft), wek qalik û tilpê qehweyê; ji bo kaxez û karton; ji bo cam; û li gelek şaredariyan ji bo pakêtên plastîk û metal û qutiyên vexwarinê (pmd). Ya ku dimîne, zibilê mayî (restafval) ye.",
+        "Rêzik ji şaredariyekê bo şaredariyekê cuda ne. Şaredariya we dibêje kîjan qutî ji bo çi ye û zibil kengê tê hilgirtin. Carinan hûn bi xwe wî dibin konteynereke nêzîk.",
+        "Cîhazên xera hûn naavêjin nav zibilê mayî. Cîhazên biçûk hûn dikarin bavêjin qutiyeke li firotgehan an firotgehên avahiyê. Cilên ku êdî li xwe nakin, hûn didin qutiyeke tekstîlê an firotgeheke destê duyem (kringloopwinkel)."
+      ],
+      "remember": "Zibilê xwe li gorî rêzikên şaredariya xwe cuda bikin: bi vî awayî gelek tişt dikare dîsa bê bikaranîn.",
+      "quiz": [
+        {
+          "id": "wonen-6-1",
+          "prompt": "Çima em zibil cuda dikin?",
+          "options": [
+            "Da ku madde dîsa bên bikaranîn.",
+            "Da ku hûn kirêya kêmtir bidin.",
+            "Ji ber ku wê demê zibil kêmtir bêhn dike."
+          ],
+          "explanation": "Zibilê cudakirî bi piranî dikare dîsa bê bikaranîn. Ev madeyên xav, enerjî û pere teserûf dike."
+        },
+        {
+          "id": "wonen-6-2",
+          "prompt": "Qalikên sêvê û tilpê qehweyê hûn davêjin ku?",
+          "options": ["Nav camê.", "Nav zibilê gft.", "Nav kaxezê."],
+          "explanation": "Qalik, tilpê qehweyê û zibilê din ê sebze, fêkî û baxçe dikevin nav gft."
+        },
+        {
+          "id": "wonen-6-3",
+          "prompt": "Kî rêzikên zibilê li cihê we yê rûniştinê diyar dike?",
+          "options": ["Supermarket.", "Kardêrê we.", "Şaredarî."],
+          "explanation": "Rêzikên berhevkirin û cudakirina zibilê herêmî ne: şaredariya we wan diyar dike."
+        },
+        {
+          "id": "wonen-6-4",
+          "prompt": "Tosterê we yê kevn xera bûye. Hûn çi pê dikin?",
+          "options": [
+            "Hûn wî davêjin qutiya gft.",
+            "Hûn wî radestî cihekî dikin, wek qutiyeke li firotgehekê.",
+            "Hûn wî li kolanê li tenişta konteynerê datînin."
+          ],
+          "explanation": "Cîhazên xera nakevin nav zibilê asayî. Cîhazên biçûk hûn radest dikin, wek mînak li qutiyên li firotgehan."
+        },
+        {
+          "id": "wonen-6-5",
+          "prompt": "pmd çi ye?",
+          "options": [
+            "Pakêtên plastîk û metal û qutiyên vexwarinê.",
+            "Kaxez, şîr û qutî.",
+            "Zibilê baxçe."
+          ],
+          "explanation": "Pmd tê wateya pakêtên plastîk û metal û qutiyên vexwarinê. Li gelek şaredariyan hûn wan bi hev re radest dikin."
+        }
+      ]
+    }
+  ]
+}

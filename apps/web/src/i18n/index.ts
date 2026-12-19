@@ -45,7 +45,7 @@ export const intlLocale = (locale: string) => INTL[locale] ?? locale;
 /** The value of a lang attribute for a locale code. */
 export const htmlLang = (locale: string) => (locale === "fa-af" ? "fa-AF" : locale);
 
-export const RTL = new Set(["ar", "fa-af", "ur", "fa"]);
+export const RTL = new Set(["ar", "fa-af", "ckb", "ur", "fa"]);
 export const dirOf = (locale: string) => (RTL.has(locale) ? "rtl" : "ltr");
 
 /**

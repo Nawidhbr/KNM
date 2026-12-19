@@ -1,0 +1,295 @@
+{
+  "unit": "werk",
+  "title": "Kar",
+  "lead": "Roja weya yekem a kar, ragihandina nexweşiyê, hevpeyvîneke karê û xwestina betlaneyê.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Roja weya yekem a kar",
+      "goal": "Hûn dikarin xwe bi hevkarên xwe bidin nasîn û bipirsin tiştek çawa dixebite.",
+      "speakers": ["Berpirsiyar", "Dawit"],
+      "words": [
+        "hevkar",
+        "berpirsiyar, serok",
+        "navber (pauze)",
+        "xwaringeh (kantine)",
+        "bernameya kar (rooster)",
+        "ravekirin",
+        "cilên kar",
+        "dest pê kirin"
+      ],
+      "dialogue": [
+        "Rojbaş, Dawit. Bi xêr hatî! Ez Karin im, berpirsiyara te.",
+        "Rojbaş. Kêfxweş im ku li vir dest pê dikim.",
+        "Ev hevkarên te ne, Mark û Sanne. Ew ê îro her tiştî ji te re rave bikin.",
+        "Silav, ez Dawit im. Bi nasîna we kêfxweş im.",
+        "Navber saet diwanzdeh e, li xwaringehê. Cilên te yên kar di dolaba te de ne.",
+        "Ez dikarim bernameya xwe ya kar li ku bibînim?",
+        "Di sepanê de. Mark ê niha nîşanî te bide.",
+        "Û heke ez tiştekî fêm nekim?",
+        "Wê demê bi hêsanî bipirse. Em vê baş dibînin."
+      ],
+      "phrases": [
+        "Ez hevkarê nû me.",
+        "Tu dikarî nîşan bidî ev çawa dixebite?",
+        "Navber saet çend e?",
+        "Tu dikarî carekê din rave bikî?"
+      ],
+      "tip": "Li gelek cihên kar ên Holandayê hevkar ji hev re 'je' û 'jij' (tu) dibêjin, ji serok re jî. Pirsîn tê qîmetdan: ew nîşan dide ku hûn dixwazin karan rast bikin. Di wextê xwe de bin. Peymana xwe ya kar baş bixwînin û biparêzin.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-1-1",
+          "prompt": "Hûn li şîrketeke nû dest pê dikin. Hûn ji hevkarên xwe re çi dibêjin?",
+          "options": [
+            "Hallo, ik ben de nieuwe collega. (Silav, ez hevkarê nû me.)",
+            "Hallo, ik ben de baas. (Silav, ez serok im.)",
+            "Hallo, ik ga naar huis. (Silav, ez diçim malê.)"
+          ],
+          "explanation": "Hûn xwe wek hevkarê nû didin nasîn."
+        },
+        {
+          "id": "wegwijs-werk-1-2",
+          "prompt": "Hûn ravekirinê baş fêm nakin. Hûn çi dikin?",
+          "options": [
+            "Hûn dipirsin: 'Tu dikarî carekê din rave bikî?'",
+            "Tiştekî nabêjin û hêvî dikin ku baş biçe.",
+            "Diçin malê."
+          ],
+          "explanation": "Pirsîn baş e. Hevkarên we bi kêfxweşî alîkar in."
+        },
+        {
+          "id": "wegwijs-werk-1-3",
+          "prompt": "Rooster çi ye?",
+          "options": [
+            "Lîsteyek bi roj û demên ku hûn dixebitin.",
+            "Xwaringeh.",
+            "Cilên we yên kar."
+          ],
+          "explanation": "Bernameya kar nîşan dide kengê divê hûn bixebitin."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ragihandina nexweşiyê",
+      "goal": "Hûn dikarin telefonî kar bikin û bêjin ku hûn nexweş in.",
+      "speakers": ["Berpirsiyar", "Parisa"],
+      "words": [
+        "nexweş",
+        "nexweşî ragihandin",
+        "başbûn ragihandin",
+        "ta",
+        "nobet (dienst)",
+        "bijîşkê şîrketê",
+        "şîfa",
+        "di wextê xwe de"
+      ],
+      "dialogue": [
+        "Karin e.",
+        "Rojbaş, Parisa me. Ez nexweş im. Ez îro nikarim werim kar.",
+        "Çi mixabin. Tu dizanî ev ê çiqas bidome?",
+        "Na, hîn nizanim. Taya min heye.",
+        "Baş e. Ez ê ji bo nobeta te li kesekî bigerim. Tu sibê telefon dikî ka tu çawa yî?",
+        "Erê, ez ê bikim.",
+        "Şîfa, Parisa!",
+        "Spas. Heta sibê."
+      ],
+      "phrases": [
+        "Ez nexweş im. Ez îro nikarim werim.",
+        "Ez hîn nizanim ev ê çiqas bidome.",
+        "Ez ê sibê dîsa telefon bikim.",
+        "Ez dîsa baş im."
+      ],
+      "tip": "Nexweş in? Zûtirîn telefonî kardêrê xwe bikin, berî ku nobeta we dest pê bike. Peyamek pir caran ne bes e: rêzikên şîrketa xwe kontrol bikin. Ne lazim e ku hûn bêjin kîjan nexweşî we heye. Heke hûn demeke dirêj nexweş bin, hûn bi bijîşkê şîrketê (bedrijfsarts) re diaxivin. Dîsa baş in? Wê demê başbûna xwe ragihînin.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-2-1",
+          "prompt": "Hûn nexweş in û nobeta we saet neh dest pê dike. Hûn kengê telefon dikin?",
+          "options": [
+            "Zûtirîn, berî saet nehan.",
+            "Saet diwanzdeh.",
+            "Roja din."
+          ],
+          "explanation": "Berî ku nobeta we dest pê bike nexweşiya xwe ragihînin. Wê demê kardêrê we dikare kesekî din bibîne."
+        },
+        {
+          "id": "wegwijs-werk-2-2",
+          "prompt": "Divê hûn bêjin kîjan nexweşî we heye?",
+          "options": [
+            "Na, ne lazim e.",
+            "Erê, her tim.",
+            "Erê, û divê hûn wêneyekê bişînin."
+          ],
+          "explanation": "Hûn dibêjin ku hûn nexweş in û bi texmînî çiqas dê bidome. Ne lazim e bêjin çi we heye."
+        },
+        {
+          "id": "wegwijs-werk-2-3",
+          "prompt": "'Beterschap!' Hûn kengê vê dibêjin?",
+          "options": [
+            "Ji kesekî nexweş re.",
+            "Di rojbûnê de.",
+            "Dema kesek karekî nû distîne."
+          ],
+          "explanation": "Beterschap tê wateya: hêvî dikim zû baş bibî."
+        },
+        {
+          "id": "wegwijs-werk-2-4",
+          "prompt": "Hûn dîsa saxlem in. Hûn çi dikin?",
+          "options": [
+            "Hûn başbûna xwe li kar radigihînin.",
+            "Li malê dimînin heta kesek telefon bike.",
+            "Tiştekî nabêjin û hefteyek şûnde tên."
+          ],
+          "explanation": "Dema hûn baş dibin, hûn başbûna xwe radigihînin û vedigerin kar."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Hevpeyvîneke karê",
+      "goal": "Hûn dikarin bêjin hûn çi dikarin û we berê çi kiriye, û bi xwe pirsekê bikin.",
+      "speakers": ["Kardêr", "Hassan"],
+      "words": [
+        "serlêdan kirin",
+        "hevpeyvîn, axaftin",
+        "ezmûn",
+        "perwerde",
+        "CV",
+        "cihê karê vala",
+        "saet di hefteyê de",
+        "meaş"
+      ],
+      "dialogue": [
+        "Bi xêr hatî, Hassan. Hinekî li ser xwe bibêje.",
+        "Ez Hassan im. Du sal in li Holandayê dijîm. Li Sûriyeyê ez wek necar dixebitîm.",
+        "Çend sal ezmûna te heye?",
+        "Heşt sal. Min dolab, derî û pencere çêdikirin.",
+        "Baş e. Çima tu dixwazî li vir bixebitî?",
+        "Ez hez dikim bi darê re bixebitim. Û ez dixwazim li kar holendiya xwe baştir bikim.",
+        "Pirsên te bi xwe hene?",
+        "Erê. Kar di hefteyê de çend saet e? Û ez kengê dikarim dest pê bikim?",
+        "Hefteyê çar roj. Ez ê înê telefonî te bikim ka tu kar distînî an na."
+      ],
+      "phrases": [
+        "Ezmûna min a … salan wek … heye.",
+        "Ez dikarim baş …",
+        "Kar di hefteyê de çend saet e?",
+        "Ez ê kengê bibihîzim ka ez kar distînim?"
+      ],
+      "tip": "Di wextê xwe de bin û CV-ya xwe bi xwe re bînin. Destê hev bigirin û li çavên kesê din binêrin. Bi dilsozî bêjin hûn çi dikarin; ezmûna ji welatê we jî tê hesibandin. Bi xwe pirsekê bikin: ev nîşan dide ku hûn eleqedar in. Alîkariya serlêdanê li şaredarî, UWV an cem dilxwazekî heye.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-3-1",
+          "prompt": "'Hinekî li ser xwe bibêje.' Hûn çi dibêjin?",
+          "options": [
+            "Navê xwe, we berê çi kiriye û hûn çi dikarin.",
+            "Tenê navnîşana xwe.",
+            "Hûn çiqas pere dixwazin."
+          ],
+          "explanation": "Bi kurtî bêjin hûn kî ne, kîjan ezmûna we heye û hûn di çi de baş in."
+        },
+        {
+          "id": "wegwijs-werk-3-2",
+          "prompt": "Gelo ezmûna karê ji welatê we tê hesibandin?",
+          "options": [
+            "Erê, li ser biaxivin.",
+            "Na, qet.",
+            "Tenê heke dîplomayeke we ya holendî hebe."
+          ],
+          "explanation": "Ezmûna ji welatê we nîşan dide hûn çi dikarin. Li ser biaxivin."
+        },
+        {
+          "id": "wegwijs-werk-3-3",
+          "prompt": "'Pirsên te bi xwe hene?' Bersiveke baş çi ye?",
+          "options": [
+            "Hoeveel uur per week is de baan? (Kar di hefteyê de çend saet e?)",
+            "Nee, ik wil naar huis. (Na, ez dixwazim biçim malê.)",
+            "Waarom vraagt u dat? (Hûn çima vê dipirsin?)"
+          ],
+          "explanation": "Pirsek li ser kar nîşan dide ku hûn eleqedar in."
+        },
+        {
+          "id": "wegwijs-werk-3-4",
+          "prompt": "Hûn çi dibin hevpeyvîneke karê?",
+          "options": [
+            "CV-ya xwe.",
+            "Peymana xwe ya kirê.",
+            "Karta xwe ya sîgorteya tenduristiyê."
+          ],
+          "explanation": "Di CV-ya we de perwerde û ezmûna karê we hene."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Xwestina betlaneyê",
+      "goal": "Hûn dikarin bipirsin gelo hûn dikarin rojekê betlane bin an nobeta xwe biguherînin.",
+      "speakers": ["Berpirsiyar", "Amina"],
+      "words": [
+        "betlane (vrij)",
+        "roja betlaneyê",
+        "tetîl",
+        "rojên tetîlê",
+        "xwestin (aanvragen)",
+        "guhertin (ruilen)",
+        "cejn",
+        "pejirandin"
+      ],
+      "dialogue": [
+        "Karin, demeke te heye? Ez dixwazim tiştekî bipirsim.",
+        "Bê guman. Bêje.",
+        "Meha bê Cejna Remezanê ye. Ez dikarim wê rojê betlane bim?",
+        "Ew kîjan dîrok e?",
+        "Ev bi hîvê ve girêdayî ye. Ez çend roj berê bi teqez dizanim. Ez dixwazim ji bo wê rojeke tetîlê bigirim.",
+        "Dibe, lê wê rojê jixwe kêm kes dixebitin. Tu dikarî nobeta xwe bi hevkarekî re biguherînî?",
+        "Ez ê ji Sanne bipirsim. Ew hefteya bê rojekê betlane dixwaze.",
+        "Ramaneke baş e. Wê demê di sepanê de jî bixwaze, ez ê bipejirînim."
+      ],
+      "phrases": [
+        "Demeke te heye?",
+        "Ez dikarim di … de betlane bim?",
+        "Ez dixwazim rojeke tetîlê bigirim.",
+        "Tu dixwazî bi min re biguherînî?"
+      ],
+      "tip": "Betlaneyê zû bixwazin, çêtir e çend hefte berê. Mafê we yê rojên tetîlê heye; peyman an cao ya we dibêje çend. Hûn ji bo cejneke olî betlane dixwazin? Di wextê xwe de bixwazin. Kardêrê we hewl dide hesabê vê bike, lê dikare na bêje heke kar bi rastî nikaribe bisekine.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-4-1",
+          "prompt": "Hûn naxwazin di 20ê Adarê de bixebitin. Hûn çi dipirsin?",
+          "options": [
+            "Mag ik op 20 maart vrij? (Ez dikarim di 20ê Adarê de betlane bim?)",
+            "Mag ik op 20 maart werken? (Ez dikarim di 20ê Adarê de bixebitim?)",
+            "Waar is 20 maart? (20ê Adarê li ku ye?)"
+          ],
+          "explanation": "Vrij zijn tê wateya nexebitîn."
+        },
+        {
+          "id": "wegwijs-werk-4-2",
+          "prompt": "Kengê çêtir e hûn betlaneyê bixwazin?",
+          "options": ["Çend hefte berê.", "Di heman rojê de.", "Paşê."],
+          "explanation": "Di wextê xwe de bixwazin. Wê demê kardêrê we hîn dikare bernameyê biguherîne."
+        },
+        {
+          "id": "wegwijs-werk-4-3",
+          "prompt": "'Kun je je dienst ruilen?' Ev tê çi wateyê?",
+          "options": [
+            "Hevkarek nobeta we dike û hûn yek ji yên wî dikin.",
+            "Hûn dev ji kar berdidin.",
+            "Hûn meaşê bilindtir distînin."
+          ],
+          "explanation": "Ruilen: hûn nobetan diguherînin, da ku hîn têra kesan bixebitin."
+        },
+        {
+          "id": "wegwijs-werk-4-4",
+          "prompt": "Li ku nivîsandî ye ka çend rojên tetîlê we hene?",
+          "options": [
+            "Di peymana kar an cao de.",
+            "Li ser karta bankê ya we.",
+            "Di nameya bijîşkê malbatê de."
+          ],
+          "explanation": "Peyman an cao ya we dibêje çend rojên tetîlê we hene."
+        }
+      ]
+    }
+  ]
+}

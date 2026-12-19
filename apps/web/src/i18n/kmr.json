@@ -1,0 +1,647 @@
+{
+  "meta": {
+    "tagline": "Ji bo îmtîhana KNM ders bi ders bimeşqînin",
+    "homeDescription": "Xwe ji bo îmtîhana entegrasyonê ya KNM amade bikin: dersên kurt ji bo her mijarê bi ceribandinan, bingeheke zanînê li ser Holandayê û dubarekirin. Bi zimanekî hêsan.",
+    "titleSuffix": "Meşqa KNM"
+  },
+  "nav": {
+    "main": "Menûya sereke",
+    "home": "Destpêk",
+    "study": "Fêrbûn",
+    "studyShort": "Fêrbûn",
+    "topics": "Bingeha zanînê",
+    "news": "Çi diguhere",
+    "newsShort": "Nûçe",
+    "about": "Derbarê me",
+    "practice": "Dubarekirin",
+    "glossary": "Peyv",
+    "themes": "Mijar",
+    "contact": "Têkilî",
+    "privacy": "Nepenî",
+    "exam": "Îmtîhana meşqê",
+    "wegwijs": "Wegwijs"
+  },
+  "header": {
+    "search": "Lêgerîn",
+    "settings": "Mîheng",
+    "darkTheme": "Rûkara tarî",
+    "install": "Wek sepan saz bike",
+    "installIos": "Di Safariyê de pêl Parvekirinê bikin û 'Add to Home Screen' hilbijêrin.",
+    "installOther": "Di menûya geroka xwe de 'Install app' an 'Add to home screen' hilbijêrin.",
+    "language": "Ziman",
+    "inPreparation": "Di amadekirinê de",
+    "langNote": "Hemû ravekirin pêşnûme ne heta ku mamosteyekî jêhatî wan kontrol bike. Li cihê ku werger hîn tune, hûn holendiyê dibînin."
+  },
+  "footer": {
+    "draft": "Ev malper di pêşxistinê de ye. Hemû ders û rûpel pêşnûme ne ku hîn divê ji aliyê mamosteyekî jêhatî ve bên kontrolkirin. Malper ne girêdayî DUO an dewletê ye.",
+    "privacy": "Nepenî",
+    "terms": "Merc",
+    "accessibility": "Gihîştinbarî"
+  },
+  "search": {
+    "placeholder": "Li mijarek, dersek an peyvekê bigerin",
+    "close": "Bigire",
+    "hint": "Binivîsin da ku di ders, bingeha zanînê û peyvan de bigerin.",
+    "none": "Tiştek nehat dîtin. Peyveke din biceribînin.",
+    "results": "Encamên lêgerînê"
+  },
+  "home": {
+    "kicker": "Zanîna Civaka Holandayê",
+    "title": "Ders bi ders di îmtîhana KNM de derbas bibin",
+    "lead": "Dersên kurt bi zimanekî hêsan li ser kar, xanî, lênêrîna tenduristiyê, dezgeh û dewleta hiqûqê. Piştî her dersê ceribandineke kurt: bi du stêrkan dersa din vedibe.",
+    "start": "Dest bi fêrbûnê bikin",
+    "continueTo": "Bidomînin bi: {name}",
+    "searchLabel": "Di ders û bingeha zanînê de bigerin",
+    "themesTitle": "Heşt mijarên îmtîhanê",
+    "themesLead": "Îmtîhan heşt mijaran digire. Ji ku bixwazin dest pê bikin; di her mijarê de ders yek bi yek vedibin.",
+    "topicsTitle": "Bingeha zanînê",
+    "topicsLead": "Mijarên îmtîhanê, bi aramî hatine ravekirin.",
+    "allTopics": "Hemû mijar",
+    "newsTitle": "Çi diguhere",
+    "allNews": "Hemû guhertin",
+    "examTitle": "Îmtîhana KNM çawa dixebite?",
+    "examLead": "45 deqîqe li ser komputerê li DUO, pirsên bi bijartin û wêneyan, bi holendiya hêsan.",
+    "examCta": "Bixwînin îmtîhan çawa dixebite",
+    "steps": [
+      "Mijarekê hilbijêrin",
+      "Dersekê kurt bixwînin",
+      "Ceribandinê bikin: bi du stêrkan dersa din vedibe",
+      "Şaşiyên xwe dubare bikin û îmtîhaneke meşqê bikin"
+    ],
+    "stepsTitle": "Çawa dixebite"
+  },
+  "study": {
+    "title": "Fêrbûn",
+    "description": "Ji bo îmtîhana KNM li gorî mijaran bimeşqînin: dersên kurt bi ceribandineke pênc pirsan. Bi du stêrkan dersa din vedibe.",
+    "lead": "Mijarekê hilbijêrin. Di her mijarê de ders yek bi yek vedibin: di ceribandinê de herî kêm du stêrkan (7 ji 10) bistînin û dersa din vedibe.",
+    "themeLabel": "Mijar {n}",
+    "lessons": "{n} ders",
+    "soon": "Di amadekirinê de",
+    "soonLong": "Ev mijar zû tê. Di vê navberê de bingeha zanînê bixwînin.",
+    "progress": "{n} ji {m} derbas bûn",
+    "start": "Bi dersa 1ê dest pê bikin",
+    "continue": "Bi dersa {n} bidomînin",
+    "allDone": "Hemû ders derbas bûn",
+    "practiceCta": "Tiştên ku we derbas kirine dubare bikin",
+    "lessonsTitle": "Ders",
+    "eindtermenTitle": "Îmtîhan çi dipirse",
+    "eindtermenLead": "Ev mijar armancên dawî yên îmtîhana KNM dişopîne (Staatscourant 2024, 15802). Her pirsek girêdayî armancekê ye.",
+    "themeSeoTitle": "KNM {theme}: ders û pirsên meşqê",
+    "lessonSeoTitle": "{lesson} – KNM {theme}"
+  },
+  "lesson": {
+    "of": "Dersa {n} ji {m}",
+    "situation": "Rewş",
+    "theLesson": "Ders",
+    "remember": "Ji bîr nekin",
+    "sources": "Çavkanî",
+    "eindtermen": "Armancên dawî",
+    "next": "Dersa din:",
+    "continue": "Bidomînin",
+    "themeDone": "We hemû dersên {theme} derbas kirin.",
+    "backToTheme": "Vegerin {theme}",
+    "toThemes": "Bo mijaran",
+    "quizIntro": "Pênc pirs li ser vê dersê. Bi 7 ji 10 (du stêrk) dersa din vedibe.",
+    "quizPassed": "Derbas bû! Dersa din vekirî ye.",
+    "quizFailed": "Hîn derbas nebû. Dersê dîsa bixwînin û carekê din biceribînin.",
+    "themeDoneQuiz": "Derbas bû! We hemû dersên vê mijarê derbas kirin.",
+    "translated": ""
+  },
+  "lock": {
+    "title": "Hîn ne vekirî ye",
+    "lessonBody": "Ev ders vedibe dema ku we {name} bi herî kêm du stêrkan derbas kir.",
+    "page": "Ev ders vedibe dema ku we dersa berî wê bi herî kêm du stêrkan derbas kir.",
+    "cta": "Bo dersa {name}"
+  },
+  "quiz": {
+    "title": "Ceribandin",
+    "intro": "{n} pirs. Bi du stêrkan dersa din vedibe.",
+    "score": "{score} ji 10",
+    "passed": "Derbas bû!",
+    "failed": "Hîn derbas nebû. Dîsa biceribînin.",
+    "best": "Encama we ya herî baş: {score} ji 10",
+    "starsLabel": "{n} ji 3 stêrkan",
+    "again": "Dîsa"
+  },
+  "practice": {
+    "title": "Dubarekirin",
+    "description": "Dersên ku we derbas kirine dubare bikin: dersan hilbijêrin, pirs û bersivan tevlihev bikin û ceribandineke dubarekirinê bikin.",
+    "lead": "Dubarekirin awayê herî baş e ku tişt di bîra we de bimînin. Li vir hûn tenê dersên ku we jixwe derbas kirine dubare dikin.",
+    "howTitle": "Çawa dixebite",
+    "how": [
+      "Yek an çend dersên ku we derbas kirine hilbijêrin.",
+      "Pirs û bersiv tên tevlihevkirin.",
+      "Ceribandinê bikin û encama xwe bibînin."
+    ],
+    "emptyTitle": "Hîn tiştek ji bo dubarekirinê tune",
+    "emptyBody": "Pêşî dersekê bi herî kêm du stêrkan derbas bikin. Paşê hûn dikarin wê li vir dubare bikin.",
+    "emptyCta": "Bo mijaran",
+    "count": "{n} pirs",
+    "none": "Yek an çend dersan hilbijêrin.",
+    "chosen": "{n} hatin hilbijartin",
+    "right": "Rast e!",
+    "wrong": "Ne rast e.",
+    "passedOf": "{n} ji {m} derbas bûn",
+    "notYet": "{n} hîn derbas nebûne",
+    "selectAll": "Hemûyan hilbijêrin",
+    "selectBook": "Tevahiya mijarê hilbijêrin",
+    "start": "Dest bi dubarekirinê bikin",
+    "options": "Vebijark",
+    "shuffleQuestions": "Pirsan tevlihev bike",
+    "shuffleAnswers": "Bersivan tevlihev bike",
+    "toBook": "Bo {book}",
+    "reshuffle": "Dîsa tevlihev bike",
+    "choose": "Dersên din hilbijêrin",
+    "question": "Pirs {n}",
+    "yourPath": "",
+    "otherPaths": "",
+    "smartTitle": "Dubarekirina jîr",
+    "smartDue": "{n} pirsên ku we berê şaş bersiv dan, ji bo dubarekirinê amade ne.",
+    "smartOne": "1 pirsa ku we berê şaş bersiv da, ji bo dubarekirinê amade ye.",
+    "smartLater": "Niha tiştek ji bo dubarekirinê tune. Dubarekirina we ya din: {date}.",
+    "smartHow": "Pirseke ku hûn şaş bersiv didin vedigere: yekser, paşê piştî 1, 3 û 7 rojan. Piştî çar bersivên rast hûn pê re qediyan.",
+    "smartStart": "Şaşiyên xwe dubare bikin",
+    "examCta": "Îmtîhaneke meşqê bikin",
+    "examLead": "Hûn ji bo ceribandineke bi hemû mijaran tevlihev amade ne?",
+    "transferCta": "Pêşketina xwe bibin amûreke din"
+  },
+  "term": {
+    "draft": "Pêşnûme · hîn ji aliyê mamosteyekî ve nehatiye kontrolkirin",
+    "reviewedBy": "Ji aliyê {name} ve hat kontrolkirin · {date}"
+  },
+  "topics": {
+    "title": "Bingeha zanînê",
+    "description": "Mijarên îmtîhana KNM bi zimanekî hêsan: DigiD, bijîşkê malbatê, alîkariyên dewletê, mecbûriyeta xwendinê, parlamento û hêj bêtir.",
+    "lead": "Mijarên îmtîhana KNM, bi aramî hatine ravekirin. Her rûpel armancên dawî û çavkaniyên fermî nîşan dide.",
+    "eindtermen": "Armancên dawî",
+    "checked": "Di {date} de hat kontrolkirin",
+    "sources": "Çavkanî",
+    "theme": "Mijar",
+    "study": "Vê mijarê bimeşqînin",
+    "general": "Derbarê îmtîhanê"
+  },
+  "news": {
+    "title": "Çi diguhere",
+    "description": "Guhertinên di entegrasyon û îmtîhana KNM de, her yek bi çavkaniya xwe ya fermî.",
+    "lead": "Guhertinên di rêzikên entegrasyonê û îmtîhana KNM de, her yek bi çavkaniya fermî.",
+    "readAt": "Li {site} bixwînin"
+  },
+  "glossary": {
+    "title": "Peyv",
+    "description": "Peyvên holendî yên dijwar ên îmtîhana KNM, bi kurdî hatine ravekirin.",
+    "lead": "Peyvên holendî yên dijwar ên dersan, bi ravekirineke hêsan bi kurdî. Di dersan de hûn dikarin pêl van peyvan bikin.",
+    "filter": "Li peyvekê bigerin",
+    "topicLink": "Bêtir bixwînin"
+  },
+  "gloss": {
+    "label": "Ravekirin",
+    "close": "Bigire"
+  },
+  "about": {
+    "title": "Derbarê vê malperê",
+    "description": "Ev malper çi ye, ders çawa tên çêkirin û kî li pişt e.",
+    "lead": "Ev malper alîkariya mirovan dike ku xwe ji bo îmtîhana Zanîna Civaka Holandayê (KNM) ya entegrasyonê amade bikin.",
+    "body": [
+      "Ders armancên dawî yên îmtîhana KNM dişopînin ku ji 1ê Tîrmeha 2025an ve derbas dibin (Staatscourant 2024, 15802). Her pirseke ceribandinê girêdayî armancekê ye, û her ders û rûpel çavkaniyên xwe nîşan dide.",
+      "Ders bi alîkariya zekaya çêkirî (AI) tên nivîsandin û li gorî armancên dawî û çavkaniyên fermî tên kontrolkirin. Werger û ravekirinên bi kurdî jî pêşnûme ne heta ku axêverekî kurdî wan kontrol bike. Ew wek pêşnûme dimînin heta ku mamosteyekî jêhatî yê holendî wek zimanê duyem wan kontrol bike.",
+      "Malper pirsên îmtîhanê yên rastîn bikar nayîne û ne girêdayî DUO an dewletê ye. Ji bo îmtîhana meşqê ya fermî biçin inburgeren.nl.",
+      "Şaşiyekê dibînin? Bi rûpela têkiliyê ji me re bêjin."
+    ]
+  },
+  "privacy": {
+    "title": "Nepenî",
+    "description": "Ev malper çi diparêze û çi naparêze: pêşketina we di geroka we bi xwe de dimîne.",
+    "body": [
+      "Pêşketina we (encamên we, kîjan ders vekirî ne û kîjan pirs hîn divê dubare bikin) û mîhengên we (rûkara tarî, wergera alîkar) tenê di geroka we bi xwe de (localStorage) tên parastin. Em qet wan nabînin.",
+      "Heke hûn girêdanekê çêkin da ku pêşketina xwe bibin amûreke din, pêşketina we di girêdanê bi xwe de ye (piştî nîşana #). Geroka we wê beşa navnîşanê ji servera me re naşîne.",
+      "Holendî ji tomarên li ser malpera me bi xwe tê xwendin. Zimanên din ji aliyê gerok an amûra we bi xwe ve tên xwendin; em ji bo vê tiştekî naşînin. Hin gerok ji bo dengên xwe xizmeteke serhêl a çêkerê gerokê bikar tînin.",
+      "Li ser malpera zindî em serdanan bê cookie dijmêrin (Vercel Web Analytics), û çend gavan: ceribandin an îmtîhaneke meşqê qediya (derbas bû an na), dayînek dest pê kir an qediya. Tiştek ku dikare we nas bike nayê parastin.",
+      "Heke skrîpteke li ser rûpelekê xelet biçe, raporeke kurt a şaşiyê ji servera me re tê şandin: rûpel, peyam, guhertoya malperê û navê geroka we. Tiştek li ser we.",
+      "Heke hûn sepanê bi koda QR ya cihekî (wek mînak navendeke pêşwazîkirinê) vekin, geroka we koda û navê wî cihî diparêze, da ku her tişt vekirî bimîne. Hefteyê carekê geroka we ji servera me dipirse ka lîsansa cihî hîn derbas dibe; tenê ew kod tê şandin. Em dijmêrin koda cihekî çend caran tê vekirin, bêyî tiştekî li ser we.",
+      "Heke hûn forma têkiliyê bikar bînin, peyama we bi e-nameyê ji me re tê şandin. Ew li ser malperê nayê parastin."
+    ],
+    "payments": [
+      "Heke hûn gihîştinê bikirin, hûn bi rêya Mollie didin. Mollie dayîna we pêk tîne; em tenê dibînin ka we da û kengê, û navnîşana e-nameyê ya ku hûn didin. Em wê tenê bikar tînin da ku girêdana gihîştinê û piştrastkirina kirîna we bişînin (bi rêya Resend). Em databaseke xerîdaran a xwe naparêzin: dayîn li Mollie dimîne, ku em ji bo bacê heft salan diparêzin.",
+      "Gihîştina we (kodek û dîroka dawiyê) tenê di geroka we bi xwe de (localStorage) tê parastin."
+    ]
+  },
+  "contact": {
+    "title": "Têkilî",
+    "description": "Bi me re têkilî daynin: pirsek, şaşiyek di dersekê de, an hevkarî wek dibistaneke ziman.",
+    "lead": "Hemû ders pêşnûme ne heta ku mamosteyek wan kontrol bike. Em kêfxweş in ku ji we bibihîzin.",
+    "emailLabel": "An rasterast e-nameyê bişînin",
+    "reasonsTitle": "Hûn dikarin li ser çi binivîsin?",
+    "reasons": [
+      "Pirsek li ser dersek an mijarekê",
+      "Şaşiyek di dersek, pirsek an wergerekê de (navê rûpelê bêjin)",
+      "Hevkarî wek dibistaneke ziman, şaredarî an rêxistinek"
+    ],
+    "reply": "Em her peyamê dixwînin, lê nikarin soz bidin ku zû bersiv bidin.",
+    "form": {
+      "title": "Peyamekê bişînin",
+      "name": "Nav",
+      "email": "Navnîşana e-nameyê",
+      "emailHint": "Da ku em karibin bersiva we bidin. Em wê ji bo tiştekî din bikar naynin.",
+      "topic": "Mijar",
+      "topics": {
+        "question": "Pirsek li ser dersek an mijarekê",
+        "correction": "Şaşiyek di dersek an pirsekê de",
+        "school": "Hevkarî wek dibistan an rêxistin",
+        "other": "Tiştekî din"
+      },
+      "page": "Kîjan rûpel? (ne mecbûrî)",
+      "pageHint": "Navnîşan an navê rûpelê.",
+      "message": "Peyama we",
+      "send": "Bişîne",
+      "sending": "Tê şandin…",
+      "sent": "Spas, peyama we hat şandin.",
+      "invalid": "Ji kerema xwe navê xwe, navnîşaneke e-nameyê ya derbasdar û peyamekê binivîsin.",
+      "failed": "Peyam ji vir nehat şandin. Bernameya weya e-nameyê bi peyama tijîkirî vedibe; an rasterast ji {email} re binivîsin.",
+      "note": "Peyama we ji {email} re tê şandin. Ew li ser vê malperê nayê parastin."
+    }
+  },
+  "offline": {
+    "title": "Hûn ne serhêl in",
+    "description": "Ev rûpel ji bo bikaranîna bê înternet nehatiye parastin.",
+    "body": "Ev rûpel hîn li ser amûra we nehatiye parastin. Dersên ku we jixwe vekirine dikarin bê înternet bên xwendin."
+  },
+  "notFound": {
+    "title": "Rûpel nehat dîtin",
+    "description": "Ev rûpel (êdî) tune.",
+    "body": "Ev rûpel (êdî) tune. Biçin mijaran an li tiştê ku hûn hewce ne bigerin."
+  },
+  "seo": {
+    "/": {
+      "title": "Meşqa îmtîhana KNM bi kurdî: ders û pirsên meşqê",
+      "description": "Xwe ji bo îmtîhana entegrasyonê ya KNM amade bikin: dersên kurt bi pirsên meşqê, bi holendiya hêsan û wergera kurdî, û bingeheke zanînê."
+    },
+    "/study/": {
+      "title": "Pirsên meşqê yên KNM li gorî mijaran: kar, xanî, tenduristî",
+      "description": "Ji bo îmtîhana KNM li gorî mijaran bimeşqînin: kar û dahat, xanî, tenduristî, dezgeh û hêj bêtir. Dersên kurt bi ceribandineke pênc pirsan."
+    },
+    "/practice/": {
+      "title": "Ceribandina meşqê ya KNM: pirsên xwe dubare bikin",
+      "description": "Bi pirsên KNM yên dersên ku we derbas kirine ceribandineke meşqê bikin. Mijarekê an hemûyan hilbijêrin, û bimeşqînin heta ku bawer bin."
+    },
+    "/topics/": {
+      "title": "Bingeha zanînê ya KNM: jiyana li Holandayê bi kurdî",
+      "description": "Ravekirinên hêsan li ser DigiD, bijîşkê malbatê, alîkariyên dewletê, şaredarî, kar û parlamentoyê: tiştên ku ji bo îmtîhana KNM divê bizanin."
+    },
+    "/glossary/": {
+      "title": "Lîsteya peyvan a KNM: peyvên holendî yên dijwar bi kurdî",
+      "description": "Peyvên dijwar ên îmtîhana KNM bi ravekirina kurdî: ji eigen risico heta toeslag, ji BSN heta uitkering."
+    },
+    "/news/": {
+      "title": "Entegrasyon û îmtîhana KNM: çi diguhere?",
+      "description": "Guhertinên di entegrasyon û îmtîhana KNM de, bi kurtî hatine ravekirin, her yek bi çavkaniya xwe ya fermî."
+    },
+    "/exam/": {
+      "title": "Îmtîhana meşqê ya KNM: 40 pirs di 45 deqîqeyan de",
+      "description": "Îmtîhaneke meşqê ya KNM bi pirsên hemû mijaran û demjimêreke 45 deqîqeyan bikin. Encama xwe li gorî mijaran û ravekirina şaşiyên xwe bibînin."
+    },
+    "/wegwijs/": {
+      "title": "Holendiya rojane ji bo nûhatiyan: axaftinên kurt",
+      "description": "Holendiya ku her roj hewce ne fêr bibin: telefonkirina bijîşk, pirsîna rê, şaredarî, firotgeh û dibistan. Axaftinên kurt bi peyv û ceribandinê."
+    },
+    "/organisations/": {
+      "title": "KNM û holendî ji bo nûhatiyan: ji bo COA û şaredariyan",
+      "description": "Sepaneke belaş ji bo nûhatiyan: meşqa îmtîhana KNM û holendiya rojane, bi axaftinên ji bo meşqa hevbeş. Ji bo COA, şaredarî û dibistanên ziman."
+    }
+  },
+  "buy": {
+    "title": "Gihîştina hemû mijaran",
+    "description": "Hemû mijarên îmtîhana KNM bi €{price} ji bo salekê tevahî bimeşqînin. Yek dayîn, bê abonetî.",
+    "lead": "Mijara 1 û bingeha zanînê belaş in. Bi €{price} hûn hemû mijarên din salekê dimeşqînin, bi ders, ceribandin û dubarekirinê.",
+    "points": [
+      "Hemû mijarên îmtîhana KNM, bi dersên kurt û pirsên meşqê",
+      "Dubarekirina jîr a şaşiyên we, û îmtîhaneke meşqê bi hemû mijaran",
+      "Salekê gihîştin, li ser telefon an komputereke din jî",
+      "Yek dayîn, bê abonetî"
+    ],
+    "priceLine": "Yek dayîn, bi BTW",
+    "email": "Navnîşana weya e-nameyê",
+    "emailHint": "Em girêdana gihîştina we dişînin vir.",
+    "consent": "Ez mercan qebûl dikim û gihîştinê yekser dixwazim. Bi vê mafê min ê vekişînê yê 14 rojan diqede.",
+    "termsLink": "Mercan bixwînin",
+    "pay": "Bidin: €{price}",
+    "payNote": "Hûn bi ewlehî bi rêya Mollie didin, bi iDEAL, kartê an rêbazeke din.",
+    "guarantee": "Ne razî ne? Di nav 14 rojan de ji me re binivîsin û pereyê we vedigere.",
+    "haveCode": "We jixwe daye?",
+    "haveCodeBody": "Girêdana ji e-nameya xwe li ser vê amûrê vekin, an li vir bixin.",
+    "codeLabel": "Girêdan an koda gihîştinê",
+    "redeem": "Veke",
+    "checking": "Tê kontrolkirin…",
+    "redirecting": "Hûn diçin rûpela dayînê…",
+    "pending": "Dayîna we hîn negihîştiye. Em ê çend saniyeyan şûnde dîsa binêrin.",
+    "pendingLong": "Dayîna we hîn negihîştiye. Paşê girêdana ji e-nameya xwe vekin, an ji {email} re binivîsin.",
+    "failed": "Ev dayîn pêk nehat an hat betalkirin. Tiştek nehat kişandin.",
+    "refunded": "Ev dayîn hat vegerandin, ji ber vê yekê êdî gihîştinê nade.",
+    "invalid": "Ev kod ne rast e. Tevahiya girêdanê ji e-nameya xwe kopî bikin.",
+    "missing": "Navnîşana xwe ya e-nameyê binivîsin û qutîkê nîşan bikin.",
+    "error": "Tiştek xelet çû. Paşê dîsa biceribînin an ji {email} re binivîsin.",
+    "off": "Kirîn hîn nabe. Hûn jixwe dikarin mijara 1 û bingeha zanînê belaş bikar bînin.",
+    "done": "Qediya! Gihîştina we heta {date} heye.",
+    "doneLink": "Hûn dixwazin li ser amûreke din jî bimeşqînin? Girêdana ji e-nameya xwe li wir vekin.",
+    "already": "Gihîştina we jixwe heye, heta {date}.",
+    "start": "Bo mijaran",
+    "lockTitle": "Bi gihîştinê",
+    "lessonBody": "Ev ders girêdayî mijarên bi gihîştinê ye. Bi €{price} hûn hemû mijaran salekê dimeşqînin. Mijara 1 belaş e.",
+    "themeBody": "Ev mijar girêdayî mijarên bi gihîştinê ye. Bi €{price} hûn hemû mijaran salekê dimeşqînin. Mijara 1 belaş e.",
+    "cta": "Gihîştin bi €{price}",
+    "tryFree": "Mijara 1 belaş biceribînin",
+    "tag": "Bi gihîştinê",
+    "bannerTitle": "Hemû mijar bi €{price}",
+    "bannerBody": "Mijara 1 belaş e. Ji bo mijarên din hûn carekê €{price} didin û salekê dimeşqînin.",
+    "licence": "Bi rêya {name} her tişt ji we re jixwe vekirî ye."
+  },
+  "terms": {
+    "title": "Merc",
+    "description": "Mercên gihîştina hemû mijaran: hûn çi dikirin, radestkirin, vekişîn, vegerandina pere û em kî ne.",
+    "missing": "Agahiyên şîrketê dê werin.",
+    "binding": "Ev wergera kurmancî ya mercan e. Heke cudahiyek di navbera vê nivîsê û nivîsa holendî de hebe, nivîsa holendî derbasdar e.",
+    "sections": [
+      {
+        "h": "Em kî ne",
+        "p": [
+          "{site} (nederlands.app) xizmeteke {company} e, {address}. Hejmara Odeya Bazirganiyê (KvK) {kvk}, hejmara BTW {vat}. E-name: {email}."
+        ]
+      },
+      {
+        "h": "Hûn çi dikirin",
+        "p": [
+          "Bi €{price} (bi {vatRate}% BTW) hûn {days} rojan gihîştina hemû mijarên malperê distînin, ji dema ku hûn didin. Ev yek dayîn e, ne abonetî: piştî {days} rojan gihîştin bi hêsanî diqede.",
+          "Mijara 1 û bingeha zanînê her tim belaş in."
+        ]
+      },
+      {
+        "h": "Radestkirin",
+        "p": [
+          "Piştî dayînê li ser amûra ku we pê daye gihîştina we yekser heye. Hûn e-nameyekê bi girêdanekê jî distînin; ew girêdan li ser amûrên we yên din gihîştinê dide.",
+          "Gihîştina we di geroka we de tê parastin. Heke hûn daneyên geroka xwe paqij bikin, girêdana ji e-nameya xwe dîsa vekin."
+        ]
+      },
+      {
+        "h": "Vekişîn û vegerandina pere",
+        "p": [
+          "Hûn gihîştinê yekser dixwazin. Bi vê mafê we yê qanûnî yê vekişînê yê 14 rojan diqede dema ku gihîştina we hebe (xala 6:230p ya Qanûna Medenî ya Holandayê).",
+          "Dîsa jî em pereyê we vedigerînin heke hûn di nav 14 rojên piştî kirînê de ji {email} re binivîsin. Wê demê gihîştina we diqede."
+        ]
+      },
+      {
+        "h": "Derbarê naverokê",
+        "p": [
+          "Ders pêşnûme ne ku hîn divê ji aliyê mamosteyekî jêhatî ve bên kontrolkirin. Em hewl didin ku her tişt rast û nû bimîne, lê em garantî nakin ku hûn di îmtîhanê de derbas bibin.",
+          "Malper ne girêdayî DUO an dewletê ye û pirsên îmtîhanê yên rastîn bikar nayîne."
+        ]
+      },
+      {
+        "h": "Dayîn",
+        "p": [
+          "Dayîn bi rêya Mollie ne. Em tu agahiyên bankê an hejmarên kartê nabînin; em tenê dizanin ka we da û kengê."
+        ]
+      },
+      {
+        "h": "Pirs û gilî",
+        "p": [
+          "Ji {email} re binivîsin. Em di nav pênc rojên kar de bersiv didin."
+        ]
+      },
+      {
+        "h": "Qanûn",
+        "p": [
+          "Qanûna Holandayê li ser van mercan û kirîna we derbas dibe."
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "title": "Îmtîhana meşqê ya KNM",
+    "description": "Îmtîhaneke meşqê ya KNM bikin: 40 pirs ji hemû mijaran di 45 deqîqeyan de. Di dawiyê de hûn encama xwe li gorî mijaran û ravekirina şaşiyên xwe dibînin.",
+    "lead": "Wek di îmtîhanê de bimeşqînin: pirsên ji hemû mijaran tevlihev, bi demjimêrekê. Hûn bersivên rast tenê di dawiyê de dibînin.",
+    "how": [
+      "{n} pirs ji hemû {themes} mijaran",
+      "{min} deqîqeyên we hene, wek di îmtîhana rastîn de",
+      "Hûn dikarin vegerin pirsekê û bersiva xwe biguherînin",
+      "Di dawiyê de: encama we li gorî mijaran û ravekirina şaşiyên we"
+    ],
+    "start": "Dest bi îmtîhana meşqê bikin",
+    "note": "Îmtîhana meşqê ne îmtîhaneke rastîn e û nabêje gelo hûn ê li DUO derbas bibin. Ew alîkariya we dike ku bibînin hûn jixwe çi dizanin.",
+    "position": "Pirs {n} ji {m}",
+    "timer": "Dema mayî",
+    "prev": "Berê",
+    "next": "Pêş",
+    "submit": "Radest bike",
+    "submitSure": "Dîsa jî radest bike",
+    "unanswered": "We hîn bersiva {n} pirsan nedaye.",
+    "overview": "Nêrîna giştî ya pirsan",
+    "timeUp": "Dem qediya. Bersivên we hatin radestkirin.",
+    "resultTitle": "Encama we",
+    "score": "{n} ji {m} rast ({pct}%)",
+    "pass": "Aferîn! We 70% an zêdetir rast bersiv da.",
+    "fail": "Hîn ne bes e: we ji 70% kêmtir rast bersiv da. Mijarên bi herî zêde şaşiyan bimeşqînin.",
+    "perTheme": "Li gorî mijaran",
+    "themeScore": "{n} ji {m}",
+    "practiceTheme": "Vê mijarê bimeşqînin",
+    "mistakes": "Şaşiyên we",
+    "noMistakes": "We her tişt rast bersiv da!",
+    "yourAnswer": "Bersiva we: {a}",
+    "noAnswer": "Bersiv tune",
+    "rightAnswer": "Bersiva rast: {a}",
+    "again": "Îmtîhaneke meşqê ya din",
+    "toReview": "Şaşiyên xwe dubare bikin",
+    "loading": "Pirs tên barkirin…",
+    "lockBody": "Îmtîhana meşqê pirsên ji hemû mijaran hene. Ew bi gihîştina tevahî tê, bi {price}."
+  },
+  "transfer": {
+    "title": "Pêşketina xwe bi xwe re bibin",
+    "description": "Pêşketina xwe bi girêdanekê, bê hesab, bibin amûreke din.",
+    "lead": "Pêşketina we tenê di vê gerokê de tê parastin. Hûn dixwazin li ser telefon an komputereke din bidomînin? Girêdanekê çêkin û li ser amûra din vekin.",
+    "make": "Girêdanekê çêkin",
+    "copy": "Girêdanê kopî bikin",
+    "copied": "Hat kopîkirin",
+    "warn": "Ev girêdan encamên we û, heke hebe, gihîştina we dihewîne. Bi kesên din re parve nekin.",
+    "summary": "{lessons} ders derbas bûn, {review} pirs ji bo dubarekirinê",
+    "foundTitle": "Pêşketin hat dîtin",
+    "found": "Ev girêdan dihewîne: {summary}. Vê pêşketinê li ser vê amûrê werbigirin? Tiştê ku li vir jixwe heye dimîne: encama herî baş tê hesibandin.",
+    "take": "Pêşketinê werbigirin",
+    "done": "Qediya! Pêşketina we niha li ser vê amûrê jî ye.",
+    "broken": "Ev girêdan (êdî) ne derbasdar e. Li ser amûra xwe ya din girêdaneke nû çêkin.",
+    "toStudy": "Fêrbûnê bidomînin"
+  },
+  "say": {
+    "lesson": "Dersê bi deng bixwîne",
+    "question": "Bi deng bixwîne",
+    "stop": "Raweste",
+    "listen": "Guhdarî bike",
+    "dialogue": "Guhdariya axaftinê bike"
+  },
+  "help": {
+    "label": "wergera alîkar",
+    "toggle": "Wergera alîkar",
+    "setting": "Wergera alîkar: {lang}"
+  },
+  "wegwijs": {
+    "title": "Wegwijs",
+    "fullTitle": "Wegwijs: holendiya rojane",
+    "description": "Holendiya ku her roj hewce ne fêr bibin: telefonkirina bijîşkê malbatê, pirsîna rê, kirîna tiştan, fêmkirina nameyeke şaredariyê. Axaftinên kurt bi peyv û ceribandinê.",
+    "lead": "Li gel KNM: holendiya ku her roj hewce ne. Her rewşek axaftineke kurt, peyvên sereke, hevokên ku hûn dikarin bikar bînin, şîretek li ser ka tişt li Holandayê çawa dixebitin û ceribandineke kurt heye. Holendî her tim tê nîşandan, bi wateya wê bi kurdî.",
+    "unitLabel": "Beş {n}",
+    "situations": "{n} rewş",
+    "of": "Rewş {n} ji {m}",
+    "goal": "Piştî vê dersê hûn dikarin:",
+    "dialogue": "Axaftin",
+    "words": "Peyv",
+    "phrases": "Hûn çawa dibêjin",
+    "tip": "Baş e ku bizanin",
+    "knm": "Ji bo îmtîhana KNM bêtir li ser vê:",
+    "next": "Rewşa din:",
+    "unitDone": "We hemû rewşên {unit} kirin.",
+    "toIndex": "Bo Wegwijs",
+    "quizIntro": "{n} pirs li ser vê rewşê.",
+    "quizPassed": "Aferîn!",
+    "quizFailed": "Axaftinê dîsa bixwînin û carekê din biceribînin.",
+    "seoTitle": "{situation} – holendiya rojane",
+    "unitSeoTitle": "{unit} – Wegwijs: holendiya rojane",
+    "levels": {
+      "A0": "Peyvên yekem",
+      "A1": "Destpêk (A1)",
+      "A2": "Hinekî pêşdetir (A2)"
+    },
+    "homeTitle": "Wegwijs: holendiya rojane",
+    "homeLead": "Li gel KNM: axaftinên kurt ji bo kampê, bijîşkê malbatê, şaredarî, firotgeh û dibistanê. Wan wek lîstika rolan bimeşqînin, bi tenê an bi hev re.",
+    "homeCta": "Bo Wegwijs",
+    "start": "Bi rewşa 1ê dest pê bikin",
+    "dutchTitle": "Bi holendî:",
+    "roleplay": {
+      "title": "Axaftinê bimeşqînin",
+      "intro": "Axaftinê bilîzin. Rola xwe hilbijêrin: sepan hevokên kesê din dibêje, hûn hevokên xwe bi deng bi holendî dibêjin. Tenê paşê hûn dibînin ka rast bû.",
+      "as": "Ez {name} me",
+      "together": "Bi hev re bimeşqînin",
+      "togetherNote": "Bi hev re bimeşqînin: du kes li ser yek telefonê. Her yek rolekê digire û hûn telefonê didin hev.",
+      "yourTurn": "Dora we",
+      "turnOf": "Dora {name}",
+      "sayIt": "Hevokê bi deng bi holendî bêjin. Paşê ji bo kontrolê pêl bikin.",
+      "reveal": "Hevokê nîşan bide",
+      "next": "Pêş",
+      "finish": "Qediya",
+      "stop": "Raweste",
+      "again": "Carekê din",
+      "done": "Aferîn! Niha bi rola din biceribînin.",
+      "step": "Hevok {n} ji {m}"
+    }
+  },
+  "orgs": {
+    "title": "Ji bo COA, şaredarî û dibistanên ziman",
+    "description": "Sepaneke belaş ji bo nûhatiyan: meşqa îmtîhana KNM û holendiya rojane. Niştecih çi distînin û ji rêxistina we re çi tîne.",
+    "lead": "Sepanek ji bo nûhatiyan, ji bo niştecih belaş. Pêşî îmtîhana KNM, ji ber ku ew yekem tişt e ku rû bi rû dimînin; li gel wê holendiya rojane. Niştecih bi tenê û bi hev re fêr dibin, û karmendên we dem bi dest dixin.",
+    "partsTitle": "Niştecih çi distînin",
+    "parts": [
+      {
+        "title": "Îmtîhana KNM",
+        "text": "{themes} mijar û {lessons} ders li gorî armancên fêrbûnê yên îmtîhanê, bi ceribandin, dubarekirina jîr û îmtîhaneke meşqê."
+      },
+      {
+        "title": "Wegwijs: holendiya rojane",
+        "text": "{units} beş bi {situations} rewşan: jiyana li kampê, bijîşkê malbatê, dibistan, kar, firotgeh, bank, polîs, şaredarî û dema vala."
+      },
+      {
+        "title": "Meşqa axaftinan",
+        "text": "Lîstikeke rolan bi her axaftinê re: sepan kesê din dilîze, niştecih hevokên xwe bi deng dibêje. Ji bo du kesan li ser yek telefonê jî."
+      },
+      {
+        "title": "Bi zimanê wan bi xwe",
+        "text": "Her tişt bi holendiya hêsan, bi wergerê li tenişt wek alîkarî. Îngilîzî, darî, erebî, tirkî, tigrînî û kurdî (kurmancî û soranî)."
+      },
+      {
+        "title": "Ji bo karmendan",
+        "text": "Ji bo her mijar û beşê planeke dersê ji bo çapkirinê û pêşkêşiyek ji bo projektor an televizyonê, bi dengê holendî û wergerekê li jêr."
+      }
+    ],
+    "gainsTitle": "Ji rêxistina we re çi tîne",
+    "gains": [
+      "Kêmtir dema wergêr û karmendan: niştecih di navbera dersên komê de bi tenê dimeşqînin.",
+      "Niştecih zûtir bi xwe li cem bijîşkê malbatê, li dibistanê û li gîşeyê bi ser dikevin.",
+      "Li ser telefonê dixebite, û rûpelên ku jixwe hatine vekirin bê înternet jî dixebitin.",
+      "Bê hesab û bê nav: pêşketin li ser amûrê dimîne û bi girêdanekê diçe amûreke din.",
+      "Her hevokeke holendî dikare bê bihîstin; ji bo gihîştinbariyê hatiye ceribandin (WCAG 2.1 AA)."
+    ],
+    "togetherTitle": "Bi hev re fêrbûn",
+    "together": "Fêrbûn bi hev re baştir dixebite. Hevmal bi hev re axaftinan dimeşqînin, û rêberekî komê dikare rewşekê bi tevahiya komê re bike: pêşî bi hev re guhdarî, paşê lîstika rolan cot bi cot.",
+    "accessTitle": "Niştecih çawa gihîştinê distînin",
+    "access": [
+      "Her cihek koda xwe ya QR distîne, li ser posterekî A4 ji bo daliqandinê, bi ravekirinê bi holendî, îngilîzî, darî, erebî, tirkî, tigrînî û kurdî.",
+      "Niştecih kodê bi telefona xwe dixwînin, zimanê xwe hildibijêrin û her tişt yekser ji wan re vekirî ye: bê hesab, bê nav, bê navnîşana e-nameyê.",
+      "Heta ku lîsans derbas dibe, her tişt vekirî dimîne. Sepan vê her hefte bi xwe kontrol dike, û ji bo her cihî em dibînin kod çend caran hat vekirin."
+    ],
+    "docsTitle": "Ji bo xwendin û parvekirinê",
+    "docs": {
+      "staff": "Ji bo karmendan: planên dersê û pêşkêşî",
+      "sheet": "Pela berhemê (A4, ji bo çapkirinê)",
+      "privacy": "Nepenî û dane ji bo rêxistinan",
+      "a11y": "Gihîştinbarî"
+    },
+    "nextTitle": "Ji bo rêxistinan di amadekirinê de",
+    "next": [
+      "Nêrîneke mehane ya nenas ji bo her cihî: çend ders û ceribandin hatin kirin, bê daneyên li ser kesan"
+    ],
+    "howTitle": "Çawa dixebite",
+    "how": "Sepan ji bo niştecihan belaş e. Rêxistin lîsansekê digirin, da ku ji hemû niştecihên wan re her tişt vekirî be û ew beşa karmendan û nêrînê bistînin. Em kêfxweş in ku bi pîlotekê li çend cihan dest pê bikin.",
+    "cta": "Pîlotekê bixwazin",
+    "draft": "Hemû ders pêşnûme ne heta ku mamosteyekî jêhatî wan kontrol bike. Sepan ne girêdayî DUO, COA an dewletê ye.",
+    "footer": "Ji bo rêxistinan"
+  },
+  "share": {
+    "title": "Bi hev re fêr bibin",
+    "text": "Sepanê ji hevmal an hevalekî re bişînin. Meşqa bi hev re baştir dixebite, û belaş e.",
+    "button": "Sepanê bişînin",
+    "whatsapp": "Bi WhatsAppê",
+    "copied": "Girêdan hat kopîkirin",
+    "message": "Belaş ji bo îmtîhana KNM bimeşqînin û holendiya rojane fêr bibin:"
+  },
+  "start": {
+    "title": "Bi xêr hatin",
+    "description": "Dest bi meşqa îmtîhana KNM û holendiya rojane bikin.",
+    "lead": "Belaş ji bo îmtîhana KNM bimeşqînin û holendiya rojane fêr bibin. Zimanê xwe hilbijêrin û dest pê bikin.",
+    "checking": "Kod tê kontrolkirin…",
+    "welcome": "Bi xêr hatin! Bi rêya {name} her tişt ji we re vekirî ye.",
+    "renews": "Heta ku {name} beşdar dibe, her tişt vekirî dimîne. Ne lazim e hûn tiştekî bikin, û hesab ne lazim e.",
+    "invalid": "Ev kod ne rast e. Koda QR dîsa bixwînin, an ji karmendekî bipirsin.",
+    "unknown": "Ev cih (hîn) beşdar nabe. Ji karmendekî bipirsin. Mijara 1 û beşa yekem a Wegwijs her tim belaş in.",
+    "expired": "Ev cih êdî beşdar nabe. Mijara 1 û beşa yekem a Wegwijs belaş dimînin.",
+    "error": "Niha nebû. Girêdana xwe ya înternetê kontrol bikin û kodê dîsa bixwînin.",
+    "languageTitle": "Zimanê xwe hilbijêrin",
+    "languageNote": "Ders bi holendiya hêsan in, bi wergerekê wek alîkarî. Îmtîhan bi holendî ye.",
+    "knmTitle": "Ji bo îmtîhana KNM bimeşqînin",
+    "knmText": "Heşt mijar bi dersên kurt û ceribandinan, û îmtîhaneke meşqê.",
+    "wegwijsTitle": "Wegwijs: holendiya rojane",
+    "wegwijsText": "Axaftinên kurt ji bo kampê, bijîşkê malbatê, şaredarî, firotgeh û dibistanê.",
+    "installTitle": "Sepanê li ser telefona xwe deynin",
+    "installText": "Wê demê hûn wê bi yek pêlkirinê vedikin, û dersên ku we jixwe vekirine bê înternet jî dixebitin."
+  },
+  "poster": {
+    "title": "Belaş ji bo îmtîhana KNM bimeşqînin",
+    "lead": "Û holendiya rojane fêr bibin. Li ser telefona xwe, bi zimanê xwe.",
+    "scan": "Kodê bi kameraya telefona xwe bixwînin",
+    "place": "Ji bo niştecihên {name}"
+  },
+  "download": {
+    "title": "Her tişt li ser telefona we",
+    "description": "Hemû ders û Wegwijs li ser telefona xwe deynin, da ku bê înternet jî bixebitin.",
+    "lead": "Hemû ders û Wegwijs li ser telefona xwe deynin. Wê demê ew bê înternet jî dixebitin, wek mînak dema ku wifiya li kampê xirab e. Vê bikin dema ku wifiya we heye.",
+    "pages": "Ders û Wegwijs: {n} ji {m} rûpelan",
+    "audio": "Deng: {n} ji {m} tomaran",
+    "withAudio": "Deng jî ({size})",
+    "start": "Daxe",
+    "busyPages": "Ders… {n} ji {m}",
+    "busyAudio": "Deng… {n} ji {m}",
+    "progress": "Pêşketin",
+    "done": "Qediya! Her tişt li ser telefona we ye.",
+    "doneNoAudio": "Qediya! Ders li ser telefona we ne. Deng tenê bi înternetê dixebite.",
+    "failed": "Her tişt pêk nehat. Dîsa biceribînin; tiştê ku jixwe ketiye hundir parastî dimîne.",
+    "offline": "Niha înterneta we tune. Dema wifiya we hebe dîsa biceribînin.",
+    "unsupported": "Ev gerok nikare dersan biparêze. Malperê di Chrome, Safari an Edge de vekin.",
+    "waiting": "Bisekinin, sepan tê amadekirin. Heke dirêj bikişîne rûpelê nû bikin.",
+    "iphone": "Li ser iPhone an iPadê her tişt tenê tê parastin heke hûn sepanê li ser ekrana malê deynin.",
+    "menu": "Her tiştî daxe"
+  }
+}
