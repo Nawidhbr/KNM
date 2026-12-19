@@ -16,13 +16,13 @@ const isPreview = env.VERCEL_ENV !== undefined && env.VERCEL_ENV !== "production
 export const INDEXING = env.INDEXING === "on" && !isPreview;
 
 /**
- * Languages built for review only (PREVIEW_LOCALES, comma-separated, e.g. "ti"): their pages exist and are linked in
+ * Languages built for review only (PREVIEW_LOCALES, comma-separated codes listed in PREVIEWABLE): their pages exist and are linked in
  * the language menu, but are never indexed, name no other languages and stay out of the sitemap. Meant for a Vercel
  * Preview deployment that a native speaker checks; only languages that are prepared but not live can be previewed.
  */
-export const PREVIEWABLE = ["ti"] as const;
+export const PREVIEWABLE: readonly string[] = [];
 export const parsePreview = (value: string | undefined): string[] =>
-  [...new Set((value ?? "").split(",").map((s) => s.trim().toLowerCase()))].filter((c) => (PREVIEWABLE as readonly string[]).includes(c));
+  [...new Set((value ?? "").split(",").map((s) => s.trim().toLowerCase()))].filter((c) => PREVIEWABLE.includes(c));
 export const PREVIEW_LOCALES = parsePreview(env.PREVIEW_LOCALES);
 
 /** Cookieless page counts (Vercel Web Analytics), only on the production deployment. */

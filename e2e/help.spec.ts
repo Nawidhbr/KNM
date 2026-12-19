@@ -176,3 +176,31 @@ test("Turkish: a help translation on the Dutch pages, and pages of its own with 
   expect(sitemap).toContain("/tr/study/wonen/1/");
   expect(sitemap).not.toContain("/tr/organisations/privacy/");
 });
+
+test("Tigrinya: a help translation on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
+  await page.goto("/nl/study/wonen/1/");
+  await page.locator('.help-btn[data-help-switch="ti"]').click();
+  const fold = page.locator('.primer-body details.help-tr[data-help-lang="ti"]').first();
+  await expect(fold).toBeVisible();
+  await fold.locator("summary").click();
+  await expect(fold.locator(".help-text")).toHaveAttribute("lang", "ti");
+  await expect(fold.locator(".help-text")).toContainText("ፍቓድ መንበሪ");
+
+  await page.goto("/ti/study/wonen/1/");
+  await expect(page.locator("html")).toHaveAttribute("lang", "ti");
+  await expect(page.locator("h1")).toContainText("ቀዳማይ ገዛኹም");
+  await expect(page.locator('.help-btn[data-help-switch="nl"]')).toBeVisible();
+  await page.goto("/ti/wegwijs/bank-en-telefoon/3/");
+  await expect(page.locator(".ww-dialogue")).toContainText("Ellen, mag ik je iets vragen?");
+  await expect(page.locator(".ww-dialogue")).toContainText("ካብ ባንከይ ኤስኤምኤስ መጺኡኒ");
+  await page.goto("/ti/glossary/");
+  await expect(page.locator('#toeslag dt bdi[lang="nl"]')).toHaveText("toeslag");
+  await expect(page.locator("#toeslag dd")).toContainText("ተወሳኺ ሓገዝ");
+  await page.goto("/ti/topics/toeslagen/");
+  await expect(page.locator("h1")).toContainText("ተወሰኽቲ ሓገዛት");
+  await page.goto("/ti/organisations/privacy/");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/nl\/organisations\/privacy\/$/);
+  const sitemap = await (await request.get("/sitemap-0.xml")).text();
+  expect(sitemap).toContain("/ti/topics/toeslagen/");
+  expect(sitemap).not.toContain("/ti/organisations/privacy/");
+});

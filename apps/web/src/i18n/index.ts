@@ -49,11 +49,11 @@ export const RTL = new Set(["ar", "fa-af", "ur", "fa"]);
 export const dirOf = (locale: string) => (RTL.has(locale) ? "rtl" : "ltr");
 
 /**
- * Languages with pages: Dutch (the exam language and the source), English, Dari, Arabic and Turkish. Tigrinya follows once a
- * speaker has checked it; until then it can be built for review only (PREVIEW_LOCALES in config/site.ts).
+ * Languages with pages: Dutch (the exam language and the source), English, Dari, Arabic, Turkish and Tigrinya. A language
+ * prepared but not yet live can be built for review only (PREVIEW_LOCALES in config/site.ts).
  */
 export const PREVIEW = new Set(PREVIEW_LOCALES.filter((c) => c in byCode));
-export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar", "tr", ...PREVIEW].filter((c) => c in byCode);
+export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar", "tr", "ti", ...PREVIEW].filter((c) => c in byCode);
 /** Locales whose pages may be indexed and named as alternates (not those built for review only). */
 export const PUBLIC_LOCALES: string[] = LIVE_LOCALES.filter((c) => !PREVIEW.has(c));
 
@@ -69,7 +69,7 @@ export const UNTRANSLATED: Record<string, string[]> = {
   "fa-af": ORG_DOCS,
   ar: ORG_DOCS,
   tr: ORG_DOCS,
-  ti: ["/topics/", "/news/", "/glossary/", ...ORG_DOCS],
+  ti: ORG_DOCS,
 };
 export const untranslated = (locale: string, path: string) => (UNTRANSLATED[locale] ?? []).some((p) => path.startsWith(p));
 /** Attributes for Dutch content shown on a page of another language (a missing translation). */

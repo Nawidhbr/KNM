@@ -6,7 +6,7 @@ import { LIVE_LOCALES } from "../i18n";
  * head-settings.js). The exam has none, like the real one.
  *
  * - On the Dutch pages: a translation, for learners who read Dutch with difficulty (content:
- *   packages/content/i18n/<code>/themes/): Dari, Arabic and Turkish, and Tigrinya once its pages are built (live, or for review).
+ *   packages/content/i18n/<code>/themes/): Dari, Arabic, Turkish and Tigrinya.
  * - On the pages of a translated language: the Dutch original, since the exam is in Dutch.
  */
 export interface Help {
