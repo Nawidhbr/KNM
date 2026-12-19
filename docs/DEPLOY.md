@@ -45,7 +45,9 @@ effect only in a new build).
    `https://www.nederlands.app/sitemap-index.xml` submitted; Bing Webmaster Tools imported from Search Console.
    IndexNow (`.github/workflows/indexnow.yml`) then sends the sitemap to Bing after every deploy.
 3. The mailbox info@nederlands.app exists (done 19 December 2026: an alias of info@themantiqi.com in Zoho Mail EU, organisation
-   AQLI; MX, SPF and DKIM `zmail._domainkey` in Vercel DNS); `RESEND_API_KEY` is set; the contact form delivers.
+   AQLI; MX, SPF and DKIM `zmail._domainkey` in Vercel DNS); `RESEND_API_KEY` is set (done 19 December 2026: key
+   `vercel-nederlands-app`, sending only, domain nederlands.app in Ireland; DNS `resend._domainkey`, `rsend`, `send`,
+   `_dmarc`); the contact form delivers.
 4. Selling (phase 3): the business details in `config/company.js` (name, address, KvK number, VAT number); the
    Mollie website profile for nederlands.app with iDEAL on; `MOLLIE_API_KEY` (test), `ACCESS_SECRET`, `PAYMENTS=on`
    on a preview first; one whole purchase tried (pay, return, mail, the link on a second device, a refund
