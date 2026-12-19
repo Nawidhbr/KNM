@@ -402,9 +402,7 @@
       },
       {
         "h": "Vragen en klachten",
-        "p": [
-          "Mail naar {email}. We antwoorden binnen vijf werkdagen."
-        ]
+        "p": ["Mail naar {email}. We antwoorden binnen vijf werkdagen."]
       },
       {
         "h": "Recht",
@@ -550,7 +548,7 @@
       },
       {
         "title": "In de eigen taal",
-        "text": "Alles in eenvoudig Nederlands, met de vertaling erbij als hulp. Nu Engels, Dari, Arabisch en Turks; Tigrinya is in voorbereiding."
+        "text": "Alles in eenvoudig Nederlands, met de vertaling erbij als hulp. Engels, Dari, Arabisch, Turks, Tigrinya en Koerdisch (Kurmanji en Sorani)."
       },
       {
         "title": "Voor begeleiders",
@@ -569,7 +567,7 @@
     "together": "Leren gaat beter samen. Huisgenoten oefenen gesprekken met elkaar, en een begeleider kan een situatie met de hele groep doen: eerst samen luisteren, dan in tweetallen het rollenspel.",
     "accessTitle": "Zo krijgen bewoners toegang",
     "access": [
-      "Elke locatie krijgt een eigen QR-code, op een A4-poster om op te hangen, met de uitleg in het Nederlands, Engels, Dari, Arabisch en Turks.",
+      "Elke locatie krijgt een eigen QR-code, op een A4-poster om op te hangen, met de uitleg in het Nederlands, Engels, Dari, Arabisch, Turks, Tigrinya en Koerdisch.",
       "Bewoners scannen de code met hun telefoon, kiezen hun taal en hebben meteen alles open: geen account, geen naam, geen e-mailadres.",
       "Zolang de licentie loopt, blijft alles open. De app controleert dat elke week vanzelf, en per locatie zien we hoe vaak de code is geopend."
     ],
@@ -715,7 +713,7 @@
     "privacy": "Geen account, geen namen, geen e-mailadressen. De voortgang blijft op het toestel; per locatie tellen we alleen hoe vaak de code is geopend.",
     "privacyTitle": "Privacy",
     "languagesTitle": "Talen",
-    "languages": "Eenvoudig Nederlands, met een hulpvertaling in het Engels, Dari, Arabisch en Turks. Tigrinya is in voorbereiding.",
+    "languages": "Eenvoudig Nederlands, met een hulpvertaling in het Engels, Dari, Arabisch, Turks, Tigrinya en Koerdisch (Kurmanji en Sorani).",
     "contactTitle": "Meer weten of een proef?",
     "contact": "Mail {email} of kijk op {site}.",
     "owner": "Een product van AQLI."

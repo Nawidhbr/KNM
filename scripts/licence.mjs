@@ -2,7 +2,7 @@
 /**
  * The QR code and A4 poster of a location with a licence (api/_licences.js).
  *
- *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr]
+ *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr,ti,kmr,ckb]
  *
  * ACCESS_SECRET must be the one in Vercel (Production), or the code will not be accepted. Writes to
  * out/licences/<id>/: link.txt (the address the QR code opens), qr.svg and qr.png (for a slide or a flyer),
@@ -25,8 +25,8 @@ const opt = (name, fallback) => {
 };
 const id = args.find((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 const site = opt("site", process.env.SITE_URL || "https://www.nederlands.app").replace(/\/+$/, "");
-// The poster's languages: Dutch first and largest, then the others in columns. Tigrinya once it is live.
-const langs = opt("langs", "nl,en,fa-af,ar,tr").split(",").map((s) => s.trim()).filter(Boolean);
+// The poster's languages: Dutch first and largest, then the others in columns (two rows when there are more than four).
+const langs = opt("langs", "nl,en,fa-af,ar,tr,ti,kmr,ckb").split(",").map((s) => s.trim()).filter(Boolean);
 
 const fail = (msg) => {
   console.error(msg);
@@ -48,7 +48,7 @@ mkdirSync(out, { recursive: true });
 
 const dict = Object.fromEntries(langs.map((c) => [c, JSON.parse(readFileSync(join(root, "apps/web/src/i18n", `${c}.json`), "utf8"))]));
 for (const c of langs) if (!dict[c].poster) fail(`apps/web/src/i18n/${c}.json has no "poster" texts.`);
-const RTL = new Set(["ar", "fa-af"]);
+const RTL = new Set(["ar", "fa-af", "ckb"]);
 const LANG = { "fa-af": "fa-AF" };
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fill = (s) => esc(s).replaceAll("{name}", `<b>${esc(entry.name)}</b>`);
@@ -99,7 +99,8 @@ h1 { font: 800 31pt/1.05 "Inter Tight", "Vazirmatn", "Noto Sans Ethiopic", sans-
 .qr .how .arrow { display: inline-block; background: #ff7a00; padding: 1mm 3mm; margin-bottom: 4mm; }
 .qr .place { font-size: 13pt; margin-top: 5mm; }
 .qr .url { font-size: 10pt; color: #555; margin-top: 2mm; word-break: break-all; }
-.cols { display: grid; grid-template-columns: repeat(${Math.max(rest.length, 1)}, 1fr); gap: 5mm; flex: 1; }
+.cols { display: grid; grid-template-columns: repeat(${rest.length > 4 ? Math.ceil(rest.length / 2) : Math.max(rest.length, 1)}, 1fr); gap: ${rest.length > 4 ? "4mm 5mm" : "5mm"}; flex: 1; align-content: start; }
+${rest.length > 4 ? ".qr svg { width: 70mm !important; height: 70mm !important; } .qr { padding: 4mm !important; margin-bottom: 5mm !important; } h1 { font-size: 27pt !important; } .lead { margin-bottom: 4mm !important; } .brand { margin-bottom: 4mm !important; } .col h2 { font-size: 12.5pt !important; } .col p { font-size: 10.5pt !important; } .col[dir=\"rtl\"] p { font-size: 11.5pt !important; } .col[dir=\"rtl\"] { line-height: 1.6 !important; }" : ""}
 .col { border-top: 1.5mm solid #21468b; padding-top: 3mm; }
 .col h2 { font: 700 15pt/1.25 "Atkinson Hyperlegible", "Vazirmatn", "Noto Sans Ethiopic", sans-serif; margin: 0 0 2mm; }
 .col p { margin: 0 0 2mm; font-size: 12.5pt; }

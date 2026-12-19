@@ -6,7 +6,7 @@ import { LIVE_LOCALES } from "../i18n";
  * head-settings.js). The exam has none, like the real one.
  *
  * - On the Dutch pages: a translation, for learners who read Dutch with difficulty (content:
- *   packages/content/i18n/<code>/themes/): Dari, Arabic, Turkish and Tigrinya.
+ *   packages/content/i18n/<code>/themes/): Dari, Arabic, Turkish, Tigrinya and Kurdish (Kurmanji and Sorani).
  * - On the pages of a translated language: the Dutch original, since the exam is in Dutch.
  */
 export interface Help {
@@ -27,6 +27,8 @@ export interface Help {
 const AR_NOTE = "امتحان KNM باللغة الهولندية، لذا اقرأ النص الهولندي واستعمل الترجمة للفهم فقط.";
 const TI_NOTE = "ፈተና KNM ብሆላንድኛ እዩ፡ ስለዚ ነቲ ሆላንድኛ ጽሑፍ ኣንብቡ፡ ነቲ ትርጉም ንምርዳእ ጥራይ ተጠቐሙሉ።";
 const TR_NOTE = "KNM sınavı Felemenkçedir; bu yüzden Felemenkçe metni okuyun ve çeviriyi yalnızca anlamak için kullanın.";
+const KMR_NOTE = "Îmtîhana KNM bi holendî ye; ji ber vê yekê nivîsa holendî bixwînin û wergerê tenê ji bo têgihiştinê bi kar bînin.";
+const CKB_NOTE = "تاقیکردنەوەی KNM بە هۆڵەندییە، بۆیە دەقە هۆڵەندییەکە بخوێننەوە و وەرگێڕانەکە تەنها بۆ تێگەیشتن بەکاربهێنن.";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -54,6 +56,34 @@ export const HELP: Record<string, Help[]> = {
       note: `ሓገዝ ትርጉም ብትግርኛ፡ ኣብ ትሕቲ ነፍሲ ወከፍ ክፋል «ትግርኛ» ጠውቑ። እዚ ትርጉም ገና ኣይተራእየን። ${TI_NOTE}`,
       noteChecked: `ሓገዝ ትርጉም ብትግርኛ፡ ብ{by} ተራእዩ። ${TI_NOTE}`,
       noteLang: "ti", noteDir: "ltr",
+    },
+    {
+      code: "kmr", lang: "kmr", dir: "ltr", name: "Kurdî (Kurmancî)", label: "Koerdisch (Kurmanji)",
+      note: `Wergera alîkar bi kurmancî: di binê her beşê de li «Kurdî (Kurmancî)» bitikînin. Ev werger hîn nehatiye kontrolkirin. ${KMR_NOTE}`,
+      noteChecked: `Wergera alîkar bi kurmancî, ji aliyê {by} ve hatiye kontrolkirin. ${KMR_NOTE}`,
+      noteLang: "kmr", noteDir: "ltr",
+    },
+    {
+      code: "ckb", lang: "ckb", dir: "rtl", name: "کوردی (سۆرانی)", label: "Koerdisch (Sorani)",
+      note: `وەرگێڕانی یارمەتیدەر بە سۆرانی: لە ژێر هەر بەشێکدا کلیک لە «کوردی (سۆرانی)» بکەن. ئەم وەرگێڕانە هێشتا نەپشکنراوە. ${CKB_NOTE}`,
+      noteChecked: `وەرگێڕانی یارمەتیدەر بە سۆرانی، لەلایەن {by}ەوە پشکنرا. ${CKB_NOTE}`,
+      noteLang: "ckb", noteDir: "rtl",
+    },
+  ],
+  kmr: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "Holendî",
+      note: "Nivîsa holendî ya resen: di binê her beşê de li «Nederlands» bitikînin. Îmtîhana KNM bi holendî ye, ji ber vê yekê peyvên holendî jî fêr bibin.",
+      noteChecked: "",
+      noteLang: "kmr", noteDir: "ltr",
+    },
+  ],
+  ckb: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "هۆڵەندی",
+      note: "دەقە ڕەسەنە هۆڵەندییەکە: لە ژێر هەر بەشێکدا کلیک لە «Nederlands» بکەن. تاقیکردنەوەی KNM بە هۆڵەندییە، بۆیە وشە هۆڵەندییەکانیش فێر ببن.",
+      noteChecked: "",
+      noteLang: "ckb", noteDir: "rtl",
     },
   ],
   ti: [

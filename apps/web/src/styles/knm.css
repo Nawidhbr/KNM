@@ -169,6 +169,8 @@ html[data-help~="fa-af"] .help-tr[data-help-lang="fa-af"],
 html[data-help~="ar"] .help-tr[data-help-lang="ar"],
 html[data-help~="ti"] .help-tr[data-help-lang="ti"],
 html[data-help~="tr"] .help-tr[data-help-lang="tr"],
+html[data-help~="kmr"] .help-tr[data-help-lang="kmr"],
+html[data-help~="ckb"] .help-tr[data-help-lang="ckb"],
 html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .help-tr { margin: -6px 0 16px; }
 .help-tr > summary { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 2px 10px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); font-size: 0.85rem; font-weight: 700; cursor: pointer; list-style: none; }
@@ -177,7 +179,7 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .help-tr[open] > summary::before { content: "\2212"; }
 .help-tr > summary:hover { border-color: var(--ink); }
 .help-tr > summary:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
-.help-tr [lang="fa-AF"], .help-tr [lang="ar"] { font-family: "Vazirmatn", "Noto Naskh Arabic", Tahoma, sans-serif; }
+.help-tr [lang="fa-AF"], .help-tr [lang="ar"], .help-tr [lang="ckb"] { font-family: "Vazirmatn", "Noto Naskh Arabic", Tahoma, sans-serif; }
 .help-tr [lang="ti"] { font-family: "Noto Sans Ethiopic", sans-serif; }
 .help-text { margin-top: 8px; padding-inline-start: 12px; border-inline-start: 3px solid var(--blue); font-size: 1.05rem; line-height: 1.95; }
 .help-text p { margin: 0 0 6px; }
@@ -192,13 +194,13 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .help-btn { margin-inline-end: 8px; }
 .say-row .help-btn { margin-bottom: 6px; }
 
-/* Dari pages: Vazirmatn for the Arabic script (loaded only for those letters), the Latin letters as everywhere. */
+/* Dari and Sorani pages: Vazirmatn for the Arabic script (loaded only for those letters), the Latin letters as everywhere. */
 /* Tigrinya: Noto Sans Ethiopic for the Ge'ez script, also loaded only for those letters (styles/ethiopic.css). */
 :root { --font-body: "Atkinson Hyperlegible", "Vazirmatn", "Noto Sans Ethiopic", system-ui, sans-serif; }
 :lang(ti) { line-height: 1.75; }
 :lang(ti) :is(h1, h2, h3) { line-height: 1.35; }
-:lang(fa) { line-height: 1.85; }
-:lang(fa) :is(h1, h2, h3) { line-height: 1.5; }
+:lang(fa), :lang(ckb) { line-height: 1.85; }
+:is(:lang(fa), :lang(ckb)) :is(h1, h2, h3) { line-height: 1.5; }
 
 /* Arrows that point onward point to the left in right-to-left pages. */
 .arr { display: inline-block; }
@@ -313,7 +315,7 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .slide-text { margin: 0; }
 .slide-big { font-family: var(--font-head); font-weight: 800; font-size: 1.3em; line-height: 1.25; }
 .slide .tr { display: none; margin: 2px 0 0; font-size: 0.8em; color: var(--muted); }
-.deck[data-tr="en"] .tr[data-tr-lang="en"], .deck[data-tr="fa-af"] .tr[data-tr-lang="fa-af"], .deck[data-tr="ar"] .tr[data-tr-lang="ar"], .deck[data-tr="ti"] .tr[data-tr-lang="ti"], .deck[data-tr="tr"] .tr[data-tr-lang="tr"] { display: block; }
+.deck[data-tr="en"] .tr[data-tr-lang="en"], .deck[data-tr="fa-af"] .tr[data-tr-lang="fa-af"], .deck[data-tr="ar"] .tr[data-tr-lang="ar"], .deck[data-tr="ti"] .tr[data-tr-lang="ti"], .deck[data-tr="tr"] .tr[data-tr-lang="tr"], .deck[data-tr="kmr"] .tr[data-tr-lang="kmr"], .deck[data-tr="ckb"] .tr[data-tr-lang="ckb"] { display: block; }
 .slide-with-pic { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(12px, 3vw, 40px); align-items: center; }
 .slide-pic { width: 100%; max-width: 22rem; height: auto; }
 .slide-options, .slide-dialogue { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }

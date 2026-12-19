@@ -535,7 +535,7 @@ a[data-lock]::after { content: ""; display: inline-block; width: 10px; height: 1
 /* Level 2: tracks per commentary */
 .lesson-hero .ar { font-size: clamp(1.2rem, 1rem + 1vw, 1.6rem); }
 .lesson-hero h1 { hyphens: manual; }
-html[lang="ar"] .lesson-hero h1 { line-height: 1.5; }
+html:is([lang="ar"], [lang="ckb"]) .lesson-hero h1 { line-height: 1.5; }
 html[lang="ar"] .card-current > .eyebrow { margin-bottom: 12px; }
 
 /* "The book": tabs between the books (Īsāghūjī, al-Mirqāt, …) */

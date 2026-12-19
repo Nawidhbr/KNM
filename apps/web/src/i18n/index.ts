@@ -40,7 +40,7 @@ export function fmt(s: string, vars: Record<string, string | number>): string {
  * The locale for dates and numbers: Dari and Arabic with the Gregorian calendar (the default for fa-AF is the solar
  * Hijri one) and Arabic with the digits used in the content (0–9). Keep in step with scripts/practice.js and unlock.js.
  */
-const INTL: Record<string, string> = { nl: "nl-NL", en: "en-GB", "fa-af": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn", ti: "ti-ER", tr: "tr-TR" };
+const INTL: Record<string, string> = { nl: "nl-NL", en: "en-GB", "fa-af": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn", ti: "ti-ER", tr: "tr-TR", kmr: "kmr", ckb: "ckb-IQ" };
 export const intlLocale = (locale: string) => INTL[locale] ?? locale;
 /** The value of a lang attribute for a locale code. */
 export const htmlLang = (locale: string) => (locale === "fa-af" ? "fa-AF" : locale);
@@ -49,11 +49,12 @@ export const RTL = new Set(["ar", "fa-af", "ckb", "ur", "fa"]);
 export const dirOf = (locale: string) => (RTL.has(locale) ? "rtl" : "ltr");
 
 /**
- * Languages with pages: Dutch (the exam language and the source), English, Dari, Arabic, Turkish and Tigrinya. A language
+ * Languages with pages: Dutch (the exam language and the source), English, Dari, Arabic, Turkish, Tigrinya and
+ * Kurdish (Kurmanji and Sorani). A language
  * prepared but not yet live can be built for review only (PREVIEW_LOCALES in config/site.ts).
  */
 export const PREVIEW = new Set(PREVIEW_LOCALES.filter((c) => c in byCode));
-export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar", "tr", "ti", ...PREVIEW].filter((c) => c in byCode);
+export const LIVE_LOCALES: string[] = ["nl", "en", "fa-af", "ar", "tr", "ti", "kmr", "ckb", ...PREVIEW].filter((c) => c in byCode);
 /** Locales whose pages may be indexed and named as alternates (not those built for review only). */
 export const PUBLIC_LOCALES: string[] = LIVE_LOCALES.filter((c) => !PREVIEW.has(c));
 
@@ -70,6 +71,8 @@ export const UNTRANSLATED: Record<string, string[]> = {
   ar: ORG_DOCS,
   tr: ORG_DOCS,
   ti: ORG_DOCS,
+  kmr: ORG_DOCS,
+  ckb: ORG_DOCS,
 };
 export const untranslated = (locale: string, path: string) => (UNTRANSLATED[locale] ?? []).some((p) => path.startsWith(p));
 /** Attributes for Dutch content shown on a page of another language (a missing translation). */

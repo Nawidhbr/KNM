@@ -402,15 +402,11 @@
       },
       {
         "h": "Sorular ve şikâyetler",
-        "p": [
-          "{email} adresine yazın. Beş iş günü içinde cevap veririz."
-        ]
+        "p": ["{email} adresine yazın. Beş iş günü içinde cevap veririz."]
       },
       {
         "h": "Hukuk",
-        "p": [
-          "Bu koşullar ve satın alma işleminiz Hollanda hukukuna tabidir."
-        ]
+        "p": ["Bu koşullar ve satın alma işleminiz Hollanda hukukuna tabidir."]
       }
     ]
   },
@@ -550,7 +546,7 @@
       },
       {
         "title": "Kendi dillerinde",
-        "text": "Her şey sade Felemenkçe, yanında yardım olarak çevirisiyle. Şimdi İngilizce, Darice, Arapça ve Türkçe; Tigrinya hazırlanıyor."
+        "text": "Her şey sade Felemenkçe, yanında yardım olarak çevirisiyle. İngilizce, Darice, Arapça, Türkçe, Tigrinya ve Kürtçe (Kurmanci ve Sorani)."
       },
       {
         "title": "Çalışanlar için",
@@ -569,7 +565,7 @@
     "together": "Birlikte daha iyi öğrenilir. Ev arkadaşları konuşmaları birbirleriyle çalışır, bir grup lideri de bir durumu bütün grupla yapabilir: önce birlikte dinlemek, sonra ikişerli rol oyunu.",
     "accessTitle": "Sakinler nasıl erişim alır",
     "access": [
-      "Her yer, asmak için A4 bir posterde kendi QR kodunu alır; açıklama Felemenkçe, İngilizce, Darice, Arapça ve Türkçedir.",
+      "Her yer, asmak için A4 bir posterde kendi QR kodunu alır; açıklama Felemenkçe, İngilizce, Darice, Arapça, Türkçe, Tigrinya ve Kürtçedir.",
       "Sakinler kodu telefonlarıyla tarar, dillerini seçer ve her şey hemen açılır: hesap yok, isim yok, e-posta adresi yok.",
       "Lisans geçerli olduğu sürece her şey açık kalır. Uygulama bunu her hafta kendisi kontrol eder ve her yer için kodun ne sıklıkla açıldığını görürüz."
     ],
