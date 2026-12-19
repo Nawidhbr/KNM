@@ -44,7 +44,8 @@ effect only in a new build).
 2. `INDEXING=on`; the domain verified in Google Search Console (a TXT record at the registrar) and the sitemap
    `https://www.nederlands.app/sitemap-index.xml` submitted; Bing Webmaster Tools imported from Search Console.
    IndexNow (`.github/workflows/indexnow.yml`) then sends the sitemap to Bing after every deploy.
-3. The mailbox info@nederlands.app exists; `RESEND_API_KEY` is set; the contact form delivers.
+3. The mailbox info@nederlands.app exists (done 19 December 2026: an alias of info@themantiqi.com in Zoho Mail EU, organisation
+   AQLI; MX, SPF and DKIM `zmail._domainkey` in Vercel DNS); `RESEND_API_KEY` is set; the contact form delivers.
 4. Selling (phase 3): the business details in `config/company.js` (name, address, KvK number, VAT number); the
    Mollie website profile for nederlands.app with iDEAL on; `MOLLIE_API_KEY` (test), `ACCESS_SECRET`, `PAYMENTS=on`
    on a preview first; one whole purchase tried (pay, return, mail, the link on a second device, a refund
