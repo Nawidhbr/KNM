@@ -1,0 +1,25 @@
+{
+  "slug": "energie-en-afval",
+  "title": "Énergie, eau et déchets",
+  "summary": "Vous organisez vous-même l'énergie, l'eau et internet. Comment surveiller votre facture, que faire en cas de panne et comment trier vos déchets ?",
+  "sections": [
+    {
+      "heading": "Raccordements et pannes",
+      "paragraphs": [
+        "Vous choisissez vous-même votre fournisseur d'énergie et d'internet. Comparez d'abord. En cas de coupure d'électricité ou de gaz, ou si vous sentez le gaz, appelez gratuitement le 0800 - 9009."
+      ]
+    },
+    {
+      "heading": "Votre facture d'énergie",
+      "paragraphs": [
+        "Vous payez une mensualité. Si le prix augmente ou si vous consommez plus, augmentez-la à temps ; sinon, vous devrez payer beaucoup plus en fin d'année. Économiser aide : baissez le chauffage la nuit et prenez des douches plus courtes."
+      ]
+    },
+    {
+      "heading": "Trier les déchets",
+      "paragraphs": [
+        "Vous triez les déchets organiques (gft), le papier, le verre et, dans beaucoup de communes, le pmd (emballages en plastique et en métal, briques de boisson). Ce qui reste, ce sont les ordures ménagères. Votre commune fixe les règles. Les appareils cassés et les vieux vêtements se déposent à part."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "openbaar-vervoer",
+  "title": "Voyager en transports en commun",
+  "summary": "Planifiez votre trajet, badgez à l'entrée et à la sortie : ainsi vous voyagez en train, bus, tram et métro.",
+  "sections": [
+    {
+      "heading": "Planifier votre trajet",
+      "paragraphs": [
+        "Avec un planificateur de trajet, comme 9292 ou l'application de la compagnie de transport, vous voyez quand vous partez, où vous changez et combien coûte le trajet."
+      ]
+    },
+    {
+      "heading": "Badger à l'entrée et à la sortie",
+      "paragraphs": [
+        "Vous badgez au début et à la fin de votre trajet, avec votre carte bancaire, votre carte de crédit, votre téléphone ou une OV-pas. Avec une carte bancaire, le prix du trajet est prélevé sur votre compte. Si vous voyagez souvent, un abonnement peut être moins cher."
+      ]
+    }
+  ]
+}

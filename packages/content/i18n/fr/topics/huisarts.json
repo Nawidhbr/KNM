@@ -1,0 +1,27 @@
+{
+  "slug": "huisarts",
+  "title": "Le médecin généraliste et l'infirmier de soutien",
+  "summary": "Le médecin généraliste est votre premier interlocuteur pour les problèmes de santé, y compris psychiques. Comment ça marche.",
+  "sections": [
+    {
+      "heading": "Votre premier interlocuteur",
+      "paragraphs": [
+        "Vous êtes malade ou avez une question sur votre santé ? Vous allez alors d'abord chez le médecin généraliste. Vous choisissez vous-même un médecin, généralement dans votre quartier, et vous vous y inscrivez.",
+        "Pour un rendez-vous, vous appelez le cabinet ou vous le prenez en ligne."
+      ]
+    },
+    {
+      "heading": "L'infirmier de soutien",
+      "paragraphs": [
+        "Beaucoup de médecins généralistes ont un infirmier de soutien (POH). Vous pouvez aller voir le POH, par exemple, pour des troubles de longue durée et aussi pour des problèmes de santé mentale."
+      ]
+    },
+    {
+      "heading": "Orientation, interprète et confidentialité",
+      "paragraphs": [
+        "Vous avez besoin de soins spécialisés ? Le médecin généraliste vous oriente alors, par exemple vers l'hôpital ou un psychologue.",
+        "Vous avez le droit de faire appel à un interprète. Tout ce que vous dites au médecin ou au POH est couvert par le secret médical."
+      ]
+    }
+  ]
+}

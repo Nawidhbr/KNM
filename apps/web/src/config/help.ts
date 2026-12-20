@@ -6,7 +6,7 @@ import { LIVE_LOCALES } from "../i18n";
  * head-settings.js). The exam has none, like the real one.
  *
  * - On the Dutch pages: a translation, for learners who read Dutch with difficulty (content:
- *   packages/content/i18n/<code>/themes/): Dari, Arabic, Turkish, Tigrinya and Kurdish (Kurmanji and Sorani).
+ *   packages/content/i18n/<code>/themes/): Dari, Arabic, Turkish, Tigrinya, Kurdish (Kurmanji and Sorani), Farsi, Somali, Spanish and French.
  * - On the pages of a translated language: the Dutch original, since the exam is in Dutch.
  */
 export interface Help {
@@ -32,6 +32,7 @@ const CKB_NOTE = "تاقیکردنەوەی KNM بە هۆڵەندییە، بۆی�
 const FA_NOTE = "امتحان KNM به زبان هلندی است، پس متن هلندی را بخوانید و از ترجمه فقط برای فهمیدن استفاده کنید.";
 const SO_NOTE = "Imtixaanka KNM waa Nederlandis, sidaas darteed akhri qoraalka Nederlandiga oo turjumaadda u isticmaal oo keliya fahamka.";
 const ES_NOTE = "El examen KNM es en neerlandés, así que lee el texto neerlandés y usa la traducción solo para entender.";
+const FR_NOTE = "L'examen KNM est en néerlandais : lisez donc le texte néerlandais et utilisez la traduction seulement pour comprendre.";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -89,6 +90,12 @@ export const HELP: Record<string, Help[]> = {
       note: `Traducción de ayuda al español: debajo de cada parte, toca «Español». Esta traducción todavía no se ha revisado. ${ES_NOTE}`,
       noteChecked: `Traducción de ayuda al español, revisada por {by}. ${ES_NOTE}`,
       noteLang: "es", noteDir: "ltr",
+    },
+    {
+      code: "fr", lang: "fr", dir: "ltr", name: "Français", label: "Frans",
+      note: `Traduction d'aide en français : sous chaque partie, touchez « Français ». Cette traduction n'a pas encore été vérifiée. ${FR_NOTE}`,
+      noteChecked: `Traduction d'aide en français, vérifiée par {by}. ${FR_NOTE}`,
+      noteLang: "fr", noteDir: "ltr",
     },
   ],
   kmr: [
@@ -161,6 +168,14 @@ export const HELP: Record<string, Help[]> = {
       note: "El texto original en neerlandés: debajo de cada parte, toca «Nederlands». El examen KNM es en neerlandés, así que aprende también las palabras neerlandesas.",
       noteChecked: "",
       noteLang: "es", noteDir: "ltr",
+    },
+  ],
+  fr: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "Néerlandais",
+      note: "Le texte original en néerlandais : sous chaque partie, touchez « Nederlands ». L'examen KNM est en néerlandais : apprenez donc aussi les mots néerlandais.",
+      noteChecked: "",
+      noteLang: "fr", noteDir: "ltr",
     },
   ],
 };

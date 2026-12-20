@@ -1,0 +1,290 @@
+{
+  "unit": "instanties",
+  "title": "Commune et organismes",
+  "lead": "Au guichet de la mairie, de l'aide avec DigiD, porter plainte à la police et une facture que vous ne pouvez pas payer.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Au guichet de la mairie",
+      "goal": "Vous pouvez dire pourquoi vous venez et comprendre ce que vous devez apporter.",
+      "speakers": [
+        "Employée du guichet",
+        "Mohammed"
+      ],
+      "words": [
+        "la commune",
+        "le guichet",
+        "le ticket d'attente",
+        "déménager",
+        "l'adresse",
+        "la pièce d'identité",
+        "le permis de séjour",
+        "le rendez-vous"
+      ],
+      "dialogue": [
+        "Bonjour. Que puis-je pour vous ?",
+        "Bonjour. J'ai déménagé. Je veux communiquer ma nouvelle adresse.",
+        "Vous avez rendez-vous ?",
+        "Oui, à deux heures.",
+        "Je peux voir votre pièce d'identité ?",
+        "Voici mon permis de séjour.",
+        "Merci. Vous avez aussi votre contrat de location ?",
+        "Oui, le voici.",
+        "Parfait. Votre nouvelle adresse est maintenant enregistrée. Vous recevrez une lettre à la maison."
+      ],
+      "phrases": [
+        "Je viens pour …",
+        "J'ai rendez-vous à … heures.",
+        "Qu'est-ce que je dois apporter ?",
+        "Je veux communiquer mon adresse."
+      ],
+      "tip": "Pour beaucoup de démarches à la mairie, vous devez d'abord prendre rendez-vous, sur le site ou par téléphone. Apportez toujours une pièce d'identité valide. Vous avez déménagé ? Communiquez votre nouvelle adresse à la commune dans les cinq jours. C'est souvent possible aussi en ligne avec DigiD.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-1-1",
+          "prompt": "« Que puis-je pour vous ? » Que dites-vous ?",
+          "options": [
+            "Ik kom voor mijn nieuwe adres. (Je viens pour ma nouvelle adresse.)",
+            "Het gaat goed, dank u. (Ça va bien, merci.)",
+            "Ik heet de gemeente. (Je m'appelle la commune.)"
+          ],
+          "explanation": "Dites pourquoi vous venez : « Ik kom voor … »"
+        },
+        {
+          "id": "wegwijs-instanties-1-2",
+          "prompt": "Qu'apportez-vous toujours à la mairie ?",
+          "options": [
+            "Une pièce d'identité valide.",
+            "Votre carte bancaire et votre code PIN.",
+            "Votre bulletin scolaire."
+          ],
+          "explanation": "Votre pièce d'identité montre qui vous êtes. Ne donnez jamais votre code PIN à personne."
+        },
+        {
+          "id": "wegwijs-instanties-1-3",
+          "prompt": "Vous avez déménagé. Quand communiquez-vous votre nouvelle adresse ?",
+          "options": [
+            "Dans les cinq jours.",
+            "Après un an.",
+            "Ce n'est pas nécessaire."
+          ],
+          "explanation": "Signalez un déménagement à la commune dans les cinq jours."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "De l'aide avec DigiD",
+      "goal": "Vous pouvez demander de l'aide pour une démarche que vous devez faire en ligne.",
+      "speakers": [
+        "Employé de la bibliothèque",
+        "Roya"
+      ],
+      "words": [
+        "DigiD (identité numérique)",
+        "se connecter",
+        "le mot de passe",
+        "le code d'activation",
+        "demander",
+        "l'ordinateur",
+        "le point d'information",
+        "secret"
+      ],
+      "dialogue": [
+        "Bonjour. Je dois faire une démarche aux impôts, mais je ne sais pas comment.",
+        "Vous êtes au bon endroit, à l'Informatiepunt Digitale Overheid. Vous avez DigiD ?",
+        "Non, pas encore.",
+        "Alors on le demande d'abord ensemble. Ensuite, vous recevrez une lettre avec un code d'activation.",
+        "Ça prend combien de temps ?",
+        "Quelques jours. Revenez ensuite, et on continue à vous aider.",
+        "Je dois payer pour ça ?",
+        "Non, l'aide est gratuite. Attention : votre mot de passe est secret. Ne le donnez jamais à personne."
+      ],
+      "phrases": [
+        "Je ne sais pas comment ça marche.",
+        "Vous pouvez m'aider avec DigiD ?",
+        "J'ai oublié mon mot de passe.",
+        "L'aide est gratuite ?"
+      ],
+      "tip": "Avec DigiD, vous vous connectez aux services de l'administration, comme les impôts, la commune ou votre assureur santé. Besoin d'aide ? Beaucoup de bibliothèques ont un Informatiepunt Digitale Overheid ; l'aide est gratuite. Votre DigiD et votre mot de passe sont pour vous seul : ne les donnez jamais à quelqu'un d'autre, même à quelqu'un qui dit vous aider.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-2-1",
+          "prompt": "À quoi sert DigiD ?",
+          "options": [
+            "À se connecter aux services de l'administration.",
+            "À payer dans un magasin.",
+            "À prendre le train."
+          ],
+          "explanation": "Avec DigiD, vous montrez en ligne qui vous êtes, par exemple aux impôts ou à la commune."
+        },
+        {
+          "id": "wegwijs-instanties-2-2",
+          "prompt": "Quelqu'un appelle et demande votre mot de passe DigiD pour vous aider. Que faites-vous ?",
+          "options": [
+            "Ne pas le donner : votre mot de passe est secret.",
+            "Le donner, parce qu'il veut aider.",
+            "En donner seulement la moitié."
+          ],
+          "explanation": "Ne donnez jamais votre mot de passe à personne. L'administration ne le demande jamais non plus."
+        },
+        {
+          "id": "wegwijs-instanties-2-3",
+          "prompt": "Où pouvez-vous obtenir une aide gratuite avec DigiD ?",
+          "options": [
+            "À l'Informatiepunt Digitale Overheid de la bibliothèque.",
+            "Au supermarché.",
+            "À l'arrêt de bus."
+          ],
+          "explanation": "Dans beaucoup de bibliothèques, l'Informatiepunt Digitale Overheid vous aide gratuitement."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Porter plainte à la police",
+      "goal": "Vous pouvez dire ce qui s'est passé, quand et où.",
+      "speakers": [
+        "Policière",
+        "Bashir"
+      ],
+      "words": [
+        "la police",
+        "porter plainte",
+        "volé",
+        "se passer",
+        "l'auteur",
+        "la preuve",
+        "le numéro de cadre",
+        "le témoin"
+      ],
+      "dialogue": [
+        "Bonjour. Mon vélo a été volé. Je veux porter plainte.",
+        "C'est embêtant. Quand est-ce que c'est arrivé ?",
+        "Hier soir, entre sept et neuf heures.",
+        "Où était le vélo ?",
+        "Devant la salle de sport, dans la Stationsstraat. Il était attaché.",
+        "Vous connaissez le numéro de cadre ? Il est souvent sur le ticket d'achat.",
+        "Oui, j'ai une photo du ticket sur mon téléphone.",
+        "Très bien. Je note tout. Vous recevrez une copie de la plainte."
+      ],
+      "phrases": [
+        "Je veux porter plainte.",
+        "C'est arrivé le … à … heures.",
+        "Mon … a été volé.",
+        "Je peux avoir une copie ?"
+      ],
+      "tip": "On vous a volé quelque chose ou vous êtes victime d'un délit ? Portez plainte, au commissariat ou, dans certains cas, en ligne. Si ce n'est pas urgent, appelez le 0900-8844. En cas d'urgence, quand quelqu'un est en danger, appelez le 112. La police aux Pays-Bas aide tout le monde ; vous pouvez porter plainte dans votre langue avec un interprète.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-3-1",
+          "prompt": "Votre vélo a été volé. Que dites-vous au commissariat ?",
+          "options": [
+            "Ik wil aangifte doen. Mijn fiets is gestolen. (Je veux porter plainte. Mon vélo a été volé.)",
+            "Ik wil een fiets kopen. (Je veux acheter un vélo.)",
+            "Ik wil mijn adres doorgeven. (Je veux communiquer mon adresse.)"
+          ],
+          "explanation": "Aangifte doen, c'est dire officiellement à la police ce qui s'est passé."
+        },
+        {
+          "id": "wegwijs-instanties-3-2",
+          "prompt": "Quelque chose a été volé, mais personne n'est en danger. Quel numéro appelez-vous ?",
+          "options": [
+            "Le 0900-8844",
+            "Le 112",
+            "Le numéro du médecin."
+          ],
+          "explanation": "Le 0900-8844, c'est la police quand ce n'est pas urgent. Le 112, c'est seulement quand quelqu'un est en danger."
+        },
+        {
+          "id": "wegwijs-instanties-3-3",
+          "prompt": "La policière demande : « Wanneer is het gebeurd ? » Que dites-vous ?",
+          "options": [
+            "Gisteravond om acht uur. (Hier soir à huit heures.)",
+            "In de Stationsstraat. (Dans la Stationsstraat.)",
+            "Een blauwe fiets. (Un vélo bleu.)"
+          ],
+          "explanation": "« Wanneer » demande le moment. « Waar » demande le lieu."
+        },
+        {
+          "id": "wegwijs-instanties-3-4",
+          "prompt": "Vous parlez encore peu néerlandais. Pouvez-vous quand même porter plainte ?",
+          "options": [
+            "Oui, avec l'aide d'un interprète.",
+            "Non, seulement en néerlandais.",
+            "Non, seuls les Néerlandais peuvent porter plainte."
+          ],
+          "explanation": "Tout le monde peut porter plainte. La police peut organiser un interprète."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Une facture que vous ne pouvez pas payer",
+      "goal": "Vous pouvez appeler pour dire que vous ne pouvez pas payer une facture à temps et demander un échéancier.",
+      "speakers": [
+        "Service client",
+        "Farida"
+      ],
+      "words": [
+        "la facture",
+        "le rappel",
+        "la mise en demeure",
+        "l'échéancier",
+        "en plusieurs fois",
+        "la dette",
+        "le numéro de client",
+        "l'aide au désendettement"
+      ],
+      "dialogue": [
+        "Service client, Lisa à l'appareil. Quel est votre numéro de client ?",
+        "Mon numéro de client est 40 31 77. J'ai reçu un rappel.",
+        "Je vois. Il s'agit de 180 euros.",
+        "Je ne peux pas payer en une fois maintenant. Je peux avoir un échéancier ?",
+        "C'est possible. Combien pouvez-vous payer par mois ?",
+        "Soixante euros par mois.",
+        "Bien. Vous payez alors en trois fois. Vous recevrez l'accord par e-mail.",
+        "Merci beaucoup. C'est un grand soulagement."
+      ],
+      "phrases": [
+        "Je ne peux pas payer cette facture à temps.",
+        "Je peux avoir un échéancier ?",
+        "Je peux payer … euros par mois.",
+        "Vous pouvez m'envoyer l'accord ?"
+      ],
+      "tip": "Vous ne pouvez pas payer une facture ? N'attendez pas ; appelez tout de suite. Les entreprises acceptent souvent un échéancier. Si vous attendez trop longtemps, des frais supplémentaires s'ajoutent. Vous avez d'autres dettes ? La commune aide gratuitement avec l'aide au désendettement. Demandez au wijkteam ou regardez sur le site de votre commune.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-4-1",
+          "prompt": "Vous ne pouvez pas payer une facture à temps. Que faites-vous ?",
+          "options": [
+            "Appeler tout de suite et demander un échéancier.",
+            "Jeter la lettre.",
+            "Attendre une mise en demeure."
+          ],
+          "explanation": "Appelez tout de suite. Si vous attendez, des frais supplémentaires s'ajoutent."
+        },
+        {
+          "id": "wegwijs-instanties-4-2",
+          "prompt": "Qu'est-ce qu'un échéancier ?",
+          "options": [
+            "Vous payez le montant en plusieurs parties, par exemple chaque mois.",
+            "Vous n'avez plus à payer.",
+            "Vous payez le double."
+          ],
+          "explanation": "Avec un échéancier, vous payez en plusieurs fois : une partie chaque mois."
+        },
+        {
+          "id": "wegwijs-instanties-4-3",
+          "prompt": "Vous avez beaucoup de dettes. Qui peut vous aider gratuitement ?",
+          "options": [
+            "L'aide au désendettement de la commune.",
+            "Le supermarché.",
+            "Le chauffeur de bus."
+          ],
+          "explanation": "La commune aide gratuitement pour les dettes. Demandez au wijkteam."
+        }
+      ]
+    }
+  ]
+}

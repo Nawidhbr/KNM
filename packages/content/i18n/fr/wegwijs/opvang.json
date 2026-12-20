@@ -1,0 +1,281 @@
+{
+  "unit": "opvang",
+  "title": "Au centre d'accueil",
+  "lead": "Au guichet du COA, signaler un problème, vivre avec des colocataires et le premier entretien à la mairie.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Au guichet du COA",
+      "goal": "Vous pouvez demander au guichet s'il y a du courrier et prendre rendez-vous avec votre accompagnateur.",
+      "speakers": [
+        "Employée du COA",
+        "Ahmad"
+      ],
+      "words": [
+        "le guichet",
+        "le courrier",
+        "l'employé",
+        "l'accompagnateur",
+        "l'entretien, la conversation",
+        "l'interprète",
+        "la carte (d'identification)",
+        "demain matin"
+      ],
+      "dialogue": [
+        "Bonjour. Il y a du courrier pour moi ?",
+        "Bonjour. Quel est votre nom, et je peux voir votre carte ?",
+        "Ahmad Karimi. Voici.",
+        "Oui, il y a une lettre pour vous. Signez ici, s'il vous plaît.",
+        "Merci. J'aimerais aussi parler avec mon accompagnateur.",
+        "C'est à quel sujet ?",
+        "L'école de mes enfants. Un interprète peut être présent ?",
+        "Je vous donne rendez-vous demain matin à dix heures, avec un interprète.",
+        "Très bien, merci beaucoup."
+      ],
+      "phrases": [
+        "Il y a du courrier pour moi ?",
+        "J'aimerais parler avec mon accompagnateur.",
+        "C'est au sujet de …",
+        "Un interprète peut être présent ?"
+      ],
+      "tip": "Les employés du COA vous aident pour la vie au centre : le courrier, les rendez-vous, votre chambre, l'école de vos enfants et trouver un médecin. Lisez bien votre courrier et gardez-le. Pour les questions sur votre procédure d'asile, allez à VluchtelingenWerk ou chez votre avocat, pas au guichet.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-1-1",
+          "prompt": "Vous voulez savoir s'il y a une lettre pour vous. Que demandez-vous au guichet ?",
+          "options": [
+            "Is er post voor mij? (Il y a du courrier pour moi ?)",
+            "Waar is de balie? (Où est le guichet ?)",
+            "Hoe laat is het? (Quelle heure est-il ?)"
+          ],
+          "explanation": "Post, ce sont des lettres. « Is er post voor mij ? », c'est ce que vous demandez au guichet."
+        },
+        {
+          "id": "wegwijs-opvang-1-2",
+          "prompt": "Vous ne comprenez pas bien l'entretien avec votre accompagnateur. Que demandez-vous ?",
+          "options": [
+            "Kan er een tolk bij zijn? (Un interprète peut être présent ?)",
+            "Kan ik een fiets krijgen? (Je peux avoir un vélo ?)",
+            "Is er post voor mij? (Il y a du courrier pour moi ?)"
+          ],
+          "explanation": "Un interprète traduit la conversation. Demandez-en un quand vous ne comprenez pas quelque chose lors d'un entretien important."
+        },
+        {
+          "id": "wegwijs-opvang-1-3",
+          "prompt": "Vous avez une question sur votre procédure d'asile. Où allez-vous ?",
+          "options": [
+            "À VluchtelingenWerk ou chez votre avocat.",
+            "Au supermarché.",
+            "Chez vos colocataires."
+          ],
+          "explanation": "Le COA aide pour la vie au centre. Pour votre procédure, VluchtelingenWerk et votre avocat vous aident."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Signaler un problème au centre",
+      "goal": "Vous pouvez dire ce qui est cassé dans votre chambre ou votre unité, et où.",
+      "speakers": [
+        "Employée du COA",
+        "Mehret"
+      ],
+      "words": [
+        "la chambre",
+        "l'unité (logement)",
+        "la douche",
+        "les toilettes",
+        "le robinet",
+        "l'eau chaude",
+        "signaler",
+        "l'agent d'entretien"
+      ],
+      "dialogue": [
+        "Bonjour. Dans notre unité, il n'y a pas d'eau chaude.",
+        "Quelle unité ?",
+        "Unité 12, chambre 3. La douche est froide, et le robinet de la cuisine aussi.",
+        "Depuis quand ?",
+        "Depuis hier.",
+        "Je le note. L'agent d'entretien passe aujourd'hui même.",
+        "Je dois être là ?",
+        "Non, il a une clé. Il frappe d'abord."
+      ],
+      "phrases": [
+        "Dans notre unité, … est cassé.",
+        "Il n'y a pas d'eau chaude.",
+        "Unité …, chambre …",
+        "Quand est-ce que ce sera réparé ?"
+      ],
+      "tip": "Quelque chose est cassé dans votre chambre ou votre unité ? Signalez-le au guichet ou comme le demande votre centre, et dites exactement où : le numéro de votre unité et de votre chambre. N'essayez pas de réparer vous-même, surtout pas l'électricité ou le gaz. Vous sentez le gaz ou il y a le feu ? Sortez et appelez le 112.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-2-1",
+          "prompt": "La douche de votre unité est froide. Que dites-vous au guichet ?",
+          "options": [
+            "In onze unit is er geen warm water. (Dans notre unité, il n'y a pas d'eau chaude.)",
+            "Ik wil een nieuwe kamer. (Je veux une nouvelle chambre.)",
+            "Ik ga douchen. (Je vais prendre une douche.)"
+          ],
+          "explanation": "Dites ce qui ne va pas : « Er is geen warm water. »"
+        },
+        {
+          "id": "wegwijs-opvang-2-2",
+          "prompt": "Qu'ajoutez-vous quand vous signalez quelque chose ?",
+          "options": [
+            "Le numéro de votre unité et de votre chambre.",
+            "Votre date de naissance.",
+            "L'âge de la douche."
+          ],
+          "explanation": "Avec le numéro d'unité et de chambre, l'agent d'entretien sait où aller."
+        },
+        {
+          "id": "wegwijs-opvang-2-3",
+          "prompt": "Ça sent le gaz dans la cuisine. Que faites-vous ?",
+          "options": [
+            "Sortir et appeler le 112.",
+            "Réparer vous-même.",
+            "Aller au guichet demain."
+          ],
+          "explanation": "Le gaz est dangereux. Sortez et appelez le 112."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Vivre avec des colocataires",
+      "goal": "Vous pouvez convenir avec vos colocataires du ménage, de la cuisine et du calme.",
+      "speakers": [
+        "Hana",
+        "Mariam"
+      ],
+      "words": [
+        "le colocataire",
+        "nettoyer",
+        "le planning de ménage",
+        "la cuisine",
+        "la vaisselle",
+        "le tour",
+        "calme",
+        "le règlement intérieur"
+      ],
+      "dialogue": [
+        "Mariam, tu as un moment ? Je voudrais qu'on se mette d'accord pour la cuisine.",
+        "Bien sûr. Qu'est-ce qu'il y a ?",
+        "La vaisselle reste souvent sale. On fait un planning de ménage ?",
+        "Bonne idée. Je fais la cuisine le lundi et le jeudi.",
+        "Alors moi le mardi et le vendredi. Et la salle de bain à tour de rôle ?",
+        "Parfait. Encore une chose : tu peux téléphoner moins fort le soir après dix heures ? Mes enfants dorment.",
+        "Oh, pardon. Je ne savais pas. J'y ferai attention.",
+        "Merci. On affiche le planning dans la cuisine."
+      ],
+      "phrases": [
+        "Tu as un moment ? Je voudrais qu'on se mette d'accord.",
+        "On fait un planning ?",
+        "Tu peux faire moins de bruit ?",
+        "Pardon, je ne savais pas."
+      ],
+      "tip": "Dans un centre, vous vivez proches les uns des autres, souvent avec des gens d'autres pays. Chaque centre a un règlement intérieur, par exemple sur le calme la nuit et le ménage. Quelque chose vous dérange ? Dites-le calmement et directement, comme c'est l'usage aux Pays-Bas. Si vous n'y arrivez pas ensemble, demandez de l'aide à un employé du COA.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-3-1",
+          "prompt": "La vaisselle reste souvent sale. Que proposez-vous ?",
+          "options": [
+            "Zullen we een schoonmaakrooster maken? (On fait un planning de ménage ?)",
+            "Ik ga nooit meer koken. (Je ne cuisine plus jamais.)",
+            "Ik zeg niets. (Je ne dis rien.)"
+          ],
+          "explanation": "Avec un planning, chacun sait quand c'est son tour."
+        },
+        {
+          "id": "wegwijs-opvang-3-2",
+          "prompt": "« De badkamer om de beurt. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "D'abord l'un nettoie, puis l'autre.",
+            "Personne ne nettoie la salle de bain.",
+            "Vous la nettoyez toujours ensemble."
+          ],
+          "explanation": "Om de beurt : l'un après l'autre."
+        },
+        {
+          "id": "wegwijs-opvang-3-3",
+          "prompt": "Votre colocataire fait du bruit la nuit. Que faites-vous d'abord ?",
+          "options": [
+            "Le lui dire calmement.",
+            "Jeter ses affaires.",
+            "Appeler tout de suite la police."
+          ],
+          "explanation": "D'abord, dites-le calmement et directement. Si ça ne marche pas, demandez à un employé du COA."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Le premier entretien à la mairie",
+      "goal": "Vous pouvez dire ce que vous faisiez avant et ce que vous voulez, pour que la commune fasse un plan avec vous.",
+      "speakers": [
+        "Conseiller (commune)",
+        "Yonas"
+      ],
+      "words": [
+        "le conseiller (commune)",
+        "l'intégration (inburgering)",
+        "le plan",
+        "la formation, les études",
+        "le diplôme",
+        "le métier",
+        "l'école de langue",
+        "l'objectif"
+      ],
+      "dialogue": [
+        "Bienvenue, Yonas. Aujourd'hui, nous faisons connaissance. Ensuite, nous faisons ensemble un plan pour ton intégration.",
+        "Merci. J'aimerais apprendre vite le néerlandais.",
+        "Très bien. Quelles études as-tu faites ?",
+        "J'ai étudié la technique pendant deux ans en Érythrée. J'ai mon diplôme avec moi.",
+        "Très bien. Qu'est-ce que tu veux faire plus tard ?",
+        "Je veux devenir électricien. Et d'abord, je veux travailler à côté de l'école de langue.",
+        "Je le note dans ton plan. Je regarde aussi si ton diplôme peut être reconnu aux Pays-Bas.",
+        "Quand est-ce que j'en saurai plus ?",
+        "Dans deux semaines. Tu reçois le plan à la maison, et on en parle ensemble."
+      ],
+      "phrases": [
+        "J'ai étudié …",
+        "J'ai travaillé comme …",
+        "J'aimerais devenir …",
+        "Quand est-ce que j'en saurai plus ?"
+      ],
+      "tip": "Vous avez un permis de séjour et vous allez habiter dans une commune ? La commune fait alors avec vous un plan pour votre intégration, votre travail ou vos études. Apportez vos diplômes et vos papiers de travail, aussi de votre pays. Dites ce que vous savez faire et ce que vous voulez : le plan vous correspondra mieux.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-4-1",
+          "prompt": "Le conseiller demande : « Quelles études as-tu faites ? » Que dites-vous ?",
+          "options": [
+            "Ik heb twee jaar techniek gestudeerd. (J'ai étudié la technique pendant deux ans.)",
+            "Ik woon in unit 12. (J'habite dans l'unité 12.)",
+            "Ik heb geen post. (Je n'ai pas de courrier.)"
+          ],
+          "explanation": "Dites ce que vous avez étudié et combien de temps."
+        },
+        {
+          "id": "wegwijs-opvang-4-2",
+          "prompt": "Qu'apportez-vous à l'entretien à la mairie ?",
+          "options": [
+            "Vos diplômes et vos papiers de travail.",
+            "Rien.",
+            "Seulement votre téléphone."
+          ],
+          "explanation": "Avec vos diplômes et vos papiers, la commune voit mieux ce que vous savez faire."
+        },
+        {
+          "id": "wegwijs-opvang-4-3",
+          "prompt": "« Ik wil graag elektricien worden. » Que dites-vous ?",
+          "options": [
+            "Quel travail vous voulez faire plus tard.",
+            "Que vous avez besoin d'électricité.",
+            "Où vous habitez."
+          ],
+          "explanation": "« Ik wil … worden » dit quel métier vous voulez. Cela aide pour votre plan."
+        }
+      ]
+    }
+  ]
+}

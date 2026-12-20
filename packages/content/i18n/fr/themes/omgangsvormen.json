@@ -1,0 +1,392 @@
+{
+  "theme": "omgangsvormen",
+  "title": "Savoir-vivre, valeurs et normes",
+  "lead": "Prendre rendez-vous, les formes de vie commune, les fêtes et les événements familiaux.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Comment les gens se comportent-ils entre eux ?",
+      "situation": "Fatima vient de commencer à travailler dans un bureau. Un collègue lui dit : « Je ne trouve pas ton plan bon. » Fatima est choquée.",
+      "body": [
+        "Aux Pays-Bas, beaucoup de gens disent directement ce qu'ils pensent. Aussi quand quelque chose ne leur plaît pas. Ce n'est généralement pas fait pour être impoli. Souvent, ils expliquent aussi pourquoi.",
+        "Les règles de savoir-vivre (omgangsvormen) sont les façons dont les gens se comportent entre eux. Elles ne sont pas les mêmes partout. Elles varient selon le groupe, la région et la génération. Au travail, c'est parfois différent d'un club de sport ou de la famille.",
+        "Vous ne savez pas ce qui est habituel ? Regardez alors comment les autres font, ou demandez. La plupart des gens aiment qu'on leur pose la question."
+      ],
+      "remember": "Aux Pays-Bas, les paroles directes sont souvent sincères. Vous ne savez pas ce qu'on attend de vous ? Regardez autour de vous ou demandez.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-1-1",
+          "prompt": "Un collègue dit : « Je ne trouve pas que ce soit une bonne idée. » Que se passe-t-il généralement aux Pays-Bas ?",
+          "options": [
+            "Il veut se disputer avec vous.",
+            "Il dit sincèrement ce qu'il pense.",
+            "Il veut que vous soyez licencié."
+          ],
+          "explanation": "Beaucoup de gens aux Pays-Bas disent directement ce qu'ils pensent. C'est généralement sincère, pas impoli."
+        },
+        {
+          "id": "omgangsvormen-1-2",
+          "prompt": "Les règles de savoir-vivre sont-elles les mêmes partout aux Pays-Bas ?",
+          "options": [
+            "Oui, tout le monde fait pareil.",
+            "Non, seuls les hommes et les femmes font différemment.",
+            "Non, elles varient selon le groupe, la région et la génération."
+          ],
+          "explanation": "Les règles de savoir-vivre peuvent varier selon le groupe social, la région, la génération et la classe."
+        },
+        {
+          "id": "omgangsvormen-1-3",
+          "prompt": "Vous êtes à une fête et vous ne savez pas ce qui est habituel. Que faire de mieux ?",
+          "options": [
+            "Regarder comment les autres font, ou demander.",
+            "Partir tout de suite.",
+            "Faire comme dans votre ancien pays."
+          ],
+          "explanation": "Regarder et demander, c'est la meilleure façon d'apprendre ce qui est habituel. Les Néerlandais aiment qu'on leur pose la question."
+        },
+        {
+          "id": "omgangsvormen-1-4",
+          "prompt": "Pourquoi beaucoup de Néerlandais disent-ils directement que quelque chose ne leur plaît pas ?",
+          "options": [
+            "Parce que l'honnêteté compte pour beaucoup de gens.",
+            "Parce que c'est une règle de l'État.",
+            "Parce qu'ils n'ont pas le temps de parler."
+          ],
+          "explanation": "Beaucoup de Néerlandais tiennent à l'honnêteté. C'est pourquoi ils disent directement ce qu'ils pensent, souvent avec la raison."
+        },
+        {
+          "id": "omgangsvormen-1-5",
+          "prompt": "Vous allez pour la première fois dans un club de sport. Comment apprenez-vous le mieux les règles de savoir-vivre ?",
+          "options": [
+            "En lisant un livre sur votre propre pays.",
+            "En demandant aux gens du club et en regardant comment ils font.",
+            "En appelant la commune."
+          ],
+          "explanation": "Chaque groupe a ses propres règles de savoir-vivre. Vous les apprenez le mieux auprès des gens de ce groupe."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Prendre rendez-vous et être à l'heure",
+      "situation": "Youssef a demain à 10 h un rendez-vous à la mairie. Ce soir, il tombe malade.",
+      "body": [
+        "Aux Pays-Bas, vous prenez généralement rendez-vous à l'avance. Vous le faites avec le médecin généraliste, la commune et d'autres organisations. Au travail aussi, on planifie souvent une réunion à l'avance. Beaucoup de gens utilisent un agenda.",
+        "Vous prenez souvent rendez-vous en ligne, sur un site ou une application. Vous pouvez aussi appeler. Avec vos collègues, vous convenez ensemble d'une heure.",
+        "Beaucoup de gens trouvent important que vous arriviez à l'heure. Vous ne pouvez pas venir ? Annulez alors le plus tôt possible. Beaucoup de gens trouvent cela poli et important."
+      ],
+      "remember": "Prenez d'abord rendez-vous, soyez à l'heure et annulez à temps si vous ne pouvez pas venir.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-2-1",
+          "prompt": "Youssef a demain un rendez-vous à la mairie, mais il est malade. Que fait-il ?",
+          "options": [
+            "Il y va un jour plus tard, sans rendez-vous.",
+            "Il reste chez lui et ne dit rien.",
+            "Il annule le plus tôt possible."
+          ],
+          "explanation": "Si vous ne pouvez pas venir, annulez à temps. Beaucoup de gens aux Pays-Bas trouvent cela important."
+        },
+        {
+          "id": "omgangsvormen-2-2",
+          "prompt": "Vous voulez parler d'un problème avec le médecin généraliste. Ce n'est pas urgent. Que faites-vous ?",
+          "options": [
+            "Vous prenez d'abord rendez-vous.",
+            "Vous passez quand ça vous arrange.",
+            "Vous attendez que le médecin vous appelle."
+          ],
+          "explanation": "Chez le médecin généraliste et les organisations, vous prenez rendez-vous à l'avance, par exemple en ligne ou par téléphone."
+        },
+        {
+          "id": "omgangsvormen-2-3",
+          "prompt": "Vous avez un entretien d'embauche à 14 h. Quand arrivez-vous ?",
+          "options": [
+            "Vers 14 h 30, peu importe.",
+            "À 14 h ou quelques minutes avant.",
+            "Quand vous avez fini vos courses."
+          ],
+          "explanation": "Beaucoup de Néerlandais trouvent important que vous soyez à l'heure, surtout pour un entretien d'embauche."
+        },
+        {
+          "id": "omgangsvormen-2-4",
+          "prompt": "Pourquoi annulez-vous à temps si vous ne pouvez pas aller à un rendez-vous ?",
+          "options": [
+            "Parce que beaucoup de gens trouvent cela important et poli.",
+            "Parce que la police le contrôle.",
+            "Ce n'est pas nécessaire, personne ne s'en soucie."
+          ],
+          "explanation": "Beaucoup de gens aux Pays-Bas tiennent à la ponctualité et à l'annulation à temps des rendez-vous."
+        },
+        {
+          "id": "omgangsvormen-2-5",
+          "prompt": "Vous voulez parler de votre travail avec un collègue. Qu'est-ce qui est habituel ?",
+          "options": [
+            "Vous entrez dans sa réunion.",
+            "Vous attendez qu'il vienne vous voir.",
+            "Vous convenez d'une heure à l'avance."
+          ],
+          "explanation": "Au travail aussi, il est habituel de prendre rendez-vous à l'avance."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Vie commune, mariage et partenariat",
+      "situation": "Sanne et Mark vivent ensemble depuis cinq ans. Ils ne sont pas mariés et ont deux enfants. Leurs voisins Peter et Ali sont mariés.",
+      "body": [
+        "Aux Pays-Bas, les gens vivent ensemble de différentes façons. Beaucoup de couples vivent ensemble sans se marier. C'est courant.",
+        "Deux personnes peuvent se marier ou conclure un partenariat enregistré (geregistreerd partnerschap). Les deux sont réglés par la loi et se ressemblent beaucoup. Vous avez alors automatiquement des droits et des devoirs l'un envers l'autre, comme le devoir de prendre soin l'un de l'autre.",
+        "Il y a quelques différences. Lors d'un mariage, les partenaires disent « oui » (het ja-woord). Les personnes mariées qui veulent divorcer doivent toujours passer devant le juge.",
+        "Deux hommes ou deux femmes peuvent aussi se marier ou conclure un partenariat enregistré. Cela aussi est réglé par la loi.",
+        "Si deux personnes vivent ensemble sans mariage ni partenariat, elles n'ont pas automatiquement de droits et de devoirs l'une envers l'autre. Elles peuvent noter des accords dans un contrat de vie commune (samenlevingscontract)."
+      ],
+      "remember": "La vie commune, le mariage et le partenariat enregistré sont tous courants aux Pays-Bas, aussi pour deux hommes ou deux femmes.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-3-1",
+          "prompt": "Sanne et Mark vivent ensemble mais ne sont pas mariés. Qu'est-ce qui est vrai ?",
+          "options": [
+            "C'est courant aux Pays-Bas.",
+            "C'est interdit aux Pays-Bas.",
+            "C'est permis seulement avec l'accord de la commune."
+          ],
+          "explanation": "Vivre ensemble sans être marié est courant aux Pays-Bas."
+        },
+        {
+          "id": "omgangsvormen-3-2",
+          "prompt": "Deux femmes peuvent-elles se marier aux Pays-Bas ?",
+          "options": [
+            "Non, seuls un homme et une femme peuvent se marier.",
+            "Oui, c'est réglé par la loi.",
+            "Seulement si elles vivent à Amsterdam."
+          ],
+          "explanation": "Aux Pays-Bas, les partenaires de même sexe peuvent aussi se marier ou conclure un partenariat enregistré."
+        },
+        {
+          "id": "omgangsvormen-3-3",
+          "prompt": "Qu'est-ce qui ressemble beaucoup à un mariage ?",
+          "options": [
+            "Un contrat de location.",
+            "Un contrat de travail.",
+            "Un partenariat enregistré."
+          ],
+          "explanation": "Un mariage et un partenariat enregistré se ressemblent beaucoup. Il n'y a que quelques différences."
+        },
+        {
+          "id": "omgangsvormen-3-4",
+          "prompt": "Quelle est une différence entre un mariage et un partenariat enregistré ?",
+          "options": [
+            "Lors d'un mariage, on se dit « oui ».",
+            "Avec un partenariat, on ne peut pas avoir d'enfants.",
+            "Un partenariat n'est pas réglé par la loi."
+          ],
+          "explanation": "Lors d'un mariage, les partenaires disent « oui » ; pour un partenariat enregistré, ce n'est pas nécessaire."
+        },
+        {
+          "id": "omgangsvormen-3-5",
+          "prompt": "Ahmed et Lina vivent ensemble sans être mariés. Comment peuvent-ils noter des accords sur leur argent et leurs biens ?",
+          "options": [
+            "Dans une convention collective (cao).",
+            "Dans un contrat de vie commune (samenlevingscontract).",
+            "Chez le médecin généraliste."
+          ],
+          "explanation": "Les personnes qui vivent ensemble sans mariage ni partenariat peuvent noter des accords dans un contrat de vie commune."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Fêtes et jours de commémoration",
+      "situation": "C'est le 4 mai, huit heures du soir. Rania marche dans la rue. Soudain, beaucoup de gens s'arrêtent et tout devient silencieux.",
+      "body": [
+        "Les Pays-Bas ont des jours fériés officiels : le Nouvel An (1er janvier), le Vendredi saint, Pâques, la fête du Roi, le jour de la Libération (5 mai), l'Ascension, la Pentecôte et Noël (25 et 26 décembre). Le 31 décembre, beaucoup de gens fêtent le réveillon (Oud en Nieuw).",
+        "Un jour férié n'est pas toujours un jour de congé. Si vous êtes libre, c'est indiqué dans votre convention collective (cao) ou votre contrat de travail.",
+        "Le jour du Roi (Koningsdag), le 27 avril, les Pays-Bas fêtent l'anniversaire du roi. Si le 27 avril tombe un dimanche, la fête du Roi a lieu la veille.",
+        "Le 4 mai, nous commémorons les victimes de la Seconde Guerre mondiale et des guerres et missions de paix ultérieures. À 20 h, il y a partout deux minutes de silence. Le 5 mai, jour de la Libération (Bevrijdingsdag), nous fêtons la libération des Pays-Bas en 1945.",
+        "D'autres fêtes sont importantes pour certains groupes. À la Saint-Nicolas (Sinterklaas), le 5 décembre, les enfants reçoivent des cadeaux. Il y a aussi entre autres le Carnaval, l'Aïd el-Fitr (Suikerfeest) et Keti Koti. À Keti Koti, le 1er juillet, on commémore et on fête l'abolition de l'esclavage au Suriname et aux Antilles néerlandaises en 1863."
+      ],
+      "remember": "Le 4 mai à 20 h, vous observez deux minutes de silence. Le 5 mai, nous fêtons la liberté.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-4-1",
+          "prompt": "C'est le 4 mai, 20 h. Que se passe-t-il partout aux Pays-Bas ?",
+          "options": [
+            "On tire des feux d'artifice.",
+            "Les magasins ouvrent pour une fête.",
+            "Il y a deux minutes de silence."
+          ],
+          "explanation": "Le 4 mai à 20 h, il y a partout deux minutes de silence pour commémorer les victimes de la guerre."
+        },
+        {
+          "id": "omgangsvormen-4-2",
+          "prompt": "Que fêtent les Pays-Bas le 5 mai ?",
+          "options": [
+            "La libération en 1945.",
+            "L'anniversaire du roi.",
+            "Le début de l'été."
+          ],
+          "explanation": "Le 5 mai, jour de la Libération, nous fêtons la libération des Pays-Bas en 1945."
+        },
+        {
+          "id": "omgangsvormen-4-3",
+          "prompt": "Que fêtons-nous le jour du Roi ?",
+          "options": [
+            "La fin de la guerre.",
+            "L'anniversaire du roi.",
+            "La nouvelle année."
+          ],
+          "explanation": "La fête du Roi est la fête nationale où l'on célèbre l'anniversaire du roi, le 27 avril."
+        },
+        {
+          "id": "omgangsvormen-4-4",
+          "prompt": "Que commémore-t-on et fête-t-on à Keti Koti, le 1er juillet ?",
+          "options": [
+            "L'abolition de l'esclavage.",
+            "La libération de 1945.",
+            "L'anniversaire du roi."
+          ],
+          "explanation": "À Keti Koti, on commémore l'abolition de l'esclavage au Suriname et aux Antilles néerlandaises en 1863."
+        },
+        {
+          "id": "omgangsvormen-4-5",
+          "prompt": "Un jour férié officiel est-il toujours un jour de congé pour les salariés ?",
+          "options": [
+            "Oui, c'est dans la loi.",
+            "Oui, mais seulement pour ceux qui travaillent pour l'État.",
+            "Non, c'est indiqué dans votre cao ou votre contrat."
+          ],
+          "explanation": "Aucune loi ne dit qu'un jour férié est un jour de congé. C'est la cao ou le contrat de travail qui le règle."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Associations et bénévolat",
+      "situation": "Kofi vient d'emménager dans une nouvelle ville. Il ne connaît presque personne et aimerait rencontrer des gens.",
+      "body": [
+        "Beaucoup d'associations et d'organisations sont actives aux Pays-Bas. Pensez aux clubs de sport, aux associations de musique, aux maisons de quartier et aux organisations qui aident les gens.",
+        "Le bénévolat (vrijwilligerswerk) est un travail que vous faites sans être payé et sans y être obligé. Vous le faites pour les autres ou pour la société. Par exemple pour une personne seule, pour un club de sport ou pour un refuge pour animaux.",
+        "Devenir membre d'une association ou faire du bénévolat vous aide à rencontrer des gens. C'est ainsi que vous construisez un réseau social.",
+        "Vous trouvez du bénévolat par votre commune, un centre du bénévolat ou l'organisation où vous voulez aider."
+      ],
+      "remember": "Devenez membre d'une association ou faites du bénévolat : c'est ainsi que vous rencontrez des gens.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-5-1",
+          "prompt": "Kofi veut rencontrer des gens dans sa nouvelle ville. Qu'est-ce qui peut aider ?",
+          "options": [
+            "Devenir membre d'une association ou faire du bénévolat.",
+            "Attendre que la commune l'invite.",
+            "Discuter seulement en ligne avec ses anciens amis."
+          ],
+          "explanation": "Le bénévolat et la participation à des associations aident à construire un réseau social."
+        },
+        {
+          "id": "omgangsvormen-5-2",
+          "prompt": "Qu'est-ce que le bénévolat ?",
+          "options": [
+            "Du travail par une agence d'intérim.",
+            "Du travail que vous faites sans être payé et de votre plein gré pour les autres.",
+            "Du travail qu'un juge vous impose."
+          ],
+          "explanation": "Le bénévolat se fait sans être payé et volontairement, pour les autres ou pour la société."
+        },
+        {
+          "id": "omgangsvormen-5-3",
+          "prompt": "Où pouvez-vous trouver du bénévolat ?",
+          "options": [
+            "Aux impôts.",
+            "Seulement à la police.",
+            "À la commune ou dans un centre du bénévolat."
+          ],
+          "explanation": "Demandez à votre commune, à un centre du bénévolat ou à l'organisation où vous voulez aider."
+        },
+        {
+          "id": "omgangsvormen-5-4",
+          "prompt": "Lequel est une association (vereniging) ?",
+          "options": [
+            "Un club de football.",
+            "L'UWV.",
+            "La commune."
+          ],
+          "explanation": "Un club de sport, comme un club de football, est une association. L'UWV et la commune sont des organismes publics."
+        },
+        {
+          "id": "omgangsvormen-5-5",
+          "prompt": "Que vous apporte surtout le fait d'être actif dans une association ?",
+          "options": [
+            "Une allocation plus élevée.",
+            "Un permis de séjour.",
+            "De nouveaux contacts et un réseau social."
+          ],
+          "explanation": "Par les associations et le bénévolat, vous rencontrez des gens et construisez un réseau."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Anniversaires, naissances, mariages et décès",
+      "situation": "La fille de la voisine de Maria a dix ans. Maria est invitée à la fête d'anniversaire.",
+      "body": [
+        "Lors d'un anniversaire (verjaardag), vous félicitez celui ou celle dont c'est l'anniversaire. Aux Pays-Bas, vous félicitez souvent aussi la famille et les autres invités : « Félicitations pour ta fille ! »",
+        "Après la naissance d'un bébé, vous recevez souvent une carte. Vous pouvez alors aller voir le bébé (kraambezoek). Il vaut mieux appeler d'abord. Lors de cette visite, on vous donne souvent une biscotte avec des anis enrobés (beschuit met muisjes) : bleus pour un garçon, roses pour une fille.",
+        "Quelqu'un a réussi un examen ? Alors vous le félicitez.",
+        "Un mariage est conclu officiellement à la mairie. Certaines personnes ont aussi une cérémonie religieuse.",
+        "Quand quelqu'un meurt, la famille publie souvent un avis dans le journal ou envoie un faire-part de décès. Après les funérailles, il y a souvent du café et du gâteau. Vous pouvez alors présenter vos condoléances à la famille (condoleren)."
+      ],
+      "remember": "À un anniversaire, félicitez aussi la famille, et appelez d'abord avant de rendre visite à un nouveau-né.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-6-1",
+          "prompt": "Vous êtes à l'anniversaire de votre voisine. Son mari est à côté d'elle. Que lui dites-vous souvent ?",
+          "options": [
+            "« Toutes mes condoléances. »",
+            "« Félicitations pour ta femme ! »",
+            "« Joyeuses fêtes. »"
+          ],
+          "explanation": "Aux Pays-Bas, vous ne félicitez pas seulement la personne dont c'est l'anniversaire, mais aussi la famille."
+        },
+        {
+          "id": "omgangsvormen-6-2",
+          "prompt": "Votre collègue a eu un bébé. Vous voulez aller voir le bébé. Qu'est-ce qui est poli ?",
+          "options": [
+            "Appeler d'abord pour demander si cela convient.",
+            "Passer au milieu de la nuit.",
+            "Passer tous les jours pendant une semaine sans rien dire."
+          ],
+          "explanation": "Il est poli d'appeler avant de rendre visite à un nouveau-né."
+        },
+        {
+          "id": "omgangsvormen-6-3",
+          "prompt": "Que vous donne-t-on souvent quand vous rendez visite à un nouveau-né ?",
+          "options": [
+            "Des oliebollen (beignets).",
+            "Des pepernoten (petits biscuits épicés).",
+            "Une biscotte avec des anis enrobés (beschuit met muisjes)."
+          ],
+          "explanation": "Lors d'une visite à un nouveau-né, on vous donne souvent des beschuit met muisjes : bleus pour un garçon, roses pour une fille."
+        },
+        {
+          "id": "omgangsvormen-6-4",
+          "prompt": "Où un mariage est-il conclu officiellement aux Pays-Bas ?",
+          "options": [
+            "À la mairie.",
+            "À la police.",
+            "Chez le médecin généraliste."
+          ],
+          "explanation": "Un mariage est conclu officiellement à la mairie. Une cérémonie religieuse peut aussi avoir lieu."
+        },
+        {
+          "id": "omgangsvormen-6-5",
+          "prompt": "Le père de votre collègue est décédé. Qu'est-ce qui est habituel ?",
+          "options": [
+            "Vous félicitez votre collègue.",
+            "Vous présentez vos condoléances à votre collègue, par exemple avec une carte.",
+            "Vous n'en dites rien."
+          ],
+          "explanation": "Quand quelqu'un meurt, vous présentez vos condoléances à la famille, par exemple avec une carte ou après les funérailles."
+        }
+      ]
+    }
+  ]
+}

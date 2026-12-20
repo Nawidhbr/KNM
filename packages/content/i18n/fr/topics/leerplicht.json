@@ -1,0 +1,20 @@
+{
+  "slug": "leerplicht",
+  "title": "L'obligation scolaire",
+  "summary": "Les enfants de 5 à 16 ans doivent aller à l'école, et de 16 à 18 ans ils doivent travailler pour obtenir une qualification. Ce que cela signifie pour les parents.",
+  "sections": [
+    {
+      "heading": "Qu'est-ce que l'obligation scolaire ?",
+      "paragraphs": [
+        "Aux Pays-Bas, les enfants de 5 à 16 ans doivent aller à l'école. La plupart des enfants commencent déjà l'école primaire à quatre ans.",
+        "De 16 à 18 ans, les jeunes doivent travailler pour obtenir une qualification de base. Ils vont à l'école jusqu'à ce qu'ils l'aient, comme un diplôme havo, vwo ou mbo de niveau 2."
+      ]
+    },
+    {
+      "heading": "Vacances et congés",
+      "paragraphs": [
+        "Les vacances scolaires sont obligatoires. Partir en vacances en dehors des vacances scolaires n'est permis qu'avec l'autorisation de l'école. La commune contrôle l'obligation scolaire."
+      ]
+    }
+  ]
+}

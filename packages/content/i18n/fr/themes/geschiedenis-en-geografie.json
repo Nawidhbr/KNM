@@ -1,0 +1,517 @@
+{
+  "theme": "geschiedenis-en-geografie",
+  "title": "Histoire et géographie",
+  "lead": "Le Siècle d'or, le passé colonial, la Seconde Guerre mondiale, les provinces et les transports en commun.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Le Siècle d'or",
+      "situation": "Amir visite le Rijksmuseum d'Amsterdam avec sa fille. Ils sont devant un grand tableau plein de soldats.",
+      "body": [
+        "Au XVIIe siècle, la République (Republiek), comme on appelait alors les Pays-Bas, s'est enrichie grâce à la navigation et au commerce. Les navires rapportaient de loin des épices, du sucre, du café, du thé et de la porcelaine. En 1602, la Compagnie néerlandaise des Indes orientales (VOC) a été fondée pour le commerce avec l'Asie. Plus tard est venue la Compagnie des Indes occidentales (WIC) pour le commerce autour de l'océan Atlantique.",
+        "La VOC n'était pas seulement une entreprise commerciale. Elle faisait aussi la guerre et a usé de beaucoup de violence contre les peuples d'Asie. Cela fait aussi partie de cette époque.",
+        "Grâce à cette richesse, l'art et la culture ont fleuri. Beaucoup de peintres travaillaient alors, comme Rembrandt, Johannes Vermeer et Frans Hals. Le tableau le plus célèbre de Rembrandt est La Ronde de nuit (De Nachtwacht), de 1642. Pas seulement les riches, mais aussi les citoyens ordinaires avaient des tableaux chez eux.",
+        "À cette époque, on a aussi asséché des lacs pour gagner des terres. Le Beemster, en Hollande-Septentrionale, a été asséché avec 43 moulins à vent et est devenu un polder. Le Beemster est aujourd'hui inscrit au patrimoine mondial de l'UNESCO."
+      ],
+      "remember": "Au XVIIe siècle, les Pays-Bas se sont enrichis par le commerce. Cette époque se voit encore dans les tableaux, comme La Ronde de nuit de Rembrandt, et dans des polders comme le Beemster.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-1-1",
+          "prompt": "Qu'est-ce qui a enrichi les Pays-Bas au XVIIe siècle ?",
+          "options": [
+            "Le pétrole et le gaz.",
+            "La navigation et le commerce.",
+            "Le tourisme."
+          ],
+          "explanation": "Au XVIIe siècle, le commerce avec les pays d'outre-mer s'est développé. Des entreprises comme la VOC organisaient ce commerce."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-2",
+          "prompt": "Qu'était la VOC ?",
+          "options": [
+            "Une entreprise commerciale pour le commerce avec l'Asie.",
+            "Un club de football.",
+            "Un parti politique."
+          ],
+          "explanation": "En 1602, la Compagnie néerlandaise des Indes orientales a été fondée pour le commerce avec l'Asie. La VOC est devenue de loin la plus grande entreprise de son temps."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-3",
+          "prompt": "Qui a peint La Ronde de nuit ?",
+          "options": [
+            "Vincent van Gogh.",
+            "Piet Mondrian.",
+            "Rembrandt."
+          ],
+          "explanation": "La Ronde de nuit est le tableau le plus célèbre de Rembrandt. Il l'a peint en 1642."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-4",
+          "prompt": "Qui avait des tableaux chez soi au XVIIe siècle ?",
+          "options": [
+            "Seulement le roi.",
+            "Aussi les citoyens ordinaires.",
+            "Personne, les tableaux n'étaient que dans les églises."
+          ],
+          "explanation": "Des millions de tableaux ont été peints dans la République. Pas seulement les riches, mais aussi les citoyens ordinaires en avaient chez eux."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-5",
+          "prompt": "Comment le Beemster est-il devenu un polder ?",
+          "options": [
+            "Le lac a été asséché avec des moulins à vent.",
+            "Une météorite est tombée.",
+            "L'eau s'est évaporée toute seule."
+          ],
+          "explanation": "Pour assécher le Beemster, on a construit une digue autour du lac. Puis 43 moulins à vent ont vidé le lac."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Colonies et esclavage",
+      "situation": "Le 1er juillet, Fatima voit en ville une fête avec de la musique. Sa voisine d'origine surinamaise lui dit que c'est Keti Koti.",
+      "body": [
+        "À partir du XVIIe siècle, les Pays-Bas ont eu des colonies en Asie et autour de l'océan Atlantique. Par exemple les Indes orientales néerlandaises (aujourd'hui l'Indonésie), le Suriname et les îles des Caraïbes.",
+        "Des marchands néerlandais ont réduit des personnes en esclavage et en ont fait le commerce. Ces personnes asservies devaient travailler sans salaire dans des plantations, des mines et des maisons. Il y avait souvent de la résistance. Ce n'est qu'en 1863 que les Pays-Bas ont interdit l'esclavage au Suriname et dans les îles des Caraïbes. Chaque année, le 1er juillet, on le commémore et le fête avec Keti Koti, qui signifie en surinamais « chaînes brisées ».",
+        "Après la Seconde Guerre mondiale, l'Indonésie est devenue indépendante ; les Pays-Bas l'ont reconnu en 1949. Le Suriname est devenu indépendant en 1975. Les îles caribéennes Aruba, Curaçao, Saint-Martin, Bonaire, Saint-Eustache et Saba font encore partie du Royaume des Pays-Bas."
+      ],
+      "remember": "Les Pays-Bas ont eu des colonies et ont réduit des personnes en esclavage. L'esclavage a été aboli en 1863 ; le 1er juillet, c'est Keti Koti.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-2-1",
+          "prompt": "Que devaient faire les personnes asservies dans les colonies ?",
+          "options": [
+            "Travailler sans salaire, par exemple dans des plantations.",
+            "Aller à l'école.",
+            "Percevoir les impôts."
+          ],
+          "explanation": "Les personnes asservies ne recevaient pas de salaire et étaient forcées de travailler dans des plantations, des mines et des maisons."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-2",
+          "prompt": "En quelle année les Pays-Bas ont-ils aboli l'esclavage au Suriname et dans les îles des Caraïbes ?",
+          "options": [
+            "En 1945.",
+            "En 1602.",
+            "En 1863."
+          ],
+          "explanation": "Le 1er juillet 1863, l'esclavage a été aboli dans les colonies atlantiques."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-3",
+          "prompt": "Que commémore-t-on et fête-t-on avec Keti Koti le 1er juillet ?",
+          "options": [
+            "L'anniversaire du roi.",
+            "L'abolition de l'esclavage.",
+            "La fin de la Seconde Guerre mondiale."
+          ],
+          "explanation": "Le 1er juillet, Keti Koti (« chaînes brisées ») commémore et fête l'abolition de l'esclavage."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-4",
+          "prompt": "Quand le Suriname est-il devenu indépendant ?",
+          "options": [
+            "En 1975.",
+            "En 1863.",
+            "Le Suriname est toujours une colonie."
+          ],
+          "explanation": "Le Suriname est devenu indépendant en 1975."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-5",
+          "prompt": "Qu'est-ce qui est vrai pour les îles des Caraïbes, comme Curaçao et Bonaire ?",
+          "options": [
+            "Elles appartiennent au Suriname.",
+            "Elles font encore partie du Royaume des Pays-Bas.",
+            "Elles n'ont jamais été des colonies."
+          ],
+          "explanation": "Les îles ont été conquises par les Pays-Bas au XVIIe siècle et font encore partie du Royaume des Pays-Bas."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Vivre avec l'eau, l'hymne et le drapeau",
+      "situation": "Kofi traverse la Zélande en voiture. Il voit de longues digues et un énorme barrage dans la mer.",
+      "body": [
+        "Une grande partie des Pays-Bas est basse, parfois sous le niveau de la mer. Les Néerlandais vivent depuis des siècles avec la menace de l'eau. C'est pourquoi il y a des digues (dijken), des polders et des moulins à vent.",
+        "Dans la nuit du 31 janvier au 1er février 1953, beaucoup de digues ont cédé pendant une forte tempête en Zélande, dans l'ouest du Brabant et dans les îles de Hollande-Méridionale. Lors de cette inondation (watersnoodramp), 1 836 personnes sont mortes.",
+        "Après la catastrophe, on a construit le Plan Delta (Deltawerken) : des barrages et des barrières anti-tempête qui protègent le sud-ouest des Pays-Bas contre les hautes eaux. Le chef-d'œuvre est la barrière anti-tempête de l'Escaut oriental (Oosterschelde).",
+        "Le Wilhelmus est l'hymne national des Pays-Bas. On chante généralement seulement le premier couplet. Le drapeau néerlandais est rouge, blanc et bleu. Lors des matchs, beaucoup de Néerlandais portent de l'orange, la couleur de la maison royale."
+      ],
+      "remember": "Les digues, les polders, les moulins et le Plan Delta montrent comment les Pays-Bas vivent avec l'eau. L'hymne est le Wilhelmus ; le drapeau est rouge, blanc et bleu.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-3-1",
+          "prompt": "Que s'est-il passé dans le sud-ouest des Pays-Bas en 1953 ?",
+          "options": [
+            "Un grand tremblement de terre.",
+            "Une inondation : beaucoup de digues ont cédé.",
+            "Une longue sécheresse."
+          ],
+          "explanation": "Dans la nuit du 31 janvier au 1er février 1953, beaucoup de digues ont cédé lors d'une tempête. 1 836 personnes sont mortes."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-2",
+          "prompt": "Pourquoi a-t-on construit le Plan Delta ?",
+          "options": [
+            "Pour éviter une inondation comme celle de 1953.",
+            "Pour produire de l'électricité pour les villes.",
+            "Pour que les bateaux naviguent plus vite."
+          ],
+          "explanation": "Le Plan Delta a été construit pour éviter à l'avenir une inondation comme celle de 1953."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-3",
+          "prompt": "Que montrent les digues, les polders et les moulins ?",
+          "options": [
+            "Que les Pays-Bas ont beaucoup de montagnes.",
+            "Que les Néerlandais aiment marcher.",
+            "Que les Pays-Bas vivent depuis longtemps avec la menace de l'eau."
+          ],
+          "explanation": "Les polders, les moulins, les digues et le Plan Delta témoignent d'une longue tradition de vie avec la menace de l'eau."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-4",
+          "prompt": "Quel est l'hymne national des Pays-Bas ?",
+          "options": [
+            "Le Wilhelmus.",
+            "Lang zal ze leven (la chanson d'anniversaire).",
+            "La Marseillaise."
+          ],
+          "explanation": "Le Wilhelmus est l'hymne national officiel des Pays-Bas. On chante généralement seulement le premier couplet."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-5",
+          "prompt": "Quelles sont les couleurs du drapeau néerlandais ?",
+          "options": [
+            "Vert, blanc et rouge.",
+            "Orange, blanc et vert.",
+            "Rouge, blanc et bleu."
+          ],
+          "explanation": "Le drapeau néerlandais est rouge, blanc et bleu. L'orange est la couleur de la maison royale."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "La Seconde Guerre mondiale",
+      "situation": "Le 4 mai à huit heures du soir, la rue devient soudain très silencieuse. Dawit se demande pourquoi.",
+      "body": [
+        "Le 10 mai 1940, l'armée allemande a envahi les Pays-Bas. Après le bombardement de Rotterdam, l'armée néerlandaise a capitulé. Les Pays-Bas ont été occupés pendant cinq ans.",
+        "Les occupants ont persécuté les Juifs. Plus de cent mille Juifs néerlandais ont été assassinés dans des camps de concentration et d'extermination. Dans toute l'Europe, les nazis ont assassiné environ six millions de Juifs. C'est ce qu'on appelle la Shoah (Holocaust). La victime la plus connue des Pays-Bas est Anne Frank ; son journal de l'Annexe (Achterhuis) est lu dans le monde entier.",
+        "Le 5 mai 1945, l'armée allemande a capitulé et les Pays-Bas ont été libérés. Chaque année, le 4 mai, nous commémorons toutes les victimes de la guerre, avec deux minutes de silence à huit heures du soir. Le 5 mai, nous fêtons la Libération : que nous vivons en liberté.",
+        "L'antisémitisme et les autres discriminations sont interdits par la loi aux Pays-Bas."
+      ],
+      "remember": "Les Pays-Bas ont été occupés de 1940 à 1945. Le 4 mai, nous commémorons les victimes ; le 5 mai, nous fêtons la libération.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-4-1",
+          "prompt": "Quand l'Allemagne a-t-elle envahi les Pays-Bas ?",
+          "options": [
+            "Le 10 mai 1940.",
+            "Le 5 mai 1945.",
+            "Le 1er février 1953."
+          ],
+          "explanation": "Le 10 mai 1940, l'armée allemande a envahi les Pays-Bas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-2",
+          "prompt": "Qu'était la Shoah ?",
+          "options": [
+            "Une grande inondation.",
+            "L'assassinat de millions de Juifs par les nazis.",
+            "Un traité de paix."
+          ],
+          "explanation": "Pendant la Shoah, environ six millions de Juifs ont été assassinés, dont plus de cent mille Juifs néerlandais."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-3",
+          "prompt": "Que se passe-t-il aux Pays-Bas le 4 mai ?",
+          "options": [
+            "Nous fêtons l'anniversaire du roi.",
+            "Nous fêtons le carnaval.",
+            "Nous commémorons les victimes de la guerre."
+          ],
+          "explanation": "Lors de la Commémoration nationale du 4 mai, nous commémorons ensemble toutes les victimes de la guerre."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-4",
+          "prompt": "Que fêtons-nous le 5 mai ?",
+          "options": [
+            "La libération des Pays-Bas en 1945.",
+            "La fin de l'esclavage.",
+            "La nouvelle année."
+          ],
+          "explanation": "Le 5 mai, nous fêtons la libération des Pays-Bas en 1945 et le fait que nous vivons en liberté depuis."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-5",
+          "prompt": "L'antisémitisme est-il autorisé aux Pays-Bas ?",
+          "options": [
+            "Oui, cela relève de la liberté d'expression.",
+            "Seulement à la maison.",
+            "Non, la discrimination est interdite par la loi."
+          ],
+          "explanation": "La discrimination, y compris contre les Juifs, est interdite par la loi."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Les Pays-Bas après 1945 : migration et coopération",
+      "situation": "Mehmet raconte à ses enfants que leur grand-père est venu de Turquie aux Pays-Bas dans les années soixante pour travailler dans une usine.",
+      "body": [
+        "Après la Seconde Guerre mondiale, beaucoup de gens sont venus aux Pays-Bas. D'Indonésie sont venus plus de 300 000 Néerlandais, Indo-Néerlandais et Moluquois. Dans les années soixante-dix, environ 300 000 Surinamais sont arrivés. Beaucoup de gens sont aussi venus des îles des Caraïbes.",
+        "Dans les années soixante, il y avait beaucoup de travail. Les Pays-Bas ont recruté des travailleurs de pays comme l'Italie, l'Espagne, la Turquie et le Maroc. On les appelait « travailleurs invités » (gastarbeiders), car on pensait qu'ils ne resteraient que quelque temps. Beaucoup sont restés et ont fait venir leur famille. Plus tard sont aussi venus des réfugiés et des personnes d'autres pays de l'UE.",
+        "Après la guerre, les Pays-Bas ont commencé à coopérer étroitement avec d'autres pays pour maintenir la paix et la sécurité. Les Pays-Bas ont participé à la fondation des Nations unies (ONU) en 1945 et de l'OTAN en 1949. En 1951 a commencé la coopération européenne qui est devenue plus tard l'Union européenne (UE) ; les Pays-Bas en ont fait partie dès le début."
+      ],
+      "remember": "Depuis 1945, des personnes des anciennes colonies, des travailleurs invités et des réfugiés sont venus aux Pays-Bas. Les Pays-Bas coopèrent dans l'UE, l'OTAN et l'ONU.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-5-1",
+          "prompt": "Pourquoi appelait-on « travailleurs invités » les travailleurs de pays comme la Turquie et le Maroc ?",
+          "options": [
+            "Parce qu'ils travaillaient dans des hôtels.",
+            "Parce qu'on pensait qu'ils ne resteraient que temporairement.",
+            "Parce qu'ils n'étaient pas payés."
+          ],
+          "explanation": "Les Pays-Bas cherchaient des travailleurs temporaires, d'où le nom de « travailleurs invités ». En pratique, beaucoup sont restés."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-2",
+          "prompt": "D'où venaient beaucoup des personnes arrivées aux Pays-Bas après la Seconde Guerre mondiale ?",
+          "options": [
+            "Des anciennes colonies, comme l'Indonésie et le Suriname.",
+            "Seulement d'Allemagne.",
+            "Seulement d'Amérique."
+          ],
+          "explanation": "Après la guerre sont venus aux Pays-Bas, entre autres, plus de 300 000 personnes d'Indonésie et, dans les années soixante-dix, environ 300 000 Surinamais."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-3",
+          "prompt": "Qu'est-ce que l'OTAN ?",
+          "options": [
+            "Une coopération entre pays pour la paix et la sécurité.",
+            "Une banque néerlandaise.",
+            "Une école pour soldats."
+          ],
+          "explanation": "L'OTAN est une coopération politique et militaire entre des pays d'Europe et d'Amérique du Nord. Les Pays-Bas en ont été l'un des fondateurs en 1949."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-4",
+          "prompt": "Quand les Nations unies ont-elles été fondées ?",
+          "options": [
+            "En 1602.",
+            "En 1863.",
+            "En 1945, après la Seconde Guerre mondiale."
+          ],
+          "explanation": "L'ONU a été fondée en 1945, après la Seconde Guerre mondiale, par 51 pays dont les Pays-Bas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-5",
+          "prompt": "Pourquoi les pays européens ont-ils commencé à coopérer après la guerre ?",
+          "options": [
+            "Pour choisir ensemble un roi.",
+            "Pour éviter une nouvelle guerre.",
+            "Pour fermer les frontières."
+          ],
+          "explanation": "Plus jamais la guerre en Europe : c'était la raison principale de la coopération qui a mené à l'Union européenne."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Liberté et autodétermination",
+      "situation": "Au travail, Marco apprend que sa collègue est mariée avec sa femme. Dans son pays d'origine, ce n'est pas possible.",
+      "body": [
+        "Surtout depuis les années soixante, beaucoup de Néerlandais attachent une grande valeur à la liberté individuelle, l'émancipation, la tolérance et l'autodétermination (zelfbeschikking). L'autodétermination signifie que vous pouvez décider de votre propre vie et de votre propre corps.",
+        "On le voit dans la loi. Deux hommes ou deux femmes peuvent se marier. Une femme enceinte sans l'avoir voulu peut choisir l'avortement (abortus) ; elle peut pour cela aller par exemple chez le médecin généraliste ou dans une clinique d'avortement.",
+        "L'euthanasie est aussi réglée par la loi. Dans des cas particuliers, un médecin peut aider un patient à mourir, mais seulement si le patient le demande et si on ne peut plus rien faire contre la souffrance. Les membres de la famille ne peuvent pas la demander. Le médecin doit suivre des règles strictes.",
+        "Tout le monde aux Pays-Bas ne pense pas la même chose sur ces sujets. Mais chacun doit respecter la loi et les choix des autres."
+      ],
+      "remember": "Le mariage entre personnes de même sexe, l'avortement et l'euthanasie sont réglés par la loi aux Pays-Bas. Ils reflètent l'importance que beaucoup de Néerlandais accordent à l'autodétermination.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-6-1",
+          "prompt": "À quoi beaucoup de Néerlandais attachent-ils de la valeur depuis les années soixante ?",
+          "options": [
+            "À la liberté individuelle et l'autodétermination.",
+            "À ce que l'Église décide de tout.",
+            "À ce que les femmes restent à la maison."
+          ],
+          "explanation": "Surtout depuis les années soixante, beaucoup de Néerlandais attachent une grande valeur à la liberté individuelle, l'émancipation, la tolérance et l'autodétermination."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-2",
+          "prompt": "Deux femmes peuvent-elles se marier aux Pays-Bas ?",
+          "options": [
+            "Non, c'est interdit.",
+            "Seulement à Amsterdam.",
+            "Oui, le mariage entre personnes de même sexe est dans la loi."
+          ],
+          "explanation": "Le mariage entre personnes de même sexe est inscrit dans la loi néerlandaise."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-3",
+          "prompt": "Une femme est enceinte sans l'avoir voulu et pense à l'avortement. Où peut-elle aller ?",
+          "options": [
+            "Nulle part, l'avortement est interdit.",
+            "Chez le médecin généraliste ou dans une clinique d'avortement.",
+            "Seulement à la police."
+          ],
+          "explanation": "Celle qui pense à un avortement peut aller chez le médecin généraliste, dans une clinique d'avortement ou dans une organisation de conseil."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-4",
+          "prompt": "Qui peut demander l'euthanasie ?",
+          "options": [
+            "Le patient lui-même.",
+            "La famille du patient.",
+            "Les voisins."
+          ],
+          "explanation": "L'euthanasie n'est possible que si le patient la demande. La famille ou les amis ne peuvent pas la demander."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-5",
+          "prompt": "Quand un médecin peut-il pratiquer l'euthanasie ?",
+          "options": [
+            "Toujours, si le patient est âgé.",
+            "Si la famille le veut.",
+            "Seulement dans des cas particuliers et si le médecin respecte toutes les règles."
+          ],
+          "explanation": "L'euthanasie est un délit sauf si le médecin remplit toutes les conditions de la loi sur l'euthanasie."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Provinces et villes",
+      "situation": "Joanna habite à Utrecht. Sa sœur lui rend visite et veut savoir où est le parlement et quelle est la capitale.",
+      "body": [
+        "Amsterdam est la capitale des Pays-Bas. Le gouvernement et le parlement sont à La Haye (Den Haag). D'autres grandes villes sont Rotterdam et Utrecht.",
+        "Les Pays-Bas comptent douze provinces (provincies) : Groningue, Frise (Fryslân), Drenthe, Overijssel, Flevoland, Gueldre, Utrecht, Hollande-Septentrionale, Hollande-Méridionale, Zélande, Brabant-Septentrional et Limbourg. Groningue, la Frise et la Drenthe sont dans le nord. La Zélande est dans le sud-ouest, le Limbourg et le Brabant-Septentrional dans le sud.",
+        "Chaque province a son propre gouvernement. La province s'occupe par exemple des routes provinciales, de la nature et des transports régionaux.",
+        "Apprenez à connaître les principales villes et régions de votre propre région. Vous savez alors mieux où vous pouvez habiter, travailler ou étudier."
+      ],
+      "remember": "Amsterdam est la capitale ; le gouvernement est à La Haye. Les Pays-Bas comptent douze provinces.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-7-1",
+          "prompt": "Quelle est la capitale des Pays-Bas ?",
+          "options": [
+            "La Haye.",
+            "Rotterdam.",
+            "Amsterdam."
+          ],
+          "explanation": "Amsterdam est la capitale des Pays-Bas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-2",
+          "prompt": "Dans quelle ville siège le gouvernement ?",
+          "options": [
+            "À La Haye.",
+            "À Amsterdam.",
+            "À Utrecht."
+          ],
+          "explanation": "La capitale est Amsterdam, mais le gouvernement siège à La Haye."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-3",
+          "prompt": "Combien de provinces les Pays-Bas comptent-ils ?",
+          "options": [
+            "Huit.",
+            "Douze.",
+            "Vingt."
+          ],
+          "explanation": "Les Pays-Bas comptent douze provinces, de Groningue au nord au Limbourg au sud."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-4",
+          "prompt": "Quelle province se trouve dans le sud-ouest des Pays-Bas, au bord de la mer ?",
+          "options": [
+            "Groningue.",
+            "La Zélande.",
+            "La Drenthe."
+          ],
+          "explanation": "La Zélande est dans le sud-ouest. C'est là que se trouve le Plan Delta."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-5",
+          "prompt": "Pourquoi est-il utile de connaître les villes et régions de votre propre région ?",
+          "options": [
+            "Vous savez alors mieux où vous pouvez habiter, travailler ou étudier.",
+            "C'est obligatoire pour le permis de conduire.",
+            "Vous ne payez alors pas d'impôts."
+          ],
+          "explanation": "Si vous connaissez votre région, vous voyez mieux les possibilités de logement, de travail et d'études."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Voyager en transports en commun",
+      "situation": "Li a un entretien d'embauche dans une autre ville. Elle n'a pas de voiture et veut prendre le train et le bus.",
+      "body": [
+        "Aux Pays-Bas, vous pouvez voyager en train, en bus, en tram et en métro. Vous pouvez préparer votre trajet à l'avance avec un planificateur de trajet, par exemple 9292 ou l'application de la compagnie de transport. Il montre quand vous partez, où vous changez et combien coûte le trajet.",
+        "Il existe différents types de titres de transport. Vous pouvez badger à l'entrée et à la sortie (in- en uitchecken) avec votre carte bancaire, votre carte de crédit, votre téléphone ou une carte de transport (OV-pas). Vous pouvez aussi acheter un billet simple ou un e-billet. Vous voyagez souvent ? Un abonnement peut alors être moins cher.",
+        "Badgez toujours à l'entrée quand vous commencez à voyager et à la sortie quand votre trajet est terminé. Avec une carte bancaire, le prix du trajet est débité de votre compte.",
+        "La province s'occupe des transports régionaux (streekvervoer), comme les bus de la région."
+      ],
+      "remember": "Préparez votre trajet avec un planificateur. Badgez à l'entrée au début et à la sortie à la fin de votre trajet.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-8-1",
+          "prompt": "Li veut savoir quand son train part et où elle doit changer. Qu'utilise-t-elle ?",
+          "options": [
+            "Un planificateur de trajet, comme 9292.",
+            "L'annuaire téléphonique.",
+            "Le site de la commune."
+          ],
+          "explanation": "Avec un planificateur comme 9292, vous préparez votre trajet en transports en commun et pouvez aussi acheter un e-billet."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-2",
+          "prompt": "Avec quoi pouvez-vous badger dans le bus et le train ?",
+          "options": [
+            "Seulement avec votre passeport.",
+            "Avec votre carte bancaire, carte de crédit ou une OV-pas.",
+            "Avec votre carte d'assurance maladie."
+          ],
+          "explanation": "Vous pouvez badger avec votre carte bancaire, carte de crédit, téléphone ou l'OV-pas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-3",
+          "prompt": "Que faites-vous quand votre trajet en bus est terminé ?",
+          "options": [
+            "Vous badgez à la sortie.",
+            "Vous jetez votre carte.",
+            "Rien."
+          ],
+          "explanation": "Vous badgez à l'entrée au début et à la sortie à la fin de votre trajet."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-4",
+          "prompt": "Li badge avec sa carte bancaire. Comment paie-t-elle le trajet ?",
+          "options": [
+            "Elle reçoit plus tard une lettre de la commune.",
+            "Elle paie le chauffeur en espèces.",
+            "Le montant est débité de son compte."
+          ],
+          "explanation": "Avec une carte bancaire, le prix du trajet est directement débité de votre compte."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-5",
+          "prompt": "Qui s'occupe des transports régionaux, comme les bus de la région ?",
+          "options": [
+            "Le roi.",
+            "La province.",
+            "L'école."
+          ],
+          "explanation": "Les transports régionaux dans la province sont une tâche de la province."
+        }
+      ]
+    }
+  ]
+}

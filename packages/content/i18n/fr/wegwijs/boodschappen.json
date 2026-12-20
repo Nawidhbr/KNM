@@ -1,0 +1,308 @@
+{
+  "unit": "boodschappen",
+  "title": "Faire les courses",
+  "lead": "Au supermarché et au marché : trouver quelque chose, payer, demander le prix et rapporter quelque chose.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Au supermarché",
+      "goal": "Vous pouvez demander où se trouve quelque chose et comprendre une réponse courte.",
+      "speakers": [
+        "Employé du magasin",
+        "Fatima"
+      ],
+      "words": [
+        "le supermarché",
+        "le pain",
+        "le lait",
+        "le riz",
+        "la viande",
+        "l'allée, le rayon",
+        "au fond",
+        "la promotion"
+      ],
+      "dialogue": [
+        "Pardon, où est le riz ?",
+        "Dans l'allée 4, à gauche.",
+        "Merci. Et vous avez de la viande halal ?",
+        "Oui, au fond, au rayon viande. C'est écrit « halal » sur l'emballage.",
+        "Et le lait ?",
+        "Il est au rayon frais, à côté du fromage.",
+        "Parfait. Merci beaucoup !"
+      ],
+      "phrases": [
+        "Pardon, où est … ?",
+        "Vous avez … ?",
+        "Je cherche …",
+        "C'est en promotion ?"
+      ],
+      "tip": "Sur chaque produit, il est écrit ce qu'il contient (les ingrédients) et jusqu'à quand vous pouvez le manger : « ten minste houdbaar tot » (à consommer de préférence avant) ou « te gebruiken tot » (à consommer jusqu'au). Regardez aussi les promotions dans le dépliant ou l'application du supermarché : vous économisez. Apportez votre propre sac ; les sacs en plastique sont payants.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-1-1",
+          "prompt": "Vous cherchez du pain. Que demandez-vous ?",
+          "options": [
+            "Pardon, waar is het brood? (Pardon, où est le pain ?)",
+            "Pardon, wie is het brood? (Pardon, qui est le pain ?)",
+            "Pardon, hoe laat is het brood? (Pardon, à quelle heure est le pain ?)"
+          ],
+          "explanation": "Un lieu, vous le demandez avec « waar » (où)."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-2",
+          "prompt": "« In pad 4, links. » Où allez-vous ?",
+          "options": [
+            "Dans la quatrième allée, à gauche.",
+            "À la caisse.",
+            "Dehors."
+          ],
+          "explanation": "Pad 4, c'est la quatrième allée ; links, c'est à gauche."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-3",
+          "prompt": "Sur une brique de lait, il est écrit « te gebruiken tot 12-03 ». Qu'est-ce que cela signifie ?",
+          "options": [
+            "Buvez le lait au plus tard le 12 mars.",
+            "Le lait a été fabriqué le 12 mars.",
+            "Le lait coûte 12 euros."
+          ],
+          "explanation": "« Te gebruiken tot » est le dernier jour où vous pouvez manger ou boire le produit sans risque."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "À la caisse",
+      "goal": "Vous pouvez payer et comprendre les questions du caissier.",
+      "speakers": [
+        "Caissière",
+        "Ahmad"
+      ],
+      "words": [
+        "la caisse",
+        "payer par carte (pinnen)",
+        "en espèces",
+        "le ticket de caisse",
+        "le sac",
+        "la carte de fidélité",
+        "le code PIN",
+        "la monnaie"
+      ],
+      "dialogue": [
+        "Bonjour. Vous avez une carte de fidélité ?",
+        "Non, je n'en ai pas.",
+        "Vous voulez un sac ?",
+        "Non, merci. J'ai mon propre sac.",
+        "Alors ça fait 23 euros 45. Vous payez par carte ?",
+        "Oui. Je dois taper mon code PIN ?",
+        "Non, vous pouvez simplement approcher la carte de l'appareil. Vous voulez le ticket ?",
+        "Oui, s'il vous plaît. Merci beaucoup.",
+        "Voici. Bonne journée !"
+      ],
+      "phrases": [
+        "Je peux payer par carte ?",
+        "Je paie en espèces.",
+        "Je peux avoir le ticket ?",
+        "Non, merci."
+      ],
+      "tip": "Aux Pays-Bas, la plupart des gens paient par carte bancaire. Gardez le ticket : vous en avez besoin pour échanger ou rapporter quelque chose. Les bouteilles et canettes vides, vous pouvez les rapporter au supermarché : on vous rend alors la consigne (statiegeld).",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-2-1",
+          "prompt": "« Wilt u pinnen ? » Que demande la caissière ?",
+          "options": [
+            "Si vous voulez payer avec votre carte bancaire.",
+            "Si vous voulez un sac.",
+            "Si vous avez une carte de fidélité."
+          ],
+          "explanation": "Pinnen, c'est payer avec votre carte bancaire."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-2",
+          "prompt": "Vous ne voulez pas de sac. Que dites-vous ?",
+          "options": [
+            "Nee, dank u. (Non, merci.)",
+            "Ja, graag. (Oui, volontiers.)",
+            "Alstublieft. (Voici.)"
+          ],
+          "explanation": "Vous refusez poliment avec « Nee, dank u. »"
+        },
+        {
+          "id": "wegwijs-boodschappen-2-3",
+          "prompt": "Pourquoi gardez-vous le ticket ?",
+          "options": [
+            "Pour pouvoir échanger ou rapporter quelque chose.",
+            "Pour y écrire votre liste de courses.",
+            "Parce que c'est obligatoire."
+          ],
+          "explanation": "Le ticket montre que vous avez acheté quelque chose dans ce magasin."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-4",
+          "prompt": "Que faites-vous des bouteilles et canettes vides consignées ?",
+          "options": [
+            "Vous les rapportez au supermarché.",
+            "Vous les jetez dans le conteneur à verre.",
+            "Vous les mettez avec les encombrants."
+          ],
+          "explanation": "Rapportez-les au supermarché. On vous rend alors votre consigne."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Au marché",
+      "goal": "Vous pouvez demander ce que coûte quelque chose et dire combien vous en voulez.",
+      "speakers": [
+        "Marchand",
+        "Leila"
+      ],
+      "words": [
+        "le marché",
+        "les légumes",
+        "les fruits",
+        "le kilo",
+        "une demi-livre (500 g)",
+        "la pomme",
+        "la tomate",
+        "frais"
+      ],
+      "dialogue": [
+        "Bonjour ! Qu'est-ce que je vous sers ?",
+        "Combien coûtent les tomates ?",
+        "Deux euros le kilo. Elles sont très fraîches aujourd'hui.",
+        "Mettez-m'en un demi-kilo.",
+        "Et avec ça ?",
+        "Oui, un kilo de pommes, s'il vous plaît.",
+        "Ça fait trois euros cinquante en tout.",
+        "Voici. Merci beaucoup !"
+      ],
+      "phrases": [
+        "Combien coûte … ?",
+        "Mettez-moi un kilo de …",
+        "C'est tout, merci.",
+        "Ça fait combien en tout ?"
+      ],
+      "tip": "Au marché, les légumes et les fruits sont souvent moins chers qu'au supermarché, surtout en fin de journée. Marchander n'est pas l'usage aux Pays-Bas ; le prix est généralement indiqué. Au marché, vous pouvez souvent aussi payer par carte.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-3-1",
+          "prompt": "Vous voulez connaître le prix des pommes. Que demandez-vous ?",
+          "options": [
+            "Hoeveel kosten de appels? (Combien coûtent les pommes ?)",
+            "Waar zijn de appels? (Où sont les pommes ?)",
+            "Wanneer zijn de appels? (Quand sont les pommes ?)"
+          ],
+          "explanation": "Un prix, vous le demandez avec « Hoeveel kost … ? »"
+        },
+        {
+          "id": "wegwijs-boodschappen-3-2",
+          "prompt": "« Anders nog iets ? » Que demande le marchand ?",
+          "options": [
+            "Si vous voulez acheter autre chose.",
+            "Si vous voulez payer autrement.",
+            "Si vous reviendrez."
+          ],
+          "explanation": "« Anders nog iets ? » veut dire : vous voulez autre chose ? C'est tout ? Dites alors : « Dat is alles. »"
+        },
+        {
+          "id": "wegwijs-boodschappen-3-3",
+          "prompt": "Les tomates coûtent deux euros le kilo. Combien coûte un demi-kilo ?",
+          "options": [
+            "Un euro.",
+            "Deux euros.",
+            "Quatre euros."
+          ],
+          "explanation": "Un demi-kilo, c'est la moitié d'un kilo, donc la moitié de deux euros : un euro."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-4",
+          "prompt": "Marchander (demander un prix plus bas) est-il normal aux Pays-Bas ?",
+          "options": [
+            "Non, vous payez généralement le prix affiché.",
+            "Oui, toujours.",
+            "Seulement au supermarché."
+          ],
+          "explanation": "Aux Pays-Bas, les prix sont fixes. Marchander n'est pas l'usage."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Rapporter quelque chose",
+      "goal": "Vous pouvez expliquer ce qui ne va pas avec un achat et demander un échange ou un remboursement.",
+      "speakers": [
+        "Vendeur",
+        "Reza"
+      ],
+      "words": [
+        "rapporter",
+        "échanger",
+        "le remboursement",
+        "la garantie",
+        "la bouilloire",
+        "la taille",
+        "l'emballage",
+        "le bon d'achat"
+      ],
+      "dialogue": [
+        "Bonjour. J'ai acheté cette bouilloire la semaine dernière. Elle ne marche pas.",
+        "C'est embêtant. Vous avez encore le ticket ?",
+        "Oui, voici le ticket.",
+        "Vous voulez l'échanger contre une neuve, ou être remboursé ?",
+        "Une neuve, s'il vous plaît.",
+        "Parfait. Je vous en prends une. Essayez-la tout de suite à la maison.",
+        "Je le ferai. Merci pour votre aide."
+      ],
+      "phrases": [
+        "… ne marche pas.",
+        "Je peux échanger ça ?",
+        "Je peux être remboursé ?",
+        "Voici le ticket."
+      ],
+      "tip": "Quelque chose est cassé ou ne marche pas bien ? Le magasin doit alors réparer, remplacer ou rembourser : c'est votre droit. Vous voulez échanger quelque chose qui n'est pas cassé, comme un vêtement d'une autre taille ? C'est souvent possible, mais c'est le magasin qui fixe les règles. Parfois, vous recevez alors un bon d'achat au lieu de l'argent. Si vous achetez en ligne, vous pouvez généralement renvoyer sous 14 jours.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-4-1",
+          "prompt": "Votre nouveau téléphone ne marche pas. Que doit faire le magasin ?",
+          "options": [
+            "Le réparer, le remplacer ou vous rembourser.",
+            "Rien ; vous l'avez déjà acheté.",
+            "Vous donner une amende."
+          ],
+          "explanation": "Un produit doit bien fonctionner. Sinon, vous avez droit à une réparation, un nouveau produit ou un remboursement."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-2",
+          "prompt": "Qu'apportez-vous quand vous rapportez quelque chose ?",
+          "options": [
+            "Le ticket.",
+            "Votre passeport.",
+            "Une lettre de la commune."
+          ],
+          "explanation": "Le ticket montre où et quand vous l'avez acheté."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-3",
+          "prompt": "« Ik wil dit ruilen. » Que voulez-vous ?",
+          "options": [
+            "Un autre produit à la place de celui-ci.",
+            "Être remboursé.",
+            "Faire réparer le produit."
+          ],
+          "explanation": "Ruilen : vous rendez le produit et en recevez un autre, par exemple d'une autre taille."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-4",
+          "prompt": "Vous avez acheté des chaussures en ligne. Elles ne vous vont pas. Que pouvez-vous généralement faire ?",
+          "options": [
+            "Les renvoyer sous 14 jours.",
+            "Rien.",
+            "Les apporter à la police."
+          ],
+          "explanation": "Ce que vous achetez en ligne, vous pouvez généralement le renvoyer sous 14 jours."
+        }
+      ]
+    }
+  ]
+}

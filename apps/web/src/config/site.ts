@@ -64,6 +64,7 @@ export const SITE = {
     { code: "fa", name: "فارسی", english: "Persian (Farsi)", dir: "rtl" },
     { code: "so", name: "Soomaali", english: "Somali", dir: "ltr" },
     { code: "es", name: "Español", english: "Spanish", dir: "ltr" },
+    { code: "fr", name: "Français", english: "French", dir: "ltr" },
   ] as const,
 };
 

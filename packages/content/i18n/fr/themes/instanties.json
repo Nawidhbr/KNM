@@ -1,0 +1,583 @@
+{
+  "theme": "instanties",
+  "title": "Organismes publics",
+  "lead": "DigiD, la commune, les impôts et les allocations, la police, l'aide juridique et les assurances.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Faire ses démarches en ligne",
+      "situation": "Ahmed reçoit une lettre : il doit faire une démarche auprès de la commune. La lettre dit que c'est possible en ligne, avec DigiD.",
+      "body": [
+        "Aux Pays-Bas, le contact avec l'administration est surtout numérique. Vous faites vos démarches en ligne auprès, par exemple, de la commune, des impôts (Belastingdienst) et de l'UWV. Vous prenez aussi souvent rendez-vous en ligne. Le courrier de l'administration peut arriver dans la Boîte de messages de MijnOverheid (Berichtenbox).",
+        "Pour vous connecter, vous utilisez votre DigiD. Il montre qui vous êtes. Ne donnez jamais vos identifiants DigiD à quelqu'un d'autre. Quelqu'un veut vous aider ? Vous pouvez alors l'autoriser (machtigen) ; il se connecte avec son propre DigiD.",
+        "Votre numéro de service du citoyen (BSN) est votre numéro personnel auprès de l'administration. Faites-y attention. Ne donnez pas comme ça une copie de votre pièce d'identité. Si vous devez le faire, rendez votre BSN illisible sur la copie.",
+        "Vous n'y arrivez pas en ligne ? Au Point d'information de l'administration numérique (Informatiepunt Digitale Overheid), souvent à la bibliothèque, vous recevez une aide gratuite. Vous pouvez aussi appeler gratuitement la DigiHulplijn."
+      ],
+      "remember": "Le contact avec l'administration est surtout numérique, avec DigiD. Ne partagez jamais vos identifiants et demandez de l'aide à l'Informatiepunt Digitale Overheid.",
+      "quiz": [
+        {
+          "id": "instanties-1-1",
+          "prompt": "Comment se passe généralement le contact avec l'administration aux Pays-Bas ?",
+          "options": [
+            "De façon numérique, par exemple par un site.",
+            "Seulement par le journal.",
+            "Seulement en y allant en personne."
+          ],
+          "explanation": "L'information et le contact avec les organismes publics sont surtout numériques."
+        },
+        {
+          "id": "instanties-1-2",
+          "prompt": "À quoi sert DigiD ?",
+          "options": [
+            "À payer dans un magasin.",
+            "À prouver en ligne qui vous êtes, par exemple auprès de l'administration.",
+            "À téléphoner."
+          ],
+          "explanation": "Avec votre DigiD, vous montrez qui vous êtes quand vous faites une démarche en ligne, par exemple auprès de l'administration ou dans les soins."
+        },
+        {
+          "id": "instanties-1-3",
+          "prompt": "Un voisin veut vous aider avec un formulaire en ligne. Il demande votre mot de passe DigiD. Que faites-vous ?",
+          "options": [
+            "Vous ne donnez pas votre mot de passe ; vous pouvez plutôt l'autoriser.",
+            "Vous lui donnez votre mot de passe.",
+            "Vous écrivez le mot de passe sur la porte."
+          ],
+          "explanation": "Vous n'avez pas à donner vos identifiants DigiD. Celui qui vous aide se connecte avec son propre DigiD via DigiD Machtigen."
+        },
+        {
+          "id": "instanties-1-4",
+          "prompt": "Une entreprise veut une copie de votre carte d'identité. Que faites-vous si vous devez vraiment la donner ?",
+          "options": [
+            "Vous rendez votre BSN illisible sur la copie.",
+            "Vous donnez votre carte d'identité originale.",
+            "Vous y écrivez votre code PIN."
+          ],
+          "explanation": "Faites une copie sûre : rendez votre numéro de service du citoyen illisible et indiquez pour qui elle est et la date."
+        },
+        {
+          "id": "instanties-1-5",
+          "prompt": "Ahmed a du mal à faire une démarche en ligne auprès de la commune. Où peut-il recevoir une aide gratuite ?",
+          "options": [
+            "À une banque, contre paiement.",
+            "Nulle part.",
+            "À l'Informatiepunt Digitale Overheid, par exemple à la bibliothèque."
+          ],
+          "explanation": "L'Informatiepunt Digitale Overheid vous aide à utiliser les services numériques, par exemple des communes, de l'UWV et des impôts."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "De l'aide pour l'argent, la santé et l'éducation des enfants",
+      "situation": "Sara est divorcée et vit seule avec deux enfants. À la fin du mois, il ne reste plus d'argent pour les courses. Son fils est souvent en colère à l'école.",
+      "body": [
+        "En plus de l'administration, beaucoup d'organisations peuvent vous aider. Le Nibud donne des informations indépendantes et des conseils pratiques sur l'argent et le budget du ménage.",
+        "Pas d'argent pour manger ? La banque alimentaire (voedselbank) donne de la nourriture gratuite à ceux qui en ont besoin. Vous avez des dettes ? Vous pouvez alors aller à la commune pour une aide au désendettement (schuldhulp).",
+        "Le GGD (service de santé publique) s'occupe de la santé de tous dans une région, par exemple avec les vaccins et le médecin pour enfants. Des questions sur l'éducation ou le comportement de votre enfant ? Allez alors au Centre pour la jeunesse et la famille (CJG) ou à l'équipe sociale de quartier (wijkteam). Ils peuvent aussi organiser l'aide à la jeunesse (jeugdzorg).",
+        "Les travailleurs sociaux, les organisations d'aide sociale et les conseillers sociaux aident aussi pour des questions d'argent, de règles et de formulaires. Pour les questions juridiques, il y a le Juridisch Loket."
+      ],
+      "remember": "Vous n'êtes pas seul : le Nibud, la banque alimentaire, le GGD, le wijkteam, le travail social et le Juridisch Loket peuvent aider.",
+      "quiz": [
+        {
+          "id": "instanties-2-1",
+          "prompt": "Sara veut apprendre à mieux gérer son argent. Quelle organisation donne des conseils indépendants à ce sujet ?",
+          "options": [
+            "Le Nibud.",
+            "L'IND.",
+            "Le RDW."
+          ],
+          "explanation": "Le Nibud étudie les finances des ménages et donne des informations et des conseils pratiques."
+        },
+        {
+          "id": "instanties-2-2",
+          "prompt": "Sara n'a plus d'argent pour manger. Qui peut l'aider avec de la nourriture gratuite ?",
+          "options": [
+            "Les impôts.",
+            "La banque alimentaire.",
+            "Le médecin généraliste."
+          ],
+          "explanation": "La banque alimentaire donne de la nourriture saine et gratuite aux personnes qui ont besoin d'une aide supplémentaire."
+        },
+        {
+          "id": "instanties-2-3",
+          "prompt": "Sara s'inquiète du comportement de son fils. Où peut-elle aller ?",
+          "options": [
+            "Au supermarché.",
+            "Chez le notaire.",
+            "Au Centre pour la jeunesse et la famille ou au wijkteam."
+          ],
+          "explanation": "Pour des questions d'éducation, de comportement et de développement, vous pouvez toujours aller au CJG et à l'équipe sociale de quartier."
+        },
+        {
+          "id": "instanties-2-4",
+          "prompt": "À quoi sert le GGD ?",
+          "options": [
+            "À la santé de tous dans une région.",
+            "À percevoir les impôts.",
+            "À donner des leçons de conduite."
+          ],
+          "explanation": "Les GGD travaillent pour la santé publique : la santé de toutes les personnes d'une région."
+        },
+        {
+          "id": "instanties-2-5",
+          "prompt": "Sara a besoin d'aide pour remplir des formulaires pour une allocation (toeslag). Où peut-elle aller ?",
+          "options": [
+            "Seulement chez un avocat.",
+            "Chez des prestataires sociaux, comme les organisations d'aide sociale et les conseillers sociaux.",
+            "À la police."
+          ],
+          "explanation": "Pour de l'aide avec les toeslagen, vous pouvez aller à un point d'aide proche, comme les organisations d'aide sociale, les conseillers sociaux et les wijkteams."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "La commune : vos données et les impôts locaux",
+      "situation": "Yasmin et Daan vont vivre ensemble. Ils déménagent dans une autre ville. Un mois plus tard, ils reçoivent un avis d'imposition de la commune.",
+      "body": [
+        "La commune garde vos données dans le Registre des données personnelles (BRP). Quelque chose change dans votre famille ou votre foyer ? Vous le déclarez. Par exemple une naissance, un mariage, l'emménagement ensemble, un divorce, un décès, un déménagement ou un départ du pays.",
+        "Un déménagement, vous le déclarez à la commune où vous allez habiter, au plus tard 5 jours après le déménagement. Une naissance, vous la déclarez à la commune où l'enfant est né, dans les 3 jours ouvrables. Vous n'êtes pas mariés ni partenaires enregistrés ? Le père ou le partenaire reconnaît alors l'enfant (erkennen) à la commune.",
+        "Attention : un changement dans votre foyer peut influencer une allocation. Signalez-le donc aussi à temps à cet endroit.",
+        "La commune prélève aussi des impôts, comme la taxe foncière (ozb), le stationnement et la taxe sur les chiens. Vous payez aussi des redevances, comme la taxe d'enlèvement des ordures (afvalstoffenheffing) et la redevance d'assainissement. Les montants varient selon la commune."
+      ],
+      "remember": "Déclarez les changements dans votre foyer à la commune (BRP). La commune prélève ses propres impôts, comme la taxe sur les ordures.",
+      "quiz": [
+        {
+          "id": "instanties-3-1",
+          "prompt": "Yasmin déménage dans une autre ville. Quand le déclare-t-elle à la nouvelle commune ?",
+          "options": [
+            "Au plus tard 5 jours après le déménagement.",
+            "Dans l'année.",
+            "Ce n'est pas nécessaire."
+          ],
+          "explanation": "Déclarez votre déménagement à la commune où vous allez habiter, au plus tard 5 jours après."
+        },
+        {
+          "id": "instanties-3-2",
+          "prompt": "Un bébé est né. Où déclarez-vous la naissance ?",
+          "options": [
+            "À l'hôpital.",
+            "À la commune où l'enfant est né.",
+            "Aux impôts."
+          ],
+          "explanation": "Vous déclarez la naissance à la commune où l'enfant est né, dans les 3 jours ouvrables."
+        },
+        {
+          "id": "instanties-3-3",
+          "prompt": "Yasmin reçoit des allocations et emménage avec Daan. Pourquoi doit-elle aussi le signaler au service des allocations ?",
+          "options": [
+            "Parce qu'elle aura alors une fête.",
+            "Ce n'est pas nécessaire.",
+            "Parce que cela peut influencer ses allocations."
+          ],
+          "explanation": "Les changements dans la composition du foyer peuvent influencer les allocations."
+        },
+        {
+          "id": "instanties-3-4",
+          "prompt": "Quel impôt la commune prélève-t-elle ?",
+          "options": [
+            "L'impôt sur le revenu.",
+            "La taxe foncière (ozb).",
+            "La TVA."
+          ],
+          "explanation": "L'ozb, le stationnement et la taxe sur les chiens sont des exemples d'impôts communaux."
+        },
+        {
+          "id": "instanties-3-5",
+          "prompt": "Pourquoi payez-vous la taxe d'enlèvement des ordures ?",
+          "options": [
+            "Pour que la commune collecte et traite les déchets.",
+            "Pour votre assurance maladie.",
+            "Pour les transports en commun."
+          ],
+          "explanation": "La taxe d'enlèvement des ordures est une redevance communale. La commune utilise l'argent pour les frais des déchets."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Documents, séjour et naturalisation",
+      "situation": "Abebe vit aux Pays-Bas depuis plus de cinq ans. Il veut devenir néerlandais. Il vient aussi de réussir son permis de conduire.",
+      "body": [
+        "Un passeport ou une carte d'identité, vous le demandez à la commune où vous êtes inscrit. Vous devez le faire en personne. Vous n'avez pas la nationalité néerlandaise mais un permis de séjour ? Vous pouvez alors, sous certaines conditions, obtenir un passeport pour étrangers (vreemdelingenpaspoort), aussi à la commune.",
+        "Vous avez réussi l'examen du permis de conduire ? Vous demandez alors votre permis (rijbewijs) à la commune. Vous ne pouvez conduire qu'après avoir retiré le permis.",
+        "Pour un permis de séjour (verblijfsvergunning), vous vous adressez à l'IND (Service de l'immigration et de la naturalisation). Il existe différents types de permis de séjour, par exemple pour vivre avec votre partenaire, pour travailler ou pour étudier. Celui qu'il vous faut dépend de votre situation.",
+        "Vous vivez légalement aux Pays-Bas depuis 5 ans ou plus ? Vous pouvez alors demander la naturalisation (naturalisatie) à votre commune. Si vous devenez néerlandais, à partir de 18 ans vous devez généralement renoncer à votre autre nationalité. Il y a des exceptions."
+      ],
+      "remember": "Passeport, carte d'identité et permis de conduire se demandent à la commune. Le permis de séjour se règle avec l'IND ; la naturalisation se demande à la commune.",
+      "quiz": [
+        {
+          "id": "instanties-4-1",
+          "prompt": "Où demandez-vous un passeport ou une carte d'identité ?",
+          "options": [
+            "À la police.",
+            "À la poste.",
+            "À la commune où vous êtes inscrit."
+          ],
+          "explanation": "Vous demandez un passeport ou une carte d'identité en personne à la commune où vous êtes inscrit."
+        },
+        {
+          "id": "instanties-4-2",
+          "prompt": "Abebe a réussi son examen du permis. Où demande-t-il son permis de conduire ?",
+          "options": [
+            "À la commune.",
+            "À l'auto-école.",
+            "À l'IND."
+          ],
+          "explanation": "Après l'examen, vous demandez la carte du permis à la commune. Vous ne pouvez conduire qu'après l'avoir retirée."
+        },
+        {
+          "id": "instanties-4-3",
+          "prompt": "Quel organisme s'occupe des permis de séjour ?",
+          "options": [
+            "L'UWV.",
+            "L'IND.",
+            "Le GGD."
+          ],
+          "explanation": "Vous demandez les permis de séjour à l'IND. Le permis qu'il vous faut dépend de votre situation."
+        },
+        {
+          "id": "instanties-4-4",
+          "prompt": "Abebe vit légalement aux Pays-Bas depuis plus de cinq ans et veut devenir néerlandais. Où le demande-t-il ?",
+          "options": [
+            "Chez son employeur.",
+            "À la Chambre des représentants.",
+            "À sa commune."
+          ],
+          "explanation": "Vous vivez légalement aux Pays-Bas depuis 5 ans ou plus ? Vous pouvez alors demander la naturalisation à votre commune."
+        },
+        {
+          "id": "instanties-4-5",
+          "prompt": "Abebe a 35 ans et devient néerlandais par naturalisation. Que doit-il généralement faire de son autre nationalité ?",
+          "options": [
+            "Rien, il garde toujours les deux.",
+            "Y renoncer.",
+            "La donner à ses enfants."
+          ],
+          "explanation": "Vous avez 18 ans ou plus ? Après la naturalisation, vous devez en principe renoncer à votre autre nationalité. Il y a des exceptions."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Salaire et impôts",
+      "situation": "Katarzyna reçoit sa première fiche de paie. Le montant sur son compte est plus bas que le salaire de son contrat.",
+      "body": [
+        "Votre employeur vous donne une fiche de paie (loonstrook), souvent numérique. Elle montre comment votre salaire est calculé. Le salaire brut (bruto) est votre salaire avant les retenues. Votre employeur retient l'impôt sur le salaire et les cotisations. Ce qui reste est le salaire net (netto) : c'est ce qui arrive sur votre compte.",
+        "Au début de l'année, vous recevez un relevé annuel (jaaropgave) avec votre salaire et l'impôt retenu l'année précédente. Gardez vos relevés annuels et fiches de paie au moins 5 ans : les impôts peuvent réclamer des impôts jusqu'à cette date.",
+        "Vous devez souvent faire une déclaration d'impôt sur le revenu (belastingaangifte) ; vous recevez généralement une invitation des impôts. Après la déclaration, vous devez parfois payer un supplément, mais parfois vous êtes remboursé.",
+        "Pour de l'aide avec votre déclaration, vous pouvez par exemple appeler la BelastingTelefoon, prendre rendez-vous aux impôts ou aller dans certaines bibliothèques. Avec l'argent des impôts, l'État paie entre autres l'enseignement, les soins, les routes et les digues, la police et la justice."
+      ],
+      "remember": "Le net, c'est le brut moins les impôts et les cotisations. Gardez vos relevés annuels au moins 5 ans et faites votre déclaration quand les impôts le demandent.",
+      "quiz": [
+        {
+          "id": "instanties-5-1",
+          "prompt": "Quelle est la différence entre salaire brut et salaire net ?",
+          "options": [
+            "Le net est le salaire après retenue des impôts et des cotisations.",
+            "Le net est toujours plus élevé que le brut.",
+            "Il n'y a pas de différence."
+          ],
+          "explanation": "Les impôts sur le salaire sont retenus sur votre salaire brut. Ce qui reste est votre salaire net."
+        },
+        {
+          "id": "instanties-5-2",
+          "prompt": "Combien de temps devez-vous garder votre relevé annuel ?",
+          "options": [
+            "Une semaine.",
+            "Au moins 5 ans.",
+            "Vous pouvez le jeter tout de suite."
+          ],
+          "explanation": "Les impôts peuvent réclamer jusqu'à 5 ans en arrière. Gardez donc vos documents au moins 5 ans."
+        },
+        {
+          "id": "instanties-5-3",
+          "prompt": "Que se passe-t-il parfois après votre déclaration d'impôt sur le revenu ?",
+          "options": [
+            "Vous recevez toujours une amende.",
+            "Vous perdez votre travail.",
+            "Vous êtes remboursé ou vous devez payer un supplément."
+          ],
+          "explanation": "Après la déclaration, vous recevez un avis d'imposition. Parfois vous devez payer, parfois vous êtes remboursé."
+        },
+        {
+          "id": "instanties-5-4",
+          "prompt": "Katarzyna veut de l'aide pour sa déclaration. Où peut-elle aller, par exemple ?",
+          "options": [
+            "Chez le médecin généraliste.",
+            "Dans certaines bibliothèques.",
+            "À la banque alimentaire."
+          ],
+          "explanation": "Certaines bibliothèques aident pour les démarches administratives numériques, par exemple votre déclaration d'impôt."
+        },
+        {
+          "id": "instanties-5-5",
+          "prompt": "À quoi l'État dépense-t-il l'argent des impôts ?",
+          "options": [
+            "À l'enseignement, aux soins, aux routes et à la police.",
+            "Seulement à la maison royale.",
+            "Aux salaires des entreprises."
+          ],
+          "explanation": "Avec l'argent des impôts, les Pays-Bas paient entre autres l'administration, les routes et les digues, les soins, la police, les services sociaux et l'enseignement."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Les allocations (toeslagen) et les allocations familiales",
+      "situation": "Rania travaille à temps partiel et loue un logement social. Elle a une fille de deux ans qui va à la crèche.",
+      "body": [
+        "Vous avez des revenus bas ou moyens ? Vous pouvez alors peut-être recevoir une allocation (toeslag) : une participation aux frais de votre assurance maladie (zorgtoeslag), de votre loyer (huurtoeslag), de la garde d'enfants (kinderopvangtoeslag) ou de vos enfants (kindgebonden budget). Les allocations viennent de Dienst Toeslagen, qui fait partie des impôts.",
+        "Une allocation, vous la demandez vous-même, en ligne avec Mijn toeslagen et votre DigiD. Vous ne la demandez qu'une fois ; tant que vous remplissez les conditions, elle continue automatiquement.",
+        "Une allocation est une avance calculée sur vos revenus prévus. Vos revenus changent ? Signalez-le alors vous-même à temps. Sinon, vous devrez peut-être rembourser plus tard.",
+        "Les allocations familiales (kinderbijslag), c'est autre chose : vous les recevez de la Banque des assurances sociales (SVB). Après la déclaration de naissance, la SVB vous envoie une lettre expliquant comment demander les allocations familiales."
+      ],
+      "remember": "Les allocations se demandent à Dienst Toeslagen. Signalez à temps un changement de revenus. Les allocations familiales viennent de la SVB.",
+      "quiz": [
+        {
+          "id": "instanties-6-1",
+          "prompt": "Quelle allocation est une participation aux frais de loyer ?",
+          "options": [
+            "La huurtoeslag.",
+            "La zorgtoeslag.",
+            "La kinderbijslag."
+          ],
+          "explanation": "Les allocations sont une participation aux frais d'assurance maladie, d'enfants, de loyer et de garde d'enfants. Pour le loyer, il y a la huurtoeslag."
+        },
+        {
+          "id": "instanties-6-2",
+          "prompt": "Comment demandez-vous une allocation ?",
+          "options": [
+            "La commune le fait automatiquement.",
+            "Vous la demandez vous-même, en ligne avec Mijn toeslagen.",
+            "Votre employeur la demande."
+          ],
+          "explanation": "Une allocation se demande avec Mijn toeslagen. Vous ne le faites qu'une fois ; ensuite, elle continue tant que vous remplissez les conditions."
+        },
+        {
+          "id": "instanties-6-3",
+          "prompt": "Rania va avoir plus d'heures et gagner plus. Que doit-elle faire ?",
+          "options": [
+            "Rien, personne ne le remarquera.",
+            "Arrêter son allocation et ne plus jamais la demander.",
+            "Signaler à temps ses nouveaux revenus."
+          ],
+          "explanation": "Une allocation est une avance sur vos revenus prévus. Vos revenus changent ? Signalez-le vous-même."
+        },
+        {
+          "id": "instanties-6-4",
+          "prompt": "Rania reçoit une allocation. Doit-elle la redemander chaque année ?",
+          "options": [
+            "Oui, chaque année.",
+            "Non, si elle remplit toujours les conditions, elle continue.",
+            "Oui, chaque mois."
+          ],
+          "explanation": "Une allocation ne se demande qu'une fois. Elle continue automatiquement la nouvelle année."
+        },
+        {
+          "id": "instanties-6-5",
+          "prompt": "Auprès de quel organisme demandez-vous les allocations familiales ?",
+          "options": [
+            "La Banque des assurances sociales (SVB).",
+            "L'école.",
+            "L'IND."
+          ],
+          "explanation": "Après l'inscription de votre enfant à la commune, la SVB vous envoie une lettre expliquant comment demander les allocations familiales."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "La police",
+      "situation": "Pieter rentre chez lui et voit qu'il y a eu un cambriolage. Son ordinateur portable a disparu.",
+      "body": [
+        "La police protège les gens, surveille et veille à ce que chacun respecte la loi. Vous devez suivre les instructions de la police.",
+        "Vous pouvez demander de l'aide à la police, par exemple pour des nuisances (overlast), un accident, un vol, un cambriolage, des violences, une fraude ou une discrimination. En cas d'urgence, vous appelez le 112.",
+        "Vous êtes victime ou témoin d'un délit ? Vous pouvez alors porter plainte (aangifte) ou faire un signalement (melding). Avec une plainte, vous demandez que l'auteur soit poursuivi. Pour certains délits graves, comme un meurtre ou un homicide, vous êtes obligé de les signaler.",
+        "Toute personne de 14 ans ou plus doit pouvoir montrer une pièce d'identité valide quand la police le demande. Vous n'êtes pas strictement obligé de l'avoir toujours sur vous, mais en pratique vous en avez besoin. Si vous ne pouvez pas la montrer, vous pouvez recevoir une amende."
+      ],
+      "remember": "Suivez les instructions de la police et ayez votre pièce d'identité sur vous. En cas de délit, vous portez plainte.",
+      "quiz": [
+        {
+          "id": "instanties-7-1",
+          "prompt": "Un policier vous dit d'arrêter de rouler à vélo sur le trottoir. Que faites-vous ?",
+          "options": [
+            "Vous faites ce que dit le policier.",
+            "Vous continuez simplement.",
+            "Vous discutez et n'écoutez pas."
+          ],
+          "explanation": "Vous devez suivre les instructions de la police."
+        },
+        {
+          "id": "instanties-7-2",
+          "prompt": "Il y a eu un cambriolage chez Pieter et son ordinateur portable a été volé. Que peut-il faire ?",
+          "options": [
+            "Rien, la police n'aide pas pour ça.",
+            "Porter plainte à la police.",
+            "Envoyer une lettre à la commune."
+          ],
+          "explanation": "Vous êtes victime d'un délit, comme un cambriolage ? Vous pouvez alors porter plainte à la police."
+        },
+        {
+          "id": "instanties-7-3",
+          "prompt": "Quand êtes-vous obligé de signaler un délit ?",
+          "options": [
+            "Pour un vélo volé.",
+            "Pour une dispute avec les voisins.",
+            "Pour un délit grave, comme un meurtre."
+          ],
+          "explanation": "Dans certains cas, vous êtes obligé de signaler, par exemple un meurtre ou un homicide."
+        },
+        {
+          "id": "instanties-7-4",
+          "prompt": "À partir de quel âge devez-vous pouvoir montrer une pièce d'identité à la police ?",
+          "options": [
+            "À partir de 14 ans.",
+            "À partir de 21 ans.",
+            "À partir de 65 ans."
+          ],
+          "explanation": "Toute personne de 14 ans ou plus doit pouvoir montrer une pièce d'identité valide quand la police le demande."
+        },
+        {
+          "id": "instanties-7-5",
+          "prompt": "Vous êtes discriminé et insulté dans la rue. Pouvez-vous demander de l'aide à la police ?",
+          "options": [
+            "Non, la police n'est pas là pour ça.",
+            "Seulement si vous êtes blessé.",
+            "Oui, la police aide aussi en cas de discrimination."
+          ],
+          "explanation": "Vous pouvez demander l'aide de la police entre autres pour des nuisances, des accidents, des vols, des violences, une fraude et une discrimination."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Plaintes, recours et aide juridique",
+      "situation": "La commune refuse la demande d'aide spéciale d'Omar. Il trouve cela injuste. Au guichet, on l'a aussi traité de façon impolie.",
+      "body": [
+        "Vous n'êtes pas d'accord avec une décision de l'administration ? Vous pouvez alors faire un recours (bezwaar) auprès de l'organisme qui l'a prise. Vous devez le faire dans les 6 semaines. Dans votre recours, vous expliquez pourquoi vous n'êtes pas d'accord.",
+        "Vous avez été mal traité ou discriminé par l'administration, par exemple la commune, l'UWV ou la police ? Déposez alors d'abord une plainte (klacht) auprès de cet organisme. Vous n'êtes pas satisfait du traitement de votre plainte ? Vous pouvez alors vous adresser gratuitement au Médiateur national (Nationale Ombudsman) ou au médiateur de votre commune.",
+        "La corruption dans l'administration et la police est interdite et punissable. Un fonctionnaire ou un policier ne peut pas accepter d'argent ou de cadeaux pour vous arranger quelque chose.",
+        "Pour un conseil juridique, vous pouvez aller au Juridisch Loket ou chez un avocat (advocaat). Vous avez de faibles revenus ? Vous pouvez alors bénéficier d'une aide juridique subventionnée. Vous payez alors une participation qui dépend de vos revenus et de votre patrimoine."
+      ],
+      "remember": "Vous faites un recours dans les 6 semaines. Une plainte va d'abord à l'organisme lui-même, puis au médiateur. L'aide juridique se trouve au Juridisch Loket ou chez un avocat.",
+      "quiz": [
+        {
+          "id": "instanties-8-1",
+          "prompt": "Omar n'est pas d'accord avec la décision de la commune. Que peut-il faire ?",
+          "options": [
+            "Faire un recours, dans les 6 semaines.",
+            "Rien, une décision est toujours définitive.",
+            "Donner de l'argent au fonctionnaire."
+          ],
+          "explanation": "Vous pouvez faire un recours contre une décision de l'administration auprès de l'organisme qui l'a prise, dans les 6 semaines."
+        },
+        {
+          "id": "instanties-8-2",
+          "prompt": "Omar a déposé une plainte à la commune mais n'est pas satisfait de son traitement. Où peut-il aller ensuite ?",
+          "options": [
+            "Au supermarché.",
+            "Au Médiateur national ou au médiateur communal.",
+            "Nulle part."
+          ],
+          "explanation": "Vous n'êtes pas satisfait du traitement de votre plainte ? Vous pouvez alors vous adresser au Nationale Ombudsman ou au médiateur de votre commune."
+        },
+        {
+          "id": "instanties-8-3",
+          "prompt": "Un fonctionnaire dit que votre permis sera prêt plus vite si vous lui donnez 100 euros. Qu'est-ce qui est vrai ?",
+          "options": [
+            "C'est normal aux Pays-Bas.",
+            "C'est permis si vous le demandez poliment.",
+            "C'est de la corruption et c'est punissable."
+          ],
+          "explanation": "La corruption dans l'administration et la police est interdite et punissable."
+        },
+        {
+          "id": "instanties-8-4",
+          "prompt": "Vous avez un problème juridique et voulez un conseil. Où pouvez-vous aller ?",
+          "options": [
+            "À la pharmacie.",
+            "Au Juridisch Loket ou chez un avocat.",
+            "Aux impôts."
+          ],
+          "explanation": "Pour une aide juridique, vous pouvez aller au Juridisch Loket ou chez un avocat."
+        },
+        {
+          "id": "instanties-8-5",
+          "prompt": "Omar a de faibles revenus et a besoin d'un avocat. Qu'est-ce qui est vrai ?",
+          "options": [
+            "Il peut bénéficier d'une aide juridique subventionnée et paie une participation adaptée à ses revenus.",
+            "Il doit toujours payer lui-même l'avocat en entier.",
+            "Les personnes à faibles revenus ne peuvent pas avoir d'avocat."
+          ],
+          "explanation": "Vous ne pouvez pas payer l'aide juridique ? Vous pouvez alors bénéficier d'une aide juridique subventionnée. Vous payez presque toujours une participation qui dépend de vos revenus et de votre patrimoine."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Les assurances",
+      "situation": "Le petit garçon de Lucas fait tomber par accident une télévision chère chez des amis. Les amis demandent qui va payer les dégâts.",
+      "body": [
+        "Aux Pays-Bas, il est normal de s'assurer contre certains risques. Certaines assurances sont obligatoires. L'assurance maladie est obligatoire. Vous avez une voiture, une moto ou un cyclomoteur (brommer) ? Vous devez alors avoir une assurance responsabilité civile automobile (WA-verzekering) ; elle paie les dégâts que vous causez à d'autres avec votre véhicule. Pour une voiture, vous payez aussi la taxe sur les véhicules.",
+        "L'assurance responsabilité civile (aansprakelijkheidsverzekering) n'est pas obligatoire, mais très sage. Elle paie les dégâts que vous ou vos enfants causez par accident à quelqu'un d'autre. Ces dégâts peuvent être très élevés.",
+        "Vous êtes propriétaire d'un logement avec un prêt hypothécaire ? Le prêteur exige alors généralement une assurance habitation pour le bâtiment (opstalverzekering). Elle paie les dégâts à la maison elle-même, par exemple en cas d'incendie ou de tempête. L'assurance contenu (inboedelverzekering) paie les dégâts à vos biens.",
+        "Vous souscrivez une assurance auprès d'un assureur, souvent en ligne. Vous avez des dégâts ? Signalez-le le plus tôt possible à votre assureur, avec des photos et des reçus. Votre situation change, par exemple si vous vivez ensemble ou avez un enfant ? Adaptez alors vos assurances."
+      ],
+      "remember": "L'assurance maladie et l'assurance responsabilité civile de votre voiture sont obligatoires. L'assurance responsabilité civile privée n'est pas obligatoire, mais sage.",
+      "quiz": [
+        {
+          "id": "instanties-9-1",
+          "prompt": "Quelle assurance est obligatoire pour toute personne qui vit ou travaille aux Pays-Bas ?",
+          "options": [
+            "L'assurance voyage.",
+            "L'assurance maladie.",
+            "L'assurance contenu."
+          ],
+          "explanation": "L'assurance maladie est obligatoire."
+        },
+        {
+          "id": "instanties-9-2",
+          "prompt": "Le fils de Lucas casse par accident la télévision d'amis. Quelle assurance paie ?",
+          "options": [
+            "L'assurance responsabilité civile.",
+            "L'assurance maladie.",
+            "L'assurance habitation de Lucas."
+          ],
+          "explanation": "L'assurance responsabilité civile paie les dégâts que vous causez par accident à quelqu'un d'autre."
+        },
+        {
+          "id": "instanties-9-3",
+          "prompt": "L'assurance responsabilité civile privée est-elle obligatoire ?",
+          "options": [
+            "Oui, la police vérifie.",
+            "Oui, à partir de 65 ans.",
+            "Non, mais c'est sage."
+          ],
+          "explanation": "L'assurance responsabilité civile n'est pas obligatoire, mais il est sage de l'avoir."
+        },
+        {
+          "id": "instanties-9-4",
+          "prompt": "Nadia achète une voiture. Quelle assurance doit-elle avoir ?",
+          "options": [
+            "Aucune ; les assurances sont facultatives.",
+            "L'assurance responsabilité civile automobile (WA).",
+            "Seulement une assurance voyage."
+          ],
+          "explanation": "Pour votre voiture, moto ou cyclomoteur, vous devez avoir une assurance WA."
+        },
+        {
+          "id": "instanties-9-5",
+          "prompt": "Vous achetez une maison avec un prêt hypothécaire. Quelle assurance la banque exige-t-elle généralement ?",
+          "options": [
+            "L'assurance du bâtiment (opstalverzekering).",
+            "L'assurance voyage.",
+            "L'assurance obsèques."
+          ],
+          "explanation": "L'assurance du bâtiment n'est pas obligatoire par la loi, mais votre prêteur peut exiger que vous la souscriviez."
+        }
+      ]
+    }
+  ]
+}

@@ -175,6 +175,7 @@ html[data-help~="ckb"] .help-tr[data-help-lang="ckb"],
 html[data-help~="fa"] .help-tr[data-help-lang="fa"],
 html[data-help~="so"] .help-tr[data-help-lang="so"],
 html[data-help~="es"] .help-tr[data-help-lang="es"],
+html[data-help~="fr"] .help-tr[data-help-lang="fr"],
 html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .help-tr { margin: -6px 0 16px; }
 .help-tr > summary { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 2px 10px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); font-size: 0.85rem; font-weight: 700; cursor: pointer; list-style: none; }
@@ -319,7 +320,7 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .slide-text { margin: 0; }
 .slide-big { font-family: var(--font-head); font-weight: 800; font-size: 1.3em; line-height: 1.25; }
 .slide .tr { display: none; margin: 2px 0 0; font-size: 0.8em; color: var(--muted); }
-.deck[data-tr="en"] .tr[data-tr-lang="en"], .deck[data-tr="fa-af"] .tr[data-tr-lang="fa-af"], .deck[data-tr="ar"] .tr[data-tr-lang="ar"], .deck[data-tr="ti"] .tr[data-tr-lang="ti"], .deck[data-tr="tr"] .tr[data-tr-lang="tr"], .deck[data-tr="kmr"] .tr[data-tr-lang="kmr"], .deck[data-tr="ckb"] .tr[data-tr-lang="ckb"], .deck[data-tr="fa"] .tr[data-tr-lang="fa"], .deck[data-tr="so"] .tr[data-tr-lang="so"], .deck[data-tr="es"] .tr[data-tr-lang="es"] { display: block; }
+.deck[data-tr="en"] .tr[data-tr-lang="en"], .deck[data-tr="fa-af"] .tr[data-tr-lang="fa-af"], .deck[data-tr="ar"] .tr[data-tr-lang="ar"], .deck[data-tr="ti"] .tr[data-tr-lang="ti"], .deck[data-tr="tr"] .tr[data-tr-lang="tr"], .deck[data-tr="kmr"] .tr[data-tr-lang="kmr"], .deck[data-tr="ckb"] .tr[data-tr-lang="ckb"], .deck[data-tr="fa"] .tr[data-tr-lang="fa"], .deck[data-tr="so"] .tr[data-tr-lang="so"], .deck[data-tr="es"] .tr[data-tr-lang="es"], .deck[data-tr="fr"] .tr[data-tr-lang="fr"] { display: block; }
 .slide-with-pic { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(12px, 3vw, 40px); align-items: center; }
 .slide-pic { width: 100%; max-width: 22rem; height: auto; }
 .slide-options, .slide-dialogue { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }

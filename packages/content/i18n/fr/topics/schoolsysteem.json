@@ -1,0 +1,25 @@
+{
+  "slug": "schoolsysteem",
+  "title": "Le système scolaire néerlandais",
+  "summary": "De la garde d'enfants et l'école primaire au vmbo, havo, vwo et au-delà : comment l'enseignement est organisé aux Pays-Bas.",
+  "sections": [
+    {
+      "heading": "De 0 à 12 ans",
+      "paragraphs": [
+        "Les enfants de moins de 4 ans peuvent aller en garde d'enfants ; les petits avec un retard de langage peuvent recevoir une éducation préscolaire. La plupart des enfants commencent l'école primaire à quatre ans ; elle compte 8 groupes. En groupe 8, ils reçoivent un avis d'orientation scolaire."
+      ]
+    },
+    {
+      "heading": "Après l'école primaire",
+      "paragraphs": [
+        "L'enseignement secondaire comprend le praktijkonderwijs, le vmbo, le havo et le vwo. Ensuite viennent par exemple le mbo, le hbo ou l'université. Pour les élèves qui ont besoin d'un soutien supplémentaire, il existe l'enseignement spécialisé."
+      ]
+    },
+    {
+      "heading": "Écoles publiques et confessionnelles",
+      "paragraphs": [
+        "Il y a la liberté de l'enseignement. Les écoles publiques sont ouvertes à tous et n'enseignent pas à partir d'une religion. Les écoles « bijzondere » enseignent à partir d'une religion, d'une conviction ou d'une vision de l'éducation. L'État paie les deux."
+      ]
+    }
+  ]
+}

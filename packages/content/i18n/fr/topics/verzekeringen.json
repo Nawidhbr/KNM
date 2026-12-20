@@ -1,0 +1,19 @@
+{
+  "slug": "verzekeringen",
+  "title": "De quelles assurances avez-vous besoin ?",
+  "summary": "Certaines assurances sont obligatoires, d'autres sont sages. Un aperçu.",
+  "sections": [
+    {
+      "heading": "Obligatoire",
+      "paragraphs": [
+        "L'assurance maladie est obligatoire. Vous avez une voiture, une moto ou un scooter ? Vous devez alors avoir une assurance responsabilité civile (WA), qui paie les dommages causés aux autres."
+      ]
+    },
+    {
+      "heading": "Conseillé",
+      "paragraphs": [
+        "L'assurance responsabilité civile privée n'est pas obligatoire, mais elle est très conseillée : elle paie les dommages que vous ou vos enfants causez sans le vouloir à d'autres. Vous avez un logement avec un prêt hypothécaire ? Le prêteur exige alors généralement une assurance du bâtiment."
+      ]
+    }
+  ]
+}

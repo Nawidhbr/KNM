@@ -1,0 +1,454 @@
+{
+  "theme": "staatsinrichting",
+  "title": "La Constitution et l'État de droit",
+  "lead": "Le roi, le parlement, la séparation des pouvoirs, les élections et vos droits fondamentaux.",
+  "indexLead": "Roi, parlement et gouvernement, le droit de vote, les droits fondamentaux et l'égalité de traitement.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Le roi, le parlement et le gouvernement",
+      "situation": "À la télévision, Ali voit le roi avec les ministres sur les marches d'un palais. Il se demande qui prend les décisions aux Pays-Bas.",
+      "body": [
+        "Les Pays-Bas sont un royaume avec une maison royale. Le roi est le chef de l'État, mais ses pouvoirs sont très limités. Il a surtout un rôle cérémoniel. Les ministres sont responsables de ce que fait le gouvernement.",
+        "Les Pays-Bas sont un État de droit démocratique (democratische rechtsstaat). Le parlement compte deux chambres : la Chambre des représentants (Tweede Kamer) et le Sénat (Eerste Kamer). Le parlement contrôle le gouvernement et fait les lois avec lui. Une loi n'entre en vigueur que lorsque les deux chambres ont adopté le projet de loi.",
+        "Il existe beaucoup de partis politiques. Après les élections, un ou plusieurs partis forment ensemble un gouvernement (kabinet). Le gouvernement se compose du roi et des ministres. Le Premier ministre (minister-president) dirige les ministres.",
+        "Les Pays-Bas ont trois niveaux d'administration, chacun avec ses propres tâches : l'État central (Rijk), les provinces et les communes."
+      ],
+      "remember": "Le roi a surtout un rôle cérémoniel. Le parlement (Tweede Kamer et Eerste Kamer) fait les lois avec le gouvernement.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-1-1",
+          "prompt": "Quel rôle a le roi aux Pays-Bas ?",
+          "options": [
+            "Il fait seul toutes les lois.",
+            "Il a surtout un rôle cérémoniel ; les ministres sont responsables.",
+            "Il est le chef des juges."
+          ],
+          "explanation": "Les pouvoirs du roi sont très limités. Le roi est inviolable ; les ministres sont responsables."
+        },
+        {
+          "id": "staatsinrichting-1-2",
+          "prompt": "Quelles deux chambres forment le parlement néerlandais ?",
+          "options": [
+            "La Tweede Kamer et la Eerste Kamer.",
+            "La Chambre de commerce et la Tweede Kamer.",
+            "Le conseil municipal et la province."
+          ],
+          "explanation": "Le parlement se compose de la Eerste Kamer et de la Tweede Kamer."
+        },
+        {
+          "id": "staatsinrichting-1-3",
+          "prompt": "Quand une nouvelle loi entre-t-elle en vigueur ?",
+          "options": [
+            "Quand le roi la lit à la télévision.",
+            "Quand le Premier ministre le veut.",
+            "Quand la Tweede Kamer et la Eerste Kamer ont adopté le projet."
+          ],
+          "explanation": "Une loi n'entre en vigueur que lorsque la Eerste Kamer et la Tweede Kamer ont adopté le projet de loi."
+        },
+        {
+          "id": "staatsinrichting-1-4",
+          "prompt": "Qui forment ensemble le gouvernement ?",
+          "options": [
+            "Le roi et les ministres.",
+            "Tous les maires.",
+            "Les juges."
+          ],
+          "explanation": "Le roi et les ministres forment ensemble le gouvernement. Le Premier ministre dirige les ministres."
+        },
+        {
+          "id": "staatsinrichting-1-5",
+          "prompt": "Quels trois niveaux d'administration ont les Pays-Bas ?",
+          "options": [
+            "Roi, Église et armée.",
+            "L'État central, les provinces et les communes.",
+            "Nord, centre et sud."
+          ],
+          "explanation": "Les Pays-Bas ont trois niveaux d'administration : l'État central, les provinces et les communes, chacun avec ses tâches."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Les Pays-Bas dans l'Union européenne",
+      "situation": "Ewa vient de Pologne et travaille dans une serre du Westland. Elle n'a pas eu besoin de permis de travail.",
+      "body": [
+        "Les Pays-Bas sont membres de l'Union européenne (UE). Dans l'UE, 27 pays européens coopèrent. En tant qu'État membre, les Pays-Bas doivent respecter les accords et les règles de l'UE.",
+        "Pour les citoyens, l'UE signifie entre autres la libre circulation des personnes et des marchandises. Les habitants des pays de l'UE peuvent en principe vivre, travailler et voyager dans les autres pays de l'UE. Les marchandises peuvent être transportées dans l'UE sans contrôle aux frontières.",
+        "Tous les 5 ans, les habitants de l'UE élisent le Parlement européen. Les membres du Parlement européen participent aux décisions sur les nouvelles lois européennes."
+      ],
+      "remember": "Les Pays-Bas sont membres de l'UE et doivent suivre ses règles. Les citoyens de l'UE peuvent en principe vivre, travailler et voyager librement dans les autres pays de l'UE.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-2-1",
+          "prompt": "Les Pays-Bas sont membres de l'UE. Qu'est-ce que cela signifie pour les lois et règles néerlandaises ?",
+          "options": [
+            "Les Pays-Bas doivent respecter les accords et règles de l'UE.",
+            "Les Pays-Bas peuvent toujours ignorer les règles de l'UE.",
+            "L'UE fait toutes les lois néerlandaises."
+          ],
+          "explanation": "En tant qu'État membre, les Pays-Bas doivent respecter les accords et les règles de l'UE."
+        },
+        {
+          "id": "staatsinrichting-2-2",
+          "prompt": "Ewa vient d'un autre pays de l'UE. Peut-elle vivre et travailler aux Pays-Bas ?",
+          "options": [
+            "Non, jamais.",
+            "Oui, en principe : dans l'UE, il y a la libre circulation des personnes.",
+            "Seulement si elle épouse un Néerlandais."
+          ],
+          "explanation": "Dans l'UE, les habitants peuvent plus facilement déménager et voyager. Il y a en principe la libre circulation des personnes."
+        },
+        {
+          "id": "staatsinrichting-2-3",
+          "prompt": "Combien de pays coopèrent dans l'UE ?",
+          "options": [
+            "12.",
+            "193.",
+            "27."
+          ],
+          "explanation": "Dans l'UE, 27 pays européens coopèrent."
+        },
+        {
+          "id": "staatsinrichting-2-4",
+          "prompt": "À quelle fréquence ont lieu les élections au Parlement européen ?",
+          "options": [
+            "Chaque année.",
+            "Tous les 5 ans.",
+            "Jamais ; les membres sont nommés."
+          ],
+          "explanation": "Tous les 5 ans, les habitants de l'Union européenne élisent les membres du Parlement européen."
+        },
+        {
+          "id": "staatsinrichting-2-5",
+          "prompt": "Quel est un avantage de l'UE pour les marchandises ?",
+          "options": [
+            "Les marchandises peuvent être transportées dans l'UE sans contrôle aux frontières.",
+            "Les marchandises deviennent plus chères partout.",
+            "Vous ne pouvez plus rien acheter à l'étranger."
+          ],
+          "explanation": "Dans l'UE, les marchandises peuvent être transportées partout sans contrôle aux frontières."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "La séparation des pouvoirs",
+      "situation": "Le tribunal a tranché le litige entre Samir et son ancien employeur. Samir n'est pas d'accord avec le jugement.",
+      "body": [
+        "Dans un État de droit, chacun doit respecter la loi : les citoyens, les organisations et l'État. Pour éviter qu'une personne ou un groupe ait trop de pouvoir, le pouvoir est divisé en trois. C'est ce qu'on appelle la séparation des pouvoirs ou trias politica.",
+        "Le pouvoir législatif (wetgevende macht) fait les lois : le gouvernement et le parlement ensemble. Le pouvoir exécutif (uitvoerende macht) applique les lois et gouverne : le gouvernement, avec les ministres. Le pouvoir judiciaire (rechterlijke macht) tranche les litiges sur les règles : les juges.",
+        "Les juges sont indépendants. Vous devez accepter le jugement d'un juge. Si vous n'êtes pas d'accord, vous pouvez généralement faire appel (hoger beroep). Une juridiction supérieure, par exemple une cour d'appel (gerechtshof), réexamine alors l'affaire."
+      ],
+      "remember": "Le pouvoir est divisé : législatif (faire les lois), exécutif (gouverner) et judiciaire (juger). Pas d'accord avec le tribunal ? Faites appel.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-3-1",
+          "prompt": "Pourquoi le pouvoir est-il divisé en trois aux Pays-Bas ?",
+          "options": [
+            "Pour que personne n'ait trop de pouvoir.",
+            "Pour qu'il y ait plus de fonctionnaires.",
+            "Parce que le roi aime ça."
+          ],
+          "explanation": "Grâce à la séparation des pouvoirs, aucune personne ni aucun groupe n'a tout le pouvoir. C'est important dans un État de droit."
+        },
+        {
+          "id": "staatsinrichting-3-2",
+          "prompt": "Que fait le pouvoir judiciaire ?",
+          "options": [
+            "Faire les lois.",
+            "Trancher les litiges sur les règles.",
+            "Percevoir les impôts."
+          ],
+          "explanation": "Le pouvoir judiciaire, les juges, tranche les litiges sur les règles."
+        },
+        {
+          "id": "staatsinrichting-3-3",
+          "prompt": "Qui forment ensemble le pouvoir législatif ?",
+          "options": [
+            "Les juges et la police.",
+            "Les communes.",
+            "Le gouvernement et le parlement."
+          ],
+          "explanation": "Le parlement a une fonction législative et fait les lois avec le gouvernement."
+        },
+        {
+          "id": "staatsinrichting-3-4",
+          "prompt": "Samir n'est pas d'accord avec le jugement du juge. Que peut-il généralement faire ?",
+          "options": [
+            "Ignorer le jugement.",
+            "Faire appel devant une juridiction supérieure.",
+            "Donner une amende au juge."
+          ],
+          "explanation": "Pas d'accord avec un jugement ? Vous pouvez généralement faire appel. Une juridiction supérieure réexamine alors l'affaire."
+        },
+        {
+          "id": "staatsinrichting-3-5",
+          "prompt": "Qui doit respecter la loi dans un État de droit ?",
+          "options": [
+            "Seulement les citoyens.",
+            "Tout le monde : les citoyens, les organisations et l'État.",
+            "Seulement les étrangers."
+          ],
+          "explanation": "Dans un État de droit, chacun doit respecter la loi : citoyens, organisations et État."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Le droit de vote et les élections",
+      "situation": "Mariam vit légalement aux Pays-Bas depuis sept ans, mais elle a la nationalité turque. Elle reçoit une carte électorale (stempas) pour les élections municipales.",
+      "body": [
+        "Le droit de vote (kiesrecht) est le droit d'élire et d'être élu. Le droit de vote actif est le droit de voter. Le droit de vote passif est le droit de se présenter et d'être élu. Les Néerlandais de 18 ans et plus ont le droit de vote.",
+        "Il existe différentes élections : pour le conseil municipal (gemeenteraad), les États provinciaux (Provinciale Staten), les wateringues (waterschappen), la Tweede Kamer et le Parlement européen. Parfois, il y a un référendum.",
+        "Vous n'êtes pas néerlandais, mais vous vivez légalement aux Pays-Bas depuis au moins cinq ans sans interruption ? Vous pouvez alors participer aux élections municipales. Le conseil municipal décide des projets et des règles de votre commune, par exemple sur les déchets, la circulation et le logement.",
+        "En votant, vous avez une influence sur les décisions qui sont prises."
+      ],
+      "remember": "Le droit de vote actif, c'est voter ; le passif, c'est être élu. Après cinq ans de séjour légal, une personne non néerlandaise peut voter pour le conseil municipal.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-4-1",
+          "prompt": "Qu'est-ce que le droit de vote actif ?",
+          "options": [
+            "Le droit de voter.",
+            "Le droit d'être élu.",
+            "L'obligation d'aller à la salle de sport."
+          ],
+          "explanation": "Le droit de vote est le droit d'élire (actif) et d'être élu (passif)."
+        },
+        {
+          "id": "staatsinrichting-4-2",
+          "prompt": "Qu'est-ce que le droit de vote passif ?",
+          "options": [
+            "Le droit de rester chez soi lors des élections.",
+            "Le droit d'être élu.",
+            "Le droit de voter pour quelqu'un d'autre."
+          ],
+          "explanation": "Le droit de vote passif est le droit d'être élu, par exemple comme conseiller municipal ou député."
+        },
+        {
+          "id": "staatsinrichting-4-3",
+          "prompt": "Mariam n'est pas néerlandaise mais vit légalement aux Pays-Bas depuis sept ans. À quelle élection peut-elle voter ?",
+          "options": [
+            "Pour la Tweede Kamer.",
+            "À aucune élection.",
+            "Pour le conseil municipal."
+          ],
+          "explanation": "Les personnes non néerlandaises qui vivent légalement aux Pays-Bas depuis au moins cinq ans sans interruption peuvent voter aux élections municipales."
+        },
+        {
+          "id": "staatsinrichting-4-4",
+          "prompt": "Quelle élection existe aux Pays-Bas ?",
+          "options": [
+            "L'élection du roi.",
+            "L'élection des wateringues.",
+            "L'élection des juges."
+          ],
+          "explanation": "Il y a des élections municipales, provinciales, des wateringues, de la Tweede Kamer et du Parlement européen, et parfois des référendums."
+        },
+        {
+          "id": "staatsinrichting-4-5",
+          "prompt": "Sur quoi décide le conseil municipal ?",
+          "options": [
+            "Sur les projets et les règles de la commune, comme les déchets et le logement.",
+            "Sur la guerre et la paix.",
+            "Sur les lois européennes."
+          ],
+          "explanation": "Le conseil municipal décide des projets et des règles de la commune, par exemple les déchets, la circulation et le logement."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Égalité, liberté d'expression et religion",
+      "situation": "Lors d'un anniversaire, l'oncle de Leila dit que les filles n'ont pas besoin d'étudier. Leila veut devenir médecin.",
+      "body": [
+        "Les femmes et les hommes sont égaux devant la loi et doivent être traités de la même façon. Ils ont les mêmes chances de se développer, par exemple par les études et le travail.",
+        "La loi protège la liberté d'expression (vrijheid van meningsuiting) : vous pouvez exprimer votre opinion sans que l'État vous en empêche. Mais il y a des limites. Vous ne pouvez pas dire ou écrire ce que la loi interdit, comme des menaces ou l'appel à la violence ou à la haine. Et ce que vous dites peut blesser les autres.",
+        "Il y a la liberté de religion aux Pays-Bas. Chacun peut choisir une religion ou une conviction, ou ne pas avoir de religion, et le montrer. L'État ne se mêle pas des affaires internes des communautés religieuses, tant qu'elles respectent la loi.",
+        "Les lois de l'État passent avant les règles d'une religion ou d'une tradition."
+      ],
+      "remember": "Les hommes et les femmes sont égaux. Vous pouvez exprimer votre opinion et choisir votre religion, mais la loi de l'État passe toujours en premier.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-5-1",
+          "prompt": "Leila veut devenir médecin. A-t-elle, en tant que femme, les mêmes chances qu'un homme ?",
+          "options": [
+            "Non, les hommes passent en premier.",
+            "Oui, les femmes et les hommes sont égaux et ont les mêmes chances.",
+            "Seulement si sa famille est d'accord."
+          ],
+          "explanation": "La Constitution interdit la discrimination fondée sur le sexe. Les femmes et les hommes ont les mêmes chances, par exemple par l'enseignement et le travail."
+        },
+        {
+          "id": "staatsinrichting-5-2",
+          "prompt": "Que signifie la liberté d'expression ?",
+          "options": [
+            "Vous pouvez tout dire, même des menaces.",
+            "Vous pouvez exprimer votre opinion sans que l'État vous en empêche, dans les limites de la loi.",
+            "Seuls les politiciens peuvent donner leur avis."
+          ],
+          "explanation": "L'article 7 de la Constitution protège votre liberté d'exprimer votre opinion. Mais vous ne pouvez pas dire ou écrire ce que la loi interdit."
+        },
+        {
+          "id": "staatsinrichting-5-3",
+          "prompt": "Quelqu'un écrit en ligne qu'il veut faire du mal à un Néerlandais connu. Est-ce couvert par la liberté d'expression ?",
+          "options": [
+            "Non, les menaces sont interdites par la loi.",
+            "Oui, en ligne tout est permis.",
+            "Oui, s'il veut dire ça pour rire."
+          ],
+          "explanation": "La liberté d'expression a des limites : vous ne pouvez pas dire ou écrire ce que la loi interdit, comme une menace."
+        },
+        {
+          "id": "staatsinrichting-5-4",
+          "prompt": "Que signifie la liberté de religion ?",
+          "options": [
+            "Tout le monde doit avoir la même religion.",
+            "Seuls les chrétiens peuvent montrer leur religion.",
+            "Chacun peut choisir sa propre religion ou conviction."
+          ],
+          "explanation": "Article 6 de la Constitution : chacun a le droit de professer librement sa religion ou sa conviction."
+        },
+        {
+          "id": "staatsinrichting-5-5",
+          "prompt": "Une règle religieuse s'oppose à une loi néerlandaise. Qu'est-ce qui passe en premier ?",
+          "options": [
+            "La règle religieuse.",
+            "La loi de l'État.",
+            "Ce que la famille décide."
+          ],
+          "explanation": "Les lois de l'État passent avant celles de la religion et de la tradition."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "L'interdiction de la discrimination et la vie privée",
+      "situation": "Hasan postule dans une entreprise. Il entend qu'ils « préfèrent ne pas avoir d'étrangers ». L'entreprise lui demande aussi une copie de son passeport.",
+      "body": [
+        "L'article 1 de la Constitution dit : toute personne aux Pays-Bas doit être traitée de la même façon dans des cas égaux. La discrimination fondée sur la religion, la conviction, l'opinion politique, la race, le sexe, le handicap, l'orientation sexuelle ou tout autre motif n'est pas permise.",
+        "Vous êtes discriminé ou exclu ? Signalez-le à un service de lutte contre la discrimination (Discriminatie.nl, aussi par téléphone) ou à la police.",
+        "La loi protège aussi votre vie privée. Ne donnez à l'administration et aux autres organisations que les données personnelles dont elles ont besoin pour leur tâche. Une organisation demande une copie de votre pièce d'identité ? Demandez pourquoi c'est nécessaire et rendez votre BSN illisible.",
+        "Vous pouvez toujours demander quelles données une organisation a sur vous. C'est le droit d'accès (inzagerecht). Vos données ne sont pas correctes ? Vous pouvez alors demander qu'elles soient corrigées."
+      ],
+      "remember": "La discrimination est interdite (article 1 de la Constitution) ; signalez-la. Ne donnez que les données nécessaires, et vous pouvez toujours consulter vos données.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-6-1",
+          "prompt": "Que dit l'article 1 de la Constitution ?",
+          "options": [
+            "Que chacun doit être traité de la même façon dans des cas égaux et que la discrimination n'est pas permise.",
+            "Que le roi a toujours raison.",
+            "Que tout le monde doit payer des impôts."
+          ],
+          "explanation": "Article 1 : toutes les personnes aux Pays-Bas sont traitées de façon égale dans des cas égaux. La discrimination n'est pas permise."
+        },
+        {
+          "id": "staatsinrichting-6-2",
+          "prompt": "Hasan est discriminé lors d'une candidature en raison de ses origines. Où peut-il le signaler ?",
+          "options": [
+            "À un service de lutte contre la discrimination ou à la police.",
+            "À la banque alimentaire.",
+            "Nulle part ; c'est normal."
+          ],
+          "explanation": "Presque chaque commune a un service de lutte contre la discrimination (Discriminatie.nl). Vous pouvez aussi signaler une discrimination à la police."
+        },
+        {
+          "id": "staatsinrichting-6-3",
+          "prompt": "Un propriétaire ne veut pas louer à Ingrid parce qu'elle est lesbienne. Est-ce permis ?",
+          "options": [
+            "Oui, le propriétaire peut choisir.",
+            "Non, la discrimination fondée sur l'orientation sexuelle n'est pas permise.",
+            "Seulement pas dans les grandes villes."
+          ],
+          "explanation": "L'article 1 de la Constitution interdit entre autres la discrimination fondée sur l'orientation sexuelle."
+        },
+        {
+          "id": "staatsinrichting-6-4",
+          "prompt": "Une organisation demande une copie de votre pièce d'identité. Que pouvez-vous demander d'abord ?",
+          "options": [
+            "Rien ; vous devez toujours la donner.",
+            "De l'argent.",
+            "Pourquoi la copie est nécessaire."
+          ],
+          "explanation": "L'organisation qui demande une copie doit expliquer pourquoi c'est nécessaire. Souvent, le numéro du document suffit."
+        },
+        {
+          "id": "staatsinrichting-6-5",
+          "prompt": "Vous voulez savoir quelles données une organisation a sur vous. Pouvez-vous le demander ?",
+          "options": [
+            "Oui, c'est le droit d'accès.",
+            "Non, c'est secret.",
+            "Seulement si vous êtes avocat."
+          ],
+          "explanation": "Vous pouvez demander à une organisation quelles données personnelles elle utilise sur vous. Si elles sont fausses, vous pouvez demander qu'elles soient modifiées."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Votre corps, la violence et l'autodétermination",
+      "situation": "La voisine de Fatma crie souvent et Fatma entend des coups. Les enfants pleurent. Fatma ne sait pas quoi faire.",
+      "body": [
+        "La loi protège votre corps. Toutes les formes de violence et de contact non désiré sont punissables. Cela vaut aussi dans la famille : la violence domestique, la violence liée à l'honneur, frapper les enfants et l'excision sont punissables. La violence dans la rue aussi est punissable.",
+        "Vous êtes victime ou témoin de violence domestique ou de maltraitance d'enfants, ou vous la soupçonnez ? Appelez alors Veilig Thuis : 0800-2000, gratuit et joignable jour et nuit. Vous pouvez rester anonyme. Danger immédiat ? Appelez le 112.",
+        "Les femmes ont le droit à l'autodétermination : elles peuvent décider de leur propre corps et de leur vie. Par exemple de la personne qu'elles épousent. Le mariage forcé est punissable. Une femme enceinte sans l'avoir voulu peut choisir elle-même l'avortement.",
+        "Toute personne de 18 ans ou plus vivant aux Pays-Bas figure dans le Registre des donneurs (Donorregister). Si vous ne remplissez rien, la mention « pas d'objection au don d'organes » figure à côté de votre nom et vos organes peuvent aller à un patient après votre décès. Vous ne le voulez pas, ou seulement en partie ? Enregistrez alors votre choix dans le Donorregister."
+      ],
+      "remember": "La violence, même à la maison, est punissable ; appelez Veilig Thuis (0800-2000). Les femmes décident de leur propre corps. Si vous ne remplissez rien, vous êtes donneur d'organes.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-7-1",
+          "prompt": "Fatma soupçonne ses voisins de maltraiter leurs enfants. Qui peut-elle appeler pour un conseil ?",
+          "options": [
+            "Veilig Thuis (0800-2000).",
+            "Les impôts.",
+            "Personne ; c'est leur affaire."
+          ],
+          "explanation": "Pour la violence domestique et la maltraitance d'enfants (ou un soupçon), vous pouvez appeler gratuitement Veilig Thuis, jour et nuit : 0800-2000."
+        },
+        {
+          "id": "staatsinrichting-7-2",
+          "prompt": "Lequel de ces actes est punissable aux Pays-Bas ?",
+          "options": [
+            "Faire un câlin à votre enfant.",
+            "Exciser une fille.",
+            "Envoyer votre enfant au lit."
+          ],
+          "explanation": "La loi protège l'intégrité du corps. L'excision, la violence liée à l'honneur, la violence domestique et frapper les enfants sont punissables."
+        },
+        {
+          "id": "staatsinrichting-7-3",
+          "prompt": "Vous n'avez rien rempli dans le Donorregister. Qu'est-ce qui figure à côté de votre nom ?",
+          "options": [
+            "Pas donneur.",
+            "Rien ; vous n'y figurez pas.",
+            "Pas d'objection au don d'organes."
+          ],
+          "explanation": "Si vous n'enregistrez aucun choix, « pas d'objection au don d'organes » figure à côté de votre nom."
+        },
+        {
+          "id": "staatsinrichting-7-4",
+          "prompt": "Vous ne voulez pas donner vos organes après votre décès. Que faites-vous ?",
+          "options": [
+            "Vous enregistrez votre choix dans le Donorregister.",
+            "Rien ; cela n'arrive jamais sans demander.",
+            "Vous le dites aux voisins."
+          ],
+          "explanation": "Dans le Donorregister, vous enregistrez votre choix, en ligne ou par courrier. Vous pouvez indiquer que vous ne voulez pas être donneur, ou seulement en partie."
+        },
+        {
+          "id": "staatsinrichting-7-5",
+          "prompt": "Que signifie le droit des femmes à l'autodétermination ?",
+          "options": [
+            "Son mari décide de son corps.",
+            "Sa famille choisit qui elle épouse.",
+            "Elle décide de son propre corps et de sa vie."
+          ],
+          "explanation": "Les femmes décident de leur propre vie et de leur corps, par exemple de la personne qu'elles épousent. Le mariage forcé est punissable."
+        }
+      ]
+    }
+  ]
+}

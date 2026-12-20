@@ -1,0 +1,320 @@
+{
+  "unit": "eerste-stappen",
+  "title": "Premiers pas",
+  "lead": "Se présenter, dire qu'on ne comprend pas, demander le chemin et prendre rendez-vous.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Se présenter",
+      "goal": "Vous pouvez dire votre nom, d'où vous venez et depuis combien de temps vous habitez ici.",
+      "speakers": [
+        "Accompagnatrice",
+        "Samira"
+      ],
+      "words": [
+        "le nom",
+        "s'appeler",
+        "venir de",
+        "habiter",
+        "le pays",
+        "la langue",
+        "parler",
+        "un peu"
+      ],
+      "dialogue": [
+        "Bonjour. Je suis Petra. Comment tu t'appelles ?",
+        "Bonjour. Je m'appelle Samira.",
+        "Tu viens d'où, Samira ?",
+        "Je viens de Syrie.",
+        "Depuis combien de temps tu habites aux Pays-Bas ?",
+        "J'habite ici depuis trois mois.",
+        "Bienvenue ! Tu parles déjà un peu néerlandais ?",
+        "Un peu. J'apprends tous les jours."
+      ],
+      "phrases": [
+        "Je m'appelle …",
+        "Je viens de …",
+        "J'habite à …",
+        "Je parle un peu néerlandais."
+      ],
+      "tip": "Quand on fait connaissance, beaucoup de gens disent leur prénom et se serrent la main. Tout le monde ne le fait pas : faire un signe de tête et dire bonjour, c'est bien aussi. À quelqu'un que vous ne connaissez pas, comme un médecin ou une personne de la mairie, vous dites « u » (vous). Aux voisins et collègues, vous dites souvent « je » (tu).",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-1-1",
+          "prompt": "Quelqu'un demande : « Hoe heet je ? » (Comment tu t'appelles ?) Que dites-vous ?",
+          "options": [
+            "Ik heet Samira. (Je m'appelle Samira.)",
+            "Ik kom uit Syrië. (Je viens de Syrie.)",
+            "Ik woon in Zwolle. (J'habite à Zwolle.)"
+          ],
+          "explanation": "« Hoe heet je ? » porte sur votre nom. Vous dites : « Ik heet … »."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-2",
+          "prompt": "Quelqu'un demande : « Waar kom je vandaan ? » (Tu viens d'où ?) Quelle est une bonne réponse ?",
+          "options": [
+            "Ik kom uit Eritrea. (Je viens d'Érythrée.)",
+            "Ik heet Yonas. (Je m'appelle Yonas.)",
+            "Het gaat goed. (Ça va bien.)"
+          ],
+          "explanation": "« Waar kom je vandaan ? » porte sur votre pays. Vous dites : « Ik kom uit … »."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-3",
+          "prompt": "Vous ne parlez pas encore beaucoup néerlandais. Que dites-vous ?",
+          "options": [
+            "Ik spreek een beetje Nederlands. (Je parle un peu néerlandais.)",
+            "Ik woon een beetje Nederlands. (mauvais verbe : « habiter »)",
+            "Ik kom een beetje Nederlands. (mauvais verbe : « venir »)"
+          ],
+          "explanation": "Une langue, on la parle (spreken) : « Ik spreek een beetje Nederlands. »"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-4",
+          "prompt": "Vous voyez le médecin pour la première fois. Que dites-vous ?",
+          "options": [
+            "Goedemorgen, dokter. Hoe gaat het met u? (Bonjour docteur. Comment allez-vous ?)",
+            "Hoi! Hoe gaat het met jou? (Salut ! Ça va ?)",
+            "Hé, jij daar! (Hé, toi là !)"
+          ],
+          "explanation": "À quelqu'un que vous ne connaissez pas, comme un médecin, vous dites généralement « u »."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Je ne comprends pas",
+      "goal": "Vous pouvez dire que vous ne comprenez pas et demander de répéter, de parler plus lentement ou d'écrire.",
+      "speakers": [
+        "Employé",
+        "Yonas"
+      ],
+      "words": [
+        "comprendre",
+        "répéter",
+        "lentement",
+        "signifier",
+        "le mot",
+        "noter, écrire",
+        "s'il vous plaît ; voici",
+        "merci beaucoup"
+      ],
+      "dialogue": [
+        "Bonjour. Vous avez votre pièce d'identité ?",
+        "Pardon, je ne comprends pas. Vous pouvez répéter ?",
+        "Bien sûr. Vous avez votre pièce d'identité ?",
+        "Vous pouvez parler un peu plus lentement, s'il vous plaît ?",
+        "Oui, bien sûr. Votre carte. Votre titre de séjour.",
+        "Ah, oui. Voici. Que signifie « identiteitsbewijs » ?",
+        "C'est une carte ou un passeport avec votre photo et votre nom.",
+        "Merci beaucoup !"
+      ],
+      "phrases": [
+        "Pardon, je ne comprends pas.",
+        "Vous pouvez répéter ?",
+        "Vous pouvez parler plus lentement ?",
+        "Que signifie … ?",
+        "Vous pouvez l'écrire ?"
+      ],
+      "tip": "C'est tout à fait normal de demander à quelqu'un de répéter. Chez le médecin, à la mairie et dans d'autres organisations, vous pouvez aussi demander un interprète si vous ne pouvez pas suivre la conversation. Demandez-le quand vous prenez rendez-vous.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-2-1",
+          "prompt": "L'employé parle très vite. Que dites-vous ?",
+          "options": [
+            "Kunt u wat langzamer praten? (Vous pouvez parler plus lentement ?)",
+            "Kunt u wat sneller praten? (Vous pouvez parler plus vite ?)",
+            "Ik praat langzaam. (Je parle lentement.)"
+          ],
+          "explanation": "Si quelqu'un parle trop vite, vous demandez : « Kunt u wat langzamer praten ? »"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-2",
+          "prompt": "Vous ne connaissez pas le mot « afspraak ». Que demandez-vous ?",
+          "options": [
+            "Wat betekent 'afspraak'? (Que signifie « afspraak » ?)",
+            "Waar is 'afspraak'? (Où est « afspraak » ?)",
+            "Hoe heet 'afspraak'? (Comment s'appelle « afspraak » ?)"
+          ],
+          "explanation": "Le sens d'un mot, vous le demandez avec « Wat betekent … ? »."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-3",
+          "prompt": "Vous n'avez pas bien entendu la question. Que dites-vous ?",
+          "options": [
+            "Kunt u dat herhalen? (Vous pouvez répéter ?)",
+            "Dank u wel, tot ziens. (Merci, au revoir.)",
+            "Ik kom uit Eritrea. (Je viens d'Érythrée.)"
+          ],
+          "explanation": "Avec « Kunt u dat herhalen ? », vous demandez de le redire."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-4",
+          "prompt": "Vous ne voulez pas oublier une adresse. Que demandez-vous ?",
+          "options": [
+            "Kunt u het opschrijven? (Vous pouvez l'écrire ?)",
+            "Kunt u langzamer lopen? (Vous pouvez marcher plus lentement ?)",
+            "Mag ik het vergeten? (Je peux l'oublier ?)"
+          ],
+          "explanation": "« Kunt u het opschrijven ? » Ainsi, vous avez l'adresse sur papier."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Demander le chemin",
+      "goal": "Vous pouvez demander où se trouve quelque chose et comprendre des indications : tout droit, à gauche, à droite.",
+      "speakers": [
+        "Ahmed",
+        "Passant"
+      ],
+      "words": [
+        "tout droit",
+        "(tourner) à gauche",
+        "(tourner) à droite",
+        "le feu",
+        "la rue",
+        "loin",
+        "près",
+        "marcher, à pied"
+      ],
+      "dialogue": [
+        "Pardon, je peux vous demander quelque chose ? Où est la mairie ?",
+        "La mairie ? Allez tout droit ici.",
+        "Tout droit. Et après ?",
+        "Au feu, tournez à gauche. Vous la verrez alors sur votre droite.",
+        "C'est loin ?",
+        "Non, c'est tout près. Cinq minutes à pied.",
+        "Merci beaucoup !",
+        "Je vous en prie."
+      ],
+      "phrases": [
+        "Pardon, où est … ?",
+        "C'est loin ?",
+        "C'est à combien de minutes à pied ?",
+        "Vous pouvez me montrer sur la carte ?"
+      ],
+      "tip": "Sur votre téléphone, vous pouvez trouver votre chemin avec une carte. Vous prenez le bus ou le train ? Utilisez alors un planificateur de trajet comme 9292. Il montre quand vous partez et où vous changez.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-3-1",
+          "prompt": "Quelqu'un dit : « Ga rechtdoor. » Que faites-vous ?",
+          "options": [
+            "Je loopt rechtdoor. (Vous allez tout droit.)",
+            "Je gaat naar links. (Vous allez à gauche.)",
+            "Je gaat terug. (Vous faites demi-tour.)"
+          ],
+          "explanation": "Rechtdoor signifie : ni à gauche ni à droite, mais tout droit."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-2",
+          "prompt": "Vous cherchez la gare. Que demandez-vous ?",
+          "options": [
+            "Pardon, waar is het station? (Pardon, où est la gare ?)",
+            "Pardon, wie is het station? (Pardon, qui est la gare ?)",
+            "Pardon, hoe heet het station? (Pardon, comment s'appelle la gare ?)"
+          ],
+          "explanation": "Un lieu, vous le demandez avec « waar » (où) : « Waar is het station ? »"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-3",
+          "prompt": "« Het is dichtbij. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Het is niet ver. (Ce n'est pas loin.)",
+            "Het is heel ver. (C'est très loin.)",
+            "Het is dicht. (C'est fermé.)"
+          ],
+          "explanation": "Dichtbij est le contraire de ver (loin). Attention : « dicht » veut dire autre chose : fermé."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-4",
+          "prompt": "Vous voulez savoir combien de temps vous devez marcher. Que demandez-vous ?",
+          "options": [
+            "Hoe lang is het lopen? (C'est à combien de temps à pied ?)",
+            "Hoe oud is het? (Quel âge a-t-il ?)",
+            "Hoe laat is het? (Quelle heure est-il ?)"
+          ],
+          "explanation": "« Hoe lang is het lopen ? » La réponse est par exemple : « Vijf minuten. » (cinq minutes)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Prendre rendez-vous",
+      "goal": "Vous pouvez convenir d'un jour et d'une heure et dire si cela vous convient.",
+      "speakers": [
+        "Employée",
+        "Lina"
+      ],
+      "words": [
+        "le rendez-vous",
+        "le jour",
+        "l'heure (moment)",
+        "l'heure ; heure(s)",
+        "le matin",
+        "l'après-midi",
+        "passer (venir)",
+        "annuler"
+      ],
+      "dialogue": [
+        "Quand pouvez-vous passer ?",
+        "Je peux mardi ou jeudi.",
+        "Jeudi à dix heures. C'est possible ?",
+        "À dix heures, j'ai cours. Ça peut être aussi à deux heures ?",
+        "Oui, jeudi à deux heures, c'est bon.",
+        "Donc jeudi, deux heures de l'après-midi.",
+        "Exactement. À jeudi !",
+        "À jeudi. Merci beaucoup."
+      ],
+      "phrases": [
+        "Je peux le …",
+        "Ça peut être aussi à … heures ?",
+        "Ça ne m'arrange pas.",
+        "Je veux annuler mon rendez-vous."
+      ],
+      "tip": "Aux Pays-Bas, vous prenez presque toujours d'abord rendez-vous, et vous arrivez à l'heure. Vous ne pouvez pas venir ? Annulez le plus tôt possible, par exemple par téléphone.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-4-1",
+          "prompt": "L'employée demande : « Jeudi à dix heures. C'est possible ? » Vous ne pouvez pas à dix heures. Que dites-vous ?",
+          "options": [
+            "Dat komt niet goed uit. Kan het ook om twee uur? (Ça ne m'arrange pas. Ça peut être à deux heures ?)",
+            "Ja, tien uur is goed. (Oui, dix heures, c'est bon.)",
+            "Ik heet Lina. (Je m'appelle Lina.)"
+          ],
+          "explanation": "Vous dites que ça ne vous arrange pas et vous proposez une autre heure."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-2",
+          "prompt": "Quelle heure est « twee uur 's middags » ?",
+          "options": [
+            "14 h (deux heures de l'après-midi)",
+            "2 h du matin (deux heures de la nuit)",
+            "12 h (midi)"
+          ],
+          "explanation": "'s Middags, c'est après midi. Deux heures de l'après-midi, c'est 14 h."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-3",
+          "prompt": "Vous êtes malade et ne pouvez pas aller à votre rendez-vous. Que faites-vous ?",
+          "options": [
+            "Ik bel en zeg de afspraak af. (J'appelle et j'annule.)",
+            "Ik ga niet en zeg niets. (Je n'y vais pas et je ne dis rien.)",
+            "Ik kom een week later zonder afspraak. (Je viens une semaine plus tard sans rendez-vous.)"
+          ],
+          "explanation": "Annulez toujours un rendez-vous que vous ne pouvez pas honorer, de préférence le plus tôt possible."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-4",
+          "prompt": "Quel jour vient après mardi (dinsdag) ?",
+          "options": [
+            "Woensdag (mercredi)",
+            "Maandag (lundi)",
+            "Vrijdag (vendredi)"
+          ],
+          "explanation": "Les jours sont : maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag (du lundi au dimanche)."
+        }
+      ]
+    }
+  ]
+}

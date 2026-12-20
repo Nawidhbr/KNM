@@ -11,7 +11,7 @@ describe("parsePreview", () => {
   it("ignores unknown, live or empty values", () => {
     expect(parsePreview(undefined)).toEqual([]);
     expect(parsePreview("")).toEqual([]);
-    expect(parsePreview("nl,en,ar,fa-af,tr,ti,kmr,ckb,fa,so,es,xx")).toEqual([]);
+    expect(parsePreview("nl,en,ar,fa-af,tr,ti,kmr,ckb,fa,so,es,fr,xx")).toEqual([]);
   });
 });
 

@@ -1,0 +1,290 @@
+{
+  "unit": "school",
+  "title": "École et enfants",
+  "lead": "Inscrire votre enfant, signaler que votre enfant est malade, comprendre un message de l'école et parler avec l'enseignant.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Inscrire votre enfant",
+      "goal": "Vous pouvez demander si votre enfant peut aller dans une école et ce qu'il vous faut pour cela.",
+      "speakers": [
+        "Directeur d'école",
+        "Zainab"
+      ],
+      "words": [
+        "l'école primaire",
+        "inscrire",
+        "le formulaire",
+        "le groupe (classe)",
+        "l'enseignant",
+        "visiter",
+        "l'obligation scolaire",
+        "le numéro de service du citoyen (BSN)"
+      ],
+      "dialogue": [
+        "Bonjour. Mon fils a six ans. Il peut venir dans cette école ?",
+        "Bienvenue ! Oui, il reste de la place en groupe 3. Comment s'appelle-t-il ?",
+        "Il s'appelle Yasin. Il parle encore peu néerlandais.",
+        "Ce n'est pas un problème. Il aura une aide supplémentaire pour la langue.",
+        "De quoi avez-vous besoin ?",
+        "Remplissez ce formulaire. J'ai aussi besoin de son numéro de service du citoyen.",
+        "On peut d'abord visiter ?",
+        "Bien sûr. Je vous montre la classe."
+      ],
+      "phrases": [
+        "Mon enfant a … ans.",
+        "Il reste de la place ?",
+        "De quoi avez-vous besoin ?",
+        "On peut visiter ?"
+      ],
+      "tip": "Les enfants doivent aller à l'école à partir du premier jour d'école du mois qui suit leur cinquième anniversaire : c'est l'obligation scolaire. La plupart des enfants y vont déjà dès quatre ans. Vous pouvez choisir vous-même une école. Visitez d'abord et demandez comment l'école aide à apprendre le néerlandais.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-1-1",
+          "prompt": "Vous voulez savoir si votre fille peut venir dans l'école. Que demandez-vous ?",
+          "options": [
+            "Is er nog plaats voor mijn dochter? (Il reste de la place pour ma fille ?)",
+            "Waar is mijn dochter? (Où est ma fille ?)",
+            "Hoe laat is mijn dochter? (Quelle heure est ma fille ?)"
+          ],
+          "explanation": "« Is er nog plaats ? » demande si l'école peut encore accueillir un enfant."
+        },
+        {
+          "id": "wegwijs-school-1-2",
+          "prompt": "À partir de quel âge un enfant doit-il aller à l'école ?",
+          "options": [
+            "À partir de cinq ans.",
+            "À partir de huit ans.",
+            "À partir de douze ans."
+          ],
+          "explanation": "L'obligation scolaire commence à cinq ans. La plupart des enfants vont déjà à l'école dès quatre ans."
+        },
+        {
+          "id": "wegwijs-school-1-3",
+          "prompt": "Votre enfant parle encore peu néerlandais. Peut-il aller dans une école primaire ordinaire ?",
+          "options": [
+            "Oui, et il reçoit souvent une aide supplémentaire pour la langue.",
+            "Non, il doit d'abord apprendre le néerlandais.",
+            "Non, jamais."
+          ],
+          "explanation": "Tout enfant peut aller à l'école. Les écoles ou les classes de langue aident à apprendre le néerlandais."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Signaler que votre enfant est malade",
+      "goal": "Vous pouvez appeler l'école pour dire que votre enfant est malade.",
+      "speakers": [
+        "Secrétariat de l'école",
+        "Halima"
+      ],
+      "words": [
+        "signaler une absence pour maladie",
+        "le mal de ventre",
+        "rester à la maison",
+        "la classe",
+        "la maîtresse, le maître",
+        "absent",
+        "avant huit heures et demie",
+        "retourner à l'école"
+      ],
+      "dialogue": [
+        "École primaire De Regenboog, bonjour.",
+        "Bonjour, c'est Halima, la mère de Sara.",
+        "Bonjour. Sara est dans quel groupe ?",
+        "En groupe 5, avec la maîtresse Anne. Sara est malade. Elle a mal au ventre.",
+        "C'est embêtant. Je le dis à la maîtresse Anne. Elle reste à la maison aujourd'hui ?",
+        "Oui. Si elle va mieux, elle revient à l'école demain.",
+        "Très bien. Bon rétablissement à Sara !",
+        "Merci beaucoup. Au revoir !"
+      ],
+      "phrases": [
+        "C'est …, la mère (le père) de …",
+        "Mon enfant est en groupe …",
+        "… est malade et reste à la maison aujourd'hui.",
+        "Demain, … revient à l'école."
+      ],
+      "tip": "Signalez la maladie de votre enfant le matin avant le début de l'école : par téléphone ou par l'application pour parents de l'école. Sinon, l'école vous appellera. Les vacances en dehors des vacances scolaires ne sont pas permises ; pour une fête religieuse, vous pouvez demander un congé au directeur. Faites-le à temps.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-2-1",
+          "prompt": "Votre fille est malade. Quand le signalez-vous à l'école ?",
+          "options": [
+            "Le matin, avant le début de l'école.",
+            "Le soir.",
+            "Jamais ; ce n'est pas nécessaire."
+          ],
+          "explanation": "Signalez la maladie de votre enfant avant le début de l'école, pour que l'enseignant le sache."
+        },
+        {
+          "id": "wegwijs-school-2-2",
+          "prompt": "Que dites-vous quand vous appelez l'école ?",
+          "options": [
+            "Votre nom, le nom de votre enfant, le groupe et que l'enfant est malade.",
+            "Seulement « bonjour ».",
+            "Votre adresse et votre numéro de téléphone."
+          ],
+          "explanation": "Dites qui vous êtes, pour quel enfant vous appelez, dans quel groupe il est et ce qu'il a."
+        },
+        {
+          "id": "wegwijs-school-2-3",
+          "prompt": "Pouvez-vous partir en vacances avec vos enfants en dehors des vacances scolaires ?",
+          "options": [
+            "Non, ce n'est pas permis.",
+            "Oui, toujours.",
+            "Oui, si vous ne le dites à personne."
+          ],
+          "explanation": "À cause de l'obligation scolaire, votre enfant ne peut pas simplement manquer l'école. Pour une fête religieuse, vous pouvez demander un congé."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Un message de l'école",
+      "goal": "Vous comprenez un court message de l'école et savez ce que vous devez faire.",
+      "speakers": [
+        "Omar",
+        "Une autre mère"
+      ],
+      "words": [
+        "l'application pour parents",
+        "la sortie scolaire",
+        "la contribution des parents",
+        "volontaire",
+        "l'autorisation",
+        "le panier-repas",
+        "la journée pédagogique (pas d'école)",
+        "emporter"
+      ],
+      "dialogue": [
+        "Salut. J'ai reçu un message dans l'application pour parents. Tu le comprends ?",
+        "Montre. Le 14 juin, le groupe 4 fait une sortie au zoo.",
+        "Je dois payer pour ça ?",
+        "L'école demande 15 euros. Tu ne peux pas payer ? Ton enfant peut quand même y aller.",
+        "Qu'est-ce qu'il doit emporter ?",
+        "Un panier-repas et quelque chose à boire. Et tu dois donner ton autorisation dans l'application.",
+        "Et ici, c'est écrit « studiedag op vrijdag ». C'est quoi ?",
+        "Les enfants n'ont pas école. Les enseignants ont une formation."
+      ],
+      "phrases": [
+        "Tu comprends ce message ?",
+        "Je dois payer quelque chose ?",
+        "Qu'est-ce que mon enfant doit emporter ?",
+        "Il y a école ce jour-là ?"
+      ],
+      "tip": "Les écoles envoient beaucoup de messages par une application ou par e-mail. Lisez-les chaque semaine. La contribution des parents est volontaire : si vous ne pouvez pas payer, votre enfant peut quand même participer aux sorties et aux fêtes. Vous ne comprenez pas un message ? Demandez à l'enseignant ou à un autre parent.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-3-1",
+          "prompt": "Vous ne pouvez pas payer la contribution des parents. Votre enfant peut-il aller à la sortie ?",
+          "options": [
+            "Oui, la contribution est volontaire.",
+            "Non, il reste alors à la maison.",
+            "Seulement si vous payez plus tard."
+          ],
+          "explanation": "La contribution est volontaire. Un enfant ne peut pas être exclu parce que ses parents ne paient pas."
+        },
+        {
+          "id": "wegwijs-school-3-2",
+          "prompt": "Le message dit : « Vrijdag is een studiedag. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Vendredi, les enfants n'ont pas école.",
+            "Vendredi, les enfants ont un contrôle.",
+            "Vendredi, les enfants doivent rester plus longtemps."
+          ],
+          "explanation": "Lors d'une studiedag, les enseignants se forment ; les enfants n'ont pas école."
+        },
+        {
+          "id": "wegwijs-school-3-3",
+          "prompt": "« Donnez votre autorisation dans l'application. » Que faites-vous ?",
+          "options": [
+            "Indiquer dans l'application que votre enfant peut y aller.",
+            "Virer de l'argent.",
+            "Appeler l'école pour vous plaindre."
+          ],
+          "explanation": "Toestemming geven signifie dire que c'est d'accord."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Parler avec l'enseignant",
+      "goal": "Vous pouvez demander comment va votre enfant à l'école et raconter quelque chose vous-même.",
+      "speakers": [
+        "Enseignant",
+        "Nasrin"
+      ],
+      "words": [
+        "l'entretien parents-enseignant",
+        "le bulletin",
+        "lire",
+        "le calcul",
+        "progresser",
+        "s'entraîner",
+        "timide",
+        "la bibliothèque"
+      ],
+      "dialogue": [
+        "Je suis content que vous soyez venue. Je veux vous dire comment va Ali.",
+        "Volontiers. Comment ça va pour lui ?",
+        "Bien. Il progresse en calcul. En lecture, il a encore un peu de mal.",
+        "Qu'est-ce que je peux faire à la maison ?",
+        "Lisez ensemble un quart d'heure chaque jour. Vous pouvez emprunter des livres gratuitement à la bibliothèque.",
+        "Moi-même, je ne lis pas encore bien le néerlandais.",
+        "Ce n'est pas grave. Lisez alors dans votre propre langue. Ça aide aussi.",
+        "À la maison, il est joyeux, mais il dit qu'à l'école il est timide.",
+        "C'est bien que vous me le disiez. J'y ferai attention et on se revoit dans un mois."
+      ],
+      "phrases": [
+        "Comment va mon enfant ?",
+        "Qu'est-ce que je peux faire à la maison ?",
+        "Vous pouvez le dire plus lentement ?",
+        "J'aimerais vous parler de …"
+      ],
+      "tip": "Les écoles trouvent important que les parents participent. Allez aux entretiens parents-enseignants, même si votre néerlandais n'est pas encore bon : vous pouvez venir avec quelqu'un qui vous aide pour la langue, ou demander si l'école peut organiser un interprète. Dites aussi comment ça se passe à la maison : cela aide l'enseignant.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-4-1",
+          "prompt": "Vous parlez encore peu néerlandais. Allez-vous à l'entretien parents-enseignant ?",
+          "options": [
+            "Oui, et vous pouvez venir avec quelqu'un qui vous aide pour la langue.",
+            "Non, c'est seulement pour les Néerlandais.",
+            "Non, l'école ne trouve pas ça important."
+          ],
+          "explanation": "Les écoles veulent parler avec tous les parents. Venez avec quelqu'un ou demandez un interprète."
+        },
+        {
+          "id": "wegwijs-school-4-2",
+          "prompt": "« Hij gaat vooruit met rekenen. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Il progresse en calcul.",
+            "Il n'aime pas le calcul.",
+            "Il n'a plus de calcul."
+          ],
+          "explanation": "Vooruitgaan signifie progresser."
+        },
+        {
+          "id": "wegwijs-school-4-3",
+          "prompt": "Vous ne lisez pas encore bien le néerlandais. Comment aidez-vous votre enfant à lire ?",
+          "options": [
+            "En lisant ensemble dans votre propre langue.",
+            "En ne lisant pas ; l'école s'en occupe.",
+            "En regardant seulement la télé."
+          ],
+          "explanation": "Lire dans votre propre langue aide aussi : votre enfant apprend à comprendre ce qu'il lit."
+        },
+        {
+          "id": "wegwijs-school-4-4",
+          "prompt": "L'enseignant parle trop vite. Que dites-vous ?",
+          "options": [
+            "Kunt u dat langzamer zeggen? (Vous pouvez le dire plus lentement ?)",
+            "Kunt u dat harder zeggen? (Vous pouvez le dire plus fort ?)",
+            "Ik ga weg. (Je pars.)"
+          ],
+          "explanation": "Langzamer signifie moins vite."
+        }
+      ]
+    }
+  ]
+}

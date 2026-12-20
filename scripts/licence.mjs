@@ -2,7 +2,7 @@
 /**
  * The QR code and A4 poster of a location with a licence (api/_licences.js).
  *
- *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr,ti,kmr,ckb,fa,so,es]
+ *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr,ti,kmr,ckb,fa,so,es,fr]
  *
  * ACCESS_SECRET must be the one in Vercel (Production), or the code will not be accepted. Writes to
  * out/licences/<id>/: link.txt (the address the QR code opens), qr.svg and qr.png (for a slide or a flyer),
@@ -25,8 +25,8 @@ const opt = (name, fallback) => {
 };
 const id = args.find((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 const site = opt("site", process.env.SITE_URL || "https://www.nederlands.app").replace(/\/+$/, "");
-// The poster's languages: Dutch first and largest, then the others in columns (two rows when there are more than four).
-const langs = opt("langs", "nl,en,fa-af,ar,tr,ti,kmr,ckb,fa,so,es").split(",").map((s) => s.trim()).filter(Boolean);
+// The poster's languages: Dutch first and largest, then the others in columns (two rows when there are more than four, three when more than eight).
+const langs = opt("langs", "nl,en,fa-af,ar,tr,ti,kmr,ckb,fa,so,es,fr").split(",").map((s) => s.trim()).filter(Boolean);
 
 const fail = (msg) => {
   console.error(msg);
@@ -99,8 +99,9 @@ h1 { font: 800 31pt/1.05 "Inter Tight", "Vazirmatn", "Noto Sans Ethiopic", sans-
 .qr .how .arrow { display: inline-block; background: #ff7a00; padding: 1mm 3mm; margin-bottom: 4mm; }
 .qr .place { font-size: 13pt; margin-top: 5mm; }
 .qr .url { font-size: 10pt; color: #555; margin-top: 2mm; word-break: break-all; }
-.cols { display: grid; grid-template-columns: repeat(${rest.length > 4 ? Math.ceil(rest.length / 2) : Math.max(rest.length, 1)}, 1fr); gap: ${rest.length > 4 ? "4mm 5mm" : "5mm"}; flex: 1; align-content: start; }
+.cols { display: grid; grid-template-columns: repeat(${rest.length > 8 ? Math.ceil(rest.length / 3) : rest.length > 4 ? Math.ceil(rest.length / 2) : Math.max(rest.length, 1)}, 1fr); gap: ${rest.length > 4 ? "4mm 5mm" : "5mm"}; flex: 1; align-content: start; }
 ${rest.length > 4 ? ".qr svg { width: 70mm !important; height: 70mm !important; } .qr { padding: 4mm !important; margin-bottom: 5mm !important; } h1 { font-size: 27pt !important; } .lead { margin-bottom: 4mm !important; } .brand { margin-bottom: 4mm !important; } .col h2 { font-size: 12.5pt !important; } .col p { font-size: 10.5pt !important; } .col[dir=\"rtl\"] p { font-size: 11.5pt !important; } .col[dir=\"rtl\"] { line-height: 1.6 !important; }" : ""}
+${rest.length > 8 ? ".qr svg { width: 58mm !important; height: 58mm !important; } .qr .how { font-size: 15pt !important; } .qr .place { margin-top: 3mm !important; } h1 { font-size: 24pt !important; } .lead { font-size: 13pt !important; } .cols { gap: 3mm 4mm !important; } .col { padding-top: 2mm !important; } .col h2 { font-size: 11pt !important; margin-bottom: 1mm !important; } .col p { font-size: 9.5pt !important; margin-bottom: 1mm !important; line-height: 1.3 !important; } .col[dir=\"rtl\"] p { font-size: 10.5pt !important; } .col[dir=\"rtl\"] { line-height: 1.45 !important; }" : ""}
 .col { border-top: 1.5mm solid #21468b; padding-top: 3mm; }
 .col h2 { font: 700 15pt/1.25 "Atkinson Hyperlegible", "Vazirmatn", "Noto Sans Ethiopic", sans-serif; margin: 0 0 2mm; }
 .col p { margin: 0 0 2mm; font-size: 12.5pt; }

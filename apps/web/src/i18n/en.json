@@ -547,7 +547,7 @@
       },
       {
         "title": "In their own language",
-        "text": "Everything in plain Dutch, with the translation beside it as help. English, Dari, Arabic, Turkish, Tigrinya and Kurdish (Kurmanji and Sorani)."
+        "text": "Everything in plain Dutch, with the translation beside it as help. English, Dari, Farsi, Arabic, Turkish, Tigrinya, Kurdish (Kurmanji and Sorani), Somali, Spanish and French."
       },
       {
         "title": "For staff",
@@ -566,7 +566,7 @@
     "together": "Learning works better together. Housemates practise conversations with each other, and a group leader can do a situation with the whole group: first listen together, then the role play in pairs.",
     "accessTitle": "How residents get access",
     "access": [
-      "Every location gets its own QR code, on an A4 poster to put up, with the explanation in Dutch, English, Dari, Arabic, Turkish, Tigrinya and Kurdish.",
+      "Every location gets its own QR code, on an A4 poster to put up, with the explanation in Dutch, English, Dari, Farsi, Arabic, Turkish, Tigrinya, Kurdish, Somali, Spanish and French.",
       "Residents scan the code with their phone, choose their language and have everything open straight away: no account, no name, no email address.",
       "As long as the licence runs, everything stays open. The app checks this by itself every week, and per location we see how often the code was opened."
     ],
@@ -712,7 +712,7 @@
     "privacy": "No account, no names, no email addresses. Progress stays on the device; per location we only count how often the code was opened.",
     "privacyTitle": "Privacy",
     "languagesTitle": "Languages",
-    "languages": "Simple Dutch, with a help translation in English, Dari, Arabic, Turkish, Tigrinya and Kurdish (Kurmanji and Sorani).",
+    "languages": "Simple Dutch, with a help translation in English, Dari, Farsi, Arabic, Turkish, Tigrinya, Kurdish (Kurmanji and Sorani), Somali, Spanish and French.",
     "contactTitle": "Want to know more or run a pilot?",
     "contact": "Email {email} or visit {site}.",
     "owner": "A product of AQLI."

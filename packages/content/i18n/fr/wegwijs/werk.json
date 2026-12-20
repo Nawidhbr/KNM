@@ -1,0 +1,311 @@
+{
+  "unit": "werk",
+  "title": "Travail",
+  "lead": "Votre premier jour de travail, signaler un arrêt maladie, un entretien d'embauche et demander un jour de congé.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Votre premier jour de travail",
+      "goal": "Vous pouvez vous présenter à vos collègues et demander comment fonctionne quelque chose.",
+      "speakers": [
+        "Responsable",
+        "Dawit"
+      ],
+      "words": [
+        "le collègue",
+        "le responsable, le chef",
+        "la pause",
+        "la cantine",
+        "le planning",
+        "expliquer",
+        "la tenue de travail",
+        "commencer"
+      ],
+      "dialogue": [
+        "Bonjour, Dawit. Bienvenue ! Je suis Karin, ta responsable.",
+        "Bonjour. Je suis content de commencer ici.",
+        "Voici tes collègues, Mark et Sanne. Ils t'expliquent tout aujourd'hui.",
+        "Bonjour, je suis Dawit. Enchanté.",
+        "La pause est à midi, à la cantine. Ta tenue de travail est dans ton casier.",
+        "Où je peux voir mon planning ?",
+        "Dans l'application. Mark va te montrer.",
+        "Et si je ne comprends pas quelque chose ?",
+        "Alors tu demandes, tout simplement. On trouve ça bien."
+      ],
+      "phrases": [
+        "Je suis le nouveau collègue.",
+        "Tu peux me montrer comment ça marche ?",
+        "À quelle heure est la pause ?",
+        "Tu peux me réexpliquer ?"
+      ],
+      "tip": "Dans beaucoup d'entreprises néerlandaises, les collègues se tutoient (« je », « jij »), même avec le chef. Poser des questions est apprécié : cela montre que vous voulez bien faire. Soyez à l'heure. Lisez bien votre contrat de travail et gardez-le.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-1-1",
+          "prompt": "Vous commencez dans une nouvelle entreprise. Que dites-vous à vos collègues ?",
+          "options": [
+            "Hallo, ik ben de nieuwe collega. (Bonjour, je suis le nouveau collègue.)",
+            "Hallo, ik ben de baas. (Bonjour, je suis le chef.)",
+            "Hallo, ik ga naar huis. (Bonjour, je rentre chez moi.)"
+          ],
+          "explanation": "Vous vous présentez comme le nouveau collègue."
+        },
+        {
+          "id": "wegwijs-werk-1-2",
+          "prompt": "Vous ne comprenez pas bien l'explication. Que faites-vous ?",
+          "options": [
+            "Vous demandez : « Tu peux me réexpliquer ? »",
+            "Vous ne dites rien et espérez que ça ira.",
+            "Vous rentrez chez vous."
+          ],
+          "explanation": "Poser des questions, c'est bien. Vos collègues vous aident volontiers."
+        },
+        {
+          "id": "wegwijs-werk-1-3",
+          "prompt": "Qu'est-ce qu'un « rooster » ?",
+          "options": [
+            "Une liste des jours et heures où vous travaillez.",
+            "La cantine.",
+            "Votre tenue de travail."
+          ],
+          "explanation": "Le planning montre quand vous devez travailler."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Signaler un arrêt maladie",
+      "goal": "Vous pouvez appeler le travail pour dire que vous êtes malade.",
+      "speakers": [
+        "Responsable",
+        "Parisa"
+      ],
+      "words": [
+        "malade",
+        "se déclarer malade",
+        "signaler sa reprise",
+        "la fièvre",
+        "le service (poste)",
+        "le médecin du travail",
+        "bon rétablissement",
+        "à temps"
+      ],
+      "dialogue": [
+        "Karin à l'appareil.",
+        "Bonjour, c'est Parisa. Je suis malade. Je ne peux pas venir travailler aujourd'hui.",
+        "C'est embêtant. Tu sais déjà combien de temps ça va durer ?",
+        "Non, je ne sais pas encore. J'ai de la fièvre.",
+        "D'accord. Je cherche quelqu'un pour ton service. Tu m'appelles demain pour dire comment ça va ?",
+        "Oui, je le ferai.",
+        "Bon rétablissement, Parisa !",
+        "Merci. À demain."
+      ],
+      "phrases": [
+        "Je suis malade. Je ne peux pas venir aujourd'hui.",
+        "Je ne sais pas encore combien de temps ça va durer.",
+        "Je rappelle demain.",
+        "Je vais mieux."
+      ],
+      "tip": "Malade ? Appelez votre employeur le plus tôt possible, avant le début de votre service. Un SMS ne suffit souvent pas : regardez les règles de votre entreprise. Vous n'avez pas à dire quelle maladie vous avez. Si vous êtes malade longtemps, vous parlez avec le médecin du travail. Vous allez mieux ? Signalez alors votre reprise.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-2-1",
+          "prompt": "Vous êtes malade et votre service commence à neuf heures. Quand appelez-vous ?",
+          "options": [
+            "Le plus tôt possible, avant neuf heures.",
+            "À midi.",
+            "Le lendemain."
+          ],
+          "explanation": "Signalez votre maladie avant le début de votre service. Votre employeur peut alors chercher quelqu'un d'autre."
+        },
+        {
+          "id": "wegwijs-werk-2-2",
+          "prompt": "Devez-vous dire quelle maladie vous avez ?",
+          "options": [
+            "Non, vous n'êtes pas obligé.",
+            "Oui, toujours.",
+            "Oui, et vous devez envoyer une photo."
+          ],
+          "explanation": "Vous dites que vous êtes malade et à peu près combien de temps cela va durer. Vous n'avez pas à dire ce que vous avez."
+        },
+        {
+          "id": "wegwijs-werk-2-3",
+          "prompt": "« Beterschap ! » Quand le dites-vous ?",
+          "options": [
+            "À quelqu'un qui est malade.",
+            "À un anniversaire.",
+            "Quand quelqu'un a un nouveau travail."
+          ],
+          "explanation": "Beterschap signifie : j'espère que tu vas vite te rétablir."
+        },
+        {
+          "id": "wegwijs-werk-2-4",
+          "prompt": "Vous êtes de nouveau en bonne santé. Que faites-vous ?",
+          "options": [
+            "Vous signalez votre reprise au travail.",
+            "Vous restez à la maison jusqu'à ce qu'on vous appelle.",
+            "Vous ne dites rien et revenez une semaine plus tard."
+          ],
+          "explanation": "Quand vous allez mieux, vous le signalez et vous retournez au travail."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Un entretien d'embauche",
+      "goal": "Vous pouvez dire ce que vous savez faire et ce que vous faisiez avant, et poser vous-même une question.",
+      "speakers": [
+        "Employeur",
+        "Hassan"
+      ],
+      "words": [
+        "postuler",
+        "l'entretien",
+        "l'expérience",
+        "la formation",
+        "le CV",
+        "l'offre d'emploi",
+        "heures par semaine",
+        "le salaire"
+      ],
+      "dialogue": [
+        "Bienvenue, Hassan. Parle-moi un peu de toi.",
+        "Je suis Hassan. J'habite aux Pays-Bas depuis deux ans. En Syrie, je travaillais comme menuisier.",
+        "Combien d'années d'expérience as-tu ?",
+        "Huit ans. Je faisais des armoires, des portes et des fenêtres.",
+        "Bien. Pourquoi veux-tu travailler ici ?",
+        "J'aime travailler le bois. Et je veux améliorer mon néerlandais au travail.",
+        "Tu as des questions ?",
+        "Oui. Le poste, c'est combien d'heures par semaine ? Et quand est-ce que je peux commencer ?",
+        "Quatre jours par semaine. Je t'appelle vendredi pour te dire si tu as le poste."
+      ],
+      "phrases": [
+        "J'ai … ans d'expérience comme …",
+        "Je sais bien …",
+        "Le poste, c'est combien d'heures par semaine ?",
+        "Quand est-ce que je saurai si j'ai le poste ?"
+      ],
+      "tip": "Soyez à l'heure et apportez votre CV. Serrez la main et regardez l'autre dans les yeux. Dites honnêtement ce que vous savez faire ; l'expérience de votre pays compte aussi. Posez vous-même une question : cela montre votre intérêt. Pour de l'aide pour postuler, adressez-vous à la commune, à l'UWV ou à un bénévole.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-3-1",
+          "prompt": "« Parle-moi un peu de toi. » Que dites-vous ?",
+          "options": [
+            "Votre nom, ce que vous faisiez avant et ce que vous savez faire.",
+            "Seulement votre adresse.",
+            "Combien d'argent vous voulez."
+          ],
+          "explanation": "Dites brièvement qui vous êtes, quelle expérience vous avez et en quoi vous êtes bon."
+        },
+        {
+          "id": "wegwijs-werk-3-2",
+          "prompt": "L'expérience professionnelle de votre pays compte-t-elle ?",
+          "options": [
+            "Oui, parlez-en.",
+            "Non, jamais.",
+            "Seulement si vous avez un diplôme néerlandais."
+          ],
+          "explanation": "L'expérience de votre pays montre ce que vous savez faire. Parlez-en."
+        },
+        {
+          "id": "wegwijs-werk-3-3",
+          "prompt": "« Tu as des questions ? » Quelle est une bonne réponse ?",
+          "options": [
+            "Hoeveel uur per week is de baan? (Le poste, c'est combien d'heures par semaine ?)",
+            "Nee, ik wil naar huis. (Non, je veux rentrer.)",
+            "Waarom vraagt u dat? (Pourquoi vous demandez ça ?)"
+          ],
+          "explanation": "Une question sur le travail montre que vous êtes intéressé."
+        },
+        {
+          "id": "wegwijs-werk-3-4",
+          "prompt": "Qu'apportez-vous à un entretien d'embauche ?",
+          "options": [
+            "Votre CV.",
+            "Votre contrat de location.",
+            "Votre carte d'assurance maladie."
+          ],
+          "explanation": "Votre CV présente votre formation et votre expérience professionnelle."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Demander un jour de congé",
+      "goal": "Vous pouvez demander si vous pouvez avoir un jour de congé ou échanger votre service.",
+      "speakers": [
+        "Responsable",
+        "Amina"
+      ],
+      "words": [
+        "libre (en congé)",
+        "le jour de congé",
+        "les vacances",
+        "les jours de congé",
+        "demander",
+        "échanger",
+        "la fête",
+        "accepter, valider"
+      ],
+      "dialogue": [
+        "Karin, tu as un moment ? J'ai quelque chose à te demander.",
+        "Bien sûr. Vas-y.",
+        "Le mois prochain, c'est l'Aïd el-Fitr. Je peux avoir ce jour de congé ?",
+        "C'est quelle date ?",
+        "Ça dépend de la lune. Je le saurai avec certitude quelques jours avant. Je veux prendre un jour de congé pour ça.",
+        "C'est possible, mais ce jour-là, peu de gens travaillent déjà. Tu peux échanger ton service avec un collègue ?",
+        "Je demande à Sanne. Elle veut un jour de congé la semaine prochaine.",
+        "Bonne idée. Fais aussi la demande dans l'application, et je la valide."
+      ],
+      "phrases": [
+        "Tu as un moment ?",
+        "Je peux avoir congé le … ?",
+        "Je veux prendre un jour de congé.",
+        "Tu veux échanger avec moi ?"
+      ],
+      "tip": "Demandez vos congés bien à l'avance, de préférence quelques semaines avant. Vous avez droit à des jours de congé ; votre contrat ou votre convention collective (cao) dit combien. Vous voulez un congé pour une fête religieuse ? Demandez-le à temps. Votre employeur essaie d'en tenir compte, mais peut refuser si le travail ne peut vraiment pas attendre.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-4-1",
+          "prompt": "Vous ne voulez pas travailler le 20 mars. Que demandez-vous ?",
+          "options": [
+            "Mag ik op 20 maart vrij? (Je peux avoir congé le 20 mars ?)",
+            "Mag ik op 20 maart werken? (Je peux travailler le 20 mars ?)",
+            "Waar is 20 maart? (Où est le 20 mars ?)"
+          ],
+          "explanation": "Vrij zijn signifie ne pas travailler."
+        },
+        {
+          "id": "wegwijs-werk-4-2",
+          "prompt": "Quand vaut-il mieux demander un congé ?",
+          "options": [
+            "Quelques semaines à l'avance.",
+            "Le jour même.",
+            "Après coup."
+          ],
+          "explanation": "Demandez à temps. Votre employeur peut alors encore adapter le planning."
+        },
+        {
+          "id": "wegwijs-werk-4-3",
+          "prompt": "« Kun je je dienst ruilen ? » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Un collègue fait votre service et vous faites un des siens.",
+            "Vous arrêtez de travailler.",
+            "Vous recevez un salaire plus élevé."
+          ],
+          "explanation": "Ruilen : vous échangez vos services, pour qu'il y ait toujours assez de monde au travail."
+        },
+        {
+          "id": "wegwijs-werk-4-4",
+          "prompt": "Où est indiqué combien de jours de congé vous avez ?",
+          "options": [
+            "Dans votre contrat de travail ou la convention collective.",
+            "Sur votre carte bancaire.",
+            "Dans la lettre du médecin."
+          ],
+          "explanation": "Votre contrat ou votre convention collective dit combien de jours de congé vous avez."
+        }
+      ]
+    }
+  ]
+}

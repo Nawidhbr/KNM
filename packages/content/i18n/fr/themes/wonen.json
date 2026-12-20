@@ -1,0 +1,391 @@
+{
+  "theme": "wonen",
+  "title": "Logement",
+  "lead": "Trouver un logement, vos droits de locataire, l'énergie et l'eau, et le tri des déchets.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Votre premier logement et votre contrat de location",
+      "situation": "Hamid a un permis de séjour. Il vit encore dans un centre pour demandeurs d'asile (azc) et attend un logement.",
+      "body": [
+        "Les titulaires d'un permis de séjour (statushouders) reçoivent généralement leur premier logement par la commune. Les communes doivent loger les titulaires d'un permis. Vous pouvez aussi chercher un logement vous-même, par exemple par la famille ou des amis. Si vous venez vivre avec votre partenaire dans le cadre du regroupement familial, vous habitez souvent chez lui ou chez elle.",
+        "Vous louez un logement ? Vous recevez alors un contrat de location (huurcontract). Il contient les accords entre vous et le propriétaire. Par exemple le montant du loyer, quand vous payez, le montant de la caution (borg) et les règles pour les locataires. Le propriétaire doit établir le contrat de location par écrit.",
+        "Lisez bien le contrat de location avant de signer. Quelque chose n'est pas clair ? Demandez de l'aide, par exemple à votre commune ou au Juridisch Loket (conseil juridique gratuit).",
+        "Le marché du logement n'est pas le même partout. Le délai d'attente pour un logement locatif est différent dans chaque commune."
+      ],
+      "remember": "Lisez bien votre contrat de location avant de signer : il contient le loyer, la caution et les accords avec votre propriétaire.",
+      "quiz": [
+        {
+          "id": "wonen-1-1",
+          "prompt": "Hamid est titulaire d'un permis et vit encore dans un azc. Qui lui fournit généralement son premier logement ?",
+          "options": [
+            "La police.",
+            "La commune.",
+            "Son employeur."
+          ],
+          "explanation": "Les communes doivent fournir un logement adapté aux titulaires d'un permis de séjour."
+        },
+        {
+          "id": "wonen-1-2",
+          "prompt": "Que contient un contrat de location ?",
+          "options": [
+            "Les accords entre vous et le propriétaire, comme le loyer.",
+            "Votre salaire et vos horaires.",
+            "Votre assurance maladie."
+          ],
+          "explanation": "Un contrat de location contient les accords entre locataire et propriétaire, par exemple le loyer, la caution et la date de début."
+        },
+        {
+          "id": "wonen-1-3",
+          "prompt": "Un propriétaire doit-il établir le contrat de location par écrit ?",
+          "options": [
+            "Non, un accord oral suffit.",
+            "Seulement si le locataire le demande.",
+            "Oui, le contrat de location doit être écrit."
+          ],
+          "explanation": "Un propriétaire doit rédiger un contrat de location écrit."
+        },
+        {
+          "id": "wonen-1-4",
+          "prompt": "Le délai d'attente pour un logement locatif est-il le même partout aux Pays-Bas ?",
+          "options": [
+            "Non, il varie dans chaque commune.",
+            "Oui, exactement un an partout.",
+            "Oui, l'État le fixe pour tout le pays."
+          ],
+          "explanation": "Le marché du logement varie selon la commune. C'est pourquoi le délai d'attente diffère partout."
+        },
+        {
+          "id": "wonen-1-5",
+          "prompt": "Vous recevez un contrat de location, mais vous n'en comprenez pas une partie. Que faites-vous ?",
+          "options": [
+            "Vous signez tout de suite ; c'est sûrement bon.",
+            "Vous demandez de l'aide avant de signer, par exemple à la commune ou au Juridisch Loket.",
+            "Vous ne signez pas et ne dites rien au propriétaire."
+          ],
+          "explanation": "Des questions sur votre contrat de location ? Vous pouvez vous adresser à votre commune, au Juridisch Loket ou à la Commission des loyers (Huurcommissie)."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Vos droits de locataire",
+      "situation": "Le chauffage du logement que loue Olga est en panne depuis des semaines. Le propriétaire ne fait rien.",
+      "body": [
+        "En tant que locataire, vous avez des devoirs. Vous payez le loyer à temps et vous prenez bien soin du logement. Les petites réparations, vous les faites vous-même, comme un nouvel abattant de toilettes ou un joint de robinet.",
+        "Vous avez aussi des droits. Le propriétaire doit entretenir le logement. Le gros entretien est à la charge du propriétaire, comme une nouvelle chaudière (cv-ketel) ou la peinture extérieure. Le propriétaire ne peut pas non plus entrer chez vous comme il veut.",
+        "Vous avez une protection du locataire (huurbescherming) : le propriétaire ne peut pas simplement mettre fin à la location. Vous êtes aussi protégé contre la discrimination et l'intimidation de la part du propriétaire.",
+        "Une hausse de loyer n'est pas correcte ? Vous pouvez alors faire une objection auprès de votre propriétaire. Vous ne vous mettez pas d'accord, par exemple sur le loyer ou l'entretien ? Dans la plupart des cas, vous pouvez alors vous adresser à la Commission des loyers (Huurcommissie). Pour des conseils, vous pouvez aussi aller à votre commune ou au Juridisch Loket."
+      ],
+      "remember": "Le gros entretien est à la charge du propriétaire. Pas d'accord ? Demandez de l'aide à la Huurcommissie, à la commune ou au Juridisch Loket.",
+      "quiz": [
+        {
+          "id": "wonen-2-1",
+          "prompt": "La chaudière de votre logement loué est complètement en panne. Qui paie une nouvelle ?",
+          "options": [
+            "Vous, en tant que locataire.",
+            "La commune.",
+            "Le propriétaire."
+          ],
+          "explanation": "Le gros entretien, comme une nouvelle chaudière, est payé par le propriétaire."
+        },
+        {
+          "id": "wonen-2-2",
+          "prompt": "Votre robinet a besoin d'un nouveau joint. Qui s'en occupe ?",
+          "options": [
+            "Vous, en tant que locataire.",
+            "Le propriétaire.",
+            "La compagnie des eaux."
+          ],
+          "explanation": "L'entretien courant, comme un joint de robinet, est fait par le locataire."
+        },
+        {
+          "id": "wonen-2-3",
+          "prompt": "Vous recevez une hausse de loyer que vous trouvez incorrecte. Que pouvez-vous faire ?",
+          "options": [
+            "Arrêter de payer le loyer.",
+            "Faire une objection auprès de votre propriétaire.",
+            "Appeler la police."
+          ],
+          "explanation": "Vous pouvez faire une objection à une hausse de loyer auprès de votre propriétaire. N'arrêtez pas de payer : payer le loyer à temps est votre devoir."
+        },
+        {
+          "id": "wonen-2-4",
+          "prompt": "Vous et votre propriétaire n'êtes pas d'accord sur l'entretien. Où pouvez-vous généralement aller ?",
+          "options": [
+            "Aux impôts.",
+            "À l'UWV.",
+            "À la Commission des loyers (Huurcommissie)."
+          ],
+          "explanation": "En cas de litige sur le loyer, une hausse ou l'entretien, vous pouvez dans la plupart des cas vous adresser d'abord à la Huurcommissie."
+        },
+        {
+          "id": "wonen-2-5",
+          "prompt": "Votre propriétaire peut-il entrer chez vous comme il veut ?",
+          "options": [
+            "Oui, c'est sa maison.",
+            "Non, vous avez le droit de vivre sans être dérangé.",
+            "Oui, s'il a une clé."
+          ],
+          "explanation": "En tant que locataire, vous avez le droit de vivre sans être dérangé. Le propriétaire ne peut pas entrer comme il veut."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Chercher un autre logement",
+      "situation": "Nadia et son mari louent un petit appartement. Ils attendent un deuxième enfant et veulent un logement plus grand.",
+      "body": [
+        "Il existe trois types de logements : les logements sociaux (sociale huur), les logements locatifs du secteur libre (vrije sector) et les logements en propriété (koopwoningen).",
+        "Les logements sociaux sont destinés aux personnes à revenus plus modestes et ont un loyer maximum. Vous les louez auprès d'une société de logement (woningcorporatie). Pour cela, vous devez d'abord vous inscrire comme demandeur de logement. Faites-le le plus tôt possible : il faut souvent attendre longtemps.",
+        "Les sociétés de logement fixent des conditions, par exemple sur vos revenus et la taille de votre famille. Un logement du secteur libre, vous le trouvez par exemple par un agent immobilier (makelaar) ou des annonces. Acheter une maison passe souvent par un agent immobilier.",
+        "Cherchez un logement qui correspond à votre situation et à vos revenus. Votre commune donne des informations sur les propriétaires de votre région."
+      ],
+      "remember": "Inscrivez-vous le plus tôt possible comme demandeur de logement : l'attente pour un logement social est souvent longue.",
+      "quiz": [
+        {
+          "id": "wonen-3-1",
+          "prompt": "Quels sont les trois types de logements aux Pays-Bas ?",
+          "options": [
+            "Maisons de ville, maisons de village et fermes.",
+            "Seulement des logements locatifs de la commune.",
+            "Logement social, secteur libre et logement en propriété."
+          ],
+          "explanation": "Vous pouvez obtenir un logement par le logement social, le secteur locatif libre ou l'achat d'une maison."
+        },
+        {
+          "id": "wonen-3-2",
+          "prompt": "Que faites-vous d'abord si vous voulez un logement social ?",
+          "options": [
+            "Vous vous inscrivez auprès d'une société de logement.",
+            "Vous payez un agent immobilier.",
+            "Vous envoyez une lettre au roi."
+          ],
+          "explanation": "Pour un logement social, vous devez vous inscrire auprès d'une société de logement ou d'une autre organisation qui propose ces logements."
+        },
+        {
+          "id": "wonen-3-3",
+          "prompt": "Pourquoi vous inscrivez-vous le plus tôt possible comme demandeur de logement ?",
+          "options": [
+            "Parce qu'on ne peut plus s'inscrire plus tard.",
+            "Parce qu'il faut souvent attendre longtemps un logement.",
+            "Parce qu'alors vous ne payez pas de loyer."
+          ],
+          "explanation": "L'attente pour un logement social est souvent longue. Plus vous vous inscrivez tôt, mieux c'est."
+        },
+        {
+          "id": "wonen-3-4",
+          "prompt": "Qui peut fixer des conditions sur vos revenus pour un logement social ?",
+          "options": [
+            "Le supermarché.",
+            "L'école de vos enfants.",
+            "La société de logement."
+          ],
+          "explanation": "Les sociétés de logement peuvent fixer des conditions sur vos revenus et la taille de votre famille."
+        },
+        {
+          "id": "wonen-3-5",
+          "prompt": "Où trouvez-vous des informations sur les propriétaires de votre région ?",
+          "options": [
+            "À la commune.",
+            "Chez le médecin généraliste.",
+            "Au syndicat."
+          ],
+          "explanation": "La commune donne des informations sur les logements locatifs et les propriétaires de votre région."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Organiser l'énergie, l'eau et internet",
+      "situation": "Tesfay reçoit la clé de son nouveau logement. Il n'y a pas encore internet et il ne sait pas qui lui fournit l'électricité.",
+      "body": [
+        "Quand vous recevez un logement, vous organisez vous-même le raccordement à l'énergie, à l'eau et à internet. Vous choisissez vous-même un fournisseur d'énergie et un fournisseur d'accès internet. Comparez plusieurs fournisseurs avant de signer un contrat.",
+        "Quand votre contrat commence, vous communiquez souvent les relevés de compteurs (meterstanden) au fournisseur. Vous les lisez sur les compteurs d'électricité, de gaz et d'eau.",
+        "Il y a une coupure d'électricité ou de gaz, ou vous sentez une odeur de gaz ? Appelez alors le numéro gratuit des pannes 0800 - 9009. Votre internet ne marche pas ? Appelez alors votre fournisseur d'accès.",
+        "Quelque chose se casse dans la maison ? Organisez la réparation à temps. Dans un logement loué, vous signalez le gros entretien au propriétaire ; les petites réparations, vous les faites vous-même."
+      ],
+      "remember": "Organisez vous-même l'énergie, l'eau et internet. En cas de coupure d'électricité ou de gaz, ou d'odeur de gaz, appelez gratuitement le 0800 - 9009.",
+      "quiz": [
+        {
+          "id": "wonen-4-1",
+          "prompt": "Vous recevez un nouveau logement. Qui organise le raccordement à l'énergie et à internet ?",
+          "options": [
+            "La commune s'en occupe toujours.",
+            "Vous l'organisez vous-même.",
+            "Vos voisins s'en occupent."
+          ],
+          "explanation": "Vous êtes vous-même responsable du raccordement à l'énergie, à l'eau et à internet."
+        },
+        {
+          "id": "wonen-4-2",
+          "prompt": "Il y a une coupure d'électricité dans votre rue. Quel numéro appelez-vous ?",
+          "options": [
+            "Le 112.",
+            "Le numéro de la commune.",
+            "Le numéro des pannes 0800 - 9009."
+          ],
+          "explanation": "En cas de coupure d'électricité ou de gaz, vous appelez le numéro national gratuit des pannes 0800 - 9009."
+        },
+        {
+          "id": "wonen-4-3",
+          "prompt": "Votre nouveau contrat d'énergie commence. Que communiquez-vous souvent au fournisseur ?",
+          "options": [
+            "Vos relevés de compteurs.",
+            "Votre fiche de paie.",
+            "Votre diplôme."
+          ],
+          "explanation": "Vous relevez les compteurs et communiquez les relevés au fournisseur."
+        },
+        {
+          "id": "wonen-4-4",
+          "prompt": "Comment choisissez-vous un fournisseur d'énergie ?",
+          "options": [
+            "La commune le choisit pour vous.",
+            "Vous prenez toujours le vendeur qui sonne à la porte.",
+            "Vous comparez d'abord différents fournisseurs et contrats."
+          ],
+          "explanation": "Il est sage de comparer les fournisseurs d'énergie et les contrats avant de signer."
+        },
+        {
+          "id": "wonen-4-5",
+          "prompt": "Vous sentez une odeur de gaz chez vous. Que faites-vous ?",
+          "options": [
+            "Vous appelez le numéro des pannes 0800 - 9009.",
+            "Vous allez dormir et vérifiez demain.",
+            "Vous attendez que le propriétaire passe."
+          ],
+          "explanation": "Une odeur de gaz ? Appelez tout de suite le numéro gratuit des pannes 0800 - 9009."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Votre facture d'énergie et économiser l'énergie",
+      "situation": "À la fin de l'année, Ana reçoit la facture de son fournisseur d'énergie. Elle doit payer beaucoup en plus.",
+      "body": [
+        "L'énergie et l'eau coûtent de l'argent, et les prix peuvent changer, parfois beaucoup. Votre facture d'énergie montre combien vous avez consommé et ce que cela coûte : des frais fixes, le coût de votre consommation et des taxes.",
+        "Chaque mois, vous payez un montant fixe : la mensualité (termijnbedrag). Vous consommez plus que prévu, ou le prix augmente ? Augmentez alors votre mensualité à temps. Ainsi, vous n'aurez pas soudain beaucoup à payer en plus à la fin de l'année.",
+        "Il existe des contrats à prix fixe et à prix variable. Avec un prix fixe, le prix reste le même tant que le contrat court. Avec un prix variable, le fournisseur peut augmenter ou baisser le prix. Les contrats durent aussi plus ou moins longtemps. Vous arrêtez un contrat fixe plus tôt ? Vous payez alors souvent une indemnité de résiliation (opzegboete).",
+        "Économiser l'énergie est bon pour l'environnement et pour votre portefeuille. Mettez par exemple le chauffage à 19 degrés la journée et à 15 degrés la nuit. Ne prenez pas de douche de plus de 5 minutes et lavez vos vêtements à plus basse température."
+      ],
+      "remember": "Ajustez votre mensualité à temps et économisez l'énergie : cela évite une facture élevée.",
+      "quiz": [
+        {
+          "id": "wonen-5-1",
+          "prompt": "Ana doit payer beaucoup en plus à la fin de l'année. Comment aurait-elle pu l'éviter ?",
+          "options": [
+            "En ne communiquant pas ses relevés de compteurs.",
+            "En augmentant à temps sa mensualité.",
+            "En n'ouvrant pas la facture."
+          ],
+          "explanation": "Si vous consommez plus ou si le prix augmente, augmentez à temps votre mensualité. Vous n'aurez alors pas soudain beaucoup à payer plus tard."
+        },
+        {
+          "id": "wonen-5-2",
+          "prompt": "Quelle est la différence entre un prix fixe et un prix variable ?",
+          "options": [
+            "Avec un prix fixe, le prix reste le même ; avec un prix variable, il peut changer.",
+            "Un prix fixe est toujours gratuit.",
+            "Il n'y a pas de différence."
+          ],
+          "explanation": "Avec un prix fixe, le prix ne change pas tant que le contrat court. Avec un prix variable, le fournisseur peut changer le prix."
+        },
+        {
+          "id": "wonen-5-3",
+          "prompt": "Quel conseil aide à économiser l'énergie ?",
+          "options": [
+            "Laisser les fenêtres ouvertes toute la journée en hiver.",
+            "Prendre des douches plus longues.",
+            "Baisser le chauffage la nuit."
+          ],
+          "explanation": "Baissez le chauffage la nuit, par exemple à 15 degrés. Cela économise de l'énergie et de l'argent."
+        },
+        {
+          "id": "wonen-5-4",
+          "prompt": "Pourquoi est-il bon d'économiser l'énergie et l'eau ?",
+          "options": [
+            "Parce que le propriétaire l'exige.",
+            "Parce que l'énergie devient alors gratuite.",
+            "C'est mieux pour l'environnement et votre facture baisse."
+          ],
+          "explanation": "Utiliser l'énergie et l'eau avec modération est mieux pour l'environnement et garde votre facture aussi basse que possible."
+        },
+        {
+          "id": "wonen-5-5",
+          "prompt": "Que voyez-vous sur votre facture d'énergie ?",
+          "options": [
+            "Votre consommation et ce qu'elle coûte.",
+            "Votre loyer.",
+            "Votre assurance maladie."
+          ],
+          "explanation": "La facture d'énergie montre votre consommation et les coûts : frais fixes, coût de la consommation et taxes."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Trier les déchets",
+      "situation": "Yusuf a un pot de confiture vide, de vieux journaux et des épluchures de légumes. Il ne sait pas dans quelle poubelle va chaque chose.",
+      "body": [
+        "Aux Pays-Bas, nous trions nos déchets. Le papier, le verre, le plastique et les piles peuvent en grande partie être réutilisés. Cela économise des matières premières, de l'énergie et de l'argent. C'est mieux pour l'environnement.",
+        "Il y a des poubelles ou des sacs séparés : pour les déchets de légumes, de fruits et de jardin (gft), comme les épluchures et le marc de café ; pour le papier et le carton ; pour le verre ; et dans beaucoup de communes pour les emballages en plastique et en métal et les briques de boisson (pmd). Ce qui reste, ce sont les déchets résiduels (restafval).",
+        "Les règles varient selon la commune. Votre commune vous dit quelle poubelle sert à quoi et quand les déchets sont collectés. Parfois, vous les apportez vous-même à un conteneur proche.",
+        "Ne jetez pas les appareils cassés avec les déchets résiduels. Les petits appareils, vous pouvez les déposer dans un bac de collecte dans les magasins ou les magasins de bricolage. Les vêtements que vous ne portez plus vont dans un conteneur textile ou dans une boutique de seconde main."
+      ],
+      "remember": "Triez vos déchets selon les règles de votre propre commune : beaucoup de choses peuvent ainsi être réutilisées.",
+      "quiz": [
+        {
+          "id": "wonen-6-1",
+          "prompt": "Pourquoi trions-nous les déchets ?",
+          "options": [
+            "Pour que les matériaux puissent être réutilisés.",
+            "Pour payer moins de loyer.",
+            "Parce que les déchets sentent alors moins."
+          ],
+          "explanation": "Les déchets triés peuvent en grande partie être réutilisés. Cela économise des matières premières, de l'énergie et de l'argent."
+        },
+        {
+          "id": "wonen-6-2",
+          "prompt": "Où jetez-vous une peau de pomme et du marc de café ?",
+          "options": [
+            "Avec le verre.",
+            "Avec le gft (déchets organiques).",
+            "Avec le papier."
+          ],
+          "explanation": "Les épluchures, le marc de café et les autres déchets de légumes, fruits et jardin vont avec le gft."
+        },
+        {
+          "id": "wonen-6-3",
+          "prompt": "Qui fixe les règles des déchets dans votre ville ?",
+          "options": [
+            "Le supermarché.",
+            "Votre employeur.",
+            "La commune."
+          ],
+          "explanation": "Les règles de collecte et de tri des déchets sont locales : c'est votre commune qui les fixe."
+        },
+        {
+          "id": "wonen-6-4",
+          "prompt": "Votre vieux grille-pain est cassé. Qu'en faites-vous ?",
+          "options": [
+            "Vous le jetez dans la poubelle gft.",
+            "Vous le déposez, par exemple dans un bac de collecte d'un magasin.",
+            "Vous le mettez à côté du conteneur dans la rue."
+          ],
+          "explanation": "Les appareils cassés ne vont pas avec les déchets ordinaires. Les petits appareils se déposent, par exemple dans les bacs des magasins."
+        },
+        {
+          "id": "wonen-6-5",
+          "prompt": "Qu'est-ce que le pmd ?",
+          "options": [
+            "Les emballages en plastique et en métal et les briques de boisson.",
+            "Le papier, le lait et les boîtes.",
+            "Les déchets de jardin."
+          ],
+          "explanation": "Pmd désigne les emballages en plastique et en métal et les briques de boisson. Dans beaucoup de communes, vous les déposez ensemble."
+        }
+      ]
+    }
+  ]
+}

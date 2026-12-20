@@ -1,0 +1,648 @@
+{
+ "meta": {
+  "tagline": "Le néerlandais du quotidien et l'examen KNM",
+  "homeDescription": "Apprenez le néerlandais dont vous avez besoin chaque jour et entraînez-vous à l'examen KNM de l'intégration. Gratuit, avec des explications dans votre langue.",
+  "titleSuffix": "Meedoen in Nederland"
+ },
+ "nav": {
+  "main": "Menu principal",
+  "home": "Accueil",
+  "study": "Étudier",
+  "studyShort": "Étudier",
+  "topics": "Base de connaissances",
+  "news": "Ce qui change",
+  "newsShort": "Actus",
+  "about": "À propos",
+  "practice": "Réviser",
+  "glossary": "Mots",
+  "themes": "Thèmes",
+  "contact": "Contact",
+  "privacy": "Confidentialité",
+  "exam": "Examen blanc",
+  "wegwijs": "Wegwijs"
+ },
+ "header": {
+  "search": "Rechercher",
+  "settings": "Réglages",
+  "darkTheme": "Thème sombre",
+  "install": "Installer comme application",
+  "installIos": "Dans Safari, touchez Partager et choisissez « Sur l'écran d'accueil ».",
+  "installOther": "Dans le menu de votre navigateur, choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ».",
+  "language": "Langue",
+  "inPreparation": "En préparation",
+  "langNote": "Toutes les explications sont des brouillons jusqu'à ce qu'un enseignant qualifié les ait relues. Là où une traduction manque encore, vous voyez le néerlandais."
+ },
+ "footer": {
+  "draft": "Ce site est en cours de développement. Toutes les leçons et pages sont des brouillons qu'un enseignant qualifié doit encore relire. Le site n'est pas lié à DUO ni au gouvernement.",
+  "privacy": "Confidentialité",
+  "terms": "Conditions",
+  "accessibility": "Accessibilité"
+ },
+ "search": {
+  "placeholder": "Cherchez un sujet, une leçon ou un mot",
+  "close": "Fermer",
+  "hint": "Tapez pour chercher dans les leçons, la base de connaissances et les mots.",
+  "none": "Rien trouvé. Essayez un autre mot.",
+  "results": "Résultats de recherche"
+ },
+ "home": {
+  "kicker": "Le néerlandais du quotidien et l'examen KNM",
+  "title": "Trouver ses repères aux Pays-Bas, dès le premier jour",
+  "lead": "Entraînez-vous à de courtes conversations de tous les jours : chez le médecin généraliste, à l'école, à la mairie et au magasin. Et préparez pas à pas l'examen KNM de l'intégration. En néerlandais simple, avec des explications dans votre langue.",
+  "start": "Le néerlandais du quotidien",
+  "knmStart": "S'entraîner à l'examen KNM",
+  "continueTo": "Continuer avec : {name}",
+  "searchLabel": "Cherchez dans les leçons et la base de connaissances",
+  "themesTitle": "S'entraîner à l'examen KNM",
+  "themesLead": "L'examen KNM est une partie importante de l'intégration, c'est pourquoi nous l'approfondissons : huit thèmes avec de courtes leçons et des tests. Commencez où vous voulez ; dans chaque thème, les leçons s'ouvrent une par une.",
+  "topicsTitle": "Base de connaissances",
+  "topicsLead": "Des sujets de l'examen, expliqués calmement.",
+  "allTopics": "Tous les sujets",
+  "newsTitle": "Ce qui change",
+  "allNews": "Tous les changements",
+  "examTitle": "Comment se passe l'examen KNM ?",
+  "examLead": "45 minutes sur ordinateur chez DUO, des questions à choix multiples avec des images, en néerlandais simple.",
+  "examCta": "Lisez comment se passe l'examen",
+  "steps": [
+   "Choisissez votre langue",
+   "Entraînez-vous aux conversations de tous les jours",
+   "Préparez l'examen KNM, thème par thème",
+   "Révisez vos erreurs et passez un examen blanc"
+  ],
+  "stepsTitle": "Comment ça marche"
+ },
+ "study": {
+  "title": "Étudier",
+  "description": "Entraînez-vous à l'examen KNM par thème : de courtes leçons avec un test de cinq questions. Avec deux étoiles, la leçon suivante s'ouvre.",
+  "lead": "Choisissez un thème. Dans chaque thème, les leçons s'ouvrent une par une : obtenez au moins deux étoiles au test (7 sur 10) et la leçon suivante s'ouvre.",
+  "themeLabel": "Thème {n}",
+  "lessons": "{n} leçons",
+  "soon": "En préparation",
+  "soonLong": "Ce thème arrive bientôt. En attendant, lisez la base de connaissances.",
+  "progress": "{n} sur {m} réussies",
+  "start": "Commencer par la leçon 1",
+  "continue": "Continuer avec la leçon {n}",
+  "allDone": "Toutes les leçons réussies",
+  "practiceCta": "Révisez ce que vous avez réussi",
+  "lessonsTitle": "Les leçons",
+  "eindtermenTitle": "Ce que demande l'examen",
+  "eindtermenLead": "Ce thème suit les objectifs de l'examen KNM (Staatscourant 2024, 15802). Chaque question appartient à un objectif.",
+  "themeSeoTitle": "KNM {theme} : leçons et questions d'entraînement",
+  "lessonSeoTitle": "{lesson} – KNM {theme}"
+ },
+ "lesson": {
+  "of": "Leçon {n} sur {m}",
+  "situation": "La situation",
+  "theLesson": "La leçon",
+  "remember": "À retenir",
+  "sources": "Sources",
+  "eindtermen": "Objectifs de l'examen",
+  "next": "Leçon suivante :",
+  "continue": "Continuer",
+  "themeDone": "Vous avez réussi toutes les leçons de {theme}.",
+  "backToTheme": "Retour à {theme}",
+  "toThemes": "Vers les thèmes",
+  "quizIntro": "Cinq questions sur cette leçon. Avec 7 sur 10 (deux étoiles), la leçon suivante s'ouvre.",
+  "quizPassed": "Réussi ! La leçon suivante est ouverte.",
+  "quizFailed": "Pas encore réussi. Relisez la leçon et réessayez.",
+  "themeDoneQuiz": "Réussi ! Vous avez réussi toutes les leçons de ce thème.",
+  "translated": "Cette leçon a été traduite du néerlandais. La traduction n'a pas encore été relue par un francophone."
+ },
+ "lock": {
+  "title": "Pas encore ouvert",
+  "lessonBody": "Cette leçon s'ouvre quand vous avez réussi {name} avec au moins deux étoiles.",
+  "page": "Cette leçon s'ouvre quand vous avez réussi la leçon précédente avec au moins deux étoiles.",
+  "cta": "Vers la leçon {name}"
+ },
+ "quiz": {
+  "title": "Test",
+  "intro": "{n} questions. Avec deux étoiles, la leçon suivante s'ouvre.",
+  "score": "{score} sur 10",
+  "passed": "Réussi !",
+  "failed": "Pas encore réussi. Réessayez.",
+  "best": "Votre meilleur score : {score} sur 10",
+  "starsLabel": "{n} étoiles sur 3",
+  "again": "Encore"
+ },
+ "practice": {
+  "title": "Réviser",
+  "description": "Révisez les leçons que vous avez réussies : choisissez des leçons, mélangez les questions et les réponses, et passez un test de révision.",
+  "lead": "Réviser est la meilleure façon de retenir. Ici, vous ne révisez que les leçons que vous avez déjà réussies.",
+  "howTitle": "Comment ça marche",
+  "how": [
+   "Choisissez une ou plusieurs leçons que vous avez réussies.",
+   "Les questions et les réponses sont mélangées.",
+   "Passez le test et regardez votre score."
+  ],
+  "emptyTitle": "Rien à réviser pour l'instant",
+  "emptyBody": "Réussissez d'abord une leçon avec au moins deux étoiles. Ensuite, vous pourrez la réviser ici.",
+  "emptyCta": "Vers les thèmes",
+  "count": "{n} questions",
+  "none": "Choisissez une ou plusieurs leçons.",
+  "chosen": "{n} choisies",
+  "right": "Juste !",
+  "wrong": "Ce n'est pas juste.",
+  "passedOf": "{n} sur {m} réussies",
+  "notYet": "{n} pas encore réussies",
+  "selectAll": "Tout choisir",
+  "selectBook": "Choisir tout le thème",
+  "start": "Commencer à réviser",
+  "options": "Options",
+  "shuffleQuestions": "Mélanger les questions",
+  "shuffleAnswers": "Mélanger les réponses",
+  "toBook": "Vers {book}",
+  "reshuffle": "Mélanger à nouveau",
+  "choose": "Choisir d'autres leçons",
+  "question": "Question {n}",
+  "yourPath": "",
+  "otherPaths": "",
+  "smartTitle": "Révision intelligente",
+  "smartDue": "{n} questions auxquelles vous avez mal répondu sont prêtes à être révisées.",
+  "smartOne": "1 question à laquelle vous avez mal répondu est prête à être révisée.",
+  "smartLater": "Rien à réviser pour l'instant. Votre prochaine révision : {date}.",
+  "smartHow": "Une question à laquelle vous répondez mal revient : tout de suite, puis après 1, 3 et 7 jours. Après quatre bonnes réponses, elle est acquise.",
+  "smartStart": "Révisez vos erreurs",
+  "examCta": "Passez un examen blanc",
+  "examLead": "Prêt pour un test avec tous les thèmes mélangés ?",
+  "transferCta": "Transférez votre progression sur un autre appareil"
+ },
+ "term": {
+  "draft": "Brouillon · pas encore relu par un enseignant",
+  "reviewedBy": "Relu par {name} · {date}"
+ },
+ "topics": {
+  "title": "Base de connaissances",
+  "description": "Des sujets de l'examen KNM en langage simple : DigiD, le médecin généraliste, les allocations, l'obligation scolaire, le parlement et plus.",
+  "lead": "Des sujets de l'examen KNM, expliqués calmement. Chaque page indique les objectifs de l'examen et les sources officielles.",
+  "eindtermen": "Objectifs de l'examen",
+  "checked": "Vérifié le {date}",
+  "sources": "Sources",
+  "theme": "Thème",
+  "study": "Entraînez-vous à ce thème",
+  "general": "À propos de l'examen"
+ },
+ "news": {
+  "title": "Ce qui change",
+  "description": "Les changements dans l'intégration et l'examen KNM, chacun avec sa source officielle.",
+  "lead": "Les changements dans les règles de l'intégration et de l'examen KNM, chacun avec la source officielle.",
+  "readAt": "Lire sur {site}"
+ },
+ "glossary": {
+  "title": "Mots",
+  "description": "Les mots difficiles des leçons KNM, expliqués en langage simple.",
+  "lead": "Des mots difficiles des leçons, avec une explication simple. Dans les leçons, vous pouvez toucher ces mots.",
+  "filter": "Cherchez un mot",
+  "topicLink": "En savoir plus"
+ },
+ "gloss": {
+  "label": "Explication",
+  "close": "Fermer"
+ },
+ "about": {
+  "title": "À propos de ce site",
+  "description": "Ce qu'est ce site, comment les leçons sont faites et qui est derrière.",
+  "lead": "Ce site aide les nouveaux arrivants à participer à la vie aux Pays-Bas : avec le néerlandais dont ils ont besoin chaque jour, et avec un entraînement à l'examen de Connaissance de la société néerlandaise (KNM) de l'intégration.",
+  "body": [
+   "Les leçons suivent les objectifs de l'examen KNM en vigueur depuis le 1er juillet 2025 (Staatscourant 2024, 15802). Chaque question de test appartient à un objectif, et chaque leçon et page indique ses sources.",
+   "Les leçons sont rédigées avec l'aide de l'IA et vérifiées par rapport aux objectifs de l'examen et aux sources officielles. Elles restent marquées comme brouillons jusqu'à ce qu'un enseignant qualifié de néerlandais langue seconde les ait relues.",
+   "Le site n'utilise pas de vraies questions d'examen et n'est pas lié à DUO ni au gouvernement. Pour l'examen blanc officiel, allez sur inburgeren.nl.",
+   "Vous avez vu une erreur ? Signalez-la-nous via la page de contact."
+  ]
+ },
+ "privacy": {
+  "title": "Confidentialité",
+  "description": "Ce que ce site garde et ne garde pas : votre progression reste dans votre propre navigateur.",
+  "body": [
+   "Votre progression (vos scores, les leçons ouvertes et les questions que vous devez encore réviser) et vos réglages (thème sombre, traduction d'aide) sont gardés uniquement dans votre propre navigateur (localStorage). Nous ne les voyons jamais.",
+   "Si vous créez un lien pour transférer votre progression sur un autre appareil, votre progression se trouve dans le lien lui-même (après le signe #). Votre navigateur n'envoie pas cette partie d'une adresse à notre serveur.",
+   "Le néerlandais est lu à voix haute à partir d'enregistrements sur notre propre site. Les autres langues sont lues par votre propre navigateur ou appareil ; nous n'envoyons rien pour cela. Certains navigateurs utilisent toutefois un service en ligne du fabricant du navigateur pour leurs voix.",
+   "Sur le site en ligne, nous comptons les visites sans cookies (Vercel Web Analytics), et quelques étapes : un test ou un examen blanc terminé (réussi ou non), un paiement commencé ou terminé. Rien n'est gardé qui pourrait vous identifier.",
+   "Si un script d'une page plante, un court rapport d'erreur est envoyé à notre serveur : la page, le message, la version du site et le nom de votre navigateur. Rien sur vous.",
+   "Si vous ouvrez l'application avec le code QR d'un lieu (par exemple un centre d'accueil), votre navigateur garde le code et le nom de ce lieu, pour que tout reste ouvert. Une fois par semaine, votre navigateur demande à notre serveur si la licence du lieu est toujours valable ; seul ce code est envoyé. Nous comptons combien de fois le code d'un lieu est ouvert, sans rien sur vous.",
+   "Si vous utilisez le formulaire de contact, votre message nous est envoyé par e-mail. Il n'est pas gardé sur le site."
+  ],
+  "payments": [
+   "Si vous achetez un accès, vous payez via Mollie. Mollie traite votre paiement ; nous voyons seulement si et quand vous avez payé, et l'adresse e-mail que vous indiquez. Nous l'utilisons uniquement pour vous envoyer votre lien d'accès et la confirmation de votre achat (via Resend). Nous n'avons pas de base de données clients à nous : le paiement reste chez Mollie, où nous le gardons sept ans pour des raisons fiscales.",
+   "Votre accès (un code et la date de fin) est gardé uniquement dans votre propre navigateur (localStorage)."
+  ]
+ },
+ "contact": {
+  "title": "Contact",
+  "description": "Contactez-nous : une question, une erreur dans une leçon, ou une collaboration en tant qu'école de langue.",
+  "lead": "Toutes les leçons sont des brouillons jusqu'à ce qu'un enseignant les ait relues. Nous sommes heureux d'avoir de vos nouvelles.",
+  "emailLabel": "Ou écrivez directement",
+  "reasonsTitle": "À quel sujet pouvez-vous écrire ?",
+  "reasons": [
+   "Une question sur une leçon ou un sujet",
+   "Une erreur dans une leçon, une question ou une traduction (indiquez la page)",
+   "Une collaboration en tant qu'école de langue, mairie ou organisation"
+  ],
+  "reply": "Nous lisons tous les messages, mais ne pouvons pas promettre de répondre rapidement.",
+  "form": {
+   "title": "Envoyer un message",
+   "name": "Nom",
+   "email": "Adresse e-mail",
+   "emailHint": "Pour pouvoir vous répondre. Nous ne l'utilisons pour rien d'autre.",
+   "topic": "Sujet",
+   "topics": {
+    "question": "Une question sur une leçon ou un sujet",
+    "correction": "Une erreur dans une leçon ou une question",
+    "school": "Une collaboration en tant qu'école ou organisation",
+    "other": "Autre chose"
+   },
+   "page": "Quelle page ? (facultatif)",
+   "pageHint": "L'adresse ou le nom de la page.",
+   "message": "Votre message",
+   "send": "Envoyer",
+   "sending": "Envoi…",
+   "sent": "Merci, votre message a été envoyé.",
+   "invalid": "Indiquez votre nom, une adresse e-mail valide et un message.",
+   "failed": "Le message n'a pas pu être envoyé d'ici. Votre logiciel de messagerie va s'ouvrir avec le message rempli ; ou écrivez-nous directement à {email}.",
+   "note": "Votre message est envoyé à {email}. Il n'est pas gardé sur ce site."
+  }
+ },
+ "offline": {
+  "title": "Vous êtes hors ligne",
+  "description": "Cette page n'a pas été enregistrée pour une utilisation hors ligne.",
+  "body": "Cette page n'est pas encore enregistrée sur votre appareil. Les leçons que vous avez déjà ouvertes peuvent être lues hors ligne."
+ },
+ "notFound": {
+  "title": "Page introuvable",
+  "description": "Cette page n'existe pas (ou plus).",
+  "body": "Cette page n'existe pas (ou plus). Allez aux thèmes ou cherchez ce dont vous avez besoin."
+ },
+ "seo": {
+  "/": {
+   "title": "Meedoen in Nederland : néerlandais du quotidien et examen KNM",
+   "description": "Application gratuite pour les nouveaux arrivants : apprenez le néerlandais du quotidien avec de courtes conversations et entraînez-vous à l'examen KNM. Dans votre langue."
+  },
+  "/study/": {
+   "title": "Questions d'entraînement KNM par thème : travail, logement, santé",
+   "description": "Entraînez-vous à l'examen KNM par thème : travail et revenus, logement, santé, organismes publics et plus. De courtes leçons avec un test de cinq questions."
+  },
+  "/practice/": {
+   "title": "Test d'entraînement KNM : révisez vos questions",
+   "description": "Passez un test d'entraînement avec les questions KNM des leçons que vous avez réussies. Choisissez un thème ou tout, et entraînez-vous jusqu'à être sûr."
+  },
+  "/topics/": {
+   "title": "Base de connaissances KNM : la vie aux Pays-Bas expliquée",
+   "description": "Des explications simples sur DigiD, le médecin généraliste, les allocations, la mairie, le travail et le parlement : ce qu'il faut savoir pour l'examen KNM."
+  },
+  "/glossary/": {
+   "title": "Liste de mots KNM : mots néerlandais difficiles expliqués",
+   "description": "Les mots difficiles de l'examen KNM expliqués en langage simple : de eigen risico à toeslag et de BSN à uitkering."
+  },
+  "/news/": {
+   "title": "Intégration et examen KNM : qu'est-ce qui change ?",
+   "description": "Les changements dans l'intégration et l'examen KNM, expliqués brièvement, chacun avec sa source officielle."
+  },
+  "/exam/": {
+   "title": "Examen blanc KNM : 40 questions en 45 minutes",
+   "description": "Passez un examen blanc KNM avec des questions de tous les thèmes et un chrono de 45 minutes. Voyez votre score par thème et l'explication de vos erreurs."
+  },
+  "/wegwijs/": {
+   "title": "Néerlandais du quotidien pour nouveaux arrivants : dialogues",
+   "description": "Apprenez le néerlandais dont vous avez besoin chaque jour : appeler le médecin, demander le chemin, la mairie, les magasins et l'école. De courts dialogues avec des mots et un test."
+  },
+  "/organisations/": {
+   "title": "Meedoen in Nederland : appli pour le COA, les mairies et les écoles",
+   "description": "Application gratuite pour les nouveaux arrivants : néerlandais du quotidien et entraînement à l'examen KNM, avec des dialogues à pratiquer ensemble. Pour le COA, les mairies et les écoles de langue."
+  }
+ },
+ "buy": {
+  "title": "Accès à tous les thèmes",
+  "description": "Entraînez-vous à tous les thèmes de l'examen KNM pour {price} €, pendant toute une année. Un seul paiement, sans abonnement.",
+  "lead": "Le thème 1 et la base de connaissances sont gratuits. Pour {price} €, vous vous entraînez à tous les autres thèmes pendant un an, avec leçons, tests et révision.",
+  "points": [
+   "Tous les thèmes de l'examen KNM, avec de courtes leçons et des questions d'entraînement",
+   "Une révision intelligente de vos erreurs, et un examen blanc avec tous les thèmes",
+   "Un an d'accès, aussi sur votre téléphone ou un autre ordinateur",
+   "Un seul paiement, sans abonnement"
+  ],
+  "priceLine": "Un seul paiement, TVA comprise",
+  "email": "Votre adresse e-mail",
+  "emailHint": "Nous vous envoyons votre lien d'accès ici.",
+  "consent": "J'accepte les conditions et je veux un accès immédiat. Je renonce ainsi à mon droit de rétractation de 14 jours.",
+  "termsLink": "Lire les conditions",
+  "pay": "Payer : {price} €",
+  "payNote": "Vous payez en toute sécurité via Mollie, avec iDEAL, une carte ou un autre moyen.",
+  "guarantee": "Pas satisfait ? Écrivez-nous sous 14 jours et vous êtes remboursé.",
+  "haveCode": "Déjà payé ?",
+  "haveCodeBody": "Ouvrez le lien de votre e-mail sur cet appareil, ou collez-le ici.",
+  "codeLabel": "Lien ou code d'accès",
+  "redeem": "Débloquer",
+  "checking": "Vérification…",
+  "redirecting": "Nous vous emmenons vers la page de paiement…",
+  "pending": "Votre paiement n'est pas encore arrivé. Nous vérifions à nouveau dans quelques secondes.",
+  "pendingLong": "Votre paiement n'est pas encore arrivé. Ouvrez plus tard le lien de votre e-mail, ou écrivez à {email}.",
+  "failed": "Ce paiement n'a pas abouti ou a été annulé. Rien n'a été débité.",
+  "refunded": "Ce paiement a été remboursé, il ne donne donc plus accès.",
+  "invalid": "Ce code n'est pas correct. Copiez le lien entier de votre e-mail.",
+  "missing": "Indiquez votre adresse e-mail et cochez la case.",
+  "error": "Un problème est survenu. Réessayez plus tard ou écrivez à {email}.",
+  "off": "L'achat n'est pas encore possible. Vous pouvez déjà utiliser gratuitement le thème 1 et la base de connaissances.",
+  "done": "C'est fait ! Vous avez accès jusqu'au {date}.",
+  "doneLink": "Vous voulez aussi vous entraîner sur un autre appareil ? Ouvrez-y le lien de votre e-mail.",
+  "already": "Vous avez déjà accès, jusqu'au {date}.",
+  "start": "Vers les thèmes",
+  "lockTitle": "Avec accès",
+  "lessonBody": "Cette leçon fait partie des thèmes avec accès. Pour {price} €, vous vous entraînez à tous les thèmes pendant un an. Le thème 1 est gratuit.",
+  "themeBody": "Ce thème fait partie des thèmes avec accès. Pour {price} €, vous vous entraînez à tous les thèmes pendant un an. Le thème 1 est gratuit.",
+  "cta": "Accès pour {price} €",
+  "tryFree": "Essayez gratuitement le thème 1",
+  "tag": "Avec accès",
+  "bannerTitle": "Tous les thèmes pour {price} €",
+  "bannerBody": "Le thème 1 est gratuit. Pour les autres thèmes, vous payez {price} € une fois et vous vous entraînez pendant un an.",
+  "licence": "Tout vous est déjà ouvert grâce à {name}."
+ },
+ "terms": {
+  "title": "Conditions",
+  "description": "Les conditions de l'accès à tous les thèmes : ce que vous achetez, la livraison, la rétractation, les remboursements et qui nous sommes.",
+  "missing": "Les coordonnées de l'entreprise suivront.",
+  "binding": "Ceci est la traduction française des conditions. En cas de différence entre ce texte et le texte néerlandais, c'est le texte néerlandais qui fait foi.",
+  "sections": [
+   {
+    "h": "Qui nous sommes",
+    "p": [
+     "{site} (nederlands.app) est un service de {company}, {address}. Numéro à la Chambre de commerce (KvK) {kvk}, numéro de TVA {vat}. E-mail : {email}."
+    ]
+   },
+   {
+    "h": "Ce que vous achetez",
+    "p": [
+     "Pour {price} € (TVA de {vatRate} % comprise), vous obtenez {days} jours d'accès à tous les thèmes du site, à partir du moment où vous payez. C'est un seul paiement, pas un abonnement : après {days} jours, l'accès prend simplement fin.",
+     "Le thème 1 et la base de connaissances sont toujours gratuits."
+    ]
+   },
+   {
+    "h": "Livraison",
+    "p": [
+     "Après le paiement, vous avez immédiatement accès sur l'appareil avec lequel vous avez payé. Vous recevez aussi un e-mail avec un lien ; ce lien vous donne accès sur vos autres appareils.",
+     "Votre accès est gardé dans votre navigateur. Si vous effacez les données de votre navigateur, rouvrez le lien de votre e-mail."
+    ]
+   },
+   {
+    "h": "Rétractation et remboursement",
+    "p": [
+     "Vous demandez un accès immédiat. Votre droit légal de rétractation de 14 jours prend donc fin dès que vous avez accès (article 6:230p du Code civil néerlandais).",
+     "Nous vous remboursons tout de même si vous écrivez à {email} dans les 14 jours suivant l'achat. Votre accès prend alors fin."
+    ]
+   },
+   {
+    "h": "À propos du contenu",
+    "p": [
+     "Les leçons sont des brouillons qu'un enseignant qualifié doit encore relire. Nous faisons de notre mieux pour que tout soit juste et à jour, mais nous ne garantissons pas que vous réussirez l'examen.",
+     "Le site n'est pas lié à DUO ni au gouvernement et n'utilise pas de vraies questions d'examen."
+    ]
+   },
+   {
+    "h": "Paiement",
+    "p": [
+     "Les paiements passent par Mollie. Nous ne voyons ni coordonnées bancaires ni numéros de carte ; nous savons seulement si et quand vous avez payé."
+    ]
+   },
+   {
+    "h": "Questions et réclamations",
+    "p": [
+     "Écrivez à {email}. Nous répondons sous cinq jours ouvrables."
+    ]
+   },
+   {
+    "h": "Droit applicable",
+    "p": [
+     "Ces conditions et votre achat sont régis par le droit néerlandais."
+    ]
+   }
+  ]
+ },
+ "exam": {
+  "title": "Examen blanc KNM",
+  "description": "Passez un examen blanc KNM : 40 questions de tous les thèmes en 45 minutes. À la fin, vous voyez votre score par thème et l'explication de vos erreurs.",
+  "lead": "Entraînez-vous comme à l'examen : des questions de tous les thèmes mélangées, avec un chrono. Vous ne voyez les bonnes réponses qu'à la fin.",
+  "how": [
+   "{n} questions des {themes} thèmes",
+   "Vous avez {min} minutes, comme à l'examen réel",
+   "Vous pouvez revenir à une question et changer votre réponse",
+   "À la fin : votre score par thème et l'explication de vos erreurs"
+  ],
+  "start": "Commencer l'examen blanc",
+  "note": "L'examen blanc n'est pas un vrai examen et ne dit pas si vous réussirez chez DUO. Il vous aide à voir ce que vous savez déjà.",
+  "position": "Question {n} sur {m}",
+  "timer": "Temps restant",
+  "prev": "Précédent",
+  "next": "Suivant",
+  "submit": "Rendre",
+  "submitSure": "Rendre quand même",
+  "unanswered": "Vous n'avez pas encore répondu à {n} questions.",
+  "overview": "Vue d'ensemble des questions",
+  "timeUp": "Le temps est écoulé. Vos réponses ont été rendues.",
+  "resultTitle": "Votre résultat",
+  "score": "{n} sur {m} justes ({pct} %)",
+  "pass": "Bravo ! Vous avez 70 % ou plus de bonnes réponses.",
+  "fail": "Pas encore suffisant : vous avez moins de 70 % de bonnes réponses. Entraînez-vous aux thèmes avec le plus d'erreurs.",
+  "perTheme": "Par thème",
+  "themeScore": "{n} sur {m}",
+  "practiceTheme": "Entraînez-vous à ce thème",
+  "mistakes": "Vos erreurs",
+  "noMistakes": "Tout est juste !",
+  "yourAnswer": "Votre réponse : {a}",
+  "noAnswer": "Pas de réponse",
+  "rightAnswer": "Bonne réponse : {a}",
+  "again": "Un autre examen blanc",
+  "toReview": "Révisez vos erreurs",
+  "loading": "Chargement des questions…",
+  "lockBody": "L'examen blanc contient des questions de tous les thèmes. Il fait partie de l'accès complet, pour {price}."
+ },
+ "transfer": {
+  "title": "Emportez votre progression",
+  "description": "Transférez votre progression sur un autre appareil avec un lien, sans compte.",
+  "lead": "Votre progression est gardée uniquement dans ce navigateur. Vous voulez continuer sur votre téléphone ou un autre ordinateur ? Créez un lien et ouvrez-le sur l'autre appareil.",
+  "make": "Créer un lien",
+  "copy": "Copier le lien",
+  "copied": "Copié",
+  "warn": "Ce lien contient vos scores et, si vous l'avez, votre accès. Ne le partagez pas avec d'autres.",
+  "summary": "{lessons} leçons réussies, {review} questions à réviser",
+  "foundTitle": "Progression trouvée",
+  "found": "Ce lien contient : {summary}. Reprendre cette progression sur cet appareil ? Ce que vous avez déjà ici est gardé : le meilleur score compte.",
+  "take": "Reprendre la progression",
+  "done": "C'est fait ! Votre progression est maintenant aussi sur cet appareil.",
+  "broken": "Ce lien n'est pas (ou plus) valable. Créez un nouveau lien sur votre autre appareil.",
+  "toStudy": "Continuer à apprendre"
+ },
+ "say": {
+  "lesson": "Lire la leçon à voix haute",
+  "question": "Lire à voix haute",
+  "stop": "Arrêter",
+  "listen": "Écouter",
+  "dialogue": "Écouter la conversation"
+ },
+ "help": {
+  "label": "traduction d'aide",
+  "toggle": "Traduction d'aide",
+  "setting": "Traduction d'aide {lang}"
+ },
+ "wegwijs": {
+  "title": "Wegwijs",
+  "fullTitle": "Wegwijs : le néerlandais du quotidien",
+  "description": "Apprenez le néerlandais dont vous avez besoin chaque jour : appeler le médecin, demander le chemin, faire les courses, comprendre une lettre de la mairie. De courts dialogues avec des mots et un test.",
+  "lead": "Le néerlandais dont vous avez besoin chaque jour. Chaque situation contient un court dialogue, les mots importants, des phrases que vous pouvez utiliser, une astuce sur le fonctionnement des Pays-Bas et un court test. Le néerlandais est toujours affiché, avec sa signification en français.",
+  "unitLabel": "Partie {n}",
+  "situations": "{n} situations",
+  "of": "Situation {n} sur {m}",
+  "goal": "Après cette leçon, vous savez :",
+  "dialogue": "La conversation",
+  "words": "Mots",
+  "phrases": "Comment le dire",
+  "tip": "Bon à savoir",
+  "knm": "Pour en savoir plus pour l'examen KNM :",
+  "next": "Situation suivante :",
+  "unitDone": "Vous avez fait toutes les situations de {unit}.",
+  "toIndex": "Vers Wegwijs",
+  "quizIntro": "{n} questions sur cette situation.",
+  "quizPassed": "Bravo !",
+  "quizFailed": "Relisez la conversation et réessayez.",
+  "seoTitle": "{situation} – le néerlandais du quotidien",
+  "unitSeoTitle": "{unit} – Wegwijs : le néerlandais du quotidien",
+  "levels": {
+   "A0": "Premiers mots",
+   "A1": "Débutant (A1)",
+   "A2": "Un peu plus loin (A2)"
+  },
+  "homeTitle": "Wegwijs : le néerlandais du quotidien",
+  "homeLead": "De courts dialogues pour le centre d'accueil, le médecin généraliste, la mairie, le magasin et l'école. Pratiquez-les en jeu de rôle, seul ou à plusieurs.",
+  "homeCta": "Vers Wegwijs",
+  "start": "Commencer par la situation 1",
+  "dutchTitle": "En néerlandais :",
+  "roleplay": {
+   "title": "Pratiquez la conversation",
+   "intro": "Jouez la conversation. Choisissez votre rôle : l'application dit les phrases de l'autre personne, et vous dites vos propres phrases à voix haute en néerlandais. Ensuite seulement, vous voyez si c'était juste.",
+   "as": "Je suis {name}",
+   "together": "Pratiquer à deux",
+   "togetherNote": "Pratiquer à deux : deux personnes avec un téléphone. Chacun prend un rôle et vous vous passez le téléphone.",
+   "yourTurn": "À vous",
+   "turnOf": "À {name}",
+   "sayIt": "Dites la phrase à voix haute en néerlandais. Puis touchez pour vérifier.",
+   "reveal": "Afficher la phrase",
+   "next": "Suivant",
+   "finish": "Terminé",
+   "stop": "Arrêter",
+   "again": "Encore une fois",
+   "done": "Bravo ! Essayez maintenant avec l'autre rôle.",
+   "step": "Phrase {n} sur {m}"
+  }
+ },
+ "orgs": {
+  "title": "Pour le COA, les mairies et les écoles de langue",
+  "description": "Meedoen in Nederland : une application gratuite pour les nouveaux arrivants avec le néerlandais du quotidien et l'entraînement à l'examen KNM. Ce que reçoivent les résidents et ce que cela apporte à votre organisation.",
+  "lead": "Une application qui aide les nouveaux arrivants à participer à la vie aux Pays-Bas, gratuite pour les résidents. Le néerlandais du quotidien, pour chaque résident dès le premier jour. Et comme l'examen KNM est une partie importante de l'intégration, l'application l'approfondit particulièrement. Les résidents apprennent seuls et ensemble, et votre personnel gagne du temps.",
+  "partsTitle": "Ce que reçoivent les résidents",
+  "parts": [
+   {
+    "title": "Wegwijs : le néerlandais du quotidien",
+    "text": "{units} parties avec {situations} situations : vivre au centre d'accueil, le médecin généraliste, l'école, le travail, le magasin, la banque, la police, la mairie et les loisirs."
+   },
+   {
+    "title": "L'examen KNM",
+    "text": "{themes} thèmes et {lessons} leçons selon les objectifs de l'examen, avec des tests, une révision intelligente et un examen blanc."
+   },
+   {
+    "title": "S'entraîner aux conversations",
+    "text": "Un jeu de rôle avec chaque conversation : l'application joue l'autre personne, le résident dit ses propres phrases à voix haute. Aussi pour deux personnes avec un téléphone."
+   },
+   {
+    "title": "Dans leur propre langue",
+    "text": "Tout en néerlandais simple, avec la traduction à côté comme aide. Anglais, dari, farsi, arabe, turc, tigrigna, kurde (kurmandji et sorani), somali, espagnol et français."
+   },
+   {
+    "title": "Pour le personnel",
+    "text": "Par thème et par partie, un plan de séance à imprimer et une présentation pour projecteur ou télévision, avec la voix néerlandaise et une traduction en dessous."
+   }
+  ],
+  "gainsTitle": "Ce que cela apporte à votre organisation",
+  "gains": [
+   "Moins de temps d'interprète et de personnel : les résidents s'entraînent seuls entre les séances de groupe.",
+   "Les résidents se débrouillent plus vite seuls chez le médecin, à l'école et au guichet.",
+   "Fonctionne sur un téléphone, et les pages déjà ouvertes fonctionnent aussi sans internet.",
+   "Pas de compte ni de noms : la progression reste sur l'appareil et passe sur un autre appareil avec un lien.",
+   "Chaque phrase néerlandaise peut être écoutée ; testé pour l'accessibilité (WCAG 2.1 AA)."
+  ],
+  "togetherTitle": "Apprendre ensemble",
+  "together": "On apprend mieux ensemble. Les colocataires pratiquent des conversations entre eux, et un animateur peut faire une situation avec tout le groupe : d'abord écouter ensemble, puis le jeu de rôle par deux.",
+  "accessTitle": "Comment les résidents obtiennent l'accès",
+  "access": [
+   "Chaque lieu reçoit son propre code QR, sur une affiche A4 à accrocher, avec l'explication en néerlandais, anglais, dari, farsi, arabe, turc, tigrigna, kurde, somali, espagnol et français.",
+   "Les résidents scannent le code avec leur téléphone, choisissent leur langue et ont tout ouvert immédiatement : pas de compte, pas de nom, pas d'adresse e-mail.",
+   "Tant que la licence court, tout reste ouvert. L'application le vérifie d'elle-même chaque semaine, et par lieu nous voyons combien de fois le code a été ouvert."
+  ],
+  "docsTitle": "À lire et à transmettre",
+  "docs": {
+   "staff": "Pour le personnel : plans de séance et présentations",
+   "sheet": "Fiche produit (A4, à imprimer)",
+   "privacy": "Confidentialité et données pour les organisations",
+   "a11y": "Accessibilité"
+  },
+  "nextTitle": "En préparation pour les organisations",
+  "next": [
+   "Un aperçu mensuel anonyme par lieu : combien de leçons et de tests ont été faits, sans données sur les personnes"
+  ],
+  "howTitle": "Comment ça marche",
+  "how": "L'application est gratuite pour les résidents. Les organisations prennent une licence, pour que tous leurs résidents aient tout ouvert et qu'elles reçoivent la partie pour le personnel et l'aperçu. Nous commençons volontiers par un projet pilote dans quelques lieux.",
+  "cta": "Demander un projet pilote",
+  "draft": "Toutes les leçons sont des brouillons jusqu'à ce qu'un enseignant qualifié les ait relues. L'application n'est pas liée à DUO, au COA ni au gouvernement.",
+  "footer": "Pour les organisations"
+ },
+ "share": {
+  "title": "Apprendre ensemble",
+  "text": "Envoyez l'application à un colocataire ou un ami. On s'entraîne mieux ensemble, et c'est gratuit.",
+  "button": "Envoyer l'application",
+  "whatsapp": "Via WhatsApp",
+  "copied": "Lien copié",
+  "message": "Apprenez gratuitement le néerlandais du quotidien et entraînez-vous à l'examen KNM :"
+ },
+ "start": {
+  "title": "Bienvenue",
+  "description": "Commencez par le néerlandais du quotidien et entraînez-vous à l'examen KNM.",
+  "lead": "Apprenez gratuitement le néerlandais dont vous avez besoin chaque jour et entraînez-vous à l'examen KNM. Choisissez votre langue et commencez.",
+  "checking": "Vérification du code…",
+  "welcome": "Bienvenue ! Grâce à {name}, tout vous est ouvert.",
+  "renews": "Tant que {name} participe, tout reste ouvert. Vous n'avez rien à faire, et vous n'avez pas besoin de compte.",
+  "invalid": "Ce code n'est pas correct. Scannez à nouveau le code QR, ou demandez à un membre du personnel.",
+  "unknown": "Ce lieu ne participe pas (encore). Demandez à un membre du personnel. Le thème 1 et la première partie de Wegwijs sont toujours gratuits.",
+  "expired": "Ce lieu ne participe plus. Le thème 1 et la première partie de Wegwijs restent gratuits.",
+  "error": "Cela n'a pas fonctionné. Vérifiez votre connexion internet et scannez à nouveau le code.",
+  "languageTitle": "Choisissez votre langue",
+  "languageNote": "Les leçons sont en néerlandais simple, avec une traduction d'aide. L'examen est en néerlandais.",
+  "knmTitle": "S'entraîner à l'examen KNM",
+  "knmText": "Huit thèmes avec de courtes leçons et des tests, et un examen blanc.",
+  "wegwijsTitle": "Wegwijs : le néerlandais du quotidien",
+  "wegwijsText": "De courts dialogues pour le centre d'accueil, le médecin généraliste, la mairie, le magasin et l'école.",
+  "installTitle": "Mettez l'application sur votre téléphone",
+  "installText": "Vous l'ouvrez alors d'un seul geste, et les leçons déjà ouvertes fonctionnent aussi sans internet."
+ },
+ "poster": {
+  "title": "Le néerlandais du quotidien, gratuit",
+  "lead": "Et l'entraînement à l'examen KNM. Sur votre téléphone, dans votre langue.",
+  "scan": "Scannez le code avec l'appareil photo de votre téléphone",
+  "place": "Pour les résidents de {name}"
+ },
+ "download": {
+  "title": "Tout sur votre téléphone",
+  "description": "Mettez toutes les leçons et Wegwijs sur votre téléphone, pour qu'elles fonctionnent aussi sans internet.",
+  "lead": "Mettez toutes les leçons et Wegwijs sur votre téléphone. Elles fonctionnent alors aussi sans internet, par exemple quand le wifi du centre d'accueil est mauvais. Faites-le pendant que vous avez du wifi.",
+  "pages": "Leçons et Wegwijs : {n} sur {m} pages",
+  "audio": "Son : {n} sur {m} enregistrements",
+  "withAudio": "Le son aussi ({size})",
+  "start": "Télécharger",
+  "busyPages": "Leçons… {n} sur {m}",
+  "busyAudio": "Son… {n} sur {m}",
+  "progress": "Progression",
+  "done": "C'est fait ! Tout est sur votre téléphone.",
+  "doneNoAudio": "C'est fait ! Les leçons sont sur votre téléphone. Le son ne fonctionne qu'avec internet.",
+  "failed": "Tout n'a pas fonctionné. Réessayez ; ce qui est déjà enregistré reste.",
+  "offline": "Vous n'avez pas internet en ce moment. Réessayez quand vous avez du wifi.",
+  "unsupported": "Ce navigateur ne peut pas garder les leçons. Ouvrez le site dans Chrome, Safari ou Edge.",
+  "waiting": "Un instant, l'application se prépare. Rechargez la page si cela dure.",
+  "iphone": "Sur un iPhone ou iPad, tout n'est gardé que si vous mettez l'application sur votre écran d'accueil.",
+  "menu": "Tout télécharger"
+ }
+}

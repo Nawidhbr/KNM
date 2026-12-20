@@ -24,7 +24,7 @@ const { locale, slides } = Astro.props;
 const ui = t(locale);
 const S = ui.staff;
 const langs = LIVE_LOCALES.filter((c) => c !== "nl");
-const names: Record<string, string> = { en: "English", "fa-af": "دری", ar: "العربية", ti: "ትግርኛ", tr: "Türkçe", kmr: "Kurdî (Kurmancî)", ckb: "کوردی (سۆرانی)", fa: "فارسی", so: "Soomaali", es: "Español" };
+const names: Record<string, string> = { en: "English", "fa-af": "دری", ar: "العربية", ti: "ትግርኛ", tr: "Türkçe", kmr: "Kurdî (Kurmancî)", ckb: "کوردی (سۆرانی)", fa: "فارسی", so: "Soomaali", es: "Español", fr: "Français" };
 const mic = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none"/></svg>';
 const clean = (s: string) => s.replace(/…/g, "").trim();
 const letters = "ABCDEF";

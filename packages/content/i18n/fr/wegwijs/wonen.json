@@ -1,0 +1,320 @@
+{
+  "unit": "wonen",
+  "title": "Logement",
+  "lead": "Faire connaissance avec les voisins, signaler une réparation, se débarrasser des déchets et comprendre une lettre sur votre loyer.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Faire connaissance avec les voisins",
+      "goal": "Vous pouvez vous présenter à vos voisins et demander quelque chose sur la rue.",
+      "speakers": [
+        "Voisine",
+        "Tesfay"
+      ],
+      "words": [
+        "le voisin, la voisine",
+        "à côté",
+        "nouveau",
+        "sonner",
+        "gentil",
+        "la poubelle (conteneur)",
+        "ramasser",
+        "le quartier"
+      ],
+      "dialogue": [
+        "Bonjour ! Vous êtes le nouveau voisin ?",
+        "Oui, je suis Tesfay. J'habite au numéro 14 depuis la semaine dernière.",
+        "Bienvenue dans la rue ! Je suis Ineke. J'habite à côté.",
+        "Enchanté. Vous habitez ici depuis longtemps ?",
+        "Depuis vingt ans. Si vous avez besoin de quelque chose, vous pouvez sonner chez moi.",
+        "Merci beaucoup, c'est gentil. Quand les poubelles sont-elles ramassées ?",
+        "La poubelle verte le mardi, la grise le vendredi.",
+        "Merci. Au revoir !"
+      ],
+      "phrases": [
+        "Je suis votre nouveau voisin.",
+        "J'habite au numéro …",
+        "Enchanté.",
+        "Quand les poubelles sont-elles ramassées ?"
+      ],
+      "tip": "Beaucoup de Néerlandais apprécient que les nouveaux voisins se présentent brièvement. Pensez aux autres : tard le soir, la rue est généralement calme. Vos voisins vous dérangent ? Parlez-en d'abord calmement. Si vous n'y arrivez pas, la médiation de quartier (buurtbemiddeling) peut aider.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-1-1",
+          "prompt": "Vous venez de déménager. Que dites-vous à la voisine ?",
+          "options": [
+            "Hallo, ik ben uw nieuwe buurman. (Bonjour, je suis votre nouveau voisin.)",
+            "Hallo, waar is de huisarts? (Bonjour, où est le médecin ?)",
+            "Hallo, ik ben ziek. (Bonjour, je suis malade.)"
+          ],
+          "explanation": "Vous vous présentez comme le nouveau voisin."
+        },
+        {
+          "id": "wegwijs-wonen-1-2",
+          "prompt": "« Ik woon hiernaast. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Dans la maison à côté de la vôtre.",
+            "Dans une autre ville.",
+            "Au-dessus du magasin."
+          ],
+          "explanation": "Hiernaast, c'est la maison juste à côté."
+        },
+        {
+          "id": "wegwijs-wonen-1-3",
+          "prompt": "Vous voulez savoir quand les poubelles sont ramassées. Que demandez-vous ?",
+          "options": [
+            "Wanneer wordt het afval opgehaald? (Quand les poubelles sont-elles ramassées ?)",
+            "Waar is het afval? (Où sont les poubelles ?)",
+            "Wie is het afval? (Qui sont les poubelles ?)"
+          ],
+          "explanation": "Un moment, vous le demandez avec « wanneer » (quand)."
+        },
+        {
+          "id": "wegwijs-wonen-1-4",
+          "prompt": "Vos voisins font beaucoup de bruit tous les soirs. Que faites-vous d'abord ?",
+          "options": [
+            "Leur en parler calmement.",
+            "Appeler tout de suite le 112.",
+            "Mettre votre musique encore plus fort."
+          ],
+          "explanation": "Parlez d'abord calmement. Si ça ne marche pas, la médiation de quartier peut aider. Le 112, c'est seulement pour les urgences."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Signaler une réparation",
+      "goal": "Vous pouvez dire ce qui est cassé chez vous et convenir d'une visite d'un réparateur.",
+      "speakers": [
+        "Société de logement",
+        "Nadia"
+      ],
+      "words": [
+        "le chauffage",
+        "cassé",
+        "ça ne marche pas",
+        "la réparation",
+        "le technicien",
+        "fuir",
+        "le propriétaire",
+        "être à la maison"
+      ],
+      "dialogue": [
+        "Société de logement Thuis, Jeroen à l'appareil. C'est à quel sujet ?",
+        "Bonjour. Mon chauffage ne marche pas. Il fait froid à la maison.",
+        "Quelle est votre adresse ?",
+        "Kerkstraat 5 à Groningue.",
+        "Depuis quand le chauffage ne marche-t-il pas ?",
+        "Depuis hier soir. J'ai de jeunes enfants.",
+        "J'envoie un technicien demain matin. Vous êtes là entre huit heures et midi ?",
+        "Oui, je serai là. Merci beaucoup."
+      ],
+      "phrases": [
+        "… est cassé.",
+        "… ne marche pas.",
+        "Il y a une fuite d'eau.",
+        "Quand le technicien vient-il ?"
+      ],
+      "tip": "Vous louez ? Les grosses réparations, comme la chaudière (cv-ketel), sont à la charge du propriétaire. Les petites choses, comme une ampoule ou un joint de robinet, vous les faites vous-même. Signalez un problème à temps, même quand il est encore petit. Souvent, vous pouvez le faire sur le site ou l'application de votre propriétaire.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-2-1",
+          "prompt": "Votre chauffage ne marche pas. Que dites-vous ?",
+          "options": [
+            "Mijn verwarming doet het niet. (Mon chauffage ne marche pas.)",
+            "Mijn verwarming is ziek. (Mon chauffage est malade.)",
+            "Ik doe de verwarming. (Je fais le chauffage.)"
+          ],
+          "explanation": "Quand quelque chose ne marche pas, on dit « … doet het niet » ou « … is kapot »."
+        },
+        {
+          "id": "wegwijs-wonen-2-2",
+          "prompt": "Le technicien vient « tussen acht en twaalf ». Quand êtes-vous à la maison ?",
+          "options": [
+            "Le matin, de 8 h à 12 h.",
+            "À 20 h.",
+            "Seulement à midi."
+          ],
+          "explanation": "Entre huit heures et midi : toute la matinée. Le technicien peut arriver à tout moment."
+        },
+        {
+          "id": "wegwijs-wonen-2-3",
+          "prompt": "Qui paie une nouvelle chaudière dans un logement loué ?",
+          "options": [
+            "De verhuurder. (Le propriétaire.)",
+            "De huurder. (Le locataire.)",
+            "De buren. (Les voisins.)"
+          ],
+          "explanation": "Les grosses réparations sont à la charge du propriétaire ; les petites, vous les faites vous-même."
+        },
+        {
+          "id": "wegwijs-wonen-2-4",
+          "prompt": "De l'eau sort d'un tuyau sous l'évier. Que dites-vous ?",
+          "options": [
+            "Er lekt water. (Il y a une fuite d'eau.)",
+            "Er is brand. (Il y a le feu.)",
+            "Het water is koud. (L'eau est froide.)"
+          ],
+          "explanation": "Quand de l'eau sort là où elle ne devrait pas, on dit : « Er lekt water. »"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Jeter les déchets",
+      "goal": "Vous pouvez demander où vont vos déchets et comprendre la réponse.",
+      "speakers": [
+        "Voisine",
+        "Ali"
+      ],
+      "words": [
+        "les déchets",
+        "le conteneur à verre",
+        "le papier",
+        "l'épluchure",
+        "gft (déchets de légumes, fruits et jardin)",
+        "les encombrants",
+        "la déchetterie",
+        "signaler, prendre rendez-vous"
+      ],
+      "dialogue": [
+        "Pardon, je peux vous demander quelque chose ? Où va le verre ?",
+        "Le verre va dans le conteneur à verre, près du supermarché.",
+        "Et les vieux journaux ?",
+        "Le papier va dans la poubelle bleue.",
+        "Et les épluchures de légumes et de fruits ?",
+        "Elles vont dans la poubelle verte. C'est le gft.",
+        "J'ai aussi une vieille chaise. Je peux la poser à côté de la poubelle ?",
+        "Non, les encombrants, on les signale à la commune. Ou on les apporte à la déchetterie.",
+        "Merci pour l'explication !"
+      ],
+      "phrases": [
+        "Où va … ?",
+        "Dans quelle poubelle va … ?",
+        "Quand ramasse-t-on … ?",
+        "Comment je signale des encombrants ?"
+      ],
+      "tip": "Chaque commune a ses propres règles pour les déchets. Dans l'application des déchets ou sur le site de votre commune, vous voyez quelle poubelle sert à quoi et quand elle est vidée. Ne posez jamais de déchets à côté d'une poubelle pleine : vous pouvez recevoir une amende.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-3-1",
+          "prompt": "Où va un pot de confiture vide ?",
+          "options": [
+            "In de glasbak. (Dans le conteneur à verre.)",
+            "In de blauwe container. (Dans la poubelle bleue.)",
+            "In de groene container. (Dans la poubelle verte.)"
+          ],
+          "explanation": "Un pot, c'est du verre. Le verre va dans le conteneur à verre."
+        },
+        {
+          "id": "wegwijs-wonen-3-2",
+          "prompt": "Qu'est-ce que le gft ?",
+          "options": [
+            "Les déchets de légumes, de fruits et de jardin.",
+            "Le verre et les bouteilles.",
+            "Les vieux vêtements."
+          ],
+          "explanation": "Gft désigne les déchets de légumes, de fruits et de jardin, comme les épluchures et le marc de café."
+        },
+        {
+          "id": "wegwijs-wonen-3-3",
+          "prompt": "Vous avez une vieille armoire. Qu'en faites-vous ?",
+          "options": [
+            "Signaler les encombrants à la commune, ou l'apporter à la déchetterie.",
+            "La poser à côté de la poubelle.",
+            "La jeter dans le conteneur à verre."
+          ],
+          "explanation": "Une armoire, c'est un encombrant. Elle ne doit pas être posée à côté de la poubelle : cela peut coûter une amende."
+        },
+        {
+          "id": "wegwijs-wonen-3-4",
+          "prompt": "Vous voulez savoir dans quelle poubelle va le papier. Que demandez-vous ?",
+          "options": [
+            "In welke bak gaat papier? (Dans quelle poubelle va le papier ?)",
+            "Wanneer is het papier? (Quand est le papier ?)",
+            "Wie heeft papier? (Qui a du papier ?)"
+          ],
+          "explanation": "« In welke bak gaat … ? » demande la bonne poubelle."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Une lettre sur votre loyer",
+      "goal": "Vous comprenez les mots importants d'une lettre sur votre loyer et pouvez demander de l'aide.",
+      "speakers": [
+        "Hamid",
+        "Bénévole"
+      ],
+      "words": [
+        "la lettre",
+        "le loyer",
+        "la hausse de loyer",
+        "le montant",
+        "par mois",
+        "faire une objection",
+        "être d'accord",
+        "avant"
+      ],
+      "dialogue": [
+        "J'ai une lettre de mon propriétaire. Je ne la comprends pas bien.",
+        "Montre. Il s'agit d'une hausse de loyer.",
+        "C'est quoi, une hausse de loyer ?",
+        "À partir du 1er juillet, le loyer augmente : 25 euros de plus par mois.",
+        "Je dois faire quelque chose ?",
+        "Tu n'es pas d'accord ? Alors tu peux faire une objection. Il faut le faire avant le 1er juillet.",
+        "Et si je suis d'accord ?",
+        "Alors tu n'as rien à faire. Paie le nouveau montant à partir de juillet."
+      ],
+      "phrases": [
+        "Je ne comprends pas cette lettre.",
+        "Qu'est-ce que je dois faire ?",
+        "Jusqu'à quand je peux répondre ?",
+        "Vous pouvez m'aider avec cette lettre ?"
+      ],
+      "tip": "Vous ne comprenez pas une lettre ? Ne la laissez pas traîner. Demandez de l'aide à un bénévole, à la maison de quartier, à la bibliothèque ou au wijkteam. Regardez toujours la date dans la lettre : vous devez souvent répondre avant un jour précis.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-4-1",
+          "prompt": "Que signifie « huurverhoging » ?",
+          "options": [
+            "Le loyer augmente.",
+            "Le loyer baisse.",
+            "Vous recevez une nouvelle maison."
+          ],
+          "explanation": "Verhoging vient de « hoog » (haut) : le loyer augmente."
+        },
+        {
+          "id": "wegwijs-wonen-4-2",
+          "prompt": "La lettre dit : « Reageer vóór 1 juli. » Jusqu'à quand devez-vous répondre ?",
+          "options": [
+            "Au plus tard le 30 juin.",
+            "Après le 1er juillet.",
+            "Le 1er août."
+          ],
+          "explanation": "Vóór 1 juli signifie avant que commence le 1er juillet, donc au plus tard le 30 juin."
+        },
+        {
+          "id": "wegwijs-wonen-4-3",
+          "prompt": "Vous ne comprenez pas une lettre. Que dites-vous à une bénévole ?",
+          "options": [
+            "Kunt u mij helpen met deze brief? (Vous pouvez m'aider avec cette lettre ?)",
+            "Ik heb geen brief. (Je n'ai pas de lettre.)",
+            "Deze brief is mooi. (Cette lettre est belle.)"
+          ],
+          "explanation": "Demandez de l'aide : « Kunt u mij helpen met deze brief ? »"
+        },
+        {
+          "id": "wegwijs-wonen-4-4",
+          "prompt": "Vous n'êtes pas d'accord avec la hausse de loyer. Que pouvez-vous faire ?",
+          "options": [
+            "Faire une objection auprès du propriétaire.",
+            "Arrêter de payer le loyer.",
+            "Rien ; vous devez toujours payer."
+          ],
+          "explanation": "Vous pouvez faire une objection auprès du propriétaire. Continuez à payer votre loyer."
+        }
+      ]
+    }
+  ]
+}

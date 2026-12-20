@@ -1,0 +1,391 @@
+{
+  "theme": "onderwijs-en-opvoeding",
+  "title": "Enseignement et éducation",
+  "lead": "Le système scolaire, l'obligation scolaire, la garde d'enfants, les parents et l'école, l'aide à l'éducation et les frais scolaires.",
+  "indexLead": "Le système scolaire, l'obligation scolaire, la garde d'enfants, le rôle des parents et les frais scolaires.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Le système scolaire néerlandais",
+      "situation": "Mustafa a une fille de 3 ans et un fils de 11 ans. Il veut savoir quelles écoles existent et comment son fils passe dans le secondaire.",
+      "body": [
+        "Les enfants de moins de 4 ans peuvent aller à la crèche ou chez une assistante maternelle (kinderopvang). Un tout-petit a des difficultés de langage ? Il peut alors bénéficier d'un enseignement préscolaire (voorschoolse educatie). Vous en entendez généralement parler par le consultatiebureau.",
+        "La plupart des enfants commencent l'école primaire (basisschool) à 4 ans. L'école primaire compte 8 groupes (groepen). En groupe 8, votre enfant reçoit un avis d'orientation (schooladvies). Avec cet avis, vous inscrivez votre enfant dans une école secondaire.",
+        "Dans l'enseignement secondaire, il y a différents types d'écoles : l'enseignement pratique (praktijkonderwijs), le vmbo, le havo et le vwo. Ensuite, les jeunes peuvent continuer à apprendre, par exemple au mbo, au hbo ou à l'université. Les études suivantes peuvent avoir des conditions d'admission.",
+        "Un enfant a besoin d'un soutien spécialisé qu'une école ordinaire ne peut pas offrir ? Il existe alors l'enseignement spécialisé (speciaal onderwijs), par exemple pour les enfants aveugles ou sourds ou avec un handicap mental."
+      ],
+      "remember": "Après l'école primaire (8 groupes), votre enfant reçoit un avis pour le praktijkonderwijs, le vmbo, le havo ou le vwo. Pour les enfants qui ont besoin de soutien, il y a l'enseignement spécialisé.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-1-1",
+          "prompt": "La fille de 3 ans de Mustafa a des difficultés en néerlandais. Qu'est-ce qui peut l'aider ?",
+          "options": [
+            "L'enseignement préscolaire.",
+            "Le vwo.",
+            "La bourse d'études."
+          ],
+          "explanation": "L'enseignement préscolaire est destiné aux tout-petits de 2 ans et demi à 4 ans avec un possible retard (de langage)."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-2",
+          "prompt": "Quand un élève reçoit-il l'avis pour l'école secondaire ?",
+          "options": [
+            "En groupe 1.",
+            "En groupe 8.",
+            "Après les examens finaux."
+          ],
+          "explanation": "Les élèves reçoivent un avis d'orientation en groupe 8 de l'école primaire. Ils en ont besoin pour être admis dans le secondaire."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-3",
+          "prompt": "Quels types d'écoles existent dans l'enseignement secondaire ?",
+          "options": [
+            "Seulement le gymnasium.",
+            "La maternelle et la halte-garderie.",
+            "Le praktijkonderwijs, le vmbo, le havo et le vwo."
+          ],
+          "explanation": "Dans l'enseignement secondaire, il y a différents types d'écoles : praktijkonderwijs, vmbo, havo et vwo."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-4",
+          "prompt": "Un enfant est sourd et a besoin d'un soutien spécial qu'une école ordinaire ne peut pas offrir. Qu'est-ce qui existe ?",
+          "options": [
+            "Rien ; l'enfant reste à la maison.",
+            "L'enseignement spécialisé.",
+            "Seulement des cours particuliers."
+          ],
+          "explanation": "L'enseignement spécialisé (secondaire) est destiné aux élèves qui ont besoin d'un soutien spécialisé, par exemple les élèves sourds ou malentendants."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-5",
+          "prompt": "À quel âge la plupart des enfants commencent-ils l'école primaire ?",
+          "options": [
+            "À 4 ans.",
+            "À 7 ans.",
+            "À 12 ans."
+          ],
+          "explanation": "La plupart des enfants vont déjà à l'école à 4 ans. L'obligation scolaire ne commence qu'à 5 ans."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Choisir une école et l'obligation scolaire",
+      "situation": "La famille Bakri veut rendre visite à de la famille à l'étranger pendant trois semaines en mai. Leurs enfants de 7 et 15 ans vont à l'école.",
+      "body": [
+        "Il y a la liberté d'enseignement aux Pays-Bas. Il existe des écoles publiques (openbare scholen) : ouvertes à tous et sans enseignement fondé sur une religion. Il existe aussi des écoles particulières (bijzondere scholen) : elles enseignent à partir d'une religion, d'une conviction ou d'une vision de l'éducation, comme une école chrétienne, islamique ou Montessori. L'État finance les deux.",
+        "Les enfants de 5 à 16 ans sont soumis à l'obligation scolaire (leerplicht) : ils doivent aller à l'école. Les parents doivent inscrire leur enfant dans une école et veiller à ce qu'il y aille vraiment. Les parents qui gardent à la maison un enfant soumis à l'obligation scolaire commettent une infraction.",
+        "Les jeunes de 16 et 17 ans sans qualification de base (startkwalificatie) doivent continuer à apprendre. Une qualification de base est au moins un diplôme havo, vwo ou mbo de niveau 2. Tant qu'ils ne l'ont pas, ils doivent aller à l'école.",
+        "Les vacances fixées par l'école valent pour tous. Vous ne pouvez pas emmener en vacances un enfant soumis à l'obligation scolaire en dehors des vacances scolaires ; si vous le faites, vous pouvez recevoir une amende. Seulement si votre travail vous empêche de partir pendant toutes les vacances scolaires, vous pouvez demander l'autorisation au directeur."
+      ],
+      "remember": "Les enfants de 5 à 16 ans doivent aller à l'école ; de 16 à 18 ans, ils doivent préparer une qualification. Vous partez en vacances pendant les vacances scolaires.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-2-1",
+          "prompt": "Qu'est-ce qu'une école « bijzondere » ?",
+          "options": [
+            "Une école réservée aux enfants riches.",
+            "Une école qui enseigne à partir d'une religion, d'une conviction ou d'une vision de l'éducation.",
+            "Une école sans enseignants."
+          ],
+          "explanation": "Les écoles bijzondere enseignent à partir d'une religion, d'une conviction ou d'une vision de l'éducation."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-2",
+          "prompt": "Qui finance les écoles publiques et les écoles bijzondere ?",
+          "options": [
+            "L'État.",
+            "Seulement les parents.",
+            "L'église ou la mosquée."
+          ],
+          "explanation": "L'État finance les deux types d'enseignement, tant que les écoles remplissent les conditions."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-3",
+          "prompt": "De quel âge à quel âge l'école est-elle obligatoire ?",
+          "options": [
+            "De 2 à 10 ans.",
+            "De 5 à 16 ans.",
+            "De 12 à 21 ans."
+          ],
+          "explanation": "Tous les enfants de 5 à 16 ans vivant aux Pays-Bas doivent aller à l'école, y compris ceux d'autres nationalités."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-4",
+          "prompt": "Un garçon de 16 ans n'a pas encore de diplôme havo, vwo ou mbo 2. Peut-il quitter l'école et travailler à plein temps ?",
+          "options": [
+            "Oui, à partir de 16 ans, c'est toujours permis.",
+            "Oui, si ses parents sont d'accord.",
+            "Non, il doit continuer à apprendre jusqu'à avoir une qualification de base ou avoir 18 ans."
+          ],
+          "explanation": "Les jeunes de 16 à 18 ans sans qualification de base doivent continuer à apprendre. Ils ne peuvent pas travailler à plein temps."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-5",
+          "prompt": "La famille Bakri veut partir trois semaines en vacances en mai, en dehors des vacances scolaires, avec ses enfants soumis à l'obligation scolaire. Est-ce permis ?",
+          "options": [
+            "Oui, s'ils envoient une carte postale à l'école.",
+            "Oui, trois semaines, c'est toujours permis.",
+            "Non, ce n'est pas permis ; ils peuvent recevoir une amende."
+          ],
+          "explanation": "Vous ne pouvez pas emmener en vacances un enfant soumis à l'obligation scolaire en dehors des vacances scolaires. Vous pouvez recevoir une amende. Seulement exceptionnellement, à cause de votre travail, le directeur peut accorder jusqu'à 10 jours."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "La garde d'enfants et l'éducation sexuelle à l'école",
+      "situation": "Joyce reprend le travail. Son fils de 2 ans a besoin d'un mode de garde et sa fille de 6 ans d'un accueil après l'école.",
+      "body": [
+        "Il existe la garde d'enfants (kinderopvang) pour les enfants qui ne vont pas encore à l'école, et l'accueil périscolaire (bso) pour les écoliers avant et après l'école et pendant les vacances.",
+        "La garde d'enfants coûte de l'argent. Vous travaillez, étudiez ou suivez une intégration obligatoire ? Et votre enfant va dans une structure de garde enregistrée ? Vous pouvez alors recevoir l'allocation pour la garde d'enfants (kinderopvangtoeslag), une participation aux frais.",
+        "L'éducation préscolaire et de la petite enfance (vve) est destinée aux tout-petits de 2 ans et demi à 4 ans avec un possible retard (de langage). La commune décide quels enfants y ont droit. Vous êtes informé par le consultatiebureau et le site de votre commune.",
+        "Les écoles primaires et secondaires sont obligées d'enseigner les relations, la sexualité et la diversité sexuelle. Les enfants apprennent par exemple l'amitié, à poser des limites et à traiter avec respect les personnes différentes. Les cours sont adaptés à l'âge des enfants. L'Inspection de l'enseignement y veille."
+      ],
+      "remember": "Pour la garde d'enfants, vous pouvez recevoir la kinderopvangtoeslag ; pour la vve, demandez au consultatiebureau et à la commune. L'éducation sexuelle est une partie obligatoire de l'enseignement.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-3-1",
+          "prompt": "La fille de 6 ans de Joyce a besoin d'un accueil après l'école. Où peut-elle aller ?",
+          "options": [
+            "À l'accueil périscolaire (bso).",
+            "Au mbo.",
+            "Au consultatiebureau."
+          ],
+          "explanation": "L'accueil périscolaire (bso) est destiné aux écoliers, avant et après l'école."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-2",
+          "prompt": "Joyce travaille et son fils va dans une structure de garde enregistrée. Que peut-elle demander ?",
+          "options": [
+            "Les allocations familiales à l'école.",
+            "Une allocation de l'UWV.",
+            "La kinderopvangtoeslag."
+          ],
+          "explanation": "Votre enfant va dans une crèche ou un bso enregistré et vous travaillez ? Vous pouvez alors peut-être recevoir la kinderopvangtoeslag."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-3",
+          "prompt": "Où apprenez-vous généralement si votre tout-petit peut bénéficier de l'enseignement préscolaire ?",
+          "options": [
+            "Aux impôts.",
+            "Au consultatiebureau.",
+            "À la police."
+          ],
+          "explanation": "Le consultatiebureau vous dit si votre enfant peut bénéficier de l'enseignement préscolaire. La commune fixe les conditions."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-4",
+          "prompt": "Les écoles doivent-elles enseigner les relations et la sexualité ?",
+          "options": [
+            "Non, c'est seulement l'affaire des parents.",
+            "Seulement à l'université.",
+            "Oui, les écoles primaires et secondaires y sont obligées."
+          ],
+          "explanation": "En raison des objectifs nationaux, les écoles sont obligées d'aborder les relations et l'éducation sexuelle."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-5",
+          "prompt": "Sur quoi portent par exemple les cours d'éducation sexuelle ?",
+          "options": [
+            "L'amitié, poser des limites et le respect des personnes différentes.",
+            "Conduire une voiture.",
+            "Payer des impôts."
+          ],
+          "explanation": "Ils portent aussi sur l'amitié, le fait de tomber amoureux, poser ses limites et ses envies, et le rapport aux personnes différentes de vous."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Les parents, les enfants et l'école",
+      "situation": "Le fils de Bilal (10 ans) casse la vitre des voisins avec un ballon. Une semaine plus tard, Bilal reçoit une invitation à un entretien avec l'enseignante.",
+      "body": [
+        "Les parents sont responsables du comportement de leurs enfants. Un enfant de moins de 14 ans cause des dégâts ? Les parents sont alors responsables (aansprakelijk). Si l'enfant a 14 ou 15 ans, c'est l'enfant qui est responsable, mais parfois aussi les parents. Un enfant de moins de 16 ans reçoit une amende, par exemple dans la circulation ? Ce sont alors les parents qui la paient. Une assurance responsabilité civile peut payer les dégâts.",
+        "Les écoles attendent des parents qu'ils s'impliquent dans le développement de leur enfant. Il y a des entretiens entre enseignants et parents, par exemple sur les résultats et le comportement de votre enfant. Allez-y.",
+        "Une école peut attendre de vous que vous informiez l'école des choses importantes à la maison, que vous offriez à la maison un endroit calme pour les devoirs et que vous coopériez bien avec l'école.",
+        "Les parents peuvent aussi aider l'école bénévolement, par exemple lors d'une sortie scolaire ou comme parent lecteur (voorleesouder). Vous voulez donner votre avis sur la politique de l'école ? Rejoignez alors le conseil des parents (ouderraad) ou le conseil de participation (medezeggenschapsraad)."
+      ],
+      "remember": "Les parents sont responsables des dégâts causés par les enfants de moins de 14 ans. Allez aux entretiens avec l'enseignant et coopérez avec l'école.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-4-1",
+          "prompt": "Le fils de Bilal a 10 ans et casse une vitre par accident. Qui est responsable des dégâts ?",
+          "options": [
+            "Personne.",
+            "L'école.",
+            "Bilal, le parent."
+          ],
+          "explanation": "Votre enfant a moins de 14 ans ? Les parents sont alors responsables. Une assurance responsabilité civile peut souvent payer les dégâts."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-2",
+          "prompt": "Un enfant de 13 ans reçoit une amende pour avoir roulé à vélo sans lumière. Qui la paie ?",
+          "options": [
+            "Les parents.",
+            "La commune.",
+            "Le magasin de vélos."
+          ],
+          "explanation": "Votre enfant a moins de 16 ans et reçoit une amende, par exemple pour une petite infraction de circulation ? C'est alors le parent qui doit la payer."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-3",
+          "prompt": "L'enseignante du fils de Bilal l'invite à un entretien. Qu'attend-on de Bilal ?",
+          "options": [
+            "Qu'il ne vienne pas ; l'école, c'est le travail de l'enseignante.",
+            "Qu'il vienne et parle du développement de son fils.",
+            "Qu'il amène un avocat."
+          ],
+          "explanation": "Les écoles attendent des parents qu'ils s'impliquent. Il y a des entretiens entre enseignants et parents sur le développement de l'enfant."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-4",
+          "prompt": "Qu'est-ce qu'une école peut attendre des parents ?",
+          "options": [
+            "Qu'ils fassent les devoirs de leur enfant.",
+            "Qu'ils informent l'école des choses importantes à la maison.",
+            "Qu'ils paient l'enseignant."
+          ],
+          "explanation": "Une école peut attendre de vous que vous l'informiez des changements importants à la maison et que vous offriez un endroit calme pour les devoirs."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-5",
+          "prompt": "Comment les parents peuvent-ils aider bénévolement à l'école primaire ?",
+          "options": [
+            "En accompagnant une sortie scolaire ou en devenant parent lecteur.",
+            "En changeant les notes.",
+            "En faisant cours à la place de l'enseignant."
+          ],
+          "explanation": "À l'école primaire, vous pouvez par exemple accompagner les sorties scolaires ou devenir parent lecteur."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "De l'aide pour l'éducation",
+      "situation": "La fille d'Aïcha (12 ans) est souvent en colère à la maison, dort mal et ne veut plus aller à l'école. Aïcha ne sait plus quoi faire.",
+      "body": [
+        "Éduquer ses enfants n'est pas toujours facile. Vous avez des questions ou des problèmes d'éducation, à la maison ou à l'école ? Il y a beaucoup d'endroits où aller : le Centre pour la jeunesse et la famille (CJG), l'équipe sociale de quartier ou l'équipe jeunesse de la commune, le médecin généraliste et l'école.",
+        "Le CJG aide pour les questions d'éducation et de développement de votre enfant, par exemple les problèmes de sommeil ou d'alimentation ou un comportement difficile. L'équipe sociale de quartier (wijkteam) peut aider pendant un temps et aussi organiser une aide à la jeunesse plus intensive (jeugdzorg). Demandez à votre commune à quelle équipe vous adresser.",
+        "Le développement d'un enfant est-il gravement menacé, et l'aide volontaire ne marche-t-elle pas ? Le Conseil pour la protection de l'enfance (Raad voor de Kinderbescherming) peut alors enquêter. Ce n'est qu'en cas de préoccupations graves que le Conseil demande une mesure au juge des enfants. Le juge des enfants (kinderrechter) décide, par exemple d'une mesure de surveillance (ondertoezichtstelling) : les parents reçoivent alors une aide obligatoire à l'éducation."
+      ],
+      "remember": "Pour de l'aide à l'éducation, allez au CJG, au wijkteam, chez le médecin généraliste ou à l'école. La protection de l'enfance n'intervient que dans les cas graves, par le juge.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-5-1",
+          "prompt": "Aïcha a des questions sur le comportement de sa fille. Où peut-elle toujours aller ?",
+          "options": [
+            "Au Centre pour la jeunesse et la famille ou au wijkteam.",
+            "Aux impôts.",
+            "À l'IND."
+          ],
+          "explanation": "Pour des questions d'éducation et de comportement, vous pouvez toujours aller au CJG et à l'équipe sociale de quartier ou jeunesse."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-2",
+          "prompt": "Qui parmi ceux-ci peut aussi aider les parents en cas de problèmes d'éducation ?",
+          "options": [
+            "Le conseiller fiscal.",
+            "Le médecin généraliste.",
+            "L'agent immobilier."
+          ],
+          "explanation": "Les parents peuvent recevoir de l'aide d'organismes comme la commune, l'aide à la jeunesse, le médecin généraliste et l'école."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-3",
+          "prompt": "Que peut faire l'équipe sociale de quartier ?",
+          "options": [
+            "Seulement donner des amendes.",
+            "Retirer votre enfant de l'école.",
+            "Aider pendant un temps et organiser une aide plus intensive si nécessaire."
+          ],
+          "explanation": "L'équipe sociale de quartier peut offrir un soutien temporaire et organise aussi une aide plus intensive."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-4",
+          "prompt": "Quand la protection de l'enfance intervient-elle ?",
+          "options": [
+            "Quand un enfant a un mauvais bulletin.",
+            "Quand il y a des préoccupations graves et que l'aide volontaire ne marche pas.",
+            "Toujours quand les parents divorcent."
+          ],
+          "explanation": "Si l'aide volontaire n'a pas d'effet et que le développement de l'enfant est gravement menacé, le Conseil pour la protection de l'enfance peut demander une mesure au juge des enfants."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-5",
+          "prompt": "Qui décide si un enfant est placé sous surveillance ?",
+          "options": [
+            "Le juge des enfants.",
+            "Les voisins.",
+            "L'enseignant."
+          ],
+          "explanation": "Le juge des enfants décide si une mesure de protection de l'enfance, comme une mesure de surveillance, est nécessaire."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Les frais de l'école et des études",
+      "situation": "Monique a de faibles revenus. Son fils va au collège et l'école demande de l'argent pour une sortie. Sa fille va avoir 18 ans et va aller au mbo.",
+      "body": [
+        "L'école et les études ont des coûts, par exemple le matériel scolaire, les transports, les frais de scolarité (lesgeld, collegegeld) et une contribution volontaire des parents (ouderbijdrage) pour des activités supplémentaires.",
+        "La contribution des parents pour des activités supplémentaires, comme une sortie ou une journée sportive, est volontaire. Vous n'êtes pas obligé de la payer ni d'expliquer pourquoi. Votre enfant peut quand même participer. Pour les autres frais, vous pouvez demander à l'école une réduction ou une exonération.",
+        "Vous avez de faibles revenus ? Il existe alors des aides pour les frais d'école, d'études, de soins ou de garde d'enfants. La commune aide par exemple quand des enfants ne peuvent pas participer faute d'argent. Renseignez-vous auprès de votre commune.",
+        "Vous avez 18 ans ou plus et suivez le vmbo, le havo ou le vwo à plein temps ? Vous pouvez alors recevoir une aide pour élèves (tegemoetkoming scholieren). Vous étudiez au mbo, au hbo ou à l'université ? Vous pouvez alors recevoir une bourse d'études (studiefinanciering). Vous demandez les deux à DUO (Agence d'exécution de l'enseignement), via Mijn DUO avec votre DigiD."
+      ],
+      "remember": "La contribution des parents est volontaire. Si vous avez de faibles revenus, la commune peut aider. La bourse d'études et l'aide pour élèves se demandent à DUO.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-6-1",
+          "prompt": "Quels frais pouvez-vous avoir quand votre enfant va à l'école ?",
+          "options": [
+            "Du matériel scolaire, des frais de transport et une contribution des parents.",
+            "Aucun ; l'école est toujours entièrement gratuite.",
+            "Seulement le salaire de l'enseignant."
+          ],
+          "explanation": "L'enseignement a des coûts, comme les frais de scolarité, une contribution volontaire des parents, le matériel scolaire et les transports."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-2",
+          "prompt": "Monique ne peut pas payer la contribution volontaire pour la sortie scolaire. Son fils peut-il y aller ?",
+          "options": [
+            "Non, seuls les enfants qui paient y vont.",
+            "Oui, les enfants dont les parents ne paient pas peuvent toujours participer.",
+            "Seulement si elle écrit une lettre avec la raison."
+          ],
+          "explanation": "La contribution volontaire des parents n'est pas obligatoire. Les enfants dont les parents ne paient pas peuvent toujours participer."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-3",
+          "prompt": "Monique a de faibles revenus et peut à peine payer le sport et les fournitures scolaires de ses enfants. Où peut-elle demander de l'aide ?",
+          "options": [
+            "À la commune.",
+            "À l'IND.",
+            "À la police."
+          ],
+          "explanation": "Les communes peuvent aider quand des enfants ne peuvent pas participer comme leurs camarades parce que leurs parents manquent d'argent."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-4",
+          "prompt": "La fille de Monique va au mbo. Où demande-t-elle la bourse d'études ?",
+          "options": [
+            "À l'école.",
+            "À la commune.",
+            "À DUO."
+          ],
+          "explanation": "Vous êtes inscrit au mbo, au hbo ou à l'université ? Vous pouvez alors demander la bourse d'études à DUO."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-5",
+          "prompt": "Un élève de 18 ans suit le havo à plein temps. Quelle aide de DUO peut-il demander ?",
+          "options": [
+            "La kinderopvangtoeslag.",
+            "L'aide pour élèves (tegemoetkoming scholieren).",
+            "L'allocation chômage."
+          ],
+          "explanation": "Vous avez 18 ans ou plus et suivez le vmbo, le havo ou le vwo à plein temps ? Vous pouvez alors recevoir l'aide pour élèves. Vous la demandez via Mijn DUO."
+        }
+      ]
+    }
+  ]
+}

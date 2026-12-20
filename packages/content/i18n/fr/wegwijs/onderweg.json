@@ -1,0 +1,311 @@
+{
+  "unit": "onderweg",
+  "title": "En route",
+  "lead": "En train, en bus et à vélo : acheter un billet, badger, comprendre un retard et rouler à vélo en sécurité.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "À la gare",
+      "goal": "Vous pouvez demander comment voyager, acheter un billet, et vous savez que vous devez badger.",
+      "speakers": [
+        "Agent des trains",
+        "Samira"
+      ],
+      "words": [
+        "la gare",
+        "le train",
+        "le billet",
+        "aller simple",
+        "aller-retour",
+        "le quai",
+        "badger à l'entrée",
+        "badger à la sortie",
+        "changer (de train)"
+      ],
+      "dialogue": [
+        "Bonjour. Je veux aller à Utrecht. Comment je fais ?",
+        "Vous pouvez acheter un billet ici, au distributeur. Aller simple ou aller-retour ?",
+        "Aller-retour, s'il vous plaît. Je reviens ce soir.",
+        "Vous pouvez aussi badger avec votre carte bancaire. Approchez-la de la borne, ici aux portiques.",
+        "Et quand j'arrive ?",
+        "Vous badgez à la sortie avec la même carte. Sinon, vous payez trop.",
+        "De quel quai part le train ?",
+        "De la voie 5. Vous n'avez pas à changer.",
+        "Merci beaucoup !"
+      ],
+      "phrases": [
+        "Je veux aller à …",
+        "Un aller-retour pour …, s'il vous plaît.",
+        "De quel quai part le train ?",
+        "Je dois changer ?"
+      ],
+      "tip": "Voyager sans billet valable ou sans badger n'est pas permis : vous recevez une amende. Badgez toujours à l'entrée et à la sortie, même si le portique est ouvert. Vous voyagez souvent ? Demandez au service client un abonnement avec réduction. L'application NS montre quand le train part et de quelle voie.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-1-1",
+          "prompt": "Vous allez à Utrecht et revenez le même jour. Quel billet achetez-vous ?",
+          "options": [
+            "Een retour. (Un aller-retour.)",
+            "Een enkele reis. (Un aller simple.)",
+            "Een abonnement voor een jaar. (Un abonnement d'un an.)"
+          ],
+          "explanation": "Retour, c'est l'aller et le retour. Enkele reis, c'est un seul trajet."
+        },
+        {
+          "id": "wegwijs-onderweg-1-2",
+          "prompt": "Vous voyagez avec votre carte bancaire. Que devez-vous faire à l'arrivée ?",
+          "options": [
+            "Badger à la sortie avec la même carte.",
+            "Rien.",
+            "Acheter un nouveau billet."
+          ],
+          "explanation": "Badgez toujours à la sortie avec la même carte. Sinon, vous payez trop."
+        },
+        {
+          "id": "wegwijs-onderweg-1-3",
+          "prompt": "« U moet in Amersfoort overstappen. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "À Amersfoort, vous prenez un autre train.",
+            "À Amersfoort, vous descendez et rentrez chez vous.",
+            "À Amersfoort, vous achetez un billet."
+          ],
+          "explanation": "Overstappen : descendre d'un train et continuer le voyage dans un autre."
+        },
+        {
+          "id": "wegwijs-onderweg-1-4",
+          "prompt": "Que se passe-t-il si vous voyagez sans billet ou sans badger ?",
+          "options": [
+            "Vous pouvez recevoir une amende.",
+            "Rien, c'est permis.",
+            "Vous avez une réduction."
+          ],
+          "explanation": "Voyager sans billet valable n'est pas permis. Le contrôleur peut vous donner une amende."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Le train a du retard",
+      "goal": "Vous comprenez une annonce de retard et vous pouvez demander quoi faire.",
+      "speakers": [
+        "Annonce",
+        "Yusuf",
+        "Voyageuse"
+      ],
+      "words": [
+        "le retard",
+        "être supprimé (ne pas circuler)",
+        "la voie",
+        "la panne",
+        "le bus de remplacement",
+        "partir",
+        "la minute, les minutes",
+        "le prochain train"
+      ],
+      "dialogue": [
+        "Le train de 10 h 15 pour Rotterdam a environ 20 minutes de retard.",
+        "Pardon, qu'est-ce qu'ils ont dit ? Je n'ai pas compris.",
+        "Le train pour Rotterdam arrive avec vingt minutes de retard.",
+        "Attention : le train ne part pas de la voie 3, mais de la voie 7.",
+        "Voie 7 ? Alors je dois aller sur un autre quai ?",
+        "Oui, montez l'escalier puis à gauche. J'y vais aussi.",
+        "Super, merci. Est-ce que je serai en retard à mon rendez-vous ?",
+        "Peut-être. Appelez-les pour dire que vous arriverez plus tard."
+      ],
+      "phrases": [
+        "Qu'est-ce qu'ils ont dit ? Je n'ai pas compris.",
+        "De quelle voie part le train maintenant ?",
+        "Il y a un autre train ?",
+        "J'arrive plus tard, le train a du retard."
+      ],
+      "tip": "Les retards sont fréquents. Regardez les écrans de la gare ou l'application NS ; ils indiquent aussi la voie. Vous allez être en retard à un rendez-vous ? Appelez ou envoyez un message. En cas de long retard, vous êtes parfois remboursé : regardez le site de la compagnie de transport.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-2-1",
+          "prompt": "« De trein heeft 20 minuten vertraging. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Le train arrive avec 20 minutes de retard.",
+            "Le train arrive 20 minutes en avance.",
+            "Le train ne circule pas."
+          ],
+          "explanation": "Vertraging signifie que le train arrive plus tard que prévu."
+        },
+        {
+          "id": "wegwijs-onderweg-2-2",
+          "prompt": "« Le train ne part pas de la voie 3, mais de la voie 7. » Que faites-vous ?",
+          "options": [
+            "Vous allez à la voie 7.",
+            "Vous restez à la voie 3.",
+            "Vous rentrez chez vous."
+          ],
+          "explanation": "La voie a changé. Vous allez à la nouvelle voie : la voie 7."
+        },
+        {
+          "id": "wegwijs-onderweg-2-3",
+          "prompt": "« De trein vervalt. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Le train ne circule pas.",
+            "Le train est plein.",
+            "Le train est gratuit."
+          ],
+          "explanation": "Vervallen signifie que le train ne circule pas. Prenez le train suivant ou regardez l'application."
+        },
+        {
+          "id": "wegwijs-onderweg-2-4",
+          "prompt": "À cause du retard, vous serez en retard chez le médecin. Que faites-vous ?",
+          "options": [
+            "Appeler le médecin pour dire que vous serez en retard.",
+            "Ne rien dire.",
+            "Y aller un autre jour sans appeler."
+          ],
+          "explanation": "Aux Pays-Bas, on prévient quand on est en retard à un rendez-vous."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "En bus",
+      "goal": "Vous pouvez demander au chauffeur si le bus va à votre destination et où descendre.",
+      "speakers": [
+        "Chauffeur",
+        "Mariam"
+      ],
+      "words": [
+        "le bus",
+        "l'arrêt de bus",
+        "le chauffeur",
+        "descendre",
+        "monter",
+        "l'arrêt",
+        "appuyer sur le bouton",
+        "l'hôpital"
+      ],
+      "dialogue": [
+        "Bonjour. Ce bus va à l'hôpital ?",
+        "Oui. Badgez à la borne.",
+        "Où est-ce que je dois descendre ?",
+        "À l'arrêt Ziekenhuis. C'est dans six arrêts.",
+        "Vous pouvez me prévenir quand on y est ?",
+        "Vous verrez le nom de l'arrêt sur l'écran. Appuyez alors sur le bouton rouge.",
+        "Et le bus s'arrête ?",
+        "Oui. N'oubliez pas de badger à la sortie !"
+      ],
+      "phrases": [
+        "Ce bus va à … ?",
+        "Où est-ce que je dois descendre ?",
+        "C'est dans combien d'arrêts ?",
+        "Vous pouvez me prévenir quand on y est ?"
+      ],
+      "tip": "Dans le bus, vous montez généralement à l'avant et vous badgez tout de suite. Vous voulez descendre ? Appuyez sur le bouton à temps, sinon le bus continue. À l'arrêt, il est indiqué quand le bus passe. Laissez votre place à quelqu'un qui marche difficilement, qui est enceinte ou qui porte un enfant : c'est apprécié.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-3-1",
+          "prompt": "Vous voulez savoir si le bus va à la gare. Que demandez-vous ?",
+          "options": [
+            "Gaat deze bus naar het station? (Ce bus va à la gare ?)",
+            "Waar is deze bus? (Où est ce bus ?)",
+            "Hoe oud is deze bus? (Quel âge a ce bus ?)"
+          ],
+          "explanation": "Avec « Gaat deze bus naar … ? », vous demandez si le bus va là où vous voulez."
+        },
+        {
+          "id": "wegwijs-onderweg-3-2",
+          "prompt": "Votre arrêt approche. Que faites-vous ?",
+          "options": [
+            "Appuyer sur le bouton à temps.",
+            "Attendre que le bus s'arrête tout seul.",
+            "Crier au chauffeur."
+          ],
+          "explanation": "Appuyez à temps. Sinon, le bus continue si personne n'attend à l'arrêt."
+        },
+        {
+          "id": "wegwijs-onderweg-3-3",
+          "prompt": "« Dat is over zes haltes. » Qu'est-ce que cela signifie ?",
+          "options": [
+            "Vous descendez au sixième arrêt.",
+            "Vous attendez six minutes.",
+            "Six bus circulent."
+          ],
+          "explanation": "Over zes haltes : après six arrêts, vous êtes arrivé."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "À vélo",
+      "goal": "Vous connaissez les règles les plus importantes pour le vélo et pouvez demander où garer votre vélo.",
+      "speakers": [
+        "Agent de surveillance",
+        "Omid"
+      ],
+      "words": [
+        "le vélo",
+        "la piste cyclable",
+        "le parking à vélos",
+        "l'antivol",
+        "l'éclairage, la lumière",
+        "la priorité",
+        "enlevé (emporté)",
+        "l'amende"
+      ],
+      "dialogue": [
+        "Monsieur, vous ne pouvez pas garer votre vélo ici.",
+        "Ah, pardon. Où est-ce que je peux ?",
+        "Au parking à vélos, là, à côté de la gare. Il y est en sécurité.",
+        "Et si je le laisse ici ?",
+        "Alors il peut être enlevé. Le récupérer coûte de l'argent.",
+        "Merci. Je le mets au parking à vélos.",
+        "Très bien. Et n'oubliez pas votre éclairage quand il fait nuit."
+      ],
+      "phrases": [
+        "Où est-ce que je peux garer mon vélo ?",
+        "Le parking à vélos est gratuit ?",
+        "On m'a volé mon vélo.",
+        "J'ai un pneu crevé."
+      ],
+      "tip": "Roulez sur la piste cyclable quand il y en a une, et sur la droite de la chaussée. La nuit, vous devez avoir une lumière à l'avant (blanche) et à l'arrière (rouge). Tenir son téléphone en main à vélo n'est pas permis. Attachez toujours votre vélo, de préférence avec deux antivols. On vous a volé votre vélo ? Portez plainte à la police.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-4-1",
+          "prompt": "Il fait nuit et vous allez rouler à vélo. Que devez-vous faire ?",
+          "options": [
+            "Allumer la lumière avant et arrière.",
+            "Rouler vite.",
+            "Rouler sur le trottoir."
+          ],
+          "explanation": "La nuit, vous devez avoir des lumières : blanche à l'avant, rouge à l'arrière."
+        },
+        {
+          "id": "wegwijs-onderweg-4-2",
+          "prompt": "Où garez-vous votre vélo à la gare ?",
+          "options": [
+            "Au parking à vélos.",
+            "Devant l'entrée de la gare.",
+            "Sur le quai."
+          ],
+          "explanation": "Mettez votre vélo au parking. Un vélo mal garé peut être enlevé."
+        },
+        {
+          "id": "wegwijs-onderweg-4-3",
+          "prompt": "Pouvez-vous tenir votre téléphone en main à vélo ?",
+          "options": [
+            "Non, ce n'est pas permis.",
+            "Oui, toujours.",
+            "Seulement la nuit."
+          ],
+          "explanation": "Tenir son téléphone en main à vélo n'est pas permis. Vous pouvez recevoir une amende."
+        },
+        {
+          "id": "wegwijs-onderweg-4-4",
+          "prompt": "« Mijn band is lek. » Que se passe-t-il ?",
+          "options": [
+            "Le pneu a perdu son air.",
+            "Le vélo a été volé.",
+            "La lumière ne marche pas."
+          ],
+          "explanation": "Un pneu crevé a un petit trou : l'air s'échappe. Un réparateur de vélos peut le réparer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "toeslagen",
+  "title": "Les aides et les allocations familiales",
+  "summary": "La zorgtoeslag, la huurtoeslag et la kinderopvangtoeslag se demandent à Dienst Toeslagen ; les allocations familiales à la SVB.",
+  "sections": [
+    {
+      "heading": "Quelles aides existent ?",
+      "paragraphs": [
+        "Avec de faibles revenus, vous pouvez recevoir une participation de l'État à vos frais : la zorgtoeslag pour l'assurance maladie, la huurtoeslag pour le loyer et la kinderopvangtoeslag pour la garde d'enfants. Vous les demandez à Dienst Toeslagen des impôts, si vous y avez droit."
+      ]
+    },
+    {
+      "heading": "Signaler les changements",
+      "paragraphs": [
+        "Vos revenus changent ? Signalez-le alors à temps. Sinon, vous risquez de recevoir trop et de devoir rembourser plus tard."
+      ]
+    },
+    {
+      "heading": "Les allocations familiales",
+      "paragraphs": [
+        "Les allocations familiales (kinderbijslag) sont une participation aux frais pour vos enfants. Vous les demandez à la Banque des assurances sociales (SVB)."
+      ]
+    }
+  ]
+}

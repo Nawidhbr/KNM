@@ -1,0 +1,28 @@
+{
+  "slug": "knm-examen",
+  "title": "L'examen KNM : comment ça marche",
+  "summary": "L'examen Connaissance de la société néerlandaise : ce qu'il évalue, comment il se passe et comment vous inscrire.",
+  "sections": [
+    {
+      "heading": "Qu'est-ce que le KNM ?",
+      "paragraphs": [
+        "KNM signifie Connaissance de la société néerlandaise (Kennis van de Nederlandse Maatschappij). C'est une partie obligatoire de l'examen d'intégration pour la plupart des personnes soumises à l'intégration.",
+        "L'examen évalue ce que vous devez savoir pour participer à la vie aux Pays-Bas : sur le travail, le logement, la santé, l'enseignement, les organismes publics, l'histoire et l'État de droit."
+      ]
+    },
+    {
+      "heading": "Comment se passe l'examen ?",
+      "paragraphs": [
+        "Vous passez l'examen sur ordinateur dans un centre d'examen de DUO. Vous avez 45 minutes. Les questions sont à choix multiple avec des images, en néerlandais simple (niveau A2).",
+        "Depuis le 1er juillet 2025, l'examen suit de nouveaux objectifs. Ils sont répartis en huit thèmes. L'essentiel est la connaissance : savoir comment fonctionnent les Pays-Bas."
+      ]
+    },
+    {
+      "heading": "Inscription, coût et résultats",
+      "paragraphs": [
+        "Vous vous inscrivez via Mijn Inburgering sur inburgeren.nl. L'examen coûte 50 € (2026). Certaines personnes ayant un permis d'asile relevant de la loi sur l'intégration 2021 ont des tentatives gratuites.",
+        "Vous recevez le résultat dans les huit semaines. Inscrivez-vous à temps : il faut parfois attendre des semaines pour avoir une place."
+      ]
+    }
+  ]
+}

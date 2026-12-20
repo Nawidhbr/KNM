@@ -1,0 +1,27 @@
+{
+  "slug": "digid",
+  "title": "DigiD",
+  "summary": "Avec DigiD, vous vous connectez en sécurité à l'administration, à votre assureur santé et à d'autres organismes. Comment l'utiliser en sécurité.",
+  "sections": [
+    {
+      "heading": "Qu'est-ce que DigiD ?",
+      "paragraphs": [
+        "DigiD est votre identité numérique. Vous l'utilisez pour vous connecter aux sites de l'administration, par exemple les impôts, la commune, DUO et votre assureur santé.",
+        "Aux Pays-Bas, une grande partie du contact avec l'administration se fait en ligne. Vous avez donc presque toujours besoin de DigiD, aussi pour demander des soins ou des aides."
+      ]
+    },
+    {
+      "heading": "L'utiliser en sécurité",
+      "paragraphs": [
+        "Votre DigiD est personnel. Ne donnez jamais votre mot de passe ni votre code à quelqu'un d'autre, pas même à votre famille, ni à quelqu'un qui dit venir de l'administration.",
+        "Votre numéro de service du citoyen (BSN), vous ne le communiquez qu'aux organismes qui en ont besoin. Utilisez de préférence l'application DigiD."
+      ]
+    },
+    {
+      "heading": "De l'aide",
+      "paragraphs": [
+        "Vous n'y arrivez pas ? Beaucoup de bibliothèques publiques ont un Informatiepunt Digitale Overheid. On vous y aide gratuitement avec DigiD et les démarches en ligne."
+      ]
+    }
+  ]
+}

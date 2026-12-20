@@ -1,0 +1,289 @@
+{
+  "unit": "bank-en-telefoon",
+  "title": "Banque et téléphone",
+  "lead": "Ouvrir un compte bancaire, bloquer votre carte, reconnaître les faux messages et choisir un forfait téléphonique.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Ouvrir un compte bancaire",
+      "goal": "Vous pouvez ouvrir un compte bancaire et demander ce qu'il vous faut.",
+      "speakers": [
+        "Employé de banque",
+        "Ahmad"
+      ],
+      "words": [
+        "la banque",
+        "le compte bancaire",
+        "la carte bancaire",
+        "le code PIN",
+        "la pièce d'identité",
+        "le numéro de service du citoyen (BSN)",
+        "secret",
+        "par mois"
+      ],
+      "dialogue": [
+        "Bonjour. Je veux ouvrir un compte bancaire.",
+        "Bonjour. Bien sûr. Vous avez une pièce d'identité ?",
+        "Oui, voici mon titre de séjour.",
+        "Merci. Quel est votre numéro de service du citoyen ?",
+        "Il est sur cette lettre de la commune.",
+        "Parfait. Vous recevrez votre carte à la maison dans quelques jours. Le code PIN arrive dans une lettre séparée.",
+        "Je dois payer quelque chose ?",
+        "Pour le compte, vous payez un petit montant par mois.",
+        "Et qu'est-ce que je fais du code PIN ?",
+        "Retenez-le bien. Votre code PIN est secret : ne le dites à personne."
+      ],
+      "phrases": [
+        "Je veux ouvrir un compte bancaire.",
+        "Qu'est-ce que je dois apporter ?",
+        "Ça coûte combien par mois ?",
+        "Vous pouvez répéter lentement ?"
+      ],
+      "tip": "Pour votre salaire, vos allocations ou vos aides, il vous faut un compte bancaire néerlandais. Apportez une pièce d'identité valide, comme votre titre de séjour, et votre numéro de service du citoyen (BSN). Toute personne qui habite légalement aux Pays-Bas a droit à un compte de paiement simple : le compte de base (basisbetaalrekening). Votre code PIN est secret : ne l'écrivez pas sur la carte et ne le donnez jamais à personne.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-1-1",
+          "prompt": "Qu'apportez-vous pour ouvrir un compte bancaire ?",
+          "options": [
+            "Une pièce d'identité valide.",
+            "Votre diplôme.",
+            "Une photo de votre maison."
+          ],
+          "explanation": "La banque veut voir qui vous êtes. Apportez aussi votre BSN."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-2",
+          "prompt": "L'employé demande : « Quel est votre numéro de service du citoyen ? » Que dites-vous ?",
+          "options": [
+            "Dat staat op deze brief. (Il est sur cette lettre.)",
+            "Ik woon in Utrecht. (J'habite à Utrecht.)",
+            "Mijn pincode is 1234. (Mon code PIN est 1234.)"
+          ],
+          "explanation": "Votre BSN figure par exemple sur votre titre de séjour ou une lettre de la commune. Votre code PIN, vous ne le dites jamais."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-3",
+          "prompt": "Qui peut connaître votre code PIN ?",
+          "options": [
+            "Vous seul.",
+            "L'employé de banque.",
+            "Vos voisins."
+          ],
+          "explanation": "Votre code PIN est secret. La banque ne le demande jamais non plus."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Vous avez perdu votre carte bancaire",
+      "goal": "Vous pouvez appeler votre banque pour dire que vous avez perdu votre carte.",
+      "speakers": [
+        "Employé de banque",
+        "Samira"
+      ],
+      "words": [
+        "perdu (kwijt)",
+        "bloquer",
+        "volé",
+        "perdu (quelque part)",
+        "la date de naissance",
+        "la nouvelle carte",
+        "tout de suite",
+        "le paiement"
+      ],
+      "dialogue": [
+        "Bonjour, ici la banque. Que puis-je pour vous ?",
+        "Bonjour. J'ai perdu ma carte bancaire.",
+        "C'est embêtant. Nous bloquons tout de suite votre carte. Votre nom et votre date de naissance ?",
+        "Samira Haddad. Je suis née le 10 mai 1990.",
+        "Merci. Votre carte est maintenant bloquée. Personne ne peut payer avec.",
+        "Je vais recevoir une nouvelle carte ?",
+        "Oui, elle arrivera par la poste dans quelques jours. Votre carte a été volée ?",
+        "Non, je crois que je l'ai perdue.",
+        "Regardez quand même dans l'application s'il y a des paiements que vous ne reconnaissez pas.",
+        "Je le ferai. Merci beaucoup."
+      ],
+      "phrases": [
+        "J'ai perdu ma carte bancaire.",
+        "Vous pouvez bloquer ma carte ?",
+        "On m'a volé ma carte.",
+        "Quand est-ce que je recevrai une nouvelle carte ?"
+      ],
+      "tip": "Vous avez perdu votre carte ou on vous l'a volée ? Bloquez-la tout de suite : dans l'application de votre banque ou en appelant votre banque. Le numéro de téléphone est sur le site de votre banque. Si elle a été volée, portez aussi plainte à la police. Regardez ensuite s'il y a des paiements que vous n'avez pas faits, et signalez-les à votre banque.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-2-1",
+          "prompt": "Vous avez perdu votre carte bancaire. Que faites-vous d'abord ?",
+          "options": [
+            "Je bloque ma carte tout de suite.",
+            "J'attends une semaine.",
+            "J'achète un nouveau portefeuille."
+          ],
+          "explanation": "Bloquez votre carte tout de suite. Ainsi, personne d'autre ne peut payer avec."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-2",
+          "prompt": "Vous appelez la banque. Que dites-vous ?",
+          "options": [
+            "Mijn bankpas is kwijt. (J'ai perdu ma carte bancaire.)",
+            "Mijn bankpas is mooi. (Ma carte bancaire est belle.)",
+            "Ik wil een pas kopen. (Je veux acheter une carte.)"
+          ],
+          "explanation": "« Kwijt » signifie que vous n'avez plus quelque chose et ne le trouvez pas."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-3",
+          "prompt": "On vous a volé votre carte. Où le signalez-vous aussi ?",
+          "options": [
+            "À la police.",
+            "Chez le médecin.",
+            "Au supermarché."
+          ],
+          "explanation": "Un vol se signale à la police. La carte, c'est la banque qui la bloque."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Un message bizarre",
+      "goal": "Vous reconnaissez un faux message de la « banque » ou de « votre enfant » et savez quoi faire.",
+      "speakers": [
+        "Ellen, la voisine",
+        "Yonas"
+      ],
+      "words": [
+        "le message",
+        "le SMS",
+        "le lien",
+        "cliquer",
+        "faux (nep)",
+        "l'escroc",
+        "le code de connexion",
+        "supprimer"
+      ],
+      "dialogue": [
+        "Ellen, je peux te demander quelque chose ? J'ai reçu un SMS de ma banque.",
+        "Qu'est-ce qu'il dit ?",
+        "Que ma carte a expiré. Je dois cliquer sur un lien et donner mon code de connexion.",
+        "Ne fais pas ça ! C'est sûrement faux. Une banque ne demande jamais tes codes.",
+        "Mais c'est écrit que ça doit être fait aujourd'hui.",
+        "Les escrocs veulent que tu te dépêches. Appelle toi-même ta banque, au numéro du site.",
+        "Et le lien ?",
+        "Ne clique pas dessus. Supprime le message.",
+        "Hier, j'ai aussi reçu un message : « Salut papa, c'est mon nouveau numéro. Tu peux m'envoyer de l'argent ? »",
+        "Fais attention à ça aussi. Appelle ton fils sur son ancien numéro et demande-lui si c'est vrai.",
+        "Heureusement que je t'ai demandé. Merci beaucoup !"
+      ],
+      "phrases": [
+        "Ce message est vrai ?",
+        "Je ne clique pas sur le lien.",
+        "J'appelle moi-même ma banque.",
+        "Je ne donne mes codes à personne."
+      ],
+      "tip": "Les escrocs envoient des messages qui semblent venir de votre banque, de l'administration ou d'un proche. Une banque ne demande jamais votre code PIN ni vos codes de connexion et ne vous demande jamais de virer de l'argent sur un « compte sécurisé ». Ne cliquez pas sur les liens de ces messages. Un doute ? Appelez vous-même votre banque, au numéro du site ou de votre carte. Vous avez été escroqué ? Appelez tout de suite votre banque et portez plainte à la police.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-3-1",
+          "prompt": "Vous recevez un SMS de la « banque » : cliquez sur le lien et donnez votre code de connexion. Que faites-vous ?",
+          "options": [
+            "Je ne clique pas, et j'appelle moi-même la banque.",
+            "Je clique vite, parce que ça doit être fait aujourd'hui.",
+            "J'envoie le code."
+          ],
+          "explanation": "Une banque ne demande jamais vos codes par SMS, e-mail ou application. En cas de doute, appelez vous-même votre banque."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-2",
+          "prompt": "Quand une banque demande-t-elle votre code PIN ?",
+          "options": [
+            "Jamais.",
+            "Toujours par SMS.",
+            "Quand c'est urgent."
+          ],
+          "explanation": "Votre code PIN est à vous seul. Quelqu'un qui le demande est un escroc."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-3",
+          "prompt": "Vous recevez un WhatsApp : « Salut maman, c'est mon nouveau numéro. Tu peux m'envoyer de l'argent ? » Que faites-vous ?",
+          "options": [
+            "J'appelle mon enfant sur son ancien numéro.",
+            "J'envoie tout de suite de l'argent.",
+            "J'envoie mon code PIN."
+          ],
+          "explanation": "Les escrocs se font passer pour des proches. Appelez votre enfant au numéro que vous connaissez et demandez si c'est vrai."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Un forfait téléphonique",
+      "goal": "Vous pouvez demander dans un magasin une carte SIM ou un forfait et comprendre ce que vous payez.",
+      "speakers": [
+        "Vendeur",
+        "Farida"
+      ],
+      "words": [
+        "la carte SIM",
+        "le forfait",
+        "prépayé",
+        "le crédit",
+        "le contrat",
+        "résilier",
+        "réfléchir",
+        "signer"
+      ],
+      "dialogue": [
+        "Bonjour, je peux vous aider ?",
+        "Oui, je cherche une carte SIM pour mon téléphone.",
+        "Vous voulez du prépayé ou un forfait ?",
+        "Quelle est la différence ?",
+        "Avec le prépayé, vous payez le crédit à l'avance. Avec un forfait, vous payez chaque mois.",
+        "Combien coûte un forfait ?",
+        "Ce forfait coûte douze euros par mois. Il dure un an.",
+        "De quoi avez-vous besoin ?",
+        "Votre pièce d'identité et votre compte bancaire. L'argent est prélevé automatiquement chaque mois sur votre compte.",
+        "Je peux d'abord réfléchir ?",
+        "Bien sûr. Prenez cette brochure."
+      ],
+      "phrases": [
+        "Je cherche une carte SIM.",
+        "Ça coûte combien par mois ?",
+        "Combien de temps dure le contrat ?",
+        "Je veux d'abord réfléchir."
+      ],
+      "tip": "Avec le prépayé, vous payez à l'avance et ne vous engagez à rien. Pour un forfait, il vous faut généralement une pièce d'identité et un compte bancaire néerlandais. Regardez combien vous payez par mois et combien de temps dure le contrat. Après la première période, vous pouvez résilier un forfait avec un mois de préavis. Ne signez rien que vous ne comprenez pas : vous pouvez toujours réfléchir d'abord.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-4-1",
+          "prompt": "Qu'est-ce que le prépayé ?",
+          "options": [
+            "Vous payez le crédit à l'avance.",
+            "Vous payez chaque mois, pendant un an.",
+            "Appeler est gratuit."
+          ],
+          "explanation": "Avec le prépayé, vous achetez d'abord du crédit. Quand il est épuisé, vous en rachetez."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-2",
+          "prompt": "Que demandez-vous au magasin sur le contrat ?",
+          "options": [
+            "Hoe lang duurt het contract? (Combien de temps dure le contrat ?)",
+            "Hoe lang duurt de film? (Combien de temps dure le film ?)",
+            "Hoe laat is het? (Quelle heure est-il ?)"
+          ],
+          "explanation": "Demandez toujours combien vous payez par mois et combien de temps dure le contrat."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-3",
+          "prompt": "Le vendeur veut que vous signiez tout de suite, mais vous ne comprenez pas le contrat. Que faites-vous ?",
+          "options": [
+            "Je dis que je veux d'abord réfléchir.",
+            "Je signe quand même.",
+            "Je donne mon code PIN."
+          ],
+          "explanation": "Ne signez rien que vous ne comprenez pas. Emportez le contrat et demandez de l'aide à quelqu'un."
+        }
+      ]
+    }
+  ]
+}

@@ -251,7 +251,7 @@
       btn.hidden = false;
     } else {
       const next = Math.min(...ids.map((id) => r[id].d).filter(Number.isFinite));
-      text.textContent = fill(smart.dataset.later, { date: new Date(next).toLocaleDateString(({ "fa-af": "fa-AF-u-ca-gregory", "fa-AF": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn", ti: "ti-ER", tr: "tr-TR", kmr: "kmr", ckb: "ckb-IQ", fa: "fa-IR-u-ca-gregory", so: "so-SO", es: "es-ES" })[document.documentElement.lang] ?? document.documentElement.lang, { weekday: "long", day: "numeric", month: "long" }) });
+      text.textContent = fill(smart.dataset.later, { date: new Date(next).toLocaleDateString(({ "fa-af": "fa-AF-u-ca-gregory", "fa-AF": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn", ti: "ti-ER", tr: "tr-TR", kmr: "kmr", ckb: "ckb-IQ", fa: "fa-IR-u-ca-gregory", so: "so-SO", es: "es-ES", fr: "fr-FR" })[document.documentElement.lang] ?? document.documentElement.lang, { weekday: "long", day: "numeric", month: "long" }) });
       btn.hidden = true;
     }
   };

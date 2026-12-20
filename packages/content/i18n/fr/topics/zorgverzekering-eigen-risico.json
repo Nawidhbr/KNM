@@ -1,0 +1,21 @@
+{
+  "slug": "zorgverzekering-eigen-risico",
+  "title": "L'assurance maladie et la franchise",
+  "summary": "L'assurance maladie est obligatoire. Que contient le paquet de base, qu'est-ce que la franchise et quand pouvez-vous changer ?",
+  "sections": [
+    {
+      "heading": "Obligatoire",
+      "paragraphs": [
+        "Toute personne qui habite ou travaille aux Pays-Bas doit avoir une assurance maladie. Vous choisissez vous-même un assureur et vous pouvez changer chaque année.",
+        "Le paquet de base est le même pour tous. Il comprend les soins du médecin généraliste, les soins infirmiers à domicile, la grossesse et les soins après l'accouchement, et la santé mentale. Vous pouvez aussi prendre une assurance complémentaire volontaire."
+      ]
+    },
+    {
+      "heading": "Franchise et participation personnelle",
+      "paragraphs": [
+        "La franchise (eigen risico) est un montant par an que vous payez d'abord vous-même pour certains soins du paquet de base. Une visite chez le médecin généraliste ne compte pas pour la franchise. Vous pouvez payer la franchise en plusieurs fois.",
+        "Pour les moins de 18 ans, le dentiste et la kinésithérapie font partie du paquet de base. Les adultes peuvent prendre une assurance complémentaire pour cela."
+      ]
+    }
+  ]
+}

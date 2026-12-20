@@ -1,0 +1,452 @@
+{
+  "theme": "werk-en-inkomen",
+  "title": "Travail et revenus",
+  "lead": "Aux Pays-Bas, on attend de vous que vous gagniez votre propre revenu autant que possible. Dans ce thème, vous apprenez comment chercher du travail, ce que contient votre contrat, quoi faire quand vous n'avez pas de travail, ce que vous pouvez faire contre la discrimination et comment créer votre propre entreprise.",
+  "indexLead": "Chercher du travail, votre contrat, les allocations, la discrimination au travail et créer une entreprise.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Chercher du travail et postuler",
+      "situation": "Samira aimerait travailler dans un supermarché. Elle ne sait pas encore comment trouver une offre d'emploi.",
+      "body": [
+        "Une offre d'emploi (vacature) est un poste libre. Beaucoup d'offres se trouvent sur internet, sur des sites d'emploi. Vous pouvez aussi vous inscrire dans une agence d'intérim (uitzendbureau). L'agence vous cherche du travail dans une entreprise.",
+        "Dites aussi à votre famille, vos amis et vos voisins que vous cherchez du travail. C'est votre propre réseau (netwerk). Beaucoup de gens trouvent du travail grâce à quelqu'un qu'ils connaissent.",
+        "Quand vous postulez (solliciteren), vous envoyez généralement un CV et une lettre de motivation. Parfois, vous remplissez un formulaire en ligne. Un CV est un résumé de votre formation et de votre expérience professionnelle.",
+        "Vous devez préparer l'entretien d'embauche (sollicitatiegesprek). Les employeurs apprécient généralement que vous posiez vous-même quelques questions, par exemple sur le travail ou les horaires. Un employeur peut fixer des exigences, par exemple sur votre niveau de néerlandais."
+      ],
+      "remember": "Cherchez de trois façons à la fois : en ligne, par une agence d'intérim et par votre propre réseau. Préparez chaque entretien et posez vous aussi des questions.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-1-1",
+          "prompt": "Que fait une agence d'intérim (uitzendbureau) ?",
+          "options": [
+            "Elle vous cherche du travail dans une entreprise.",
+            "Elle vous verse votre allocation.",
+            "Elle vérifie votre diplôme."
+          ],
+          "explanation": "Vous vous inscrivez dans une agence d'intérim. L'agence vous cherche alors du travail dans une entreprise. Une allocation (uitkering), vous la recevez de l'UWV ou de la commune."
+        },
+        {
+          "id": "werk-en-inkomen-1-2",
+          "prompt": "Qu'envoyez-vous généralement quand vous postulez ?",
+          "options": [
+            "Votre passeport et votre carte bancaire.",
+            "Un CV et une lettre de motivation.",
+            "Votre contrat de location."
+          ],
+          "explanation": "Pour une candidature, vous envoyez généralement un CV et une lettre, ou vous remplissez un formulaire en ligne. Votre passeport, vous ne le montrez que quand vous obtenez le poste."
+        },
+        {
+          "id": "werk-en-inkomen-1-3",
+          "prompt": "Qu'est-ce que votre propre réseau (netwerk) ?",
+          "options": [
+            "Votre connexion internet à la maison.",
+            "Les gens que vous connaissez, comme la famille, les amis et les voisins.",
+            "Un site avec des offres d'emploi."
+          ],
+          "explanation": "Votre réseau, ce sont les gens que vous connaissez. Dites-leur que vous cherchez du travail : beaucoup de gens trouvent un emploi ainsi."
+        },
+        {
+          "id": "werk-en-inkomen-1-4",
+          "prompt": "Vous avez un entretien d'embauche. Qu'apprécient généralement les employeurs ?",
+          "options": [
+            "Que vous ne demandiez rien.",
+            "Que vous veniez sans préparation.",
+            "Que vous posiez vous-même quelques questions sur le travail."
+          ],
+          "explanation": "Les employeurs apprécient généralement que vous posiez des questions sur le travail ou les conditions de travail. Cela montre votre intérêt."
+        },
+        {
+          "id": "werk-en-inkomen-1-5",
+          "prompt": "Un employeur peut-il fixer des exigences sur votre néerlandais ?",
+          "options": [
+            "Oui, un employeur peut fixer des exigences de langue.",
+            "Non, c'est toujours de la discrimination.",
+            "Seulement si vous travaillez pour l'État."
+          ],
+          "explanation": "Un employeur peut fixer des exigences sur ce que vous savez faire, y compris vos compétences linguistiques et de communication. C'est pourquoi il est utile de bien apprendre le néerlandais."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Vos chances, votre diplôme et la formation",
+      "situation": "Yonas était électricien dans son pays. Il veut savoir si son diplôme a de la valeur aux Pays-Bas.",
+      "body": [
+        "Vos chances de trouver du travail dépendent de plusieurs choses : votre formation, votre expérience, quand vous pouvez travailler, votre motivation et votre niveau de néerlandais.",
+        "Vous avez un diplôme étranger ? Vous pouvez faire évaluer sa valeur aux Pays-Bas. C'est ce qu'on appelle l'évaluation des diplômes (diplomawaardering). Vous pouvez vous adresser pour cela au service Internationale Diplomawaardering (IDW).",
+        "Apprendre ne s'arrête pas après l'école. Un cours ou une formation complémentaire (bijscholing) augmente vos chances de trouver du travail.",
+        "Les personnes en parcours d'intégration (inburgering) peuvent se préparer au travail avec le Module marché du travail et participation (MAP) ou une formation. Mais vous devez aussi faire vous-même des efforts pour gagner un revenu."
+      ],
+      "remember": "Faites évaluer un diplôme étranger par l'IDW, et continuez à apprendre : la langue, la formation et l'expérience ensemble augmentent vos chances de travail.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-2-1",
+          "prompt": "Où faites-vous évaluer la valeur de votre diplôme étranger aux Pays-Bas ?",
+          "options": [
+            "Aux impôts.",
+            "Au service Internationale Diplomawaardering (IDW).",
+            "Chez le médecin généraliste."
+          ],
+          "explanation": "L'IDW regarde quelle valeur a un diplôme étranger aux Pays-Bas. Vous pouvez ainsi montrer ce que vous savez faire."
+        },
+        {
+          "id": "werk-en-inkomen-2-2",
+          "prompt": "Qu'est-ce qui influence vos chances de trouver du travail ?",
+          "options": [
+            "Seulement votre âge.",
+            "Seulement l'endroit où vous habitez.",
+            "Entre autres votre formation, votre expérience et votre néerlandais."
+          ],
+          "explanation": "La formation, l'expérience, la disponibilité, la motivation et votre néerlandais jouent tous un rôle."
+        },
+        {
+          "id": "werk-en-inkomen-2-3",
+          "prompt": "Pourquoi la formation complémentaire est-elle importante ?",
+          "options": [
+            "Elle augmente vos chances sur le marché du travail.",
+            "Elle est obligatoire pour tous les plus de 40 ans.",
+            "Elle vous donne toujours un salaire plus élevé."
+          ],
+          "explanation": "Avec une formation complémentaire, vous apprenez de nouvelles choses. Vos chances de travail augmentent ainsi."
+        },
+        {
+          "id": "werk-en-inkomen-2-4",
+          "prompt": "Avec quoi les personnes en intégration peuvent-elles se préparer au travail ?",
+          "options": [
+            "Avec un permis de conduire.",
+            "Avec le Module marché du travail et participation (MAP) ou une formation.",
+            "Avec une assurance maladie."
+          ],
+          "explanation": "Le MAP et la formation vous aident à vous préparer au travail aux Pays-Bas."
+        },
+        {
+          "id": "werk-en-inkomen-2-5",
+          "prompt": "Qui doit faire des efforts pour gagner un revenu ?",
+          "options": [
+            "Seulement la commune.",
+            "Seulement votre partenaire.",
+            "Vous-même."
+          ],
+          "explanation": "Aux Pays-Bas, on attend de vous que vous fassiez des efforts pour gagner un revenu. Il existe de l'aide, mais cela commence par vous."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Sans travail : l'UWV ou la commune",
+      "situation": "Karim a travaillé deux ans dans une usine. Son contrat se termine. Il ne sait pas où demander de l'aide.",
+      "body": [
+        "Les Pays-Bas ont un filet de sécurité (vangnet) pour les personnes qui ne trouvent pas de travail ou ne peuvent pas (pleinement) travailler. Il existe par exemple l'allocation chômage (WW), l'aide sociale (bijstand), une allocation d'incapacité de travail et des allocations (toeslagen).",
+        "Vous avez déjà travaillé et vous devenez chômeur ou incapable de travailler ? Contactez alors tout de suite l'UWV. Vous vous y inscrivez et vous demandez une allocation (uitkering).",
+        "Vous n'avez pas encore travaillé aux Pays-Bas ? Contactez alors tout de suite la commune (gemeente). Vous y demandez par exemple l'aide sociale (bijstand).",
+        "Avec une allocation, vous avez des droits et des devoirs. En principe, vous devez accepter un travail qu'on vous propose. Et vous devez signaler quand vos revenus changent, car cela peut influencer votre allocation. Vous pouvez aussi parler de formation avec la commune ou l'UWV."
+      ],
+      "remember": "Déjà travaillé : allez à l'UWV. Pas encore travaillé : allez à la commune. Faites-le tout de suite, et signalez toujours les changements de vos revenus.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-3-1",
+          "prompt": "Karim a travaillé deux ans et devient chômeur. Où va-t-il tout de suite ?",
+          "options": [
+            "À l'UWV.",
+            "À la Chambre de commerce.",
+            "Chez le médecin généraliste."
+          ],
+          "explanation": "Celui qui a travaillé et devient chômeur s'inscrit tout de suite à l'UWV et y demande une allocation."
+        },
+        {
+          "id": "werk-en-inkomen-3-2",
+          "prompt": "Lina n'a jamais travaillé aux Pays-Bas et n'a pas de revenus. Où demande-t-elle de l'aide ?",
+          "options": [
+            "À l'UWV.",
+            "À la commune.",
+            "Chez l'employeur de sa voisine."
+          ],
+          "explanation": "Sans passé professionnel, vous allez à la commune. Vous pouvez y demander par exemple l'aide sociale (bijstand)."
+        },
+        {
+          "id": "werk-en-inkomen-3-3",
+          "prompt": "Vous avez une allocation et on vous propose un travail. Que s'applique en principe ?",
+          "options": [
+            "Vous pouvez toujours refuser.",
+            "Vous devez accepter le travail.",
+            "Vous devez d'abord arrêter votre allocation."
+          ],
+          "explanation": "Avec une allocation, vous avez aussi des devoirs. L'un d'eux est d'accepter en principe le travail proposé."
+        },
+        {
+          "id": "werk-en-inkomen-3-4",
+          "prompt": "Vous recevez l'aide sociale et vous commencez à travailler quelques heures par semaine. Que faites-vous ?",
+          "options": [
+            "Rien, quelques heures ne comptent pas.",
+            "Vous le signalez, car vos revenus changent.",
+            "Vous attendez la fin de l'année."
+          ],
+          "explanation": "Un changement de revenus peut influencer votre allocation. C'est pourquoi vous le signalez toujours à temps."
+        },
+        {
+          "id": "werk-en-inkomen-3-5",
+          "prompt": "Qu'est-ce que l'aide sociale (bijstand) ?",
+          "options": [
+            "Un filet de sécurité pour les personnes sans revenus malgré leurs efforts.",
+            "Un salaire en plus pour tout le monde.",
+            "Une assurance que vous souscrivez vous-même."
+          ],
+          "explanation": "L'aide sociale est un filet de sécurité (temporaire) de la commune pour ceux qui n'ont pas de revenus malgré leurs efforts."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Votre contrat de travail",
+      "situation": "Ahmed a trouvé un emploi dans un entrepôt. On lui donne un contrat à signer.",
+      "body": [
+        "Un contrat de travail (arbeidsovereenkomst) fixe les droits et devoirs de vous et de votre employeur. Par exemple vos horaires, votre salaire, les congés et ce qui se passe quand vous êtes malade.",
+        "Dans beaucoup de secteurs, il existe une convention collective (cao). Elle contient des accords pour tous les salariés du secteur. En plus, vous pouvez négocier vos propres conditions avec votre employeur.",
+        "Il existe différents types de contrats : un contrat à durée indéterminée, un contrat temporaire et un contrat par une agence d'intérim. Travailler à temps partiel (deeltijd), c'est-à-dire moins d'heures qu'une semaine complète, est très courant aux Pays-Bas.",
+        "Votre employeur peut évaluer votre travail. Il y a souvent pour cela un entretien d'évaluation (beoordelingsgesprek). Vous pouvez vous y préparer."
+      ],
+      "remember": "Lisez votre contrat avant de signer : il contient vos droits et devoirs. Vérifiez aussi s'il existe une cao dans votre secteur.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-4-1",
+          "prompt": "Que contient un contrat de travail ?",
+          "options": [
+            "Les droits et devoirs du salarié et de l'employeur.",
+            "Seulement l'adresse de l'entreprise.",
+            "Vos données médicales."
+          ],
+          "explanation": "Votre contrat décrit les droits et devoirs de vous et de votre employeur, comme les horaires, le salaire et les congés."
+        },
+        {
+          "id": "werk-en-inkomen-4-2",
+          "prompt": "Qu'est-ce qu'une cao ?",
+          "options": [
+            "Une amende de l'employeur.",
+            "Des accords sur les conditions de travail pour tous les salariés d'un secteur.",
+            "Un cours pour les nouveaux salariés."
+          ],
+          "explanation": "Une convention collective (cao) contient des accords pour tous les salariés d'un secteur, par exemple sur le salaire et les congés."
+        },
+        {
+          "id": "werk-en-inkomen-4-3",
+          "prompt": "Il existe une cao dans votre secteur. Pouvez-vous quand même négocier avec votre employeur ?",
+          "options": [
+            "Non, c'est interdit.",
+            "Seulement avec un contrat à durée indéterminée.",
+            "Oui, vous pouvez."
+          ],
+          "explanation": "En plus de la cao, vous avez le droit de négocier vos conditions de travail avec votre employeur."
+        },
+        {
+          "id": "werk-en-inkomen-4-4",
+          "prompt": "Quel type de contrat existe aux Pays-Bas ?",
+          "options": [
+            "Seulement des contrats à durée indéterminée.",
+            "À durée indéterminée, temporaire et par une agence d'intérim.",
+            "Seulement des contrats d'un an."
+          ],
+          "explanation": "Vous pouvez avoir un contrat à durée indéterminée, un contrat temporaire ou un contrat par une agence d'intérim."
+        },
+        {
+          "id": "werk-en-inkomen-4-5",
+          "prompt": "Qu'est-ce qui est très courant aux Pays-Bas ?",
+          "options": [
+            "Travailler à temps partiel.",
+            "Travailler sans contrat.",
+            "Travailler sept jours par semaine."
+          ],
+          "explanation": "Beaucoup de gens aux Pays-Bas travaillent à temps partiel : moins d'heures qu'une semaine de travail complète."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Participer au travail et votre fiche de paie",
+      "situation": "Fatma travaille dans une grande entreprise. Une collègue lui demande si elle veut adhérer au syndicat.",
+      "body": [
+        "Les salariés peuvent participer aux décisions dans leur entreprise. Un conseil d'entreprise (ondernemingsraad, OR) parle avec la direction au nom des salariés. Dans les écoles, on parle de conseil de participation (medezeggenschapsraad). Une association du personnel est aussi une forme de participation.",
+        "Un syndicat (vakbond) défend les droits et les intérêts des salariés. Les syndicats concluent aussi les conventions collectives (cao) avec les employeurs.",
+        "Votre employeur retient des impôts et des cotisations (premies) sur votre salaire et les verse à l'État. C'est pourquoi la somme que vous recevez est plus basse que celle de votre contrat."
+      ],
+      "remember": "Par le conseil d'entreprise et le syndicat, les salariés ont de l'influence. Les impôts et les cotisations sont retenus sur votre salaire avant que vous le receviez.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-5-1",
+          "prompt": "Que fait un conseil d'entreprise (OR) ?",
+          "options": [
+            "Il paie les salaires.",
+            "Il parle avec la direction au nom des salariés.",
+            "Il cherche de nouveaux clients."
+          ],
+          "explanation": "Le conseil d'entreprise représente les salariés et parle avec la direction de l'entreprise."
+        },
+        {
+          "id": "werk-en-inkomen-5-2",
+          "prompt": "Que fait un syndicat (vakbond) ?",
+          "options": [
+            "Il défend les droits et les intérêts des salariés.",
+            "Il délivre les permis de conduire.",
+            "Il perçoit les impôts communaux."
+          ],
+          "explanation": "Un syndicat défend les salariés et conclut des conventions collectives avec les employeurs."
+        },
+        {
+          "id": "werk-en-inkomen-5-3",
+          "prompt": "Qui conclut ensemble une convention collective (cao) ?",
+          "options": [
+            "La commune et la police.",
+            "Les syndicats et les employeurs.",
+            "Le médecin généraliste et la pharmacie."
+          ],
+          "explanation": "Les syndicats négocient une cao avec les employeurs."
+        },
+        {
+          "id": "werk-en-inkomen-5-4",
+          "prompt": "Pourquoi recevez-vous sur votre compte moins que le salaire de votre contrat ?",
+          "options": [
+            "Parce que votre employeur retient des impôts et des cotisations.",
+            "Parce que la banque garde de l'argent.",
+            "Parce que le syndicat reçoit une part."
+          ],
+          "explanation": "Votre employeur retient des impôts et des cotisations sur votre salaire et les reverse. Le reste vous est versé."
+        },
+        {
+          "id": "werk-en-inkomen-5-5",
+          "prompt": "Comment s'appelle le conseil qui participe aux décisions dans une école au nom du personnel et des parents ?",
+          "options": [
+            "Le conseil municipal.",
+            "La Chambre des représentants.",
+            "Le conseil de participation (medezeggenschapsraad)."
+          ],
+          "explanation": "Dans les écoles, le conseil qui participe aux décisions est le conseil de participation. Dans les entreprises, c'est le conseil d'entreprise."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "La discrimination au travail",
+      "situation": "Hamid postule souvent mais n'est jamais invité. Un collègue fait des blagues sur ses origines.",
+      "body": [
+        "La discrimination (discriminatie) sur le marché du travail et au travail est interdite par la loi aux Pays-Bas. Cela vaut pour les employeurs et pour les collègues.",
+        "Vous pensez être discriminé ? Vous pouvez alors demander de l'aide. Au travail, vous pouvez vous adresser à une personne de confiance (vertrouwenspersoon). Vous pouvez aussi aller au syndicat, ou à une organisation qui agit pour l'égalité des droits, comme un service de lutte contre la discrimination (antidiscriminatievoorziening) ou l'Institut néerlandais des droits de l'homme (College voor de Rechten van de Mens)."
+      ],
+      "remember": "La discrimination au travail est interdite, aussi de la part des collègues. Vous n'êtes pas seul : une personne de confiance, le syndicat et les services de lutte contre la discrimination peuvent vous aider.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-6-1",
+          "prompt": "La discrimination au travail est-elle interdite ?",
+          "options": [
+            "Non, seulement dans le secteur public.",
+            "Oui, par les employeurs et par les collègues.",
+            "Seulement si c'est écrit."
+          ],
+          "explanation": "La discrimination au travail est interdite par la loi, aussi bien de la part de l'employeur que des collègues."
+        },
+        {
+          "id": "werk-en-inkomen-6-2",
+          "prompt": "À qui pouvez-vous vous adresser au travail si vous pensez être discriminé ?",
+          "options": [
+            "À une personne de confiance (vertrouwenspersoon).",
+            "Aux impôts.",
+            "À la société de logement."
+          ],
+          "explanation": "Beaucoup d'organisations ont une personne de confiance. Vous pouvez lui parler de discrimination en toute confidentialité."
+        },
+        {
+          "id": "werk-en-inkomen-6-3",
+          "prompt": "Quelle organisation agit pour l'égalité des droits ?",
+          "options": [
+            "La Chambre de commerce.",
+            "L'UWV.",
+            "L'Institut néerlandais des droits de l'homme."
+          ],
+          "explanation": "L'Institut néerlandais des droits de l'homme et les services de lutte contre la discrimination agissent pour l'égalité de traitement."
+        },
+        {
+          "id": "werk-en-inkomen-6-4",
+          "prompt": "Un collègue fait sans cesse des blagues blessantes sur vos origines. Qu'est-ce qui est vrai ?",
+          "options": [
+            "Vous devez l'accepter, ce n'est qu'une blague.",
+            "Vous pouvez demander de l'aide, car la discrimination par des collègues est aussi interdite.",
+            "Seul votre employeur peut vous discriminer."
+          ],
+          "explanation": "La discrimination par des collègues est aussi interdite. Vous pouvez demander de l'aide à une personne de confiance ou au syndicat."
+        },
+        {
+          "id": "werk-en-inkomen-6-5",
+          "prompt": "Le syndicat peut-il vous aider en cas de discrimination au travail ?",
+          "options": [
+            "Oui, le syndicat défend les droits des salariés.",
+            "Non, le syndicat ne s'occupe que du salaire.",
+            "Seulement si vous êtes membre depuis dix ans."
+          ],
+          "explanation": "Le syndicat défend les droits des salariés, aussi en cas de discrimination."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Créer votre propre entreprise",
+      "situation": "Ali veut ouvrir son propre salon de coiffure. Il touche actuellement l'aide sociale (bijstand).",
+      "body": [
+        "Vous voulez créer votre propre entreprise ? Vous devez alors vous inscrire à la Chambre de commerce (KVK). C'est obligatoire. La KVK peut aussi vous aider à démarrer votre entreprise.",
+        "Vous touchez une allocation (uitkering) ? Quand vous vous inscrivez à la KVK, votre droit à l'allocation prend en principe fin. Parlez-en donc d'abord avec la commune ou avec celui qui vous verse l'allocation.",
+        "En tant qu'entrepreneur, vous organisez beaucoup de choses vous-même. Vous n'avez pas d'employeur qui organise pour vous une retraite et des assurances. Vous pouvez souscrire vous-même une retraite complémentaire et une assurance incapacité de travail."
+      ],
+      "remember": "Votre propre entreprise : l'inscription à la KVK est obligatoire. Avec une allocation, parlez d'abord avec la commune ou l'UWV.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-7-1",
+          "prompt": "Où devez-vous vous inscrire quand vous créez votre propre entreprise ?",
+          "options": [
+            "À la Chambre de commerce (KVK).",
+            "Chez le médecin généraliste.",
+            "À la société de logement."
+          ],
+          "explanation": "L'inscription à la KVK est obligatoire quand vous créez une entreprise."
+        },
+        {
+          "id": "werk-en-inkomen-7-2",
+          "prompt": "Ali touche une allocation et veut créer une entreprise. Que fait-il d'abord ?",
+          "options": [
+            "Il s'inscrit tout de suite et ne dit rien.",
+            "Il parle avec la commune ou celui qui lui verse l'allocation.",
+            "Il demande à ses voisins."
+          ],
+          "explanation": "Quand vous vous inscrivez à la KVK, le droit à l'allocation prend en principe fin. C'est pourquoi il est sage d'en parler d'abord."
+        },
+        {
+          "id": "werk-en-inkomen-7-3",
+          "prompt": "Qui organise la retraite d'un entrepreneur indépendant ?",
+          "options": [
+            "L'employeur.",
+            "Le syndicat.",
+            "L'entrepreneur lui-même."
+          ],
+          "explanation": "Un entrepreneur n'a pas d'employeur. La retraite complémentaire et l'assurance incapacité de travail, vous les organisez vous-même."
+        },
+        {
+          "id": "werk-en-inkomen-7-4",
+          "prompt": "Où pouvez-vous obtenir de l'aide pour créer une entreprise ?",
+          "options": [
+            "À la KVK.",
+            "À la police.",
+            "À la pharmacie."
+          ],
+          "explanation": "La Chambre de commerce aide les entrepreneurs qui veulent créer une entreprise."
+        },
+        {
+          "id": "werk-en-inkomen-7-5",
+          "prompt": "Qu'arrive-t-il en principe à votre allocation quand vous vous inscrivez à la KVK ?",
+          "options": [
+            "Elle augmente.",
+            "Votre droit à l'allocation prend fin.",
+            "Rien ne change."
+          ],
+          "explanation": "Quand vous devenez entrepreneur, votre droit à l'allocation prend en principe fin. Parlez-en donc avant."
+        }
+      ]
+    }
+  ]
+}
