@@ -19,16 +19,16 @@ export type Locale = (typeof LOCALES)[number];
  * HelpTheme), and are merged into the text fields when the bundle is written. Dari (fa-af: Afghan Persian) was the first,
  * then Arabic (ar), Tigrinya (ti) and Turkish (tr).
  */
-export const HELP_LANGS = ["fa-af", "ar", "ti", "tr", "kmr", "ckb"] as const;
+export const HELP_LANGS = ["fa-af", "ar", "ti", "tr", "kmr", "ckb", "fa"] as const;
 export type HelpLang = (typeof HELP_LANGS)[number];
 
 /** One string per language; Dutch is required. */
 const str = z.string().min(1);
 const strs = z.array(z.string().min(1)).min(1);
-export const Text = z.object({ nl: str, en: str.optional(), "fa-af": str.optional(), ar: str.optional(), ti: str.optional(), tr: str.optional(), kmr: str.optional(), ckb: str.optional() });
+export const Text = z.object({ nl: str, en: str.optional(), "fa-af": str.optional(), ar: str.optional(), ti: str.optional(), tr: str.optional(), kmr: str.optional(), ckb: str.optional(), fa: str.optional() });
 export type Text = z.infer<typeof Text>;
 /** A list of strings per language (paragraphs, answer options). */
-export const TextList = z.object({ nl: strs, en: strs.optional(), "fa-af": strs.optional(), ar: strs.optional(), ti: strs.optional(), tr: strs.optional(), kmr: strs.optional(), ckb: strs.optional() });
+export const TextList = z.object({ nl: strs, en: strs.optional(), "fa-af": strs.optional(), ar: strs.optional(), ti: strs.optional(), tr: strs.optional(), kmr: strs.optional(), ckb: strs.optional(), fa: strs.optional() });
 export type TextList = z.infer<typeof TextList>;
 
 /** An eindterm code: theme.action (1.1) or theme.action.knowledge (1.1.2). */

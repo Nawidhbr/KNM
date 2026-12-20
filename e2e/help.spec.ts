@@ -403,3 +403,30 @@ test("Kurdish: Kurmanji and Sorani help on the Dutch pages, and pages of their o
   expect(sitemap).toContain("/ckb/topics/toeslagen/");
   expect(sitemap).not.toContain("/kmr/organisations/privacy/");
 });
+
+test("Farsi: help on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
+  await page.goto("/nl/study/wonen/1/");
+  await page.locator('.help-btn[data-help-switch="fa"]').click();
+  const fold = page.locator('.primer-body details.help-tr[data-help-lang="fa"]').first();
+  await expect(fold).toBeVisible();
+  await fold.locator("summary").click();
+  await expect(fold.locator(".help-text")).toHaveAttribute("lang", "fa");
+  await expect(fold.locator(".help-text")).toHaveAttribute("dir", "rtl");
+  await expect(fold.locator(".help-text")).toContainText("اجازۀ اقامت");
+
+  await page.goto("/fa/study/wonen/1/");
+  await expect(page.locator("html")).toHaveAttribute("lang", "fa");
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect(page.locator("h1")).toContainText("اولین خانۀ شما");
+  await expect(page.locator('.help-btn[data-help-switch="nl"]')).toBeVisible();
+  await page.goto("/fa/wegwijs/bank-en-telefoon/3/");
+  await expect(page.locator(".ww-dialogue")).toContainText("Ellen, mag ik je iets vragen?");
+  await expect(page.locator(".ww-dialogue")).toContainText("می‌توانم چیزی بپرسم");
+  await page.goto("/fa/glossary/");
+  await expect(page.locator("#toeslag dd")).toContainText("کمک مالی اضافی");
+  await page.goto("/fa/topics/toeslagen/");
+  await expect(page.locator("h1")).toContainText("کمک‌های مالی اضافی");
+  const sitemap = await (await request.get("/sitemap-0.xml")).text();
+  expect(sitemap).toContain("/fa/topics/toeslagen/");
+  expect(sitemap).not.toContain("/fa/organisations/privacy/");
+});

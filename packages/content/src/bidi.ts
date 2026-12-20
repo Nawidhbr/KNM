@@ -6,7 +6,7 @@
  * right-to-left language (apps/web/src/i18n). Placeholders such as {email} are left alone.
  */
 /** The languages written right to left among the translations. */
-export const RTL_LANGS = ["fa-af", "ar", "ckb"];
+export const RTL_LANGS = ["fa-af", "ar", "ckb", "fa"];
 
 export const LATIN_RUN = /[A-Za-z0-9À-ɏ](?:[A-Za-z0-9À-ɏ .,:'’/&+-]*[A-Za-z0-9À-ɏ!?])?/g;
 

@@ -29,6 +29,7 @@ const TI_NOTE = "ፈተና KNM ብሆላንድኛ እዩ፡ ስለዚ ነቲ ሆ
 const TR_NOTE = "KNM sınavı Felemenkçedir; bu yüzden Felemenkçe metni okuyun ve çeviriyi yalnızca anlamak için kullanın.";
 const KMR_NOTE = "Îmtîhana KNM bi holendî ye; ji ber vê yekê nivîsa holendî bixwînin û wergerê tenê ji bo têgihiştinê bi kar bînin.";
 const CKB_NOTE = "تاقیکردنەوەی KNM بە هۆڵەندییە، بۆیە دەقە هۆڵەندییەکە بخوێننەوە و وەرگێڕانەکە تەنها بۆ تێگەیشتن بەکاربهێنن.";
+const FA_NOTE = "امتحان KNM به زبان هلندی است، پس متن هلندی را بخوانید و از ترجمه فقط برای فهمیدن استفاده کنید.";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -68,6 +69,12 @@ export const HELP: Record<string, Help[]> = {
       note: `وەرگێڕانی یارمەتیدەر بە سۆرانی: لە ژێر هەر بەشێکدا کلیک لە «کوردی (سۆرانی)» بکەن. ئەم وەرگێڕانە هێشتا نەپشکنراوە. ${CKB_NOTE}`,
       noteChecked: `وەرگێڕانی یارمەتیدەر بە سۆرانی، لەلایەن {by}ەوە پشکنرا. ${CKB_NOTE}`,
       noteLang: "ckb", noteDir: "rtl",
+    },
+    {
+      code: "fa", lang: "fa", dir: "rtl", name: "فارسی", label: "Farsi",
+      note: `ترجمهٔ کمکی به فارسی: زیر هر بخش، روی «فارسی» بزنید. این ترجمه هنوز بررسی نشده است. ${FA_NOTE}`,
+      noteChecked: `ترجمهٔ کمکی به فارسی، بررسی‌شده توسط {by}. ${FA_NOTE}`,
+      noteLang: "fa", noteDir: "rtl",
     },
   ],
   kmr: [
@@ -116,6 +123,14 @@ export const HELP: Record<string, Help[]> = {
       note: "متن اصلی هالندی: زیر هر بخش، روی «Nederlands» بزنید. امتحان KNM به زبان هالندی است، پس واژه_های هالندی را هم یاد بگیرید.".replace(/_/g, "‌"),
       noteChecked: "",
       noteLang: "fa-AF", noteDir: "rtl",
+    },
+  ],
+  fa: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "هلندی",
+      note: "متن اصلی هلندی: زیر هر بخش، روی «Nederlands» بزنید. امتحان KNM به زبان هلندی است، پس واژه‌های هلندی را هم یاد بگیرید.",
+      noteChecked: "",
+      noteLang: "fa", noteDir: "rtl",
     },
   ],
 };

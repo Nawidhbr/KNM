@@ -2,7 +2,7 @@
 /**
  * The QR code and A4 poster of a location with a licence (api/_licences.js).
  *
- *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr,ti,kmr,ckb]
+ *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr,ti,kmr,ckb,fa]
  *
  * ACCESS_SECRET must be the one in Vercel (Production), or the code will not be accepted. Writes to
  * out/licences/<id>/: link.txt (the address the QR code opens), qr.svg and qr.png (for a slide or a flyer),
@@ -26,7 +26,7 @@ const opt = (name, fallback) => {
 const id = args.find((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 const site = opt("site", process.env.SITE_URL || "https://www.nederlands.app").replace(/\/+$/, "");
 // The poster's languages: Dutch first and largest, then the others in columns (two rows when there are more than four).
-const langs = opt("langs", "nl,en,fa-af,ar,tr,ti,kmr,ckb").split(",").map((s) => s.trim()).filter(Boolean);
+const langs = opt("langs", "nl,en,fa-af,ar,tr,ti,kmr,ckb,fa").split(",").map((s) => s.trim()).filter(Boolean);
 
 const fail = (msg) => {
   console.error(msg);
@@ -48,7 +48,7 @@ mkdirSync(out, { recursive: true });
 
 const dict = Object.fromEntries(langs.map((c) => [c, JSON.parse(readFileSync(join(root, "apps/web/src/i18n", `${c}.json`), "utf8"))]));
 for (const c of langs) if (!dict[c].poster) fail(`apps/web/src/i18n/${c}.json has no "poster" texts.`);
-const RTL = new Set(["ar", "fa-af", "ckb"]);
+const RTL = new Set(["ar", "fa-af", "ckb", "fa"]);
 const LANG = { "fa-af": "fa-AF" };
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fill = (s) => esc(s).replaceAll("{name}", `<b>${esc(entry.name)}</b>`);
