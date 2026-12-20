@@ -19,7 +19,7 @@ export type Locale = (typeof LOCALES)[number];
  * HelpTheme), and are merged into the text fields when the bundle is written. Dari (fa-af: Afghan Persian) was the first,
  * then Arabic (ar), Tigrinya (ti) and Turkish (tr).
  */
-export const HELP_LANGS = ["fa-af", "ar", "ti", "tr", "kmr", "ckb", "fa"] as const;
+export const HELP_LANGS = ["fa-af", "ar", "ti", "tr", "kmr", "ckb", "fa", "so"] as const;
 export type HelpLang = (typeof HELP_LANGS)[number];
 
 /** One string per language; Dutch is required. */

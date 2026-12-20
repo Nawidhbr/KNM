@@ -1,0 +1,322 @@
+{
+  "unit": "gezondheid",
+  "title": "Caafimaad",
+  "lead": "Wicitaanka dhakhtarka qoyska, sheegidda waxa kaa xun, ka qaadashada daawada farmashiyaha iyo wicitaanka 112.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Wicitaanka dhakhtarka qoyska",
+      "goal": "Waxaad wici kartaa dhakhtarka qoyska, sheegi kartaa inaad jiran tahay oo ballan qabsan kartaa.",
+      "speakers": [
+        "Kaaliyaha",
+        "Karim"
+      ],
+      "words": [
+        "dhakhtarka qoyska",
+        "kaaliyaha (dhakhtarka)",
+        "taariikhda dhalashada",
+        "cabashada, astaanta",
+        "qandhada",
+        "qufac",
+        "jiran",
+        "saddexda iyo badh"
+      ],
+      "dialogue": [
+        "Xafiiska dhakhtarka qoyska De Linde, subax wanaagsan. Sideen kuu caawin karaa?",
+        "Subax wanaagsan. Waxaan jeclaan lahaa inaan ballan qabsado. Waan jiranahay.",
+        "Magacaa iyo taariikhda dhalashadaada?",
+        "Karim Haddad. Laba iyo toban May 1987.",
+        "Maxaa kaa xun?",
+        "Shan maalmood ayaan qandho qabaa oo aad ayaan u qufacayaa.",
+        "Ma imaan kartaa galabta saddexda iyo badh?",
+        "Haa, waan imaan karaa. Mahadsanid."
+      ],
+      "phrases": [
+        "Waxaan jeclaan lahaa inaan ballan qabsado.",
+        "Waan jiranahay.",
+        "Qandho ayaan qabaa.",
+        "Maanta ma imaan karaa?"
+      ],
+      "tip": "Dhakhtarka qoyska subaxdii u wac: inta badan isla maalintaas ayaad imaan kartaa. Kaaliyuhu wuxuu ku weydiiyaa astaamahaaga si uu u ogaado inta aad degdeg u tahay. Ma degdeg baa oo xafiisku ma xiran yahay? Markaas wac huisartsenpost.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-1-1",
+          "prompt": "Kaaliyaha ayaa weydiiyay: 'Waarmee kan ik u helpen?' (Sideen kuu caawin karaa?) Maxaad tiraahdaa?",
+          "options": [
+            "Ik wil graag een afspraak maken. (Waxaan jeclaan lahaa inaan ballan qabsado.)",
+            "Ik woon in Leeuwarden. (Waxaan ku noolahay Leeuwarden.)",
+            "Ik heb een fiets. (Baaskiil ayaan haystaa.)"
+          ],
+          "explanation": "Waxaad u wacaysaa ballan, sidaas darteed isla markiiba sheeg."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-2",
+          "prompt": "Kaaliyuhu wuxuu weydiinayaa taariikhda dhalashadaada. Maxaad tiraahdaa?",
+          "options": [
+            "Twaalf mei 1987. (12 May 1987.)",
+            "Karim Haddad. (magacaaga)",
+            "Vanmiddag om half vier. (Galabta 15.30.)"
+          ],
+          "explanation": "Taariikhda dhalashadaadu waa maalinta aad dhalatay. Magacaaga iyo taariikhda dhalashadaada xafiisku wuxuu ku helaa diiwaankaaga."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-3",
+          "prompt": "Waa saacaddee 'half vier'?",
+          "options": [
+            "15.30 (saddexda iyo badh)",
+            "16.30 (afarta iyo badh)",
+            "14.30 (labada iyo badh)"
+          ],
+          "explanation": "'Half vier' waa nus saac ka hor afarta: 15.30. Taxaddar: luqado kale waxay dhahaan 'saddexda iyo badh'."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-4",
+          "prompt": "Maxuu kaaliyuhu u weydiinayaa astaamahaaga?",
+          "options": [
+            "Si uu u ogaado inta aad degdeg u tahay.",
+            "Sababtoo ah wuu xiisaynayaa.",
+            "Si uu biil kuugu soo diro."
+          ],
+          "explanation": "Kaaliyaha waxaa loo tababaray inuu qiimeeyo inta ay degdeg tahay. Waxa aad u sheegto waa sir."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Dhakhtarka qoyska agtiisa",
+      "goal": "Waxaad sheegi kartaa astaamahaaga, laga bilaabo goorma, oo weydiin kartaa waxa aad samayso.",
+      "speakers": [
+        "Dhakhtarka qoyska",
+        "Karim"
+      ],
+      "words": [
+        "xanuunka",
+        "cunaha",
+        "madaxa",
+        "calooshu",
+        "neefsasho",
+        "culus (serious)",
+        "daawada",
+        "bogsasho"
+      ],
+      "dialogue": [
+        "Galab wanaagsan, Mudane Haddad. Maxaan kuu qabtaa?",
+        "Qandho ayaan qabaa oo waan qufacayaa. Cunahayguna wuu i xanuunayaa.",
+        "Laga bilaabo goorma?",
+        "Laga bilaabo Jimcaha. Sidoo kale si xun ayaan u seexdaa.",
+        "Sambabadaada ayaan dhageysanayaa. Si qoto dheer u neefso.",
+        "Ma culus yahay?",
+        "Maya, waa fayras. Si fiican u naso oo biyo badan cab.",
+        "Ma waa inaan daawo qaato?",
+        "Paracetamol waa la oggol yahay. Haddii toddobaad kadib aadan ka bogsan, mar kale wac."
+      ],
+      "phrases": [
+        "… ayaa i xanuunaya.",
+        "Madax-xanuun ayaan qabaa.",
+        "Tan waxaan qabay laga bilaabo …",
+        "Ma waa inaan daawo qaato?",
+        "Maxaan sameeyaa haddii aanan ka bogsan?"
+      ],
+      "tip": "Dhakhtarka qoysku inta badan wuxuu weydiiyaa: laga bilaabo goorma, intee le'eg, oo maxaad isku dayday? Astaamahaaga horay u qor. Qof waad wadan kartaa ballanta, turjubaanna waad codsan kartaa. Waxa aad sheegto waa sir.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-2-1",
+          "prompt": "Cunahaagu wuu ku xanuunayaa. Maxaad tiraahdaa?",
+          "options": [
+            "Mijn keel doet pijn. (Cunahaygu wuu i xanuunayaa.)",
+            "Mijn keel is ziek. (Cunahaygu waa jiran yahay.)",
+            "Ik heb een keel. (Cune ayaan leeyahay.)"
+          ],
+          "explanation": "Nederlandis waxaad tiraahdaa: 'Mijn … doet pijn.' Tusaale ahaan: 'Mijn keel doet pijn.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-2",
+          "prompt": "Dhakhtarku wuxuu weydiiyay: 'Sinds wanneer heeft u dat?' (Laga bilaabo goorma?) Waa maxay jawaab fiican?",
+          "options": [
+            "Sinds vrijdag. (Laga bilaabo Jimcaha.)",
+            "Tot vrijdag. (Ilaa Jimcaha.)",
+            "Om vrijdag. (eray khaldan)"
+          ],
+          "explanation": "'Sinds wanneer?' waxaad ugu jawaabtaa 'sinds': 'Sinds vrijdag.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-3",
+          "prompt": "Dhakhtarku wuxuu yiri: 'Rust goed uit.' Maxaad samaynaysaa?",
+          "options": [
+            "Seexo badan oo ha si adag u shaqayn.",
+            "Isboorti badan samee.",
+            "Si dhakhso ah shaqada u tag."
+          ],
+          "explanation": "Uitrusten macnaheedu waa: naso, seexo, ha qaban shaqo culus."
+        },
+        {
+          "id": "wegwijs-gezondheid-2-4",
+          "prompt": "Dhakhtarku wuxuu yiri: 'Wordt het na een week niet beter, bel dan opnieuw.' Maxay ka dhigan tahay?",
+          "options": [
+            "Haddii toddobaad kadib aad weli jiran tahay, mar kale ayaad wacaysaa.",
+            "Maalin kasta waa inaad wacdaa.",
+            "Mar dambe ma wici kartid."
+          ],
+          "explanation": "Opnieuw bellen waa mar kale wicid. Taas waxaad samaysaa haddii toddobaad kadib aadan ka bogsan."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Farmashiyaha",
+      "goal": "Waxaad qaadan kartaa daawo oo weydiin kartaa sida loo isticmaalo.",
+      "speakers": [
+        "Kaaliyaha farmashiyaha",
+        "Aamina"
+      ],
+      "words": [
+        "farmashiyaha",
+        "warqadda dhakhtarka (recept)",
+        "kiniinka",
+        "qaadasho (daawo)",
+        "maalintii",
+        "cuntada kadib",
+        "warqadda tilmaamaha",
+        "caymiska caafimaadka"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Daawo ma u timid inaad qaadato?",
+        "Haa, dhakhtarka qoyska ayaa soo diray warqad. Waxaan ahay Aamina Yusuf.",
+        "Taariikhda dhalashadaadu?",
+        "Saddex March 1995.",
+        "Kiniinkaagu waa kuwan. Maalintii saddex jeer qaado hal kiniin, cuntada kadib.",
+        "Maalintii saddex jeer. Ma caano ku qaadan karaa?",
+        "Biyo ayaa ka fiican. Oo ha la qaadan khamri.",
+        "Ma waa inaan lacag bixiyo?",
+        "Maya, tan waxaa bixinaya caymiskaaga caafimaad."
+      ],
+      "phrases": [
+        "Waxaan u imid inaan daawadayda qaato.",
+        "Imisa jeer ayaan qaataa tan?",
+        "Ma la isticmaali karaa tan iyo …?",
+        "Mar kale ma sharxi kartaa?"
+      ],
+      "tip": "Daawada warqadda leh waxaad ka qaadataa farmashiyaha. Xanuun-baabi'iye sida paracetamol waxaad sidoo kale ka iibsan kartaa drogist ama suuqa weyn. Akhri warqadda tilmaamaha (bijsluiter): waxay sheegaysaa sida daawada loo isticmaalo. Shaki ma ku jiraa? Weydii farmashiyaha.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-3-1",
+          "prompt": "'Neem drie keer per dag één tablet.' Imisa kiniin ayaad maalintii qaadataa?",
+          "options": [
+            "Drie (saddex)",
+            "Eén (hal)",
+            "Zes (lix)"
+          ],
+          "explanation": "Hal kiniin saddex jeer maalintii waa saddex kiniin maalintii."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-2",
+          "prompt": "Waa maxay 'bijsluiter'?",
+          "options": [
+            "Warqad daawada la socota oo sharxaysa.",
+            "Biil farmashiyaha ka yimid.",
+            "Ballan dhakhtarka qoyska."
+          ],
+          "explanation": "Warqadda tilmaamaha ayaa sheegta sida daawada loo isticmaalo iyo waxa laga taxaddaro."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-3",
+          "prompt": "Ma garanaysid imisa jeer aad daawada qaadato. Maxaad weydiisaa?",
+          "options": [
+            "Hoe vaak moet ik dit innemen? (Imisa jeer ayaan qaataa tan?)",
+            "Hoe heet dit medicijn? (Maxaa daawadan loogu yeeraa?)",
+            "Waar is de apotheek? (Xaggee ku yaal farmashiyuhu?)"
+          ],
+          "explanation": "'Hoe vaak' waxay weydiinaysaa imisa jeer."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-4",
+          "prompt": "Maxay ka dhigan tahay 'na het eten'?",
+          "options": [
+            "Marka aad dhammayso cuntada.",
+            "Ka hor inta aadan wax cunin.",
+            "Cuntada beddelkeeda."
+          ],
+          "explanation": "Na waa kadib. Voor waa ka hor."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Wicitaanka 112",
+      "goal": "Waad ogtahay goorta aad wacayso 112 oo waxaad sheegi kartaa waxa dhacay iyo meesha aad joogto.",
+      "speakers": [
+        "Shaqaalaha gurmadka",
+        "Cumar"
+      ],
+      "words": [
+        "xaaladda degdegga ah",
+        "ambalaaska",
+        "booliska",
+        "dab-damiska",
+        "cinwaanka",
+        "dhicid",
+        "neefsasho",
+        "taleefanka dhigid"
+      ],
+      "dialogue": [
+        "112, adeegga gurmadkee ayaad u baahan tahay?",
+        "Ambalaas! Deriskayga ayaa dhacay. Ma dhaqdhaqaaqayo.",
+        "Waa maxay cinwaanku?",
+        "Stationsstraat 12, Assen.",
+        "Weli ma neefsanayaa?",
+        "Haa, wuu neefsanayaa, laakiin ma hadlayo.",
+        "Ambalaasku waa soo socdaa. Agtiisa joog oo ha dhigin taleefanka.",
+        "Fiican. Agtiisa ayaan joogayaa."
+      ],
+      "phrases": [
+        "Waxaan u baahanahay ambalaas.",
+        "Cinwaanku waa …",
+        "Dab ayaa jira.",
+        "Nederlandis yar ayaan ku hadlaa. Ingiriis ma ku hadashaa?"
+      ],
+      "tip": "Wac 112 oo keliya marka nolosha qof khatar ku jirto, dab, ama dembi hadda dhacaya. Ma u baahan tahay booliska laakiin degdeg ma aha? Wac 0900-8844. Marka aad wacayso 112, marka hore sheeg meesha aad joogto; haddii aadan aqoon cinwaankaaga, raadi.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-4-1",
+          "prompt": "Deriskaagu wuu dhacay oo si fiican uma neefsanayo. Lambarkee ayaad wacaysaa?",
+          "options": [
+            "112",
+            "0900-8844 (booliska, aan degdeg ahayn)",
+            "9292 (gaadiidka dadweynaha)"
+          ],
+          "explanation": "Marka nolosha qof khatar ku jirto, waxaad wacdaa 112."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-2",
+          "prompt": "Shaqaaluhu wuxuu weydiiyay: 'Wat is het adres?' Maxaad tiraahdaa?",
+          "options": [
+            "Stationsstraat 12 in Assen. (cinwaanka)",
+            "Mijn buurman is gevallen. (Deriskayga ayaa dhacay.)",
+            "Ik heet Omar. (Magacaygu waa Cumar.)"
+          ],
+          "explanation": "Cinwaanku waa wadada, lambarka guriga iyo magaalada. Halkaas ayuu ambalaasku u socdaa."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-3",
+          "prompt": "Maxay ka dhigan tahay 'Hang niet op'?",
+          "options": [
+            "Ha joojin wicitaanka.",
+            "Mar dambe dib u wac.",
+            "Guriga tag."
+          ],
+          "explanation": "Ophangen waa joojinta wicitaan taleefan. Shaqaaluhu wuxuu rabaa inuu kula sii jiro khadka."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-4",
+          "prompt": "Baaskiilkaagii waa la xaday, laakiin khatar ma jirto. Maxaad wacaysaa?",
+          "options": [
+            "0900-8844, booliska aan degdegga ahayn.",
+            "112",
+            "Dhakhtarka qoyska"
+          ],
+          "explanation": "Booliska ayaad u baahan tahay laakiin degdeg ma aha: wac 0900-8844. 112 waa xaaladaha degdegga ah oo keliya."
+        }
+      ]
+    }
+  ]
+}

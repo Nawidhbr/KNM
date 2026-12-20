@@ -1,0 +1,320 @@
+{
+  "unit": "wonen",
+  "title": "Guri",
+  "lead": "Barashada deriska, sheegidda dayactir, tuurista qashinka iyo fahmidda warqad ku saabsan kiradaada.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Barashada deriska",
+      "goal": "Waxaad isu barin kartaa deriskaaga oo wax ka weydiin kartaa wadada.",
+      "speakers": [
+        "Deris",
+        "Tesfay"
+      ],
+      "words": [
+        "deriska (nin, naag)",
+        "guriga xiga",
+        "cusub",
+        "jarasta garaacid",
+        "naxariis leh, fiican",
+        "weelka qashinka",
+        "qaadid (qashinka)",
+        "xaafadda"
+      ],
+      "dialogue": [
+        "Haye! Ma adigaa deriska cusub?",
+        "Haa, waxaan ahay Tesfay. Toddobaadkii hore ayaan bilaabay inaan ku noolaado lambarka 14.",
+        "Ku soo dhawoow wadada! Waxaan ahay Ineke. Guriga xiga ayaan ku noolahay.",
+        "Waan ku faraxsanahay inaan ku barto. Muddo dheer ma ku noolayd halkan?",
+        "Labaatan sano. Haddii aad wax u baahato, jarasta igu garaac.",
+        "Mahadsanid, taasi waa naxariis. Goorma ayaa qashinka la qaadaa?",
+        "Weelka cagaarka ah Talaadada, kan cawlka ah Jimcaha.",
+        "Mahadsanid. Nabadgelyo!"
+      ],
+      "phrases": [
+        "Waxaan ahay deriskaaga cusub.",
+        "Waxaan ku noolahay lambarka …",
+        "Waan ku faraxsanahay inaan ku barto.",
+        "Goorma ayaa qashinka la qaadaa?"
+      ],
+      "tip": "Dad badan oo Nederlandis ah way jecel yihiin marka deris cusub uu si kooban isu bariyo. Tixgeli dadka kale: fiidkii dambe wadadu inta badan waa aamusan tahay. Deriskaaga ma ku dhibayaan? Marka hore si deggan ugala hadal. Haddii aydaan xallin karin, dhexdhexaadinta xaafadda (buurtbemiddeling) ayaa caawin karta.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-1-1",
+          "prompt": "Hadda ayaad guurtay. Maxaad deriska ku tiraahdaa?",
+          "options": [
+            "Hallo, ik ben uw nieuwe buurman. (Haye, waxaan ahay deriskaaga cusub.)",
+            "Hallo, waar is de huisarts? (Haye, xaggee ku yaal dhakhtarka qoysku?)",
+            "Hallo, ik ben ziek. (Haye, waan jiranahay.)"
+          ],
+          "explanation": "Waxaad isu barataa sidii deriska cusub."
+        },
+        {
+          "id": "wegwijs-wonen-1-2",
+          "prompt": "'Ik woon hiernaast.' Maxay ka dhigan tahay?",
+          "options": [
+            "Guriga kaa xiga.",
+            "Magaalo kale.",
+            "Dukaanka korkiisa."
+          ],
+          "explanation": "Hiernaast waa guriga isla kan ku xiga."
+        },
+        {
+          "id": "wegwijs-wonen-1-3",
+          "prompt": "Waxaad rabtaa inaad ogaato goorta qashinka la qaado. Maxaad weydiisaa?",
+          "options": [
+            "Wanneer wordt het afval opgehaald? (Goorma ayaa qashinka la qaadaa?)",
+            "Waar is het afval? (Xaggee ku yaal qashinku?)",
+            "Wie is het afval? (Yaa qashinka ah?)"
+          ],
+          "explanation": "Waqti waxaad ku weydiisaa 'wanneer' (goorma)."
+        },
+        {
+          "id": "wegwijs-wonen-1-4",
+          "prompt": "Deriskaagu fiid kasta buuq badan ayay sameeyaan. Maxaad marka hore samaynaysaa?",
+          "options": [
+            "Si deggan ugala hadal.",
+            "Isla markiiba wac 112.",
+            "Adigu muusik ka cod dheer daar."
+          ],
+          "explanation": "Marka hore si deggan u hadal. Haddii aysan shaqayn, dhexdhexaadinta xaafadda ayaa caawin karta. 112 waa xaaladaha degdegga ah oo keliya."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sheegidda dayactir",
+      "goal": "Waxaad sheegi kartaa waxa ku jabay gurigaaga oo habayn kartaa booqasho farsamoyaqaan.",
+      "speakers": [
+        "Shirkadda guryaha",
+        "Nadia"
+      ],
+      "words": [
+        "kululeeyaha (heating)",
+        "jaban",
+        "ma shaqaynayo",
+        "dayactirka",
+        "farsamoyaqaanka",
+        "dhibicid (leak)",
+        "mulkiilaha",
+        "guriga joogid"
+      ],
+      "dialogue": [
+        "Shirkadda guryaha Thuis, waxaa la hadlaya Jeroen. Maxay ku saabsan tahay?",
+        "Subax wanaagsan. Kululeeyahaygu ma shaqaynayo. Gurigu waa qabow yahay.",
+        "Waa maxay cinwaankaagu?",
+        "Kerkstraat 5, Groningen.",
+        "Laga bilaabo goorma ayuusan kululeeyuhu shaqaynayn?",
+        "Laga bilaabo xalay. Carruur yaryar ayaan leeyahay.",
+        "Berri subax farsamoyaqaan ayaan soo dirayaa. Ma joogaysaa guriga inta u dhaxaysa siddeedda iyo laba iyo tobanka?",
+        "Haa, markaas guriga ayaan joogaa. Mahadsanid."
+      ],
+      "phrases": [
+        "… waa jaban yahay.",
+        "… ma shaqaynayo.",
+        "Biyo ayaa dhibcaya.",
+        "Goorma ayuu farsamoyaqaanku imanayaa?"
+      ],
+      "tip": "Ma kiraysataa? Dayactirka waaweyn, sida kululeeyaha (cv-ketel), waa mulkiilaha. Waxyaabaha yaryar, sida guluubka nalka ama giraanta tuubada, adigaa sameeya. Waqtigeeda sheeg dhibaatada, xataa inta ay yar tahay. Inta badan waxaad ku samayn kartaa bogga ama app-ka mulkiilahaaga.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-2-1",
+          "prompt": "Kululeeyahaagu ma shaqaynayo. Maxaad tiraahdaa?",
+          "options": [
+            "Mijn verwarming doet het niet. (Kululeeyahaygu ma shaqaynayo.)",
+            "Mijn verwarming is ziek. (Kululeeyahaygu waa jiran yahay.)",
+            "Ik doe de verwarming. (Anigaa sameeya kululeeyaha.)"
+          ],
+          "explanation": "Marka wax aysan shaqaynayn, waxaad tiraahdaa '… doet het niet' ama '… is kapot'."
+        },
+        {
+          "id": "wegwijs-wonen-2-2",
+          "prompt": "Farsamoyaqaanku wuxuu imanayaa 'tussen acht en twaalf'. Goorma ayaad guriga joogtaa?",
+          "options": [
+            "Subaxdii, 8.00 ilaa 12.00.",
+            "20.00.",
+            "12.00 oo keliya."
+          ],
+          "explanation": "Inta u dhaxaysa siddeedda iyo laba iyo tobanka: subaxda oo dhan. Farsamoyaqaanku wakhti kasta wuu iman karaa."
+        },
+        {
+          "id": "wegwijs-wonen-2-3",
+          "prompt": "Yaa bixiya kululeeye cusub guri kiro ah?",
+          "options": [
+            "De verhuurder. (Mulkiilaha.)",
+            "De huurder. (Kiraystaha.)",
+            "De buren. (Deriska.)"
+          ],
+          "explanation": "Dayactirka waaweyn waa mulkiilaha; kuwa yaryar adigaa sameeya."
+        },
+        {
+          "id": "wegwijs-wonen-2-4",
+          "prompt": "Biyo ayaa ka soo baxaya tuubo ku hoos taal saxanka-dhaqa. Maxaad tiraahdaa?",
+          "options": [
+            "Er lekt water. (Biyo ayaa dhibcaya.)",
+            "Er is brand. (Dab ayaa jira.)",
+            "Het water is koud. (Biyuhu waa qabow yihiin.)"
+          ],
+          "explanation": "Marka biyo meel aysan ahayn ka soo baxaan, waxaad tiraahdaa: 'Er lekt water.'"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Tuurista qashinka",
+      "goal": "Waxaad weydiin kartaa meesha qashinkaagu aado oo fahmi kartaa jawaabta.",
+      "speakers": [
+        "Deris",
+        "Cali"
+      ],
+      "words": [
+        "qashinka",
+        "sanduuqa quraaradda",
+        "warqadda",
+        "diirka",
+        "gft (qashinka khudradda, miraha iyo beerta)",
+        "qashinka waaweyn",
+        "xarunta dib-u-warshadaynta",
+        "is-diiwaangelin, ballan qabsasho"
+      ],
+      "dialogue": [
+        "Raali ahow, ma ku weydiin karaa wax? Xaggee aadaa quraaraddu?",
+        "Quraaraddu waxay gashaa sanduuqa quraaradda, suuqa weyn agtiisa.",
+        "Wargeysyada duugga ahna?",
+        "Warqaddu waxay gashaa weelka buluugga ah.",
+        "Diirka khudradda iyo miraha?",
+        "Kuwaasi waxay galaan weelka cagaarka ah. Taasi waa gft.",
+        "Waxaan sidoo kale haystaa kursi duug ah. Ma la dhigi karaa weelka agtiisa?",
+        "Maya, qashinka waaweyn waxaad uga diiwaangelisaa dowladda hoose. Ama waxaad geynaysaa xarunta dib-u-warshadaynta.",
+        "Mahadsanid sharraxaadda!"
+      ],
+      "phrases": [
+        "Xaggee aadaa …?",
+        "Sanduuqee ayuu galaa …?",
+        "Goorma ayaa la qaadaa …?",
+        "Sidee qashinka waaweyn ugu diiwaangeliyaa?"
+      ],
+      "tip": "Dowlad hoose kasta waxay leedahay xeerar qashin oo u gaar ah. App-ka qashinka ama bogga dowladdaada hoose waxaad ku arkaysaa sanduuq walba waxa uu u yahay iyo goorta la faaruqiyo. Weligaa qashin ha dhigin weel buuxa agtiisa: ganaax ayaa lagu siin karaa.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-3-1",
+          "prompt": "Xaggee aadaa weel macaan (jam) oo madhan?",
+          "options": [
+            "In de glasbak. (Sanduuqa quraaradda.)",
+            "In de blauwe container. (Weelka buluugga ah.)",
+            "In de groene container. (Weelka cagaarka ah.)"
+          ],
+          "explanation": "Weelku waa quraarad. Quraaraddu waxay gashaa sanduuqa quraaradda."
+        },
+        {
+          "id": "wegwijs-wonen-3-2",
+          "prompt": "Waa maxay gft?",
+          "options": [
+            "Qashinka khudradda, miraha iyo beerta.",
+            "Quraarad iyo dhalooyin.",
+            "Dhar duug ah."
+          ],
+          "explanation": "Gft waxay u taagan tahay qashinka khudradda, miraha iyo beerta, sida diirka iyo haraaga qaxwada."
+        },
+        {
+          "id": "wegwijs-wonen-3-3",
+          "prompt": "Armaajo duug ah ayaad haysataa. Maxaad ku samaynaysaa?",
+          "options": [
+            "Qashinka waaweyn uga diiwaangeli dowladda hoose, ama geey xarunta dib-u-warshadaynta.",
+            "Dhig weelka agtiisa.",
+            "Ku tuur sanduuqa quraaradda."
+          ],
+          "explanation": "Armaajadu waa qashin waaweyn. Lama dhigi karo weelka agtiisa: taasi ganaax ayay keeni kartaa."
+        },
+        {
+          "id": "wegwijs-wonen-3-4",
+          "prompt": "Waxaad rabtaa inaad ogaato sanduuqa warqaddu gasho. Maxaad weydiisaa?",
+          "options": [
+            "In welke bak gaat papier? (Sanduuqee ayay warqaddu gashaa?)",
+            "Wanneer is het papier? (Goorma ayay tahay warqaddu?)",
+            "Wie heeft papier? (Yaa warqad haysta?)"
+          ],
+          "explanation": "'In welke bak gaat …?' waxay weydiinaysaa sanduuqa saxda ah."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Warqad ku saabsan kiradaada",
+      "goal": "Waxaad fahmaysaa erayada muhiimka ah ee warqad ku saabsan kiradaada oo caawimaad ayaad codsan kartaa.",
+      "speakers": [
+        "Xaamid",
+        "Tabaruce"
+      ],
+      "words": [
+        "warqadda",
+        "kirada",
+        "kordhinta kirada",
+        "lacagta",
+        "bishii",
+        "diidmo gudbin",
+        "ku raacsanaan",
+        "ka hor"
+      ],
+      "dialogue": [
+        "Warqad ayaan ka helay mulkiilahayga. Si fiican uma fahmin.",
+        "I tus. Waxay ku saabsan tahay kordhin kiro.",
+        "Waa maxay kordhin kiro?",
+        "Laga bilaabo 1 Luulyo kiradu way kordhaysaa: 25 euro oo dheeraad ah bishii.",
+        "Ma waa inaan wax sameeyo?",
+        "Kuma raacsanid? Markaas diidmo ayaad gudbin kartaa. Waa inay ahaataa ka hor 1 Luulyo.",
+        "Haddii aan ku raacsanahay?",
+        "Markaas waxba uma baahnid inaad samayso. Laga bilaabo Luulyo bixi lacagta cusub."
+      ],
+      "phrases": [
+        "Warqaddan ma fahmin.",
+        "Maxaan sameeyaa?",
+        "Ilaa goorma ayaan ka jawaabi karaa?",
+        "Ma iga caawin kartaa warqaddan?"
+      ],
+      "tip": "Warqad ma fahmin? Ha iska dhigin. Caawimaad ka codso tabaruce, xarunta bulshada, maktabadda ama wijkteam. Had iyo jeer eeg taariikhda warqadda ku qoran: inta badan waa inaad ka jawaabtaa maalin go'an ka hor.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-4-1",
+          "prompt": "Maxay ka dhigan tahay 'huurverhoging'?",
+          "options": [
+            "Kiradu way kordhaysaa.",
+            "Kiradu way yaraanaysaa.",
+            "Guri cusub ayaad helaysaa."
+          ],
+          "explanation": "Verhoging waxay ka timid 'hoog' (sare): kiradu way kordhaysaa."
+        },
+        {
+          "id": "wegwijs-wonen-4-2",
+          "prompt": "Warqaddu waxay leedahay: 'Reageer vóór 1 juli.' Goorma ayaad ka jawaabaysaa?",
+          "options": [
+            "Ugu dambayn 30 Juun.",
+            "1 Luulyo kadib.",
+            "1 Agoosto."
+          ],
+          "explanation": "Vóór 1 juli macnaheedu waa ka hor inta uusan 1 Luulyo bilaabin, haddaba ugu dambayn 30 Juun."
+        },
+        {
+          "id": "wegwijs-wonen-4-3",
+          "prompt": "Warqad ma fahmin. Maxaad tabaruce ku tiraahdaa?",
+          "options": [
+            "Kunt u mij helpen met deze brief? (Ma iga caawin kartaa warqaddan?)",
+            "Ik heb geen brief. (Warqad ma haysto.)",
+            "Deze brief is mooi. (Warqaddani waa qurux badan tahay.)"
+          ],
+          "explanation": "Caawimaad codso: 'Kunt u mij helpen met deze brief?'"
+        },
+        {
+          "id": "wegwijs-wonen-4-4",
+          "prompt": "Kuma raacsanid kordhinta kirada. Maxaad samayn kartaa?",
+          "options": [
+            "Diidmo u gudbi mulkiilaha.",
+            "Jooji bixinta kirada.",
+            "Waxba; had iyo jeer waa inaad bixisaa."
+          ],
+          "explanation": "Diidmo waxaad u gudbin kartaa mulkiilaha. Laakiin kiradaada sii bixi."
+        }
+      ]
+    }
+  ]
+}

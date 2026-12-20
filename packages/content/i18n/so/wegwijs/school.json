@@ -1,0 +1,290 @@
+{
+  "unit": "school",
+  "title": "Dugsiga iyo carruurta",
+  "lead": "Diiwaangelinta ilmahaaga, sheegidda in ilmahaagu jiran yahay, fahmidda fariin dugsiga ka timid iyo la hadalka macallinka.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Diiwaangelinta ilmahaaga",
+      "goal": "Waxaad weydiin kartaa in ilmahaagu dugsi geli karo iyo waxa aad u baahan tahay.",
+      "speakers": [
+        "Maamulaha dugsiga",
+        "Zainab"
+      ],
+      "words": [
+        "dugsiga hoose",
+        "diiwaangelin",
+        "foomka",
+        "fasalka (groep)",
+        "macallinka",
+        "eegid (dugsiga)",
+        "waxbarashada qasabka ah",
+        "lambarka adeegga muwaadinka (BSN)"
+      ],
+      "dialogue": [
+        "Subax wanaagsan. Wiilkaygu waa lix jir. Ma iman karaa dugsigan?",
+        "Soo dhawoow! Haa, fasalka 3 weli meel ayaa ka bannaan. Magaciis?",
+        "Magaciisu waa Yasin. Weli Nederlandis yar ayuu ku hadlaa.",
+        "Dhib ma leh. Caawimaad dheeraad ah ayuu ka helayaa luqadda.",
+        "Maxaad iga u baahan tahay?",
+        "Buuxi foomkan. Sidoo kale waxaan u baahanahay lambarkiisa adeegga muwaadinka.",
+        "Marka hore ma eegi karnaa dugsiga?",
+        "Dabcan. Fasalka ayaan idin tusayaa."
+      ],
+      "phrases": [
+        "Ilmahaygu waa … jir.",
+        "Meel bannaan weli ma jirtaa?",
+        "Maxaad iga u baahan tahay?",
+        "Ma eegi karnaa?"
+      ],
+      "tip": "Carruurtu waa inay dugsi tagaan laga bilaabo maalinta ugu horreysa ee dugsiga ee bisha ku xigta dhalashadooda shanaad: taasi waa waxbarashada qasabka ah. Carruurta badankoodu 4 jir ayay horay u tagaan. Adigaa dooranaya dugsi. Marka hore eeg oo weydii sida dugsigu u caawiyo barashada Nederlandiga.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-1-1",
+          "prompt": "Waxaad rabtaa inaad ogaato in gabadhaadu dugsiga iman karto. Maxaad weydiisaa?",
+          "options": [
+            "Is er nog plaats voor mijn dochter? (Meel bannaan ma u jirtaa gabadhayda?)",
+            "Waar is mijn dochter? (Xaggee joogtaa gabadhaydu?)",
+            "Hoe laat is mijn dochter? (Gabadhaydu waa saacaddee?)"
+          ],
+          "explanation": "'Is er nog plaats?' waxay weydiinaysaa in dugsigu weli ilmo qaadan karo."
+        },
+        {
+          "id": "wegwijs-school-1-2",
+          "prompt": "Da'dee laga bilaabo ayuu ilmuhu waa inuu dugsi tagaa?",
+          "options": [
+            "Shan jir.",
+            "Siddeed jir.",
+            "Laba iyo toban jir."
+          ],
+          "explanation": "Waxbarashada qasabka ahi waxay bilaabataa shan jir. Carruurta badankoodu afar jir ayay horay dugsi u tagaan."
+        },
+        {
+          "id": "wegwijs-school-1-3",
+          "prompt": "Ilmahaagu weli Nederlandis yar ayuu ku hadlaa. Ma tagi karaa dugsi hoose oo caadi ah?",
+          "options": [
+            "Haa, oo inta badan caawimaad dheeraad ah ayuu ka helaa luqadda.",
+            "Maya, marka hore waa inuu barto Nederlandiga.",
+            "Maya, weligeed."
+          ],
+          "explanation": "Ilmo kastaa dugsi wuu tagi karaa. Dugsiyada ama fasallada luqadda ayaa ka caawiya barashada Nederlandiga."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sheegidda in ilmahaagu jiran yahay",
+      "goal": "Waxaad dugsiga u wici kartaa si aad u sheegto in ilmahaagu jiran yahay.",
+      "speakers": [
+        "Xafiiska dugsiga",
+        "Xaliimo"
+      ],
+      "words": [
+        "sheegid jirro",
+        "calool-xanuun",
+        "guriga joogid",
+        "fasalka",
+        "macallimadda, macallinka",
+        "maqan",
+        "ka hor siddeedda iyo badh",
+        "dugsiga ku noqosho"
+      ],
+      "dialogue": [
+        "Dugsiga hoose De Regenboog, subax wanaagsan.",
+        "Subax wanaagsan, waxaa la hadlaysaa Xaliimo, hooyada Sara.",
+        "Subax wanaagsan. Fasalkee ayay Sara dhigataa?",
+        "Fasalka 5, macallimad Anne. Sara way jiran tahay. Calool-xanuun ayay qabtaa.",
+        "Waa laga xumaaday. Macallimad Anne ayaan u sheegayaa. Maanta guriga ma joogaysaa?",
+        "Haa. Haddii ay bogsato, berri ayay dugsiga ku soo noqonaysaa.",
+        "Fiican. Sara Alle ha caafiyo!",
+        "Mahadsanid. Nabadgelyo!"
+      ],
+      "phrases": [
+        "Waxaa la hadlaya …, hooyada (aabbaha) …",
+        "Ilmahaygu wuxuu dhigtaa fasalka …",
+        "… waa jiran yahay oo maanta guriga ayuu joogayaa.",
+        "Berri … dugsiga ayuu ku soo noqonayaa."
+      ],
+      "tip": "Ilmahaaga jirrada ka sheeg subaxdii ka hor inta aan dugsigu bilaabmin: taleefan ama app-ka waalidiinta ee dugsiga. Haddii aadan samayn, dugsiga ayaa ku soo wacaya. Fasax dibadda fasaxyada dugsiga lama oggola; ciid diimeed waxaad maamulaha dugsiga ka codsan kartaa fasax. Waqti hore codso.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-2-1",
+          "prompt": "Gabadhaadu way jiran tahay. Goorma ayaad u sheegaysaa dugsiga?",
+          "options": [
+            "Subaxdii, ka hor inta aan dugsigu bilaabmin.",
+            "Fiidkii.",
+            "Weligaa; looma baahna."
+          ],
+          "explanation": "Ilmahaaga jirrada ka sheeg ka hor inta aan dugsigu bilaabmin, si macallinku u ogaado."
+        },
+        {
+          "id": "wegwijs-school-2-2",
+          "prompt": "Maxaad tiraahdaa marka aad dugsiga wacayso?",
+          "options": [
+            "Magacaaga, magaca ilmahaaga, fasalka iyo inuu ilmuhu jiran yahay.",
+            "'Haye' oo keliya.",
+            "Cinwaankaaga iyo lambarkaaga taleefanka."
+          ],
+          "explanation": "Sheeg cidda aad tahay, ilmaha aad ka wacayso, fasalka iyo waxa ka xun."
+        },
+        {
+          "id": "wegwijs-school-2-3",
+          "prompt": "Ma u bixi kartaa fasax carruurtaada fasaxyada dugsiga dibaddooda?",
+          "options": [
+            "Maya, lama oggola.",
+            "Haa, had iyo jeer.",
+            "Haa, haddii aadan qofna u sheegin."
+          ],
+          "explanation": "Waxbarashada qasabka ah darteed ilmahaagu si fudud dugsiga uma maqnaan karo. Ciid diimeed waxaad codsan kartaa fasax."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Fariin dugsiga ka timid",
+      "goal": "Waxaad fahmaysaa fariin gaaban oo dugsiga ka timid oo waad ogtahay waxa aad samaynayso.",
+      "speakers": [
+        "Cumar",
+        "Waalid kale"
+      ],
+      "words": [
+        "app-ka waalidiinta",
+        "safarka dugsiga",
+        "lacagta waalidka",
+        "tabaruc (ikhtiyaari)",
+        "oggolaanshaha",
+        "cuntada la qaato (lunch)",
+        "maalinta tababarka macallimiinta (dugsi ma jiro)",
+        "la qaadasho"
+      ],
+      "dialogue": [
+        "Haye. Fariin ayaan ka helay app-ka waalidiinta. Ma fahmaysaa?",
+        "I tus. 14 Juun fasalka 4 waxay safar dugsi u aadayaan beerta xayawaanka.",
+        "Ma waa inaan taas lacag u bixiyo?",
+        "Dugsigu wuxuu weydiinayaa 15 euro. Ma bixin kartid? Markaas ilmahaagu weli wuu raaci karaa.",
+        "Maxaa waa inuu qaato?",
+        "Cunto la qaato iyo wax la cabbo. Oo waa inaad app-ka ku bixisaa oggolaansho.",
+        "Halkanna waxaa ku qoran 'studiedag op vrijdag'. Waa maxay?",
+        "Markaas carruurtu fasax ayay yihiin. Macallimiintu koorso ayay leeyihiin."
+      ],
+      "phrases": [
+        "Fariintan ma fahmaysaa?",
+        "Ma waa inaan wax bixiyo?",
+        "Maxaa waa inuu ilmahaygu qaato?",
+        "Maalintaas dugsi ma jiraa?"
+      ],
+      "tip": "Dugsiyadu fariimo badan ayay ku diraan app ama iimayl. Toddobaad kasta akhri. Lacagta waalidku waa tabaruc: haddii aadan bixin karin, ilmahaagu weli wuu ka qayb geli karaa safarrada iyo xafladaha. Fariin ma fahmin? Weydii macallinka ama waalid kale.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-3-1",
+          "prompt": "Ma bixin kartid lacagta waalidka. Ilmahaagu ma raaci karaa safarka dugsiga?",
+          "options": [
+            "Haa, lacagtu waa tabaruc.",
+            "Maya, markaas guriga ayuu joogayaa.",
+            "Oo keliya haddii aad mar dambe bixiso."
+          ],
+          "explanation": "Lacagtu waa tabaruc. Ilmo lagama reebi karo sababtoo ah waalidiintu ma bixin."
+        },
+        {
+          "id": "wegwijs-school-3-2",
+          "prompt": "Fariintu waxay leedahay: 'Vrijdag is een studiedag.' Maxay ka dhigan tahay?",
+          "options": [
+            "Jimcaha carruurtu dugsi ma laha.",
+            "Jimcaha carruurtu imtixaan ayay leeyihiin.",
+            "Jimcaha carruurtu waa inay sii joogaan."
+          ],
+          "explanation": "Studiedag macallimiintu wax ayay bartaan; carruurtu fasax ayay yihiin."
+        },
+        {
+          "id": "wegwijs-school-3-3",
+          "prompt": "'App-ka ku bixi oggolaansho.' Maxaad samaynaysaa?",
+          "options": [
+            "App-ka ku muuji in ilmahaagu raaci karo.",
+            "Lacag u dir.",
+            "Dugsiga u wac si aad u cabato."
+          ],
+          "explanation": "Toestemming geven macnaheedu waa inaad dhahdo waa caadi."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "La hadalka macallinka",
+      "goal": "Waxaad weydiin kartaa sida ilmahaagu dugsiga ugu socdo oo adigana wax sheegi kartaa.",
+      "speakers": [
+        "Macallinka",
+        "Nasriin"
+      ],
+      "words": [
+        "kulanka waalidka iyo macallinka",
+        "warbixinta dugsiga",
+        "akhris",
+        "xisaab",
+        "horumarid",
+        "ku celcelin",
+        "xishood leh",
+        "maktabadda"
+      ],
+      "dialogue": [
+        "Waan ku faraxsanahay inaad timid. Waxaan rabaa inaan kuu sheego sida Cali u socdo.",
+        "Fadlan. Sidee buu u socdaa?",
+        "Si fiican. Xisaabta wuu ku horumarayaa. Akhriska weli xoogaa ayuu ku dhibtoonayaa.",
+        "Maxaan guriga ka samayn karaa?",
+        "Maalin kasta wada akhriya rubuc saac. Buugaag bilaash ah ayaad ka amaahan kartaa maktabadda.",
+        "Anigu weli si fiican uma akhriyo Nederlandiga.",
+        "Dhib ma leh. Markaas luqaddaada ku akhri. Taasina way caawinaysaa.",
+        "Guriga wuu faraxsan yahay, laakiin wuxuu leeyahay dugsiga wuu ku xishoodaa.",
+        "Waa fiican tahay inaad sheegtay. Waan ka taxaddarayaa oo bil kadib mar kale ayaan kulmaynaa."
+      ],
+      "phrases": [
+        "Sidee buu ilmahaygu u socdaa?",
+        "Maxaan guriga ka samayn karaa?",
+        "Ma u dhihi kartaa si tartiib ah?",
+        "Waxaan jeclaan lahaa inaan wax ka sheego …"
+      ],
+      "tip": "Dugsiyadu waxay muhiim u arkaan inay waalidiintu ka qayb qaataan. U tag kulamada waalidka iyo macallinka, xataa haddii Nederlandigaagu weli uusan fiicnayn: qof kaa caawiya luqadda waad keeni kartaa, ama weydii in dugsigu habayn karo turjubaan. Sidoo kale sheeg xaaladda guriga: taasi waxay caawinaysaa macallinka.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-4-1",
+          "prompt": "Weli Nederlandis yar ayaad ku hadashaa. Ma u tagaysaa kulanka waalidka iyo macallinka?",
+          "options": [
+            "Haa, oo waxaad keeni kartaa qof kaa caawiya luqadda.",
+            "Maya, taasi waa dadka Nederlandiska ah oo keliya.",
+            "Maya, dugsigu muhiim uma arko."
+          ],
+          "explanation": "Dugsiyadu waxay rabaan inay la hadlaan dhammaan waalidiinta. Qof keen ama weydii turjubaan."
+        },
+        {
+          "id": "wegwijs-school-4-2",
+          "prompt": "'Hij gaat vooruit met rekenen.' Maxay ka dhigan tahay?",
+          "options": [
+            "Xisaabta wuu ku fiicnaanayaa.",
+            "Xisaabta ma jecla.",
+            "Mar dambe xisaab ma leh."
+          ],
+          "explanation": "Vooruitgaan macnaheedu waa fiicnaansho."
+        },
+        {
+          "id": "wegwijs-school-4-3",
+          "prompt": "Adigu weli si fiican uma akhrido Nederlandiga. Sidee ilmahaaga uga caawisaa akhriska?",
+          "options": [
+            "Luqaddaada ku wada akhriya.",
+            "Ha akhrin; dugsiga ayaa sameeya.",
+            "Telefishin oo keliya daawada."
+          ],
+          "explanation": "Akhriska luqaddaada sidoo kale wuu caawiyaa: ilmahaagu wuxuu bartaa inuu fahmo waxa uu akhrinayo."
+        },
+        {
+          "id": "wegwijs-school-4-4",
+          "prompt": "Macallinku aad ayuu u dhakhsaa. Maxaad tiraahdaa?",
+          "options": [
+            "Kunt u dat langzamer zeggen? (Ma u dhihi kartaa si tartiib ah?)",
+            "Kunt u dat harder zeggen? (Ma u dhihi kartaa cod dheer?)",
+            "Ik ga weg. (Waan baxayaa.)"
+          ],
+          "explanation": "Langzamer macnaheedu waa si ka tartiib badan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "unit": "onderweg",
+  "title": "Safarka",
+  "lead": "Tareen, bas iyo baaskiil: iibsashada tigidh, check-in, fahmidda dib-u-dhac iyo baaskiil-wadis ammaan ah.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Saldhigga tareenka",
+      "goal": "Waxaad weydiin kartaa sida loo safro, iibsan kartaa tigidh oo waad ogtahay inaad check-in samaynayso.",
+      "speakers": [
+        "Shaqaalaha tareenka",
+        "Samira"
+      ],
+      "words": [
+        "saldhigga",
+        "tareenka",
+        "tigidhka",
+        "hal mar (aadid oo keliya)",
+        "tag oo soo noqo (retour)",
+        "goobta tareenka (perron)",
+        "check-in",
+        "check-out",
+        "beddelid tareen"
+      ],
+      "dialogue": [
+        "Subax wanaagsan. Waxaan rabaa inaan aado Utrecht. Sidee u sameeyaa?",
+        "Halkan mashiinka ayaad ka iibsan kartaa tigidh. Hal mar mise tag oo soo noqo?",
+        "Tag oo soo noqo, fadlan. Caawa ayaan soo noqonayaa.",
+        "Waxaad sidoo kale check-in ku samayn kartaa kaarkaaga bangiga. U dhawee tiirka, halkan albaabbada agtooda.",
+        "Marka aan gaarana?",
+        "Markaas isla kaarka ayaad check-out ku samaynaysaa. Haddii kale wax badan ayaad bixinaysaa.",
+        "Goobtee ayuu tareenku ka baxayaa?",
+        "Khadka 5. Uma baahnid inaad beddesho.",
+        "Mahadsanid!"
+      ],
+      "phrases": [
+        "Waxaan rabaa inaan aado …",
+        "Tigidh tag oo soo noqo ah ilaa …, fadlan.",
+        "Goobtee ayuu tareenku ka baxayaa?",
+        "Ma waa inaan beddelaa tareenka?"
+      ],
+      "tip": "Safar tigidh ansax ah la'aan ama check-in la'aan lama oggola: ganaax ayaad helaysaa. Had iyo jeer check-in iyo check-out samee, xataa haddii albaabku furan yahay. Ma safartaa inta badan? Adeegga macaamiisha weydii rukun qiimo-dhimis leh. App-ka NS wuxuu muujinayaa goorta tareenku baxayo iyo khadka.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-1-1",
+          "prompt": "Waxaad aadaysaa Utrecht oo isla maalintaas ayaad soo noqonaysaa. Tigidhkee ayaad iibsanaysaa?",
+          "options": [
+            "Een retour. (Tag oo soo noqo.)",
+            "Een enkele reis. (Hal mar.)",
+            "Een abonnement voor een jaar. (Rukun sannad ah.)"
+          ],
+          "explanation": "Retour waa tag oo soo noqo. Enkele reis waa hal jiho oo keliya."
+        },
+        {
+          "id": "wegwijs-onderweg-1-2",
+          "prompt": "Waxaad ku safraysaa kaarkaaga bangiga. Maxaad samaysaa marka aad gaarto?",
+          "options": [
+            "Check-out ku samee isla kaarka.",
+            "Waxba.",
+            "Tigidh cusub iibso."
+          ],
+          "explanation": "Had iyo jeer check-out ku samee isla kaarka. Haddii kale wax badan ayaad bixinaysaa."
+        },
+        {
+          "id": "wegwijs-onderweg-1-3",
+          "prompt": "'U moet in Amersfoort overstappen.' Maxay ka dhigan tahay?",
+          "options": [
+            "Amersfoort tareen kale ayaad raacaysaa.",
+            "Amersfoort ayaad ka degaysaa oo guriga aadaysaa.",
+            "Amersfoort tigidh ayaad ka iibsanaysaa."
+          ],
+          "explanation": "Overstappen: tareen ka degid oo mid kale ku sii safarid."
+        },
+        {
+          "id": "wegwijs-onderweg-1-4",
+          "prompt": "Maxaa dhaca haddii aad safarto tigidh la'aan ama check-in la'aan?",
+          "options": [
+            "Ganaax ayaad heli kartaa.",
+            "Waxba, waa la oggol yahay.",
+            "Qiimo dhimis ayaad helaysaa."
+          ],
+          "explanation": "Safar tigidh ansax ah la'aan lama oggola. Kormeeraha ayaa ganaax ku siin kara."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tareenku dib ayuu u dhacay",
+      "goal": "Waxaad fahmaysaa ogeysiis ku saabsan dib-u-dhac oo weydiin kartaa waxa aad hadda samaynayso.",
+      "speakers": [
+        "Ogeysiis",
+        "Yuusuf",
+        "Rakaab"
+      ],
+      "words": [
+        "dib-u-dhaca",
+        "la joojiyay (ma socdo)",
+        "khadka tareenka",
+        "cilladda",
+        "baska beddelka tareenka",
+        "bixid",
+        "daqiiqad, daqiiqado",
+        "tareenka xiga"
+      ],
+      "dialogue": [
+        "Tareenka Rotterdam ee 10.15 qiyaastii 20 daqiiqo ayuu dib u dhacayaa.",
+        "Raali ahow, maxay dheheen? Ma maqlin.",
+        "Tareenka Rotterdam labaatan daqiiqo ayuu dib u dhacayaa.",
+        "Fiiro: tareenku kama baxayo khadka 3, laakiin khadka 7.",
+        "Khadka 7? Haddaba waa inaan aado goob kale?",
+        "Haa, jaranjarada kor u fuul kaddibna bidix. Anigana jihadaas ayaan aadayaa.",
+        "Fiican, mahadsanid. Hadda ballantayda ma ka daahayaa?",
+        "Laga yaabee. Wac oo u sheeg inaad soo daahayso."
+      ],
+      "phrases": [
+        "Maxay dheheen? Ma maqlin.",
+        "Hadda khadkee ayuu tareenku ka baxayaa?",
+        "Tareen kale ma jiraa?",
+        "Waan soo daahayaa, tareenku dib ayuu u dhacay."
+      ],
+      "tip": "Dib-u-dhacu inta badan wuu dhacaa. Eeg looxyada saldhigga ama app-ka NS; waxay sidoo kale muujinayaan khadka. Ballan ma ka daahaysaa? Wac ama fariin dir. Dib-u-dhac dheer mararka qaarkood lacag ayaa laguu celin karaa: eeg bogga shirkadda gaadiidka.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-2-1",
+          "prompt": "'De trein heeft 20 minuten vertraging.' Maxay ka dhigan tahay?",
+          "options": [
+            "Tareenku 20 daqiiqo ayuu ka daahayaa.",
+            "Tareenku 20 daqiiqo ayuu hore u imanayaa.",
+            "Tareenku ma socdo."
+          ],
+          "explanation": "Vertraging macnaheedu waa in tareenku ka daahay sidii la qorsheeyay."
+        },
+        {
+          "id": "wegwijs-onderweg-2-2",
+          "prompt": "'Tareenku kama baxayo khadka 3, laakiin khadka 7.' Maxaad samaynaysaa?",
+          "options": [
+            "Waxaad u socotaa khadka 7.",
+            "Khadka 3 ayaad joogaysaa.",
+            "Guriga ayaad aadaysaa."
+          ],
+          "explanation": "Khadka ayaa isbeddelay. Waxaad aadaysaa khadka cusub: khadka 7."
+        },
+        {
+          "id": "wegwijs-onderweg-2-3",
+          "prompt": "'De trein vervalt.' Maxay ka dhigan tahay?",
+          "options": [
+            "Tareenku ma socdo.",
+            "Tareenku waa buuxaa.",
+            "Tareenku waa bilaash."
+          ],
+          "explanation": "Vervallen macnaheedu waa in tareenku aanu socon. Raac tareenka xiga ama eeg app-ka."
+        },
+        {
+          "id": "wegwijs-onderweg-2-4",
+          "prompt": "Dib-u-dhaca darteed waad ka daahaysaa dhakhtarka qoyska. Maxaad samaynaysaa?",
+          "options": [
+            "Dhakhtarka qoyska ayaad u wacaysaa si aad u sheegto inaad soo daahayso.",
+            "Waxba ma dhahaysid.",
+            "Maalin kale ayaad tagaysaa adigoon wicin."
+          ],
+          "explanation": "Nederland dadka waad u sheegtaa marka aad ballan ka daahayso."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Baska",
+      "goal": "Waxaad darawalka weydiin kartaa in basku aado meesha aad u socoto iyo meesha aad ka degayso.",
+      "speakers": [
+        "Darawalka baska",
+        "Maryan"
+      ],
+      "words": [
+        "baska",
+        "joogsiga baska",
+        "darawalka",
+        "ka degid",
+        "fuulid",
+        "joogsiga",
+        "riixid badhanka",
+        "isbitaalka"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Baskani ma aadaa isbitaalka?",
+        "Haa. Check-in ku samee sanduuqa.",
+        "Xaggee ayaan ka degayaa?",
+        "Joogsiga Ziekenhuis. Waa lix joogsi kadib.",
+        "Ma ii sheegi kartaa marka aan gaarno?",
+        "Shaashadda ayaad ku arkaysaa magaca joogsiga. Markaas riix badhanka cas.",
+        "Kaddibna basku wuu istaagayaa?",
+        "Haa. Ha illoobin check-out!"
+      ],
+      "phrases": [
+        "Baskani ma aadaa …?",
+        "Xaggee ayaan ka degayaa?",
+        "Imisa joogsi ayay tahay?",
+        "Ma ii sheegi kartaa marka aan gaarno?"
+      ],
+      "tip": "Baska inta badan hore ayaad ka fuushaa oo isla markiiba check-in samaysaa. Ma rabtaa inaad degto? Waqtigeeda riix badhanka, haddii kale basku wuu sii socdaa. Joogsiga baska waxaa ku qoran goorta basku imanayo. Kursigaaga u bixi qof si dhib leh u socda, uur leh ama ilmo sita: taas waa la qiimeeyaa.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-3-1",
+          "prompt": "Waxaad rabtaa inaad ogaato in basku aado saldhigga. Maxaad weydiisaa?",
+          "options": [
+            "Gaat deze bus naar het station? (Baskani ma aadaa saldhigga?)",
+            "Waar is deze bus? (Xaggee ku yaal baskani?)",
+            "Hoe oud is deze bus? (Baskani imisa jir ayuu yahay?)"
+          ],
+          "explanation": "'Gaat deze bus naar …?' waxaad ku weydiinaysaa in basku aado meesha aad rabto."
+        },
+        {
+          "id": "wegwijs-onderweg-3-2",
+          "prompt": "Joogsigaagu wuu soo dhowaanayaa. Maxaad samaynaysaa?",
+          "options": [
+            "Waqtigeeda riix badhanka.",
+            "Sug ilaa basku iskiis u istaago.",
+            "Darawalka ku qayli."
+          ],
+          "explanation": "Waqtigeeda riix badhanka. Haddii kale basku wuu sii socdaa haddii aysan qofna joogsiga sugayn."
+        },
+        {
+          "id": "wegwijs-onderweg-3-3",
+          "prompt": "'Dat is over zes haltes.' Maxay ka dhigan tahay?",
+          "options": [
+            "Joogsiga lixaad ayaad ka degaysaa.",
+            "Lix daqiiqo ayaad sugaysaa.",
+            "Lix bas ayaa socda."
+          ],
+          "explanation": "Over zes haltes: lix joogsi kadib ayaad gaaraysaa."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Baaskiilka",
+      "goal": "Waad ogtahay xeerarka ugu muhiimsan ee baaskiil-wadista oo weydiin kartaa meesha aad baaskiilkaaga dhigi karto.",
+      "speakers": [
+        "Ilaaliye",
+        "Omid"
+      ],
+      "words": [
+        "baaskiilka",
+        "waddada baaskiilka",
+        "meesha baaskiilada la dhigo",
+        "qufulka",
+        "nalka",
+        "mudnaanta (voorrang)",
+        "la qaaday",
+        "ganaaxa"
+      ],
+      "dialogue": [
+        "Mudane, halkan ma dhigi kartid baaskiilkaaga.",
+        "Oo, raali ahow. Xaggee lagu dhigi karaa?",
+        "Meesha baaskiilada la dhigo, halkaas saldhigga agtiisa. Halkaas ayuu ammaan ku yahay.",
+        "Haddii aan halkan uga tago?",
+        "Markaas waa la qaadi karaa. Dib u helistiisu lacag ayay ku kacaysaa.",
+        "Mahadsanid. Meesha baaskiilada ayaan dhigayaa.",
+        "Fiican. Oo ha illoobin nalkaaga marka mugdi yahay."
+      ],
+      "phrases": [
+        "Xaggee dhigi karaa baaskiilkayga?",
+        "Meesha baaskiilada la dhigo ma bilaash baa?",
+        "Baaskiilkayga waa la xaday.",
+        "Taayirkaygu wuu dalooshay."
+      ],
+      "tip": "Ku wad waddada baaskiilka meesha ay jirto, iyo dhinaca midig ee wadada. Mugdiga waa inaad leedahay nal hore (caddaan) iyo gadaal (cas). Inaad taleefankaaga gacanta ku haysato adigoo baaskiil wada lama oggola. Had iyo jeer qufulka u xir baaskiilkaaga, haddii ay suurtagal tahay laba qufulba. Baaskiilkaagii ma la xaday? U sheeg booliska.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-4-1",
+          "prompt": "Waa mugdi oo baaskiil ayaad wadanaysaa. Maxaa waajib kugu ah?",
+          "options": [
+            "Shid nalkaaga hore iyo kan dambe.",
+            "Si dhakhso ah u wad.",
+            "Ku wad wadada lugta."
+          ],
+          "explanation": "Mugdiga waa inaad nal leedahay: caddaan hore, cas gadaal."
+        },
+        {
+          "id": "wegwijs-onderweg-4-2",
+          "prompt": "Xaggee ugu dhigtaa baaskiilkaaga saldhigga?",
+          "options": [
+            "Meesha baaskiilada la dhigo.",
+            "Albaabka saldhigga hortiisa.",
+            "Goobta tareenka (perron)."
+          ],
+          "explanation": "Baaskiilkaaga dhig meesha baaskiilada la dhigo. Baaskiil meel khaldan yaal waa la qaadi karaa."
+        },
+        {
+          "id": "wegwijs-onderweg-4-3",
+          "prompt": "Ma gacanta ku hayn kartaa taleefankaaga adigoo baaskiil wada?",
+          "options": [
+            "Maya, lama oggola.",
+            "Haa, had iyo jeer.",
+            "Oo keliya fiidkii."
+          ],
+          "explanation": "Taleefanka gacanta ku haysashada baaskiil-wadista lama oggola. Ganaax ayaad ku heli kartaa."
+        },
+        {
+          "id": "wegwijs-onderweg-4-4",
+          "prompt": "'Mijn band is lek.' Maxaa dhacay?",
+          "options": [
+            "Taayirka hawadii ayaa ka baxday.",
+            "Baaskiilka waa la xaday.",
+            "Nalku ma shaqaynayo."
+          ],
+          "explanation": "Taayir dalool leh wuxuu leeyahay god yar: hawadu way ka baxdaa. Dayactiraha baaskiilka ayaa dhayi kara."
+        }
+      ]
+    }
+  ]
+}

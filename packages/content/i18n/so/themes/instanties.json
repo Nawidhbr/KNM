@@ -1,0 +1,583 @@
+{
+  "theme": "instanties",
+  "title": "Hay'adaha",
+  "lead": "DigiD, dowladda hoose, canshuurta iyo kaalmooyinka dheeraadka ah, booliska, caawimaadda sharciga iyo caymiska.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "La macaamilka dowladda online",
+      "situation": "Axmed warqad ayuu helay: wax buu la habayn doonaa dowladda hoose. Warqaddu waxay leedahay in online lagu samayn karo, DigiD.",
+      "body": [
+        "Nederland xiriirka dowladda inta badan waa dijitaal. Waxyaabaha online ayaad ugu habaysaa tusaale ahaan dowladda hoose, Xafiiska Canshuuraha (Belastingdienst) iyo UWV. Ballamaha sidoo kale inta badan online ayaad ku qabsataa. Boostada dowladda waxay imaan kartaa Sanduuqa Fariimaha MijnOverheid (Berichtenbox).",
+        "Si aad u gasho waxaad isticmaashaa DigiD-gaaga. Wuxuu muujinayaa qofka aad tahay. Weligaa ha siin qof kale xogta gelitaankaaga DigiD. Qof ma rabaa inuu ku caawiyo? Markaas waad u oggolaan kartaa (machtigen); wuxuu ku galaa DigiD-giisa.",
+        "Lambarkaaga adeegga muwaadinka (BSN) waa lambarkaaga gaarka ah ee dowladda. Ka taxaddar. Si fudud ha u dhiibin koobi aqoonsigaaga. Haddii ay waajib tahay, koobiga ka dhig BSN-gaaga mid aan la akhrin karin.",
+        "Ma awoodi kartid online? Barta Macluumaadka Dowladda Dijitaalka ah (Informatiepunt Digitale Overheid), inta badan maktabadda, waxaad ka heleysaa caawimaad bilaash ah. Waxaad sidoo kale bilaash u wici kartaa DigiHulplijn."
+      ],
+      "remember": "Xiriirka dowladda inta badan waa dijitaal, DigiD. Weligaa ha la wadaagin xogta gelitaankaaga oo caawimaad ka codso Informatiepunt Digitale Overheid.",
+      "quiz": [
+        {
+          "id": "instanties-1-1",
+          "prompt": "Sidee inta badan u dhacaa xiriirka dowladda Nederland?",
+          "options": [
+            "Si dijitaal ah, tusaale ahaan bog internet.",
+            "Wargeyska oo keliya.",
+            "Oo keliya adigoo qof ahaan u tagaya."
+          ],
+          "explanation": "Macluumaadka iyo xiriirka hay'adaha dowladda inta badan waa dijitaal."
+        },
+        {
+          "id": "instanties-1-2",
+          "prompt": "Maxaad u isticmaashaa DigiD?",
+          "options": [
+            "Inaad dukaan ku bixiso.",
+            "Inaad online ku caddayso qofka aad tahay, tusaale ahaan dowladda.",
+            "Inaad taleefan ku wacdo."
+          ],
+          "explanation": "DigiD-gaaga waxaad ku muujisaa qofka aad tahay marka aad online wax ku habayso, tusaale ahaan dowladda ama daryeelka caafimaadka."
+        },
+        {
+          "id": "instanties-1-3",
+          "prompt": "Deris ayaa rabo inuu kaa caawiyo foom online ah. Wuxuu ku weydiiyay erayga sirta ah ee DigiD-gaaga. Maxaad samaynaysaa?",
+          "options": [
+            "Erayga sirta ah ma siinaysid; taa beddelkeeda waad u oggolaan kartaa.",
+            "Erayga sirta ah ayaad siinaysaa.",
+            "Erayga sirta ah albaabka ayaad ku qoraysaa."
+          ],
+          "explanation": "Uma baahnid inaad dhiibto xogta gelitaankaaga DigiD. Qofka ku caawinaya wuxuu ku galaa DigiD-giisa isagoo adeegsanaya DigiD Machtigen."
+        },
+        {
+          "id": "instanties-1-4",
+          "prompt": "Shirkad ayaa rabta koobi kaarkaaga aqoonsiga. Maxaad samaynaysaa haddii ay dhab ahaan waajib tahay inaad siiso?",
+          "options": [
+            "Koobiga BSN-gaaga ayaad ka dhigaysaa mid aan la akhrin karin.",
+            "Kaarkaaga aqoonsiga asalka ah ayaad dhiibaysaa.",
+            "Lambarkaaga PIN ayaad ku qoraysaa."
+          ],
+          "explanation": "Samee koobi ammaan ah: lambarkaaga adeegga muwaadinka ka dhig mid aan la akhrin karin oo ku qor cidda loogu talagalay iyo taariikhda."
+        },
+        {
+          "id": "instanties-1-5",
+          "prompt": "Axmed wuu ku adag yahay inuu online wax kula habeeyo dowladda hoose. Xaggee caawimaad bilaash ah ka heli karaa?",
+          "options": [
+            "Bangi, lacag.",
+            "Meelna.",
+            "Informatiepunt Digitale Overheid, tusaale ahaan maktabadda."
+          ],
+          "explanation": "Informatiepunt Digitale Overheid wuxuu kaa caawiyaa isticmaalka adeegyada dijitaalka ah, tusaale ahaan kuwa dowladaha hoose, UWV iyo Xafiiska Canshuuraha."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Caawimaad lacag, caafimaad iyo barbaarin",
+      "situation": "Sara way furan tahay oo keligeed ayay la nooshahay laba carruur ah. Dhammaadka bisha lacag cunto loogu iibsado ma haraan. Wiilkeeda inta badan dugsiga ayuu ku xanaaqsan yahay.",
+      "body": [
+        "Dowladda marka laga reebo ururro badan ayaa ku caawin kara. Nibud wuxuu bixiyaa macluumaad madax-bannaan iyo talooyin waxtar leh oo ku saabsan lacagta iyo miisaaniyadda gurigaaga.",
+        "Lacag cunto ma haysid? Bangiga cuntada (voedselbank) wuxuu cunto bilaash ah siiyaa dadka u baahan. Deymo ma leedahay? Markaas waxaad u tagi kartaa dowladda hoose caawimaad deyn (schuldhulp).",
+        "GGD (adeegga caafimaadka dadweynaha) wuxuu daryeelaa caafimaadka qof kasta oo gobol ku nool, tusaale ahaan tallaallada iyo dhakhtarka carruurta. Su'aalo ma ka qabtaa barbaarinta ama dabeecadda ilmahaaga? Markaas u tag Xarunta Dhallinyarada iyo Qoyska (CJG) ama kooxda bulshada xaafadda (wijkteam). Waxay sidoo kale habayn karaan daryeelka dhallinyarada (jeugdzorg).",
+        "Shaqaalaha bulshada, ururrada daryeelka bulshada iyo la-taliyayaasha bulshada sidoo kale waxay ka caawiyaan su'aalaha lacagta, xeerarka iyo foomamka. Su'aalaha sharciga waxaa jira Juridisch Loket."
+      ],
+      "remember": "Keligaa ma tihid: Nibud, bangiga cuntada, GGD, wijkteam, shaqaalaha bulshada iyo Juridisch Loket way ku caawin karaan.",
+      "quiz": [
+        {
+          "id": "instanties-2-1",
+          "prompt": "Sara waxay rabtaa inay barato sida lacagteeda si fiican loo maamulo. Urur kee ayaa bixiya talooyin madax-bannaan?",
+          "options": [
+            "Nibud.",
+            "IND.",
+            "RDW."
+          ],
+          "explanation": "Nibud wuxuu baaraa dhaqaalaha qoysaska oo bixiyaa macluumaad iyo talo waxtar leh."
+        },
+        {
+          "id": "instanties-2-2",
+          "prompt": "Sara lacag cunto uma harin. Yaa ka caawin kara cunto bilaash ah?",
+          "options": [
+            "Xafiiska Canshuuraha.",
+            "Bangiga cuntada (voedselbank).",
+            "Dhakhtarka qoyska."
+          ],
+          "explanation": "Bangiga cuntadu wuxuu cunto caafimaad leh oo bilaash ah siiyaa dadka u baahan caawimaad dheeraad ah."
+        },
+        {
+          "id": "instanties-2-3",
+          "prompt": "Sara waxay ka walwalsan tahay dabeecadda wiilkeeda. Xaggee u tagi kartaa?",
+          "options": [
+            "Suuqa weyn.",
+            "Nootaayaha.",
+            "Xarunta Dhallinyarada iyo Qoyska ama wijkteam."
+          ],
+          "explanation": "Su'aalaha barbaarinta, dabeecadda iyo horumarka had iyo jeer waxaad u tagi kartaa CJG iyo kooxda bulshada xaafadda."
+        },
+        {
+          "id": "instanties-2-4",
+          "prompt": "Maxaa loogu talagalay GGD?",
+          "options": [
+            "Caafimaadka qof kasta oo gobol ku nool.",
+            "Ururinta canshuurta.",
+            "Bixinta casharrada baabuur wadis."
+          ],
+          "explanation": "GGD-yadu waxay ka shaqeeyaan caafimaadka dadweynaha: caafimaadka dhammaan dadka gobol ku nool."
+        },
+        {
+          "id": "instanties-2-5",
+          "prompt": "Sara waxay u baahan tahay caawimaad buuxinta foomamka kaalmo dheeraad ah (toeslag). Xaggee u tagi kartaa?",
+          "options": [
+            "Qareen oo keliya.",
+            "Bixiyeyaasha adeegga bulshada, sida ururrada daryeelka bulshada iyo la-taliyayaasha bulshada.",
+            "Booliska."
+          ],
+          "explanation": "Caawimaadda kaalmooyinka waxaad u tagi kartaa barta caawimaadda ee kuu dhow, sida ururrada daryeelka bulshada, la-taliyayaasha bulshada iyo wijkteam."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Dowladda hoose: xogtaada iyo canshuuraha maxalliga ah",
+      "situation": "Yasmin iyo Daan waxay bilaabayaan inay wada noolaadaan. Waxay u guurayaan magaalo kale. Bil kadib waxay heleen canshuur-qaadis (aanslag) dowladda hoose.",
+      "body": [
+        "Dowladda hoose waxay xogtaada ku haysaa Diiwaanka Xogta Shakhsiyeed (BRP). Wax ma iska beddelaan qoyskaaga ama gurigaaga? Markaas waad sheegaysaa. Tusaale ahaan dhalasho, guur, wada noolaansho, furriin, geeri, guuritaan ama dalka ka bixitaan.",
+        "Guuritaanka waxaad u sheegtaa dowladda hoose ee aad ku noolaan doonto, ugu dambayn 5 maalmood guuritaanka kadib. Dhalashada waxaad ka diiwaangelisaa dowladda hoose ee ilmuhu ku dhashay, 3 maalmood oo shaqo gudahood. Is-ma qabtaan mana tihiin lammaane diiwaangashan? Markaas aabbaha ama lammaanaha ayaa ilmaha ku aqoonsada (erkennen) dowladda hoose.",
+        "Fiiro gaar ah: isbeddel ku yimaada qoyskaaga wuxuu saameyn karaa kaalmo dhaqaale ama toeslag. Sidaas darteed halkaas sidoo kale waqtigeeda ku sheeg.",
+        "Dowladda hoose sidoo kale waxay qaaddaa canshuuro, sida canshuurta hantida ma-guurtada ah (ozb), lacagta baabuur-dhigidda iyo canshuurta eyga. Waxaad sidoo kale bixisaa khidmado, sida khidmadda qashinka (afvalstoffenheffing) iyo khidmadda bullaacadda. Lacagahu way ku kala duwan yihiin dowlad hoose kasta."
+      ],
+      "remember": "Isbeddellada qoyskaaga u sheeg dowladda hoose (BRP). Dowladda hoose waxay qaaddaa canshuuro u gaar ah, sida khidmadda qashinka.",
+      "quiz": [
+        {
+          "id": "instanties-3-1",
+          "prompt": "Yasmin waxay u guuraysaa magaalo kale. Goorma ayay u sheegaysaa dowladda hoose ee cusub?",
+          "options": [
+            "Ugu dambayn 5 maalmood guuritaanka kadib.",
+            "Sannad gudihiis.",
+            "Looma baahna."
+          ],
+          "explanation": "Guuritaankaaga u sheeg dowladda hoose ee aad ku noolaan doonto, ugu dambayn 5 maalmood guuritaanka kadib."
+        },
+        {
+          "id": "instanties-3-2",
+          "prompt": "Ilmo ayaa dhashay. Xaggee ka diiwaangelisaa dhalashada?",
+          "options": [
+            "Isbitaalka.",
+            "Dowladda hoose ee ilmuhu ku dhashay.",
+            "Xafiiska Canshuuraha."
+          ],
+          "explanation": "Dhalashada waxaad ka diiwaangelisaa dowladda hoose ee ilmuhu ku dhashay, 3 maalmood oo shaqo gudahood."
+        },
+        {
+          "id": "instanties-3-3",
+          "prompt": "Yasmin waxay heshaa toeslagen oo waxay la noolaanaysaa Daan. Maxay sidoo kale ugu sheegaysaa xafiiska toeslagen?",
+          "options": [
+            "Sababtoo ah markaas xaflad ayay helaysaa.",
+            "Looma baahna.",
+            "Sababtoo ah waxay saameyn kartaa kaalmooyinkeeda."
+          ],
+          "explanation": "Isbeddellada qaabka qoyska waxay saameyn karaan kaalmooyinka dheeraadka ah."
+        },
+        {
+          "id": "instanties-3-4",
+          "prompt": "Canshuur kee ayay dowladda hoose qaaddaa?",
+          "options": [
+            "Canshuurta dakhliga.",
+            "Canshuurta hantida ma-guurtada ah (ozb).",
+            "VAT (btw)."
+          ],
+          "explanation": "Ozb, lacagta baabuur-dhigidda iyo canshuurta eyga waa tusaalooyin canshuuraha dowladda hoose."
+        },
+        {
+          "id": "instanties-3-5",
+          "prompt": "Maxaad u bixisaa khidmadda qashinka (afvalstoffenheffing)?",
+          "options": [
+            "In dowladda hoose ay qashinka qaaddo oo habayso.",
+            "Caymiskaaga caafimaadka.",
+            "Gaadiidka dadweynaha."
+          ],
+          "explanation": "Khidmadda qashinku waa khidmad dowladda hoose. Dowladda hoose lacagta waxay u isticmaashaa kharashka qashinka."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Dukumentiyada, deganaanshaha iyo dhalasho-qaadashada",
+      "situation": "Abebe in ka badan shan sano ayuu Nederland ku noolaa. Wuxuu rabaa inuu Nederlandis noqdo. Wuxuu sidoo kale hadda ku gudbay imtixaanka baabuur wadista.",
+      "body": [
+        "Baasaboor ama kaar aqoonsi waxaad ka codsataa dowladda hoose ee aad ka diiwaangashan tahay. Waa inaad qof ahaan u tagtaa. Ma haysatid dhalashada Nederland laakiin waxaad haysataa sharci deganaansho? Markaas shuruudo qaarkood waxaad heli kartaa baasaboor ajnabi (vreemdelingenpaspoort), sidoo kale dowladda hoose.",
+        "Imtixaanka baabuur wadista ma ku gudubtay? Markaas shatiga wadista (rijbewijs) waxaad ka codsataa dowladda hoose. Waxaad wadi kartaa oo keliya marka aad shatiga qaadato.",
+        "Sharci deganaansho (verblijfsvergunning) waxaad u tagtaa IND (Adeegga Socdaalka iyo Dhalasho-siinta). Waxaa jira noocyo kala duwan oo sharci deganaansho ah, tusaale ahaan inaad la noolaato lammaanahaaga, shaqo ama waxbarasho. Midka aad u baahan tahay wuxuu ku xiran yahay xaaladdaada.",
+        "Ma ku noolayd Nederland si sharci ah 5 sano ama ka badan? Markaas dhalasho-qaadasho (naturalisatie) waxaad ka codsan kartaa dowladdaada hoose. Haddii aad Nederlandis noqoto, laga bilaabo 18 jir inta badan waa inaad ka tanaasushaa dhalashadaada kale. Waxaa jira waxyaabo laga reebo."
+      ],
+      "remember": "Baasaboor, kaar aqoonsi iyo shatiga wadista waxaad ka codsataa dowladda hoose. Sharci deganaansho waxaad la habaysaa IND; dhalasho-qaadasho waxaad ka codsataa dowladda hoose.",
+      "quiz": [
+        {
+          "id": "instanties-4-1",
+          "prompt": "Xaggee ka codsataa baasaboor ama kaar aqoonsi?",
+          "options": [
+            "Booliska.",
+            "Xafiiska boostada.",
+            "Dowladda hoose ee aad ka diiwaangashan tahay."
+          ],
+          "explanation": "Baasaboor ama kaar aqoonsi waxaad qof ahaan uga codsataa dowladda hoose ee aad ka diiwaangashan tahay."
+        },
+        {
+          "id": "instanties-4-2",
+          "prompt": "Abebe wuxuu ku gudbay imtixaanka baabuur wadista. Xaggee ka codsadaa shatiga wadista?",
+          "options": [
+            "Dowladda hoose.",
+            "Dugsiga baabuur wadista.",
+            "IND."
+          ],
+          "explanation": "Imtixaanka kadib kaarka shatiga waxaad ka codsataa dowladda hoose. Waxaad wadi kartaa oo keliya marka aad qaadato."
+        },
+        {
+          "id": "instanties-4-3",
+          "prompt": "Hay'addee ayaa maamusha sharciyada deganaanshaha?",
+          "options": [
+            "UWV.",
+            "IND.",
+            "GGD."
+          ],
+          "explanation": "Sharciyada deganaanshaha waxaad ka codsataa IND. Sharciga aad u baahan tahay wuxuu ku xiran yahay xaaladdaada."
+        },
+        {
+          "id": "instanties-4-4",
+          "prompt": "Abebe in ka badan shan sano ayuu si sharci ah Nederland ugu noolaa oo wuxuu rabaa inuu Nederlandis noqdo. Xaggee ka codsadaa?",
+          "options": [
+            "Loo-shaqeeyihiisa.",
+            "Aqalka Wakiilada.",
+            "Dowladdiisa hoose."
+          ],
+          "explanation": "Ma ku noolayd Nederland si sharci ah 5 sano ama ka badan? Markaas dhalasho-qaadasho waxaad ka codsan kartaa dowladdaada hoose."
+        },
+        {
+          "id": "instanties-4-5",
+          "prompt": "Abebe waa 35 jir oo dhalasho-qaadasho ayuu Nederlandis ku noqday. Maxuu inta badan ku samaynayaa dhalashadiisa kale?",
+          "options": [
+            "Waxba, had iyo jeer labadaba wuu haystaa.",
+            "Wuu ka tanaasulayaa.",
+            "Carruurtiisa ayuu siinayaa."
+          ],
+          "explanation": "Ma tahay 18 jir ama ka weyn? Markaas dhalasho-qaadashada kadib mabda' ahaan waa inaad ka tanaasushaa dhalashadaada kale. Waxaa jira waxyaabo laga reebo."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Mushaharka iyo canshuurta",
+      "situation": "Katarzyna waxay heshay warqaddeedii mushaharka ee koowaad. Lacagta ku jirta xisaabteeda bangiga way ka yar tahay mushaharka ku qoran qandaraaskeeda.",
+      "body": [
+        "Loo-shaqeeyahaagu wuxuu ku siiyaa warqad mushahar (loonstrook), inta badan dijitaal. Waxay muujinaysaa sida mushaharkaagu u dhisan yahay. Mushaharka guud (bruto) waa mushaharkaaga ka hor jarista. Loo-shaqeeyahaagu wuxuu ka jaraa canshuurta mushaharka iyo lacagaha caymiska. Inta hartay waa mushaharka saafiga ah (netto): kaas ayaa gala xisaabtaada.",
+        "Bilowga sannadka waxaad heshaa warbixin sannadeed (jaaropgave) oo leh mushaharkaaga iyo canshuurta laga jaray sannadkii hore. Warbixinnada sannadeed iyo warqadaha mushaharka hay ugu yaraan 5 sano: Xafiiska Canshuuraha ilaa intaas ayuu dib uga dalban karaa canshuur.",
+        "Inta badan waa inaad gudbisaa ku-dhawaaqidda canshuurta dakhliga (belastingaangifte); inta badan casuumaad ayaad ka heshaa Xafiiska Canshuuraha. Gudbinta kadib mararka qaarkood canshuur dheeraad ah ayaad bixisaa, laakiin mararka qaarkood lacag ayaa laguu celiyaa.",
+        "Caawimaad ku-dhawaaqiddaada waxaad ka heli kartaa tusaale ahaan BelastingTelefoon, ballan Xafiiska Canshuuraha ama maktabado qaarkood. Lacagta canshuurta dowladdu waxay ku bixisaa waxbarashada, daryeelka caafimaadka, waddooyinka iyo biyo-xireennada, booliska iyo maxkamadaha, iyo waxyaabo kale."
+      ],
+      "remember": "Netto waa bruto laga jaray canshuurta iyo lacagaha caymiska. Warbixinnadaada sannadeed hay ugu yaraan 5 sano oo gudbi ku-dhawaaqidda marka Xafiiska Canshuuraha ku weydiiyo.",
+      "quiz": [
+        {
+          "id": "instanties-5-1",
+          "prompt": "Waa maxay farqiga u dhexeeya mushaharka bruto iyo netto?",
+          "options": [
+            "Netto waa mushaharka kadib jarista canshuurta iyo lacagaha caymiska.",
+            "Netto had iyo jeer wuu ka badan yahay bruto.",
+            "Farqi ma jiro."
+          ],
+          "explanation": "Canshuuraha mushaharka waxaa laga jaraa mushaharkaaga bruto. Inta hartay waa mushaharkaaga netto."
+        },
+        {
+          "id": "instanties-5-2",
+          "prompt": "Ilaa goorma ayaad haysaa warbixintaada sannadeed (jaaropgave)?",
+          "options": [
+            "Toddobaad.",
+            "Ugu yaraan 5 sano.",
+            "Isla markiiba waad tuuri kartaa."
+          ],
+          "explanation": "Xafiiska Canshuuraha wuxuu dib uga dalban karaa canshuur ilaa 5 sano. Sidaas darteed dukumentiyadaada hay ugu yaraan 5 sano."
+        },
+        {
+          "id": "instanties-5-3",
+          "prompt": "Maxaa mararka qaarkood dhaca marka aad gudbiso ku-dhawaaqidda canshuurta dakhliga?",
+          "options": [
+            "Had iyo jeer ganaax ayaad helaysaa.",
+            "Shaqadaada ayaad waysaa.",
+            "Lacag ayaa laguu celinayaa ama lacag dheeraad ah ayaad bixinaysaa."
+          ],
+          "explanation": "Gudbinta kadib waxaad heshaa go'aan canshuur (aanslag). Mararka qaarkood canshuur ayaad bixisaa, mararka qaarkoodna lacag ayaa laguu celiyaa."
+        },
+        {
+          "id": "instanties-5-4",
+          "prompt": "Katarzyna waxay rabtaa caawimaad ku-dhawaaqiddeeda canshuurta. Xaggee u tagi kartaa tusaale ahaan?",
+          "options": [
+            "Dhakhtarka qoyska.",
+            "Maktabado qaarkood.",
+            "Bangiga cuntada."
+          ],
+          "explanation": "Maktabado qaarkood waxay ka caawiyaan arrimaha dowladda dijitaalka ah, tusaale ahaan ku-dhawaaqiddaada canshuurta."
+        },
+        {
+          "id": "instanties-5-5",
+          "prompt": "Maxay dowladdu ku bixisaa lacagta canshuurta?",
+          "options": [
+            "Waxbarashada, daryeelka caafimaadka, waddooyinka iyo booliska.",
+            "Qoyska boqortooyada oo keliya.",
+            "Mushaharka shirkadaha."
+          ],
+          "explanation": "Lacagta canshuurta Nederland waxay ku bixisaa dowladda, waddooyinka iyo biyo-xireennada, daryeelka caafimaadka, booliska, adeegyada bulshada iyo waxbarashada, iyo waxyaabo kale."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Kaalmooyinka dheeraadka ah (toeslagen) iyo lacagta carruurta",
+      "situation": "Rania waxay ka shaqaysaa waqti-dhiman oo waxay kiraysataa guri kiro bulsho. Waxay leedahay gabar laba jir ah oo tagta xannaanada carruurta.",
+      "body": [
+        "Ma leedahay dakhli hooseeya ama dhexdhexaad ah? Markaas waxaa laga yaabaa inaad hesho kaalmo dheeraad ah (toeslag): ka qayb qaadasho kharashka caymiskaaga caafimaad (zorgtoeslag), kiradaada (huurtoeslag), xannaanada carruurta (kinderopvangtoeslag) ama carruurtaada (kindgebonden budget). Kaalmooyinkan waxay ka yimaadaan Dienst Toeslagen, oo qayb ka ah Xafiiska Canshuuraha.",
+        "Toeslag adigaa codsada, online Mijn toeslagen iyo DigiD-gaaga. Hal mar oo keliya ayaad codsanaysaa; inta aad shuruudaha buuxinayso, si toos ah ayay u socotaa.",
+        "Toeslag waa hor-u-bixin ku salaysan dakhligaaga la filayo. Dakhligaagu ma isbeddelay? Markaas adigu waqtigeeda sheeg. Haddii kale waxaa laga yaabaa inaad mar dambe lacag dib u celiso.",
+        "Lacagta carruurta (kinderbijslag) waa wax kale: waxaad ka heshaa Bangiga Caymiska Bulshada (SVB). Marka aad diiwaangeliso dhalashada, SVB wuxuu kuu soo diraa warqad ku saabsan sida aad u codsato lacagta carruurta."
+      ],
+      "remember": "Toeslagen waxaad ka codsataa Dienst Toeslagen. Waqtigeeda sheeg isbeddelka dakhliga. Lacagta carruurta waxaad ka heshaa SVB.",
+      "quiz": [
+        {
+          "id": "instanties-6-1",
+          "prompt": "Toeslag kee ayaa ka qayb qaata kharashka kirada?",
+          "options": [
+            "Huurtoeslag.",
+            "Zorgtoeslag.",
+            "Kinderbijslag."
+          ],
+          "explanation": "Toeslagen waa ka qayb qaadasho kharashka caymiska caafimaadka, carruurta, kirada iyo xannaanada carruurta. Kirada waxaa jira huurtoeslag."
+        },
+        {
+          "id": "instanties-6-2",
+          "prompt": "Sidee u codsataa toeslag?",
+          "options": [
+            "Dowladda hoose ayaa si toos ah u samaysa.",
+            "Adigaa codsada, online Mijn toeslagen.",
+            "Loo-shaqeeyahaaga ayaa codsada."
+          ],
+          "explanation": "Toeslag waxaad ku codsataa Mijn toeslagen. Hal mar oo keliya ayaad samaynaysaa; kaddib way socotaa inta aad shuruudaha buuxinayso."
+        },
+        {
+          "id": "instanties-6-3",
+          "prompt": "Rania saacado badan ayay helaysaa oo lacag badan ayay kasbanaysaa. Maxay samaynaysaa?",
+          "options": [
+            "Waxba, qofna ma ogaanayo.",
+            "Toeslag-ga ayay joojinaysaa oo weligeed dib uma codsanayso.",
+            "Waqtigeeda ayay sheegaysaa dakhligeeda cusub."
+          ],
+          "explanation": "Toeslag waa hor-u-bixin ku salaysan dakhligaaga la filayo. Dakhligaagu ma isbeddelay? Markaas adigu sheeg."
+        },
+        {
+          "id": "instanties-6-4",
+          "prompt": "Rania waxay heshaa toeslag. Ma waa inay sannad kasta mar kale codsato?",
+          "options": [
+            "Haa, sannad kasta.",
+            "Maya, haddii ay shuruudaha buuxinayso, way socotaa.",
+            "Haa, bil kasta."
+          ],
+          "explanation": "Toeslag hal mar oo keliya ayaad codsanaysaa. Sannadka cusub si toos ah ayay u socotaa."
+        },
+        {
+          "id": "instanties-6-5",
+          "prompt": "Hay'addee ayaad ka codsataa lacagta carruurta (kinderbijslag)?",
+          "options": [
+            "Bangiga Caymiska Bulshada (SVB).",
+            "Dugsiga.",
+            "IND."
+          ],
+          "explanation": "Marka ilmahaaga laga diiwaangeliyo dowladda hoose, SVB wuxuu kuu soo diraa warqad ku saabsan sida aad u codsato lacagta carruurta."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Booliska",
+      "situation": "Pieter guriga ayuu yimid oo wuxuu arkay in guriga la jabsaday. Laptop-kiisii waa maqan yahay.",
+      "body": [
+        "Booliska ayaa ilaaliya dadka, wax ilaaliya oo hubiya in qof kastaa sharciga raaco. Waa inaad raacdaa amarrada booliska.",
+        "Booliska waxaad caawimaad ka weydiisan kartaa tusaale ahaan dhibaato (overlast), shil, xatooyo, guri-jabsi, rabshad, khiyaano ama takoor. Xaalad degdeg ah waxaad wacdaa 112.",
+        "Ma tahay dhibbane ama markhaati dembi? Markaas waad dacwayn kartaa (aangifte) ama ogeysiis samayn kartaa (melding). Aangifte waxaad ku codsanaysaa in dembiilaha la maxkamadeeyo. Dembiyo culus qaarkood, sida dil, waa waajib inaad sheegto.",
+        "Qof kasta oo 14 jir ama ka weyn waa inuu awoodaa inuu muujiyo aqoonsi ansax ah marka booliska weydiiyo. Si adag uma waajib aha inaad had iyo jeer sido, laakiin dhab ahaan waad u baahan tahay. Haddii aadan muujin karin, ganaax ayaa lagu siin karaa."
+      ],
+      "remember": "Raac amarrada booliska oo sido aqoonsigaaga. Dembi waxaad u gudbisaa aangifte.",
+      "quiz": [
+        {
+          "id": "instanties-7-1",
+          "prompt": "Bolis ayaa kuu sheegay inaad joojiso baaskiil-wadidda wadada lugta. Maxaad samaynaysaa?",
+          "options": [
+            "Waxaad samaynaysaa waxa boliisku dhahay.",
+            "Si fudud ayaad u sii wadaysaa.",
+            "Waad la doodaysaa oo ma dhageysanaysid."
+          ],
+          "explanation": "Waa inaad raacdaa amarrada booliska."
+        },
+        {
+          "id": "instanties-7-2",
+          "prompt": "Guriga Pieter waa la jabsaday oo laptop-kiisii waa la xaday. Maxuu samayn karaa?",
+          "options": [
+            "Waxba, boolisku arrintaas ma caawiyo.",
+            "U gudbi aangifte booliska.",
+            "Warqad u dir dowladda hoose."
+          ],
+          "explanation": "Ma tahay dhibbane dembi, sida guri-jabsi? Markaas waxaad booliska u gudbin kartaa aangifte."
+        },
+        {
+          "id": "instanties-7-3",
+          "prompt": "Goorma ayay waajib kugu tahay inaad sheegto dembi?",
+          "options": [
+            "Baaskiil la xaday.",
+            "Muran deriska.",
+            "Dembi culus, sida dil."
+          ],
+          "explanation": "Xaalado qaarkood waa waajib inaad sheegto, tusaale ahaan dil."
+        },
+        {
+          "id": "instanties-7-4",
+          "prompt": "Da'dee laga bilaabo waa inaad awoodaa inaad booliska tusto aqoonsi?",
+          "options": [
+            "14 jir.",
+            "21 jir.",
+            "65 jir."
+          ],
+          "explanation": "Qof kasta oo 14 jir ama ka weyn waa inuu awoodaa inuu muujiyo aqoonsi ansax ah marka booliska weydiiyo."
+        },
+        {
+          "id": "instanties-7-5",
+          "prompt": "Wadada ayaa lagugu takooray oo lagu caayay. Ma caawimaad ka codsan kartaa booliska?",
+          "options": [
+            "Maya, booliska looma sameyn arrintaas.",
+            "Oo keliya haddii aad dhaawacan tahay.",
+            "Haa, booliska sidoo kale waxay ka caawiyaan takoorka."
+          ],
+          "explanation": "Booliska waxaad caawimaad uga baahan kartaa dhibaatooyinka, shilalka, xatooyada, rabshadda, khiyaanada iyo takoorka, iyo waxyaabo kale."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Cabashooyinka, diidmooyinka iyo caawimaadda sharciga",
+      "situation": "Dowladda hoose waxay diiday codsiga Cumar ee kaalmada gaarka ah (bijzondere bijstand). Wuxuu u malaynayaa inaysan cadaalad ahayn. Miiska sidoo kale si edeb-darro ah ayaa loola dhaqmay.",
+      "body": [
+        "Kuma raacsanid go'aan dowladeed? Markaas diidmo (bezwaar) ayaad u gudbin kartaa hay'adda go'aanka gaartay. Waa inaad samaysaa 6 toddobaad gudahood. Diidmadaada waxaad ku sharraxaysaa sababta aadan ugu raacsanayn.",
+        "Si xun ma laguula dhaqmay ama dowladda ma kugu takoortay, tusaale ahaan dowladda hoose, UWV ama booliska? Markaas marka hore cabasho (klacht) u gudbi hay'addaas. Kuma qanacsanid sida cabashadaada loo maareeyay? Markaas waxaad bilaash ugu tagi kartaa Nationale Ombudsman ama ombudsman-ka dowladdaada hoose.",
+        "Musuqmaasuqa dowladda iyo booliska waa mamnuuc oo waa dembi. Shaqaale dowladeed ama bolis ma qaadan karo lacag ama hadiyado si uu wax kuu habeeyo.",
+        "Talo sharci waxaad u tagi kartaa Juridisch Loket ama qareen (advocaat). Dakhli hooseeya ma leedahay? Markaas waxaad heli kartaa caawimaad sharci oo la kabo. Markaas waxaad bixinaysaa qayb ku xiran dakhligaaga iyo hantidaada."
+      ],
+      "remember": "Diidmo waxaad gudbisaa 6 toddobaad gudahood. Cabashadu marka hore waxay u socotaa hay'adda laftigeeda, kaddib ombudsman. Caawimaad sharci waxaa laga helaa Juridisch Loket ama qareen.",
+      "quiz": [
+        {
+          "id": "instanties-8-1",
+          "prompt": "Cumar kuma raacsana go'aanka dowladda hoose. Maxuu samayn karaa?",
+          "options": [
+            "Diidmo gudbi, 6 toddobaad gudahood.",
+            "Waxba, go'aanku had iyo jeer waa kama dambays.",
+            "Shaqaalaha dowladda lacag sii."
+          ],
+          "explanation": "Go'aan dowladeed diidmo ayaad u gudbin kartaa hay'adda go'aanka gaartay, 6 toddobaad gudahood."
+        },
+        {
+          "id": "instanties-8-2",
+          "prompt": "Cumar cabasho ayuu u gudbiyay dowladda hoose laakiin kuma qanacsana sida loo maareeyay. Xaggee kaddib u tagi karaa?",
+          "options": [
+            "Suuqa weyn.",
+            "Nationale Ombudsman ama ombudsman-ka dowladda hoose.",
+            "Meelna."
+          ],
+          "explanation": "Kuma qanacsanid sida cabashadaada loo maareeyay? Markaas waxaad u tagi kartaa Nationale Ombudsman ama ombudsman-ka dowladdaada hoose."
+        },
+        {
+          "id": "instanties-8-3",
+          "prompt": "Shaqaale dowladeed ayaa yiri ruqsaddaadu way dhakhso u diyaar noqonaysaa haddii aad siiso 100 euro. Maxaa run ah?",
+          "options": [
+            "Taasi waa caadi Nederland.",
+            "Waa la oggol yahay haddii aad si edeb leh u weydiiso.",
+            "Taasi waa musuqmaasuq oo waa dembi."
+          ],
+          "explanation": "Musuqmaasuqa dowladda iyo booliska waa mamnuuc oo waa la ciqaabaa."
+        },
+        {
+          "id": "instanties-8-4",
+          "prompt": "Dhibaato sharci ayaad leedahay oo talo ayaad rabtaa. Xaggee u tagi kartaa?",
+          "options": [
+            "Farmashiyaha.",
+            "Juridisch Loket ama qareen.",
+            "Xafiiska Canshuuraha."
+          ],
+          "explanation": "Caawimaad sharci waxaad u tagi kartaa Juridisch Loket ama qareen."
+        },
+        {
+          "id": "instanties-8-5",
+          "prompt": "Cumar dakhli hooseeya ayuu leeyahay oo qareen ayuu u baahan yahay. Maxaa run ah?",
+          "options": [
+            "Wuxuu heli karaa caawimaad sharci oo la kabo oo wuxuu bixiyaa qayb ku habboon dakhligiisa.",
+            "Had iyo jeer waa inuu qareenka si buuxda u bixiyaa.",
+            "Dadka dakhligoodu hooseeyo qareen ma yeelan karaan."
+          ],
+          "explanation": "Ma awoodi kartid caawimaad sharci? Markaas waxaad heli kartaa caawimaad sharci oo la kabo. Inta badan waxaad bixisaa qayb ku xiran dakhligaaga iyo hantidaada."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Caymiska",
+      "situation": "Wiilka yar ee Lucas ayaa si lama filaan ah u dumiyay telefishin qaali ah oo saaxiibbo leeyihiin. Saaxiibbadu waxay weydiinayaan cidda bixinaysa khasaaraha.",
+      "body": [
+        "Nederland waa caadi inaad isku caymiso khataro qaarkood. Caymisyo qaarkood waa qasab. Caymiska caafimaadka waa qasab. Ma leedahay baabuur, mooto ama mooto-yar (brommer)? Markaas waa inaad leedahay caymiska WA; wuxuu bixiyaa khasaaraha aad gaariga ku gaarsiiso dad kale. Baabuurka waxaad sidoo kale bixisaa canshuurta gaadiidka (motorrijtuigenbelasting).",
+        "Caymiska mas'uuliyadda shakhsiyeed (aansprakelijkheidsverzekering) qasab ma aha, laakiin aad ayuu caqli u yahay. Wuxuu bixiyaa khasaaraha adiga ama carruurtaadu si lama filaan ah ugu geysataan qof kale. Khasaarahaasi aad ayuu u badan karaa.",
+        "Ma leedahay guri aad ku iibsatay amaah guri (hypotheek)? Markaas bixiyaha amaahda inta badan wuxuu ku amraa caymiska dhismaha (opstalverzekering). Wuxuu bixiyaa khasaaraha guriga laftiisa, tusaale ahaan dab ama duufaan. Caymiska alaabta guriga (inboedelverzekering) wuxuu bixiyaa khasaaraha alaabtaada.",
+        "Caymis waxaad ka qaadataa shirkad caymis, inta badan online. Khasaare ma kugu dhacay? Sida ugu dhakhsaha badan u sheeg shirkaddaada caymiska, sawirro iyo rasiidyo. Xaaladdaadu ma isbeddeshay, tusaale ahaan wada noolaansho ama ilmo? Markaas hagaaji caymiskaaga."
+      ],
+      "remember": "Caymiska caafimaadka iyo caymiska WA ee baabuurkaagu waa qasab. Caymiska mas'uuliyaddu qasab ma aha, laakiin waa caqli.",
+      "quiz": [
+        {
+          "id": "instanties-9-1",
+          "prompt": "Caymis kee ayaa qasab ku ah qof kasta oo ku nool ama ka shaqeeya Nederland?",
+          "options": [
+            "Caymiska safarka.",
+            "Caymiska caafimaadka.",
+            "Caymiska alaabta guriga."
+          ],
+          "explanation": "Caymiska caafimaadku waa qasab."
+        },
+        {
+          "id": "instanties-9-2",
+          "prompt": "Wiilka Lucas ayaa si lama filaan ah u jebiyay telefishinka saaxiibbo. Caymiskee ayaa bixiya?",
+          "options": [
+            "Caymiska mas'uuliyadda.",
+            "Caymiska caafimaadka.",
+            "Caymiska dhismaha ee Lucas."
+          ],
+          "explanation": "Caymiska mas'uuliyadda shakhsiyeed wuxuu bixiyaa khasaaraha aad si lama filaan ah ugu geysato qof kale."
+        },
+        {
+          "id": "instanties-9-3",
+          "prompt": "Caymiska mas'uuliyadda shakhsiyeed ma qasab baa?",
+          "options": [
+            "Haa, booliska ayaa hubiya.",
+            "Haa, laga bilaabo 65 jir.",
+            "Maya, laakiin waa caqli."
+          ],
+          "explanation": "Caymiska mas'uuliyaddu qasab ma aha, laakiin waa caqli inaad yeelato."
+        },
+        {
+          "id": "instanties-9-4",
+          "prompt": "Nadia baabuur ayay iibsanaysaa. Caymiskee ayay waa inay yeelataa?",
+          "options": [
+            "Midna; caymisku waa ikhtiyaari.",
+            "Caymiska WA.",
+            "Caymiska safarka oo keliya."
+          ],
+          "explanation": "Baabuurkaaga, mootadaada ama brommer-kaaga waa inaad leedahay caymiska WA."
+        },
+        {
+          "id": "instanties-9-5",
+          "prompt": "Guri ayaad ku iibsanaysaa amaah guri. Caymiskee ayuu bangigu inta badan ku amraa?",
+          "options": [
+            "Caymiska dhismaha (opstalverzekering).",
+            "Caymiska safarka.",
+            "Caymiska aaska."
+          ],
+          "explanation": "Caymiska dhismaha sharci kuma qasbo, laakiin bixiyaha amaahda gurigu wuu kugu amri karaa inaad qaadato."
+        }
+      ]
+    }
+  ]
+}

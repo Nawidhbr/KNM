@@ -12,7 +12,7 @@
     status.textContent = text || "";
     status.dataset.kind = kind;
   };
-  const date = (ms) => new Date(ms).toLocaleDateString(({ en: "en-GB", "fa-af": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn", ti: "ti-ER", tr: "tr-TR", kmr: "kmr", ckb: "ckb-IQ", fa: "fa-IR-u-ca-gregory" })[locale] ?? "nl-NL", { day: "numeric", month: "long", year: "numeric" });
+  const date = (ms) => new Date(ms).toLocaleDateString(({ en: "en-GB", "fa-af": "fa-AF-u-ca-gregory", ar: "ar-u-ca-gregory-nu-latn", ti: "ti-ER", tr: "tr-TR", kmr: "kmr", ckb: "ckb-IQ", fa: "fa-IR-u-ca-gregory", so: "so-SO" })[locale] ?? "nl-NL", { day: "numeric", month: "long", year: "numeric" });
   const read = () => {
     try {
       return JSON.parse(localStorage.getItem("access") || "null");

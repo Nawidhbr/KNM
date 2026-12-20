@@ -1,0 +1,391 @@
+{
+  "theme": "gezondheid",
+  "title": "Caafimaadka iyo daryeelka",
+  "lead": "Dhakhtarka qoyska, farmashiyaha, xaaladaha degdegga ah, caymiska caafimaadka iyo eigen risico.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Dhakhtarka qoyska",
+      "situation": "Samira hadda ayay guurtay. Dhowr toddobaad ayay madax-xanuun qabtay oo si xun ayay u seexataa, laakiin weli ma haysato dhakhtar qoys.",
+      "body": [
+        "Dhakhtarka qoyska (huisarts) waa meesha ugu horreysa ee aad u tagto marka aad jiran tahay ama su'aal ka qabto caafimaadkaaga. Adigaa dooranaya dhakhtar qoys, inta badan xaafaddaada, oo halkaas ayaad iska diiwaangelisaa. Dhakhtarku wuu ku diidi karaa, tusaale ahaan haddii aad aad u fog tahay. Ma heli kartid dhakhtar qoys? Shirkaddaada caymiska caafimaad ayaa kaa caawinaysa raadinta.",
+        "Is-diiwaangelintu qasab ma aha, laakiin waa caqli: markaas had iyo jeer dhakhtar ayaad haysataa marka aad daryeel u baahato, caafimaadkaagana waxaa lagu qoraa fayl caafimaad. Ballan waxaad u wacdaa xafiiska dhakhtarka ama online ayaad ku qabsataa.",
+        "Dhakhtarro qoys oo badan waxay leeyihiin kalkaaliye caafimaad (praktijkondersteuner, POH). Waxaad sidoo kale dhakhtarka qoyska ama POH ugu tagi kartaa cabashooyin caafimaadka maskaxda ah, sida niyad-jab, walwal ama hurdo xumo.",
+        "Waxa aad kala hadasho dhakhtarka qoyska ama POH waa sir: taas waxaa loo yaqaan sirta caafimaadka (medisch beroepsgeheim). Dad kale ayay la wadaagi karaan oo keliya haddii aad oggolaato. Weli si fiican uguma hadashid Nederlandiga? Xaq ayaad u leedahay inaad isticmaasho turjubaan."
+      ],
+      "remember": "Iska diiwaangeli dhakhtar qoys. Waxaad ugu tagi kartaa cabashooyin jidh iyo maskaxeedba, waxa aad ka hadashaana waa sir.",
+      "quiz": [
+        {
+          "id": "gezondheid-1-1",
+          "prompt": "Yaa doorta dhakhtarkaaga qoyska?",
+          "options": [
+            "Dowladda hoose.",
+            "Loo-shaqeeyahaaga.",
+            "Adiga ayaa dooranaya dhakhtar qoys."
+          ],
+          "explanation": "Inta badan xor ayaad u tahay inaad adigu doorato dhakhtar qoys oo aad beddesho."
+        },
+        {
+          "id": "gezondheid-1-2",
+          "prompt": "Dhakhtar qoys ma aqbalayo Samira sidii bukaan cusub. Maxay noqon kartaa sababtu?",
+          "options": [
+            "Iyadu aad ayay uga fog tahay xafiiska dhakhtarka.",
+            "Magac ajnabi ah ayay leedahay.",
+            "Weligeed ma jiran."
+          ],
+          "explanation": "Dhakhtarka qoysku xaalado qaarkood wuu diidi karaa bukaan cusub, tusaale ahaan haddii qofku aad u fog yahay."
+        },
+        {
+          "id": "gezondheid-1-3",
+          "prompt": "Samira toddobaadyo ayay niyad-jabsan oo walwalsan tahay. Xaggee u tagi kartaa?",
+          "options": [
+            "Booliska oo keliya.",
+            "Dhakhtarka qoyska ama kalkaaliyaha caafimaadka.",
+            "Meelna: daryeel taas loogu talagalay ma jiro."
+          ],
+          "explanation": "Cabashooyinka caafimaadka maskaxda waxaad sidoo kale ugu tagi kartaa dhakhtarka qoyska ama kalkaaliyaha caafimaadka (POH)."
+        },
+        {
+          "id": "gezondheid-1-4",
+          "prompt": "Dhakhtarka qoysku ma u sheegi karaa loo-shaqeeyahaaga waxa kaa xun la'aanta oggolaanshahaaga?",
+          "options": [
+            "Haa, haddii loo-shaqeeyuhu weydiiyo.",
+            "Haa, taasi waa caadi.",
+            "Maya, dhakhtarka qoysku wuxuu leeyahay sirta caafimaadka."
+          ],
+          "explanation": "Waxa aad dhakhtarka qoyska kala hadasho waxay hoos timaadaa sirta caafimaadka. Dad kale waxaa la la wadaagi karaa oo keliya oggolaanshahaaga."
+        },
+        {
+          "id": "gezondheid-1-5",
+          "prompt": "Weli si fiican uguma hadashid Nederlandiga oo ballan ayaad la leedahay dhakhtarka qoyska. Maxaad samayn kartaa?",
+          "options": [
+            "Isticmaal turjubaan.",
+            "Waxba: waa inaad Nederlandis ku hadashaa.",
+            "Kaliya warqad yar keen."
+          ],
+          "explanation": "Xaq ayaad u leedahay inaad dhakhtarka qoyska ku isticmaasho turjubaan."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Gudbin iyo farmashiyaha",
+      "situation": "Pedro bilooyin ayuu jilibka ka cabanayay. Wuxuu rabaa inuu arko dhakhtar takhasus leh oo isbitaalka jooga.",
+      "body": [
+        "Daryeelka takhasuska, tusaale ahaan isbitaalka, inta badan waxaad u baahan tahay warqad gudbin (verwijsbrief) oo dhakhtarka qoyska ka timid. Tani waxay sidoo kale khusaysaa daryeel badan oo caafimaadka maskaxda ah. Dhakhtarka qoysku wuu ku gudbiyaa oo keliya marka ay caafimaad ahaan lagama maarmaan tahay. Haddii dhakhtarku ku gudbin waayo, waa inuu sharxaa sababta.",
+        "Dhakhtar takhasus leh ma u tagtaa adigoon haysan warqad gudbin oo ansax ah? Markaas waxaa laga yaabaa inaad adigu bixiso daaweynta.",
+        "Daawooyinka warqadda dhakhtarka lagu qoro waxaa la helaa oo keliya warqad (recept) dhakhtar ka timid. Waxaad ka qaadataa farmashiyaha (apotheek). Farmashiistaha ayaa sharxa sida loo isticmaalo oo hubiya daawooyinka kale ee aad qaadato.",
+        "Daawooyin qaarkood uma baahnid warqad dhakhtar, tusaale ahaan paracetamol ama inta badan daawooyinka xasaasiyadda. Kuwaas waxaad sidoo kale ka iibsan kartaa dukaanka daawooyinka fudud (drogist) ama dukaamo kale."
+      ],
+      "remember": "Dhakhtar takhasus leh inta badan waxaad u baahan tahay gudbin dhakhtarka qoyska. Daawooyinka warqadda leh waxaad ka qaadataa farmashiyaha.",
+      "quiz": [
+        {
+          "id": "gezondheid-2-1",
+          "prompt": "Pedro wuxuu rabaa inuu arko dhakhtar takhasus leh oo isbitaalka jooga. Maxuu inta badan u baahan yahay?",
+          "options": [
+            "Warqad dowladda hoose ka timid.",
+            "Warqad gudbin oo dhakhtarka qoyska ka timid.",
+            "Waxba, si fudud ayuu u tagi karaa."
+          ],
+          "explanation": "Daryeelka takhasuska, tusaale ahaan isbitaalada, waxaad u baahan tahay warqad gudbin oo dhakhtarka qoyska ka timid."
+        },
+        {
+          "id": "gezondheid-2-2",
+          "prompt": "Maxaa dhici kara haddii aad dhakhtar takhasus leh u tagto gudbin la'aan?",
+          "options": [
+            "Waxaa laga yaabaa inaad adigu bixiso daaweynta.",
+            "Booliska ayaa ganaax ku siinaya.",
+            "Caymiskaaga caafimaad ayaa joogsanaya."
+          ],
+          "explanation": "Gudbin ansax ah la'aanteed waxaa laga yaabaa inaad adigu bixiso daaweynta, ama la ku daaweeyo oo keliya marka aad hesho gudbinta saxda ah."
+        },
+        {
+          "id": "gezondheid-2-3",
+          "prompt": "Dhakhtarka qoysku wuxuu Pedro u qoray daawo warqad leh. Xaggee ka qaadataa?",
+          "options": [
+            "Suuqa weyn.",
+            "Dukaanka daawooyinka fudud (drogist).",
+            "Farmashiyaha."
+          ],
+          "explanation": "Daawooyinka warqadda leh waxaad ka heli kartaa oo keliya farmashiye, warqad dhakhtarkaaga ka timid."
+        },
+        {
+          "id": "gezondheid-2-4",
+          "prompt": "Madax-xanuun ayaad qabtaa oo paracetamol ayaad rabtaa. Ma u baahan tahay warqad dhakhtar?",
+          "options": [
+            "Haa, had iyo jeer dhakhtarka qoyska.",
+            "Maya, waxaad sidoo kale ka iibsan kartaa drogist ama dukaamo kale.",
+            "Haa, dhakhtarka takhasuska leh."
+          ],
+          "explanation": "Daawooyinka bilaa warqadda ah sida paracetamol uma baahnid warqad dhakhtar. Waxaa sidoo kale lagu iibiyaa drogist iyo dukaamo kale."
+        },
+        {
+          "id": "gezondheid-2-5",
+          "prompt": "Muxuu sameeyaa farmashiistuhu marka aad daawo qaadato?",
+          "options": [
+            "Wuxuu sharxaa sida loo isticmaalo.",
+            "Wuxuu sameeyaa baaritaan cusub.",
+            "Wuxuu kuu diraa isbitaalka."
+          ],
+          "explanation": "Farmashiistuhu wuxuu sharxaa sida daawooyinka loo isticmaalo oo wuxuu tixgeliyaa daawooyinka kale ee aad isticmaasho."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Dhakhtarka ilkaha, uurka iyo ilmahaaga",
+      "situation": "Lina waxay uur u leedahay ilmaheeda koowaad. Wiilkeeda 6 jirka ah weligiis dhakhtar ilkaha uma tagin.",
+      "body": [
+        "Nederland waxaad u tagtaa dhakhtarka ilkaha (tandarts) ama nadiifiyaha ilkaha si joogto ah baaritaan, xataa marka aadan xanuun qabin. Adigaa dooranaya dhakhtar ilkaha oo halkaas ayaad iska diiwaangelisaa. Carruurta ka yar 18, caymiska aasaasiga ah ayaa bixiya baaritaannada iyo daaweynta dhakhtarka ilkaha.",
+        "Uur ma leedahay? Markaas waxaad daryeel ka heshaa umulisada (verloskundige). Iyadu way ku baartaa inta uurku socdo oo way ku caawisaa dhalmada. Daryeelka umulisadu wuxuu ku jiraa xirmada aasaasiga ah.",
+        "Dhalmada kadib waxaad guriga ku heshaa daryeelka hooyada umusha (kraamzorg). Waqtigeeda habee, inta aad uurka leedahay. Daryeelka hooyada umushu sidoo kale wuxuu ku jiraa xirmada aasaasiga ah, laakiin saacaddiiba waxaad bixisaa qayb adiga kugu waajib ah (eigen bijdrage).",
+        "Ilmahaagu ma dhashay? Markaas dhalashada ka diiwaangeli dowladda hoose. Kaddib waxaad casuumaad ka heshaa xarunta daryeelka carruurta (consultatiebureau). Halkaas dhakhtar carruur iyo kalkaaliye ayaa la socda koritaanka iyo horumarka ilmahaaga. Ilmahaagu sidoo kale halkaas ayuu ka helaa tallaallo. Xaruntu waa bilaash."
+      ],
+      "remember": "Si joogto ah u tag dhakhtarka ilkaha. Inta uurku socdo umulisada ayaa ku caawisa; dhalmada kadib, daryeelka hooyada umusha iyo consultatiebureau.",
+      "quiz": [
+        {
+          "id": "gezondheid-3-1",
+          "prompt": "Goorma ayaad Nederland u tagtaa dhakhtarka ilkaha?",
+          "options": [
+            "Oo keliya marka ilko-xanuun aad qabto.",
+            "Si joogto ah, baaritaan.",
+            "Weligaa, dhakhtarka qoyska ayaa sameeya."
+          ],
+          "explanation": "Booqashada joogtada ah ee dhakhtarka ilkaha ama nadiifiyaha ilkaha waa caadi Nederland."
+        },
+        {
+          "id": "gezondheid-3-2",
+          "prompt": "Wiilka Lina ee 6 jirka ah wuxuu u tagayaa dhakhtarka ilkaha baaritaan. Yaa bixiya?",
+          "options": [
+            "Caymiska aasaasiga ah.",
+            "Dugsiga.",
+            "Lina had iyo jeer wax walba iyadaa bixisa."
+          ],
+          "explanation": "Carruurta ka yar 18, caymiska aasaasiga ah ayaa bixiya baaritaannada iyo daaweynta dhakhtarka ilkaha."
+        },
+        {
+          "id": "gezondheid-3-3",
+          "prompt": "Lina uur ayay leedahay. Yaa inta badan baara inta uurku socdo?",
+          "options": [
+            "Dhakhtarka ilkaha.",
+            "Farmashiistaha.",
+            "Umulisada."
+          ],
+          "explanation": "Inta uurku socdo waxaad heshaa daryeelka umulisada. Wuxuu ku jiraa xirmada aasaasiga ah."
+        },
+        {
+          "id": "gezondheid-3-4",
+          "prompt": "Muxuu sameeyaa consultatiebureau?",
+          "options": [
+            "Wuxuu bixiyaa casharro baabuur wadis.",
+            "Wuxuu la socdaa horumarka ilmahaaga oo tallaallo ayuu bixiyaa.",
+            "Wuxuu iibiyaa dharka carruurta."
+          ],
+          "explanation": "Consultatiebureau dhakhtar carruur iyo kalkaaliye ayaa la socda horumarka ilmahaaga. Ilmahaagu sidoo kale halkaas ayuu ka helaa tallaallo."
+        },
+        {
+          "id": "gezondheid-3-5",
+          "prompt": "Ilmaha Lina wuu dhashay oo waxaa laga diiwaangeliyay dowladda hoose. Maxay kaddib heshaa?",
+          "options": [
+            "Casuumaad consultatiebureau.",
+            "Biil dowladda hoose ka yimid.",
+            "Yeedhis booliska ka timid."
+          ],
+          "explanation": "Marka aad diiwaangeliso dhalashada, waxaad casuumaad ka heshaa consultatiebureau, tusaale ahaan in ilmahaaga la tallaalo."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Xaaladaha degdegga ah: rugta dhakhtarrada kashiifka ah iyo 112",
+      "situation": "Waa Sabti fiidkii. Wiilka yar ee Karim qandho sare ayuu qabaa oo aad ayuu u ooyayaa. Xafiiska dhakhtarka qoyska waa xiran yahay.",
+      "body": [
+        "Dhakhtarkaaga qoysku ma xiran yahay oo ma sugi kartaa ilaa maalinta shaqada ee xigta? Markaas fiidkii, habeenkii iyo dhammaadka toddobaadka waxaad wacdaa rugta dhakhtarrada kashiifka ah (huisartsenpost). Waxay kuu sheegayaan inaad imanayso ama inay fiican tahay inaad mar dambe ballan la qabsato dhakhtarkaaga.",
+        "Had iyo jeer marka hore wac huisartsenpost ka hor inta aadan aadin qaybta gurmadka degdegga ah ee isbitaalka (spoedeisende hulp). Daryeelka dhakhtarka qoyska iyo huisartsenpost kuma xisaabtamaan qaybta aad adigu bixiso (eigen risico). Qaybta gurmadka degdegga ahna waxaad bixisaa eigen risico.",
+        "Nolosha qof ma khatar ku jirtaa? Markaas isla markiiba wac 112. Tusaale ahaan shil culus kadib, haddii qof neefsashadu istaagto ama dab.",
+        "112 ma soo dirin ambalaas? Markaas waxaa laguu sheegayaa meel kale oo aad u tagi karto, tusaale ahaan xafiis dhakhtar qoys oo dhow."
+      ],
+      "remember": "Saacadaha shaqada kadib waxaad wacdaa huisartsenpost. Xaalad nolosha khatar gelisa waxaad wacdaa 112.",
+      "quiz": [
+        {
+          "id": "gezondheid-4-1",
+          "prompt": "Wiilka Karim qandho sare ayuu qabaa Sabti fiidkii. Dhakhtarka qoysku waa xiran yahay. Maxuu Karim sameeyaa?",
+          "options": [
+            "Wuxuu wacaa huisartsenpost.",
+            "Wuxuu sugaa ilaa Isniinta isagoon wicin.",
+            "Wuxuu u tagaa farmashiyaha si loo baaro."
+          ],
+          "explanation": "Xafiiskaaga dhakhtarka qoysku ma xiran yahay oo ma sugi kartid? Markaas waxaad wacdaa huisartsenpost."
+        },
+        {
+          "id": "gezondheid-4-2",
+          "prompt": "Fiidkii waxaad rabtaa inaad aaddo qaybta gurmadka degdegga ah, laakiin nolosha khatar kuma jirto. Maxaad marka hore samaysaa?",
+          "options": [
+            "Si fudud ayaad u tagaysaa.",
+            "Marka hore waxaad wacaysaa huisartsenpost.",
+            "Waxaad wacaysaa dowladda hoose."
+          ],
+          "explanation": "Had iyo jeer marka hore la xiriir huisartsenpost ka hor qaybta gurmadka degdegga ah, marka laga reebo marka noloshu khatar ku jirto."
+        },
+        {
+          "id": "gezondheid-4-3",
+          "prompt": "Ma bixisaa eigen risico huisartsenpost?",
+          "options": [
+            "Haa, had iyo jeer.",
+            "Oo keliya dhammaadka toddobaadka.",
+            "Maya, kuma xisaabtanto eigen risico."
+          ],
+          "explanation": "Booqashada huisartsenpost uma bixinaysid eigen risico."
+        },
+        {
+          "id": "gezondheid-4-4",
+          "prompt": "Waxaad aragtay qof wadada ku dhacay oo neefsashadiisu istaagtay. Maxaad samaynaysaa?",
+          "options": [
+            "Isla markiiba waxaad wacaysaa 112.",
+            "Berri waxaad wacaysaa dhakhtarka qoyska.",
+            "Waxaad wacaysaa huisartsenpost oo sugaysaa."
+          ],
+          "explanation": "Xaalad nolosha khatar gelisa isla markiiba waxaad wacdaa 112."
+        },
+        {
+          "id": "gezondheid-4-5",
+          "prompt": "Goorma ayaad wacdaa 112?",
+          "options": [
+            "Hargab.",
+            "Marka aad rabto ballan dhakhtar qoys.",
+            "Marka nolosha qof khatar ku jirto."
+          ],
+          "explanation": "112 waxaa loogu talagalay xaaladaha nolosha khatar geliya. Dhibaatooyinka aan degdegga ahayn waxaad la xiriirtaa dhakhtarka qoyska ama huisartsenpost."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Caymiska caafimaadka",
+      "situation": "Oksana waxay u imanaysaa inay Nederland ku noolaato. Deris ayaa u sheegay inay waa inay qaadato caymis caafimaad.",
+      "body": [
+        "Qof kasta oo ku nool ama ka shaqeeya Nederland waa inuu leeyahay caymis aasaasi ah (basisverzekering). Wuxuu daboolaa daryeelka xirmada aasaasiga ah, sida dhakhtarka qoyska, isbitaalka, farmashiyaha, uurka iyo daryeelka hooyada umusha iyo daryeelka caafimaadka maskaxda. Dowladda ayaa go'aamisa waxa ku jira xirmada aasaasiga ah. Carruurta ka yar 18 sidoo kale waxaad u qaadataa caymis aasaasi ah; lacag (premie) ma bixiyaan.",
+        "Adigaa dooranaya shirkad caymis caafimaad. Shirkadda caymisku kuuma diidi karto caymiska aasaasiga ah. Sannadkiiba mar ayaad beddeli kartaa: jooji caymiskaagii hore ka hor 1 Janaayo.",
+        "Caymiska dheeraadka ah (aanvullende verzekering) waa ikhtiyaari. Wuxuu faa'iido leeyahay, tusaale ahaan dhakhtarka ilkaha haddii aad 18 jir ama ka weyn tahay, ama jimicsiga daaweynta (fysiotherapie).",
+        "Laga bilaabo 18 jir waxaad bixisaa qaybta adiga kugu waajibka ah (eigen risico): kharashka ugu horreeya ee daryeel badan oo xirmada aasaasiga ah adigaa bixiya. Dhakhtarka qoyska eigen risico ma bixinaysid. Shirkado caymis oo badan waxaad eigen risico ku bixin kartaa qaybo. Eigen bijdrage waa wax kale: qayb ka mid ah kharashka daryeel qaarkood oo aad had iyo jeer adigu bixiso."
+      ],
+      "remember": "Caymiska aasaasiga ahi waa qasab, caymiska dheeraadka ahi ma aha. Dhakhtarka qoyska eigen risico ma bixinaysid.",
+      "quiz": [
+        {
+          "id": "gezondheid-5-1",
+          "prompt": "Oksana ma waa inay qaadato caymis caafimaad haddii ay Nederland ku nooshahay?",
+          "options": [
+            "Maya, waa ikhtiyaari.",
+            "Oo keliya haddii ay jiran tahay.",
+            "Haa, caymiska aasaasiga ahi waa qasab."
+          ],
+          "explanation": "Qof kasta oo ku nool ama ka shaqeeya Nederland waa inuu qaataa caymis aasaasi ah."
+        },
+        {
+          "id": "gezondheid-5-2",
+          "prompt": "Maxaa run ka ah caymiska dheeraadka ah?",
+          "options": [
+            "Waa ikhtiyaari.",
+            "Waa qasab qof kasta.",
+            "Waa carruurta oo keliya."
+          ],
+          "explanation": "Caymiska aasaasiga ahi waa qasab, kan dheeraadka ahi ma aha. Wuxuu kuu caymiyaa daryeel uusan caymiska aasaasiga ahi daboolin."
+        },
+        {
+          "id": "gezondheid-5-3",
+          "prompt": "Waa maxay eigen risico?",
+          "options": [
+            "Ganaax dib-u-dhac dhakhtarka loogu yimaado.",
+            "Lacagta aad adigu marka hore ka bixiso daryeelka xirmada aasaasiga ah.",
+            "Lacagta caymiska ee loo-shaqeeyahaagu bixiyo."
+          ],
+          "explanation": "Eigen risico waa lacag qasab ah: marka hore adigaa bixiya qayb ka mid ah kharashka daryeelka xirmada aasaasiga ah. Kaddib shirkadda caymiska ayaa bixisa."
+        },
+        {
+          "id": "gezondheid-5-4",
+          "prompt": "Oksana waxay u tagaysaa dhakhtarka qoyska. Ma bixinaysaa eigen risico?",
+          "options": [
+            "Haa, had iyo jeer.",
+            "Oo keliya ballanta koowaad.",
+            "Maya, daryeelka dhakhtarka qoyska eigen risico ma leh."
+          ],
+          "explanation": "Daryeelka dhakhtarka qoyska eigen risico ma bixinaysid, oo ay ku jirto huisartsenpost."
+        },
+        {
+          "id": "gezondheid-5-5",
+          "prompt": "Imisa jeer ayaad u beddeli kartaa shirkad caymis caafimaad oo kale?",
+          "options": [
+            "Sannadkiiba mar.",
+            "Weligaa.",
+            "Oo keliya marka aad guurto."
+          ],
+          "explanation": "Sannadkiiba mar ayaad beddeli kartaa. Caymiskaagii aasaasiga ahaa ee hore waxaad joojisaa ka hor 1 Janaayo."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Habaynta daryeelka: biilasha, DigiD iyo caawimaadda dowladda hoose",
+      "situation": "Mudane Haddad waa duq oo keligiis ayuu nool yahay. Mar dambe si fiican keligiis uma nadiifin karo. Wuxuu sidoo kale rabaa inuu online ku eego biilasha daryeelkiisa.",
+      "body": [
+        "Bixiyaha daryeelku inta badan biilka wuxuu si toos ah ugu diraa shirkaddaada caymiska caafimaad. Biilasha waxaad ka eegi kartaa qaybta online ee 'akoonkayga' (mijn-omgeving) ee shirkaddaada caymiska. Wax ma khaldan yihiin? U sheeg shirkaddaada caymiska. Biil ma adigaa helaya? Markaas waxaad u gudbisaa shirkaddaada caymiska, inta badan bogga internetka ama app-ka.",
+        "Wax badan oo daryeelka ah waxaa lagu habeeyaa si dijitaal ah. Si aad u gasho shirkaddaada caymiska ama aad u aragto xogta caafimaadkaaga, inta badan waxaad u baahan tahay DigiD. Keligaa ma awoodi kartid? DigiD Machtigen qof kale ayaa ku caawin kara. Wuxuu ku galaa DigiD-giisa; weligaa ma dhiibtid xogtaada gelitaanka.",
+        "Ma u baahan tahay caawimaad si aad guriga ugu sii noolaato, tusaale ahaan shaqada guriga? Markaas u tag miiska Wmo ama kooxda bulshada xaafadda (wijkteam) ee dowladdaada hoose. Dowladda hoose ayaa kula eegaysa waxa aad u baahan tahay.",
+        "Dowladda hoose sidoo kale waxay caawisaa dhibaatooyin kale, tusaale ahaan deymaha ama cidlada. Caawimaadda deymaha ee dowladda hoose waa bilaash."
+      ],
+      "remember": "Biilasha daryeelkaaga waxaad ku aragtaa online shirkaddaada caymiska, inta badan DigiD. Caawimaad guriga ah ama deymaha waxaad u tagtaa dowladda hoose ama wijkteam.",
+      "quiz": [
+        {
+          "id": "gezondheid-6-1",
+          "prompt": "Akoonkaaga online ee shirkadda caymiska waxaad ku aragtaa daaweyn aadan weligaa helin. Maxaad samaynaysaa?",
+          "options": [
+            "Waxba, malaha waa sax.",
+            "Waxaad u sheegaysaa shirkaddaada caymiska caafimaad.",
+            "Waxaad wacaysaa 112."
+          ],
+          "explanation": "Khaladaad ma ku jiraan biilkaaga akoonkaaga online? U sheeg shirkaddaada caymiska, oo baari doonta."
+        },
+        {
+          "id": "gezondheid-6-2",
+          "prompt": "Xaggee inta badan ku arki kartaa biilasha daryeelkaaga?",
+          "options": [
+            "Online, qaybta 'akoonkayga' ee shirkaddaada caymiska.",
+            "Xarunta dowladda hoose oo keliya.",
+            "Wargeyska."
+          ],
+          "explanation": "Bixiyaha daryeelku inta badan biilka wuxuu u diraa shirkaddaada caymiska. Kaddib waxaad ka eegi kartaa qaybta 'akoonkayga' ee bogga shirkaddaada caymiska."
+        },
+        {
+          "id": "gezondheid-6-3",
+          "prompt": "Mudane Haddad wuxuu rabaa in gabadhiisu ka caawiso habaynta arrimaha daryeelkiisa online. Sidee si ammaan ah u sameeyaa?",
+          "options": [
+            "Wuxuu siiyaa erayga sirta ah ee DigiD-giisa.",
+            "Erayga sirta ah wuxuu ku qoraa warqad kombiyuutarka agtiisa.",
+            "Wuxuu u oggolaadaa DigiD Machtigen."
+          ],
+          "explanation": "DigiD Machtigen waxaad qof u oggolaan kartaa inuu ku caawiyo. Qofkaasi wuxuu ku galaa DigiD-giisa; ma dhiibtid xogtaada gelitaanka."
+        },
+        {
+          "id": "gezondheid-6-4",
+          "prompt": "Mudane Haddad mar dambe gurigiisa ma nadiifin karo. Xaggee caawimaad ka codsan karaa?",
+          "options": [
+            "Miiska Wmo ama wijkteam ee dowladda hoose.",
+            "Xafiiska Canshuuraha.",
+            "Farmashiyaha."
+          ],
+          "explanation": "Miiska Wmo ama kooxda bulshada xaafadda ee dowladdaada hoose ayaa bixiya macluumaad ku saabsan caawimaadda guriga oo kaa caawiya codsiga."
+        },
+        {
+          "id": "gezondheid-6-5",
+          "prompt": "Deymo ayaad leedahay oo ma garanaysid sida loo xalliyo. Yaa bilaash kuu caawin kara?",
+          "options": [
+            "Dhakhtarka qoyska.",
+            "Dowladda hoose.",
+            "Suuqa weyn."
+          ],
+          "explanation": "Dowladaha hoose bilaash ayay dadka deganka ah uga caawiyaan deymahooda, tusaale ahaan talo miisaaniyadeed ama habayn deyn."
+        }
+      ]
+    }
+  ]
+}

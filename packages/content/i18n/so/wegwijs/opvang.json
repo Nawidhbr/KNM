@@ -1,0 +1,281 @@
+{
+  "unit": "opvang",
+  "title": "Xarunta soo dhaweynta",
+  "lead": "Miiska COA, sheegidda dhibaato, la noolaanshaha dadka guriga wadaaga iyo kulanka koowaad ee dowladda hoose.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Miiska COA",
+      "goal": "Miiska waxaad ka weydiin kartaa boostada oo ballan la qabsan kartaa la-taliyahaaga.",
+      "speakers": [
+        "Shaqaalaha COA",
+        "Axmad"
+      ],
+      "words": [
+        "miiska",
+        "boostada",
+        "shaqaalaha",
+        "la-taliyaha",
+        "wadahadalka, kulanka",
+        "turjubaanka",
+        "kaarka (aqoonsiga)",
+        "berri subax"
+      ],
+      "dialogue": [
+        "Subax wanaagsan. Boosto ma ii timid?",
+        "Subax wanaagsan. Magacaa, oo ma arki karaa kaarkaaga?",
+        "Axmad Karimi. Waa kan.",
+        "Haa, warqad ayaa kuu timid. Fadlan halkan saxiix.",
+        "Mahadsanid. Waxaan sidoo kale jeclaan lahaa inaan la hadlo la-taliyahayga.",
+        "Maxay ku saabsan tahay?",
+        "Dugsiga carruurtayda. Turjubaan ma joogi karaa?",
+        "Waxaan kuu qabanayaa ballan berri subax saacadda tobanka, turjubaan la socdo.",
+        "Fiican, mahadsanid."
+      ],
+      "phrases": [
+        "Boosto ma ii timid?",
+        "Waxaan jeclaan lahaa inaan la hadlo la-taliyahayga.",
+        "Waxay ku saabsan tahay …",
+        "Turjubaan ma joogi karaa?"
+      ],
+      "tip": "Shaqaalaha COA waxay kaa caawiyaan nolosha goobta: boostada, ballamaha, qolkaaga, dugsiga carruurtaada iyo helidda dhakhtar. Si fiican u akhri boostadaada oo hay. Su'aalaha ku saabsan habka magangelyadaada, u tag VluchtelingenWerk ama qareenkaaga, ma aha miiska.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-1-1",
+          "prompt": "Waxaad rabtaa inaad ogaato in warqad kuu timid. Maxaad miiska ka weydiisaa?",
+          "options": [
+            "Is er post voor mij? (Boosto ma ii timid?)",
+            "Waar is de balie? (Xaggee ku yaal miisku?)",
+            "Hoe laat is het? (Saacaddu waa immisa?)"
+          ],
+          "explanation": "Post waa warqado. 'Is er post voor mij?' ayaad miiska ka weydiisaa."
+        },
+        {
+          "id": "wegwijs-opvang-1-2",
+          "prompt": "Kulanka la-taliyahaaga si fiican uma fahmin. Maxaad weydiisaa?",
+          "options": [
+            "Kan er een tolk bij zijn? (Turjubaan ma joogi karaa?)",
+            "Kan ik een fiets krijgen? (Baaskiil ma heli karaa?)",
+            "Is er post voor mij? (Boosto ma ii timid?)"
+          ],
+          "explanation": "Turjubaan ayaa turjuma wadahadalka. Weydiiso marka aadan wax fahmin kulan muhiim ah."
+        },
+        {
+          "id": "wegwijs-opvang-1-3",
+          "prompt": "Su'aal ayaad ka qabtaa habka magangelyadaada. Xaggee u tagaysaa?",
+          "options": [
+            "VluchtelingenWerk ama qareenkaaga.",
+            "Suuqa weyn.",
+            "Dadka aad guriga wadaagtaan."
+          ],
+          "explanation": "COA wuxuu ka caawiyaa nolosha goobta. Habkaaga waxaa ka caawiya VluchtelingenWerk iyo qareenkaaga."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sheegidda dhibaato goobta",
+      "goal": "Waxaad sheegi kartaa waxa ku jabay qolkaaga ama unit-kaaga, iyo meesha.",
+      "speakers": [
+        "Shaqaalaha COA",
+        "Mehret"
+      ],
+      "words": [
+        "qolka",
+        "unit-ka (guri-qaybeed)",
+        "qubeyska",
+        "musqusha",
+        "tuubada biyaha",
+        "biyo kulul",
+        "sheegid",
+        "farsamoyaqaanka"
+      ],
+      "dialogue": [
+        "Haye. Unit-keenna biyo kulul ma jiraan.",
+        "Unit-kee waa?",
+        "Unit 12, qolka 3. Qubeysku waa qabow, tuubada jikadana sidoo kale.",
+        "Laga bilaabo goorma?",
+        "Laga bilaabo shalay.",
+        "Waan qorayaa. Farsamoyaqaanku maanta ayuu imanayaa inuu eego.",
+        "Ma waa inaan guriga joogaa?",
+        "Maya, fure ayuu haystaa. Marka hore albaabka ayuu garaacayaa."
+      ],
+      "phrases": [
+        "Unit-keenna … waa jaban yahay.",
+        "Biyo kulul ma jiraan.",
+        "Unit …, qolka …",
+        "Goorma ayaa la dayactirayaa?"
+      ],
+      "tip": "Wax ma ku jabay qolkaaga ama unit-kaaga? U sheeg miiska ama sida goobtaadu ku weydiiso, oo si sax ah u sheeg meesha: lambarka unit-kaaga iyo qolkaaga. Ha isku dayin inaad adigu hagaajiso, gaar ahaan koronto ama gaas. Gaas ma urinaysaa mise dab ayaa jira? Bannaanka u bax oo wac 112.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-2-1",
+          "prompt": "Qubeyska unit-kaagu waa qabow. Maxaad miiska ku tiraahdaa?",
+          "options": [
+            "In onze unit is er geen warm water. (Unit-keenna biyo kulul ma jiraan.)",
+            "Ik wil een nieuwe kamer. (Waxaan rabaa qol cusub.)",
+            "Ik ga douchen. (Waan qubeysanayaa.)"
+          ],
+          "explanation": "Sheeg waxa khaldan: 'Er is geen warm water.'"
+        },
+        {
+          "id": "wegwijs-opvang-2-2",
+          "prompt": "Maxaad ku darto marka aad wax sheegto?",
+          "options": [
+            "Lambarka unit-kaaga iyo qolkaaga.",
+            "Taariikhda dhalashadaada.",
+            "Da'da qubeyska."
+          ],
+          "explanation": "Lambarka unit-ka iyo qolka farsamoyaqaanku wuxuu ku ogaanayaa meesha uu u tagayo."
+        },
+        {
+          "id": "wegwijs-opvang-2-3",
+          "prompt": "Jikada gaas ayaa ka uraysa. Maxaad samaynaysaa?",
+          "options": [
+            "Bannaanka u bax oo wac 112.",
+            "Adigu hagaaji.",
+            "Berri miiska u tag."
+          ],
+          "explanation": "Gaasku waa khatar. Bannaanka u bax oo wac 112."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "La noolaanshaha dadka guriga wadaaga",
+      "goal": "Waxaad heshiisyo kala gali kartaa dadka aad guriga wadaagtaan oo ku saabsan nadiifinta, jikada iyo aamusnaanta.",
+      "speakers": [
+        "Hana",
+        "Maryam"
+      ],
+      "words": [
+        "qofka guriga wadaaga",
+        "nadiifin",
+        "jadwalka nadiifinta",
+        "jikada",
+        "weelka la dhaqo",
+        "doorka (waa kaa)",
+        "deggan, aamusan",
+        "xeerarka guriga"
+      ],
+      "dialogue": [
+        "Maryam, daqiiqad ma haysaa? Waxaan rabaa inaan wax ka heshiinno jikada.",
+        "Dabcan. Maxaa jira?",
+        "Weelka la dhaqo inta badan sidiisa ayuu u yaallaa. Ma samaysannaa jadwal nadiifin?",
+        "Fikrad fiican. Jikada waxaan sameeyaa Isniinta iyo Khamiista.",
+        "Markaas anigu Talaadada iyo Jimcaha. Musqushana kala dooriyo?",
+        "Fiican. Hal shay kale: fiidkii tobanka kadib ma u hadli kartaa si hoose marka aad taleefan ku hadlayso? Carruurtaydu markaas way hurdaan.",
+        "Oo, raali ahow. Ma ogeyn. Waan ka taxaddarayaa.",
+        "Mahadsanid. Jadwalka jikada ayaan ku dhejinaynaa."
+      ],
+      "phrases": [
+        "Daqiiqad ma haysaa? Waxaan rabaa inaan wax ka heshiinno.",
+        "Ma samaysannaa jadwal?",
+        "Ma yarayn kartaa codka?",
+        "Raali ahow, ma ogeyn."
+      ],
+      "tip": "Goobta waad isku dhow tihiin, inta badan dad dalal kale ka yimid. Goob kasta waxay leedahay xeerar guri, tusaale ahaan aamusnaanta habeenkii iyo nadiifinta. Wax ma ku dhibayaan? Si deggan oo toos ah u sheeg, sida caadiga ka ah Nederland. Haddii aydaan wada xallin karin, weydii shaqaale COA inuu ku caawiyo.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-3-1",
+          "prompt": "Weelka la dhaqo inta badan sidiisa ayuu u yaallaa. Maxaad soo jeedinaysaa?",
+          "options": [
+            "Zullen we een schoonmaakrooster maken? (Ma samaysannaa jadwal nadiifin?)",
+            "Ik ga nooit meer koken. (Weligay mar dambe ma karinayo.)",
+            "Ik zeg niets. (Waxba ma dhahayo.)"
+          ],
+          "explanation": "Jadwal qof kastaa wuxuu ku ogaanayaa goorta ay tahay doorkiisa."
+        },
+        {
+          "id": "wegwijs-opvang-3-2",
+          "prompt": "'De badkamer om de beurt.' Maxay ka dhigan tahay?",
+          "options": [
+            "Marka hore mid ayaa nadiifiya, kaddib kan kale.",
+            "Qofna ma nadiifiyo musqusha.",
+            "Had iyo jeer waad wada nadiifisaan."
+          ],
+          "explanation": "Om de beurt: mid mid ka dib."
+        },
+        {
+          "id": "wegwijs-opvang-3-3",
+          "prompt": "Qofka aad guriga wadaagtaan habeenkii buuq ayuu sameeyaa. Maxaad marka hore samaynaysaa?",
+          "options": [
+            "Si deggan ugu sheeg.",
+            "Alaabtiisa tuur.",
+            "Isla markiiba wac booliska."
+          ],
+          "explanation": "Marka hore si deggan oo toos ah u sheeg. Haddii aysan shaqayn, weydii shaqaale COA."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Kulanka koowaad ee dowladda hoose",
+      "goal": "Waxaad sheegi kartaa waxa aad hore u samaysay iyo waxa aad rabto, si dowladda hoose kuula samayso qorshe.",
+      "speakers": [
+        "La-taliyaha (dowladda hoose)",
+        "Yonas"
+      ],
+      "words": [
+        "la-taliyaha macmiilka (dowladda hoose)",
+        "is-dhexgalka (inburgering)",
+        "qorshaha",
+        "waxbarashada, tababarka",
+        "shahaadada",
+        "xirfadda",
+        "dugsiga luqadda",
+        "yoolka"
+      ],
+      "dialogue": [
+        "Soo dhawoow, Yonas. Maanta waan is-baranaynaa. Kaddib waxaan wada samaynaynaa qorshe is-dhexgalkaaga.",
+        "Mahadsanid. Waxaan jeclaan lahaa inaan si dhakhso ah u barto Nederlandiga.",
+        "Fiican. Waxbarashadee ayaad samaysay?",
+        "Eritrea laba sano ayaan ku bartay farsamada. Shahaadadayda waan wataa.",
+        "Aad u fiican. Maxaad rabtaa inaad mustaqbalka samayso?",
+        "Waxaan rabaa inaan koronto-yaqaan noqdo. Oo marka hore waxaan rabaa inaan shaqeeyo dugsiga luqadda dhinaciisa.",
+        "Taas ayaan ku qorayaa qorshahaaga. Waxaan sidoo kale eegayaa in shahaadadaada Nederland lagu aqoonsan karo.",
+        "Goorma ayaan wax dheeraad ah maqlayaa?",
+        "Laba toddobaad kadib. Qorshaha guriga ayaad ku helaysaa, oo waan wada falanqaynaynaa."
+      ],
+      "phrases": [
+        "Waxaan bartay …",
+        "Waxaan ka shaqeeyay sidii …",
+        "Waxaan jeclaan lahaa inaan noqdo …",
+        "Goorma ayaan wax dheeraad ah maqlayaa?"
+      ],
+      "tip": "Ma haysataa sharci deganaansho oo ma ku noolaanaysaa dowlad hoose? Markaas dowladda hoose waxay kula samaysaa qorshe is-dhexgalkaaga, shaqadaada ama waxbarashadaada. Keen shahaadooyinkaaga iyo waraaqaha shaqada, oo ay ku jiraan kuwa dalkaagii. Sheeg waxa aad awoodo iyo waxa aad rabto: markaas qorshuhu si fiican ayuu kuugu habboonaanayaa.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-4-1",
+          "prompt": "La-taliyuhu wuxuu weydiiyay: 'Waxbarashadee ayaad samaysay?' Maxaad tiraahdaa?",
+          "options": [
+            "Ik heb twee jaar techniek gestudeerd. (Laba sano ayaan farsamo bartay.)",
+            "Ik woon in unit 12. (Waxaan ku noolahay unit 12.)",
+            "Ik heb geen post. (Boosto ma haysto.)"
+          ],
+          "explanation": "Sheeg waxa aad baratay iyo inta ay qaadatay."
+        },
+        {
+          "id": "wegwijs-opvang-4-2",
+          "prompt": "Maxaad u qaadataa kulanka dowladda hoose?",
+          "options": [
+            "Shahaadooyinkaaga iyo waraaqaha shaqada.",
+            "Waxba.",
+            "Taleefankaaga oo keliya."
+          ],
+          "explanation": "Shahaadooyinkaaga iyo waraaqahaaga dowladda hoose si fiican ayay ku arkaysaa waxa aad awoodo."
+        },
+        {
+          "id": "wegwijs-opvang-4-3",
+          "prompt": "'Ik wil graag elektricien worden.' Maxaad sheegaysaa?",
+          "options": [
+            "Shaqada aad rabto inaad mustaqbalka qabato.",
+            "Inaad koronto u baahan tahay.",
+            "Meesha aad ku nooshahay."
+          ],
+          "explanation": "'Ik wil … worden' waxay sheegaysaa xirfadda aad rabto. Taasi waxay ka caawinaysaa qorshahaaga."
+        }
+      ]
+    }
+  ]
+}

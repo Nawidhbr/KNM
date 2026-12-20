@@ -1,0 +1,454 @@
+{
+  "theme": "staatsinrichting",
+  "title": "Dastuurka iyo dowladda sharciga ku dhisan",
+  "lead": "Boqorka, baarlamaanka, kala qaybinta awoodaha, doorashooyinka iyo xuquuqdaada aasaasiga ah.",
+  "indexLead": "Boqorka, baarlamaanka iyo dowladda, xaqa codbixinta, xuquuqda aasaasiga ah iyo sinnaanta.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Boqorka, baarlamaanka iyo dowladda",
+      "situation": "Cali wuxuu telefishinka ku arkay boqorka iyo wasiirrada oo taagan jaranjarada qasri. Wuxuu is-weydiinayaa cidda go'aannada ka gaarta Nederland.",
+      "body": [
+        "Nederland waa boqortooyo leh qoys boqortooyo. Boqorku waa madaxa dowladda, laakiin awoodiisu aad ayay u xaddidan tahay. Inta badan door xafladeed ayuu leeyahay. Wasiirrada ayaa mas'uul ka ah waxa dowladdu samayso.",
+        "Nederland waa dal dimuqraadi ah oo sharciga ku dhisan (democratische rechtsstaat). Baarlamaanku wuxuu ka kooban yahay laba aqal: Aqalka Wakiilada (Tweede Kamer) iyo Aqalka Sare (Eerste Kamer). Baarlamaanku wuxuu kormeeraa dowladda oo dowladda la sameeyaa sharciyada. Sharci wuxuu dhaqan galaa oo keliya marka labada aqalba ansixiyaan hindisaha.",
+        "Xisbiyo siyaasadeed oo badan ayaa jira. Doorashooyinka kadib hal xisbi ama dhowr xisbi ayaa wada samaysta dowlad (kabinet). Dowladdu waxay ka kooban tahay boqorka iyo wasiirrada. Ra'iisul wasaaraha (minister-president) ayaa hoggaamiya wasiirrada.",
+        "Nederland waxay leedahay saddex heer oo dowladeed, mid kastaa hawlo u gaar ah: dowladda dhexe (Rijk), gobollada iyo dowladaha hoose."
+      ],
+      "remember": "Boqorku inta badan door xafladeed ayuu leeyahay. Baarlamaanka (Tweede Kamer iyo Eerste Kamer) ayaa dowladda la sameeya sharciyada.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-1-1",
+          "prompt": "Door noocee ah ayuu boqorku ku leeyahay Nederland?",
+          "options": [
+            "Keligiis ayuu sameeyaa dhammaan sharciyada.",
+            "Inta badan door xafladeed ayuu leeyahay; wasiirrada ayaa mas'uul ah.",
+            "Isaga ayaa madax u ah garsoorayaasha."
+          ],
+          "explanation": "Awoodda boqorku aad ayay u xaddidan tahay. Boqorka lama taaban karo; wasiirrada ayaa mas'uul ah."
+        },
+        {
+          "id": "staatsinrichting-1-2",
+          "prompt": "Labadee aqal ayaa ka kooban baarlamaanka Nederland?",
+          "options": [
+            "Tweede Kamer iyo Eerste Kamer.",
+            "Rugta Ganacsiga iyo Tweede Kamer.",
+            "Golaha dowladda hoose iyo gobolka."
+          ],
+          "explanation": "Baarlamaanku wuxuu ka kooban yahay Eerste Kamer iyo Tweede Kamer."
+        },
+        {
+          "id": "staatsinrichting-1-3",
+          "prompt": "Goorma ayuu sharci cusub dhaqan galaa?",
+          "options": [
+            "Marka boqorku ka akhriyo telefishinka.",
+            "Marka ra'iisul wasaaruhu rabo.",
+            "Marka labada Tweede Kamer iyo Eerste Kamer ay ansixiyaan hindisaha."
+          ],
+          "explanation": "Sharci wuxuu dhaqan galaa oo keliya marka Eerste Kamer iyo Tweede Kamer ay ansixiyaan hindisaha sharciga."
+        },
+        {
+          "id": "staatsinrichting-1-4",
+          "prompt": "Yaa wada sameeya dowladda?",
+          "options": [
+            "Boqorka iyo wasiirrada.",
+            "Dhammaan duqeyda magaalooyinka.",
+            "Garsoorayaasha."
+          ],
+          "explanation": "Boqorka iyo wasiirrada ayaa wada sameeya dowladda. Ra'iisul wasaaraha ayaa hoggaamiya wasiirrada."
+        },
+        {
+          "id": "staatsinrichting-1-5",
+          "prompt": "Saddexdee heer oo dowladeed ayay Nederland leedahay?",
+          "options": [
+            "Boqor, kaniisad iyo ciidan.",
+            "Dowladda dhexe, gobollada iyo dowladaha hoose.",
+            "Waqooyi, dhexe iyo koonfur."
+          ],
+          "explanation": "Nederland waxay leedahay saddex heer oo dowladeed: dowladda dhexe, gobollada iyo dowladaha hoose, mid kastaa hawlo u gaar ah."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Nederland iyo Midowga Yurub",
+      "situation": "Ewa waxay ka timid Poland oo waxay ka shaqaysaa aqal beereed (kas) oo ku yaal Westland. Uma baahnayn ruqsad shaqo.",
+      "body": [
+        "Nederland waa xubin ka mid ah Midowga Yurub (EU). EU-da 27 dal oo Yurub ah ayaa wada shaqeeya. Dal xubin ah ahaan Nederland waa inay ilaaliso heshiisyada iyo xeerarka EU-da lagu sameeyay.",
+        "Muwaadiniinta EU-du waxay u tahay, iyo waxyaabo kale, socodka xorta ah ee dadka iyo alaabta. Dadka ku nool dalalka EU mabda' ahaan waxay ku noolaan karaan, ka shaqayn karaan oo ku safri karaan dalalka kale ee EU. Alaabta waxaa EU gudaheeda loo qaadi karaa iyadoon xuduud lagu baarin.",
+        "5-tii sanaba mar dadka ku nool EU waxay doortaan Baarlamaanka Yurub. Xubnaha Baarlamaanka Yurub waxay ka qayb qaataan go'aannada sharciyada cusub ee Yurub."
+      ],
+      "remember": "Nederland waa xubin EU oo waa inay raacdaa xeerarka EU. Muwaadiniinta EU mabda' ahaan si xor ah ayay ugu noolaan karaan, uga shaqayn karaan oo ugu safri karaan dalalka kale ee EU.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-2-1",
+          "prompt": "Nederland waa xubin EU. Maxay taasi u tahay sharciyada iyo xeerarka Nederland?",
+          "options": [
+            "Nederland waa inay ilaaliso heshiisyada iyo xeerarka EU.",
+            "Nederland had iyo jeer way iska indha-tiri kartaa xeerarka EU.",
+            "EU ayaa samaysa dhammaan sharciyada Nederland."
+          ],
+          "explanation": "Dal xubin ah ahaan Nederland waa inay u hoggaansanto heshiisyada iyo xeerarka EU-da lagu sameeyay."
+        },
+        {
+          "id": "staatsinrichting-2-2",
+          "prompt": "Ewa waxay ka timid dal kale oo EU ah. Ma ku noolaan kartaa oo ka shaqayn kartaa Nederland?",
+          "options": [
+            "Maya, weligeed.",
+            "Haa, mabda' ahaan: EU-da waxaa jira socodka xorta ah ee dadka.",
+            "Oo keliya haddii ay guursato Nederlandis."
+          ],
+          "explanation": "EU gudaheeda dadku si fudud ayay u guuri karaan oo u safri karaan. Mabda' ahaan waxaa jira socodka xorta ah ee dadka."
+        },
+        {
+          "id": "staatsinrichting-2-3",
+          "prompt": "Imisa dal ayaa ka wada shaqeeya EU?",
+          "options": [
+            "12.",
+            "193.",
+            "27."
+          ],
+          "explanation": "EU-da 27 dal oo Yurub ah ayaa wada shaqeeya."
+        },
+        {
+          "id": "staatsinrichting-2-4",
+          "prompt": "Imisa jeer ayaa doorashooyinka Baarlamaanka Yurub dhacaan?",
+          "options": [
+            "Sannad kasta.",
+            "5-tii sanaba mar.",
+            "Weligood; xubnaha waa la magacaabaa."
+          ],
+          "explanation": "5-tii sanaba mar dadka ku nool Midowga Yurub waxay doortaan xubnaha Baarlamaanka Yurub."
+        },
+        {
+          "id": "staatsinrichting-2-5",
+          "prompt": "Waa maxay faa'iidada EU ee alaabta?",
+          "options": [
+            "Alaabta waxaa EU gudaheeda loo qaadi karaa iyadoon xuduud lagu baarin.",
+            "Alaabtu meel kasta way qaali noqotaa.",
+            "Mar dambe waxba dibadda kama iibsan kartid."
+          ],
+          "explanation": "EU gudaheeda alaabta meel kasta waxaa loo qaadi karaa iyadoon xuduud lagu baarin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Kala qaybinta awoodaha",
+      "situation": "Maxkamaddu waxay go'aan ka gaartay muranka u dhexeeya Samir iyo loo-shaqeeyihiisii hore. Samir kuma raacsana go'aanka.",
+      "body": [
+        "Dal sharciga ku dhisan qof kastaa waa inuu sharciga raacaa: muwaadiniinta, ururrada iyo dowladdaba. Si looga hortago in hal qof ama koox ay awood xad-dhaaf ah yeeshaan, awoodda waxaa loo qaybiyaa saddex laamood. Tan waxaa loo yaqaan kala qaybinta awoodaha ama trias politica.",
+        "Awoodda sharci-dejinta (wetgevende macht) ayaa samaysa sharciyada: dowladda iyo baarlamaanka oo wada jira. Awoodda fulinta (uitvoerende macht) ayaa fulisa sharciyada oo maamusha: dowladda, oo wasiirrada leh. Awoodda garsoorka (rechterlijke macht) ayaa go'aan ka gaarta muranada xeerarka: garsoorayaasha.",
+        "Garsoorayaashu waa madax-bannaan yihiin. Waa inaad aqbashaa go'aanka garsooraha. Haddii aadan ku raacsanayn, inta badan waad racfaan qaadan kartaa (hoger beroep). Maxkamad sare, tusaale ahaan maxkamadda racfaanka (gerechtshof), ayaa markaas mar kale dhageysata kiiska."
+      ],
+      "remember": "Awoodda waa la qaybiyay: sharci-dejin (samaynta sharciyada), fulin (maamulka) iyo garsoor (xukunka). Kuma raacsanid maxkamadda? Racfaan qaado.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-3-1",
+          "prompt": "Maxaa awoodda Nederland loogu qaybiyay saddex laamood?",
+          "options": [
+            "Si qofna uusan u helin awood xad-dhaaf ah.",
+            "Si shaqaale dowladeed badan loo helo.",
+            "Sababtoo ah boqorku wuu jecel yahay."
+          ],
+          "explanation": "Kala qaybinta awoodaha darteed qof keliya ama koox keliya ma helaan dhammaan awoodda. Taasi waa muhiim dalka sharciga ku dhisan."
+        },
+        {
+          "id": "staatsinrichting-3-2",
+          "prompt": "Maxay samaysaa awoodda garsoorku?",
+          "options": [
+            "Samaynta sharciyada.",
+            "Go'aan ka gaaridda muranada xeerarka.",
+            "Ururinta canshuurta."
+          ],
+          "explanation": "Awoodda garsoorka, garsoorayaasha, ayaa go'aan ka gaarta muranada xeerarka."
+        },
+        {
+          "id": "staatsinrichting-3-3",
+          "prompt": "Yaa wada sameeya awoodda sharci-dejinta?",
+          "options": [
+            "Garsoorayaasha iyo booliska.",
+            "Dowladaha hoose.",
+            "Dowladda iyo baarlamaanka."
+          ],
+          "explanation": "Baarlamaanku wuxuu leeyahay hawl sharci-dejin oo dowladda la sameeyaa sharciyada."
+        },
+        {
+          "id": "staatsinrichting-3-4",
+          "prompt": "Samir kuma raacsana go'aanka garsooraha. Maxuu inta badan samayn karaa?",
+          "options": [
+            "Iska indha-tir go'aanka.",
+            "Racfaan u qaad maxkamad sare.",
+            "Garsooraha ganaax sii."
+          ],
+          "explanation": "Kuma raacsanid go'aan? Inta badan waad racfaan qaadan kartaa. Maxkamad sare ayaa markaas mar kale dhageysata kiiska."
+        },
+        {
+          "id": "staatsinrichting-3-5",
+          "prompt": "Yaa waa inuu sharciga raacaa dalka sharciga ku dhisan?",
+          "options": [
+            "Muwaadiniinta oo keliya.",
+            "Qof kasta: muwaadiniinta, ururrada iyo dowladda.",
+            "Ajaanibta oo keliya."
+          ],
+          "explanation": "Dalka sharciga ku dhisan qof kastaa waa inuu sharciga ilaaliyo: muwaadiniinta, ururrada iyo dowladdaba."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Xaqa codbixinta iyo doorashooyinka",
+      "situation": "Maryan toddoba sano ayay si sharci ah Nederland ugu noolayd laakiin waxay leedahay dhalashada Turkiga. Waxay heshay kaarka codbixinta (stempas) doorashada dowladda hoose.",
+      "body": [
+        "Xaqa codbixinta (kiesrecht) waa xaqa aad wax ku doorato iyo in lagu doorto. Xaqa codbixinta firfircoon (actief) waa xaqa aad codka ku bixiso. Xaqa codbixinta aan firfircoonayn (passief) waa xaqa aad u tartanto oo lagu doorto. Muwaadiniinta Nederland ee 18 jir iyo ka weyn waxay leeyihiin xaqa codbixinta.",
+        "Waxaa jira doorashooyin kala duwan: golaha dowladda hoose (gemeenteraad), Golaha Gobolka (Provinciale Staten), guddiyada biyaha (waterschappen), Tweede Kamer iyo Baarlamaanka Yurub. Mararka qaarkood waxaa jira afti (referendum).",
+        "Ma tihid Nederlandis, laakiin ma ku noolayd Nederland si sharci ah ugu yaraan shan sano oo aan kala go' lahayn? Markaas waad ka qayb geli kartaa doorashada dowladda hoose. Golaha dowladda hoose wuxuu go'aan ka gaaraa qorshayaasha iyo xeerarka dowladdaada hoose, tusaale ahaan qashinka, gaadiidka iyo guryaha.",
+        "Codbixinta waxaad saameyn ku yeelanaysaa go'aannada la gaaro."
+      ],
+      "remember": "Xaqa firfircoon waa codbixin, kan aan firfircoonayn waa in lagu doorto. Shan sano oo deganaansho sharci ah kadib qof aan Nederlandis ahayn wuxuu u codeyn karaa golaha dowladda hoose.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-4-1",
+          "prompt": "Waa maxay xaqa codbixinta firfircoon (actief kiesrecht)?",
+          "options": [
+            "Xaqa aad codka ku bixiso.",
+            "Xaqa in lagu doorto.",
+            "Waajibka inaad tagto jimicsiga."
+          ],
+          "explanation": "Xaqa codbixintu waa xaqa aad wax ku doorato (firfircoon) iyo in lagu doorto (aan firfircoonayn)."
+        },
+        {
+          "id": "staatsinrichting-4-2",
+          "prompt": "Waa maxay xaqa codbixinta aan firfircoonayn (passief kiesrecht)?",
+          "options": [
+            "Xaqa aad guriga joogto doorashada.",
+            "Xaqa in lagu doorto.",
+            "Xaqa aad qof kale u codeyso."
+          ],
+          "explanation": "Xaqa aan firfircoonayn waa xaqa in lagu doorto, tusaale ahaan xubin golaha dowladda hoose ama xildhibaan."
+        },
+        {
+          "id": "staatsinrichting-4-3",
+          "prompt": "Maryan ma aha Nederlandis laakiin toddoba sano ayay si sharci ah Nederland ugu noolayd. Doorashadee ayay u codeyn kartaa?",
+          "options": [
+            "Tweede Kamer.",
+            "Doorashana.",
+            "Golaha dowladda hoose."
+          ],
+          "explanation": "Dadka aan Nederlandis ahayn ee si sharci ah Nederland ugu noolaa ugu yaraan shan sano oo aan kala go' lahayn waxay u codeyn karaan doorashooyinka dowladda hoose."
+        },
+        {
+          "id": "staatsinrichting-4-4",
+          "prompt": "Doorashadee ayaa ka jirta Nederland?",
+          "options": [
+            "Doorashada boqorka.",
+            "Doorashada guddiyada biyaha (waterschappen).",
+            "Doorashada garsoorayaasha."
+          ],
+          "explanation": "Waxaa jira doorashooyin dowladaha hoose, gobollada, guddiyada biyaha, Tweede Kamer iyo Baarlamaanka Yurub, mararka qaarkoodna afti."
+        },
+        {
+          "id": "staatsinrichting-4-5",
+          "prompt": "Maxuu go'aan ka gaaraa golaha dowladda hoose?",
+          "options": [
+            "Qorshayaasha iyo xeerarka dowladda hoose, sida qashinka iyo guryaha.",
+            "Dagaal iyo nabad.",
+            "Sharciyada Yurub."
+          ],
+          "explanation": "Golaha dowladda hoose wuxuu go'aan ka gaaraa qorshayaasha iyo xeerarka dowladda hoose, tusaale ahaan qashinka, gaadiidka iyo guryaha."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Sinnaanta, xorriyadda hadalka iyo diinta",
+      "situation": "Xaflad dhalasho ah adeerka Leila ayaa yiri gabdhuhu uma baahna inay wax bartaan. Leila waxay rabtaa inay dhakhtar noqoto.",
+      "body": [
+        "Dumarka iyo ragga waa siman yihiin sharciga hortiisa oo waa in si siman loola dhaqmaa. Waxay leeyihiin fursado isku mid ah oo ay ku horumaraan, tusaale ahaan waxbarasho iyo shaqo.",
+        "Sharcigu wuxuu ilaaliyaa xorriyadda hadalka (vrijheid van meningsuiting): waxaad cabbiri kartaa fikraddaada iyadoon dowladdu ku joojin. Laakiin xuduud ayaa jira. Ma dhihi kartid ama qori kartid wax sharcigu mamnuucayo, sida hanjabaad ama ku kicin rabshad ama nacayb. Waxa aad dhahdaana dad kale way ku dhaawici kartaa.",
+        "Nederland waxaa ka jirta xorriyadda diinta. Qof kastaa wuu dooran karaa diin ama aragti nololeed, ama diin la'aan, oo wuu muujin karaa. Dowladdu fara-gelin kuma samayso arrimaha gudaha ee bulshooyinka diimeed, inta ay sharciga raacayaan.",
+        "Sharciyada dowladdu waxay ka horreeyaan xeerarka diinta ama dhaqanka."
+      ],
+      "remember": "Ragga iyo dumarku waa siman yihiin. Waad cabbiri kartaa fikraddaada oo dooran kartaa diintaada, laakiin sharciga dowladdu had iyo jeer wuu horreeyaa.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-5-1",
+          "prompt": "Leila waxay rabtaa inay dhakhtar noqoto. Naag ahaan ma leedahay fursado la mid ah kuwa ragga?",
+          "options": [
+            "Maya, ragga ayaa horreeya.",
+            "Haa, dumarka iyo ragga waa siman yihiin oo fursado isku mid ah ayay leeyihiin.",
+            "Oo keliya haddii qoyskeedu oggolaado."
+          ],
+          "explanation": "Dastuurku wuxuu mamnuucayaa takoorka ku salaysan jinsiga. Dumarka iyo ragga waxay leeyihiin fursado isku mid ah, tusaale ahaan waxbarasho iyo shaqo."
+        },
+        {
+          "id": "staatsinrichting-5-2",
+          "prompt": "Maxay ka dhigan tahay xorriyadda hadalka?",
+          "options": [
+            "Waxaad dhihi kartaa wax kasta, oo ay ku jiraan hanjabaad.",
+            "Waxaad cabbiri kartaa fikraddaada iyadoon dowladdu ku joojin, xuduudaha sharciga gudahood.",
+            "Siyaasiyiinta oo keliya ayaa fikradooda sheegi kara."
+          ],
+          "explanation": "Qodobka 7 ee Dastuurka wuxuu ilaaliyaa xorriyaddaada aad fikraddaada ku cabbirto. Laakiin ma dhihi kartid ama qori kartid wax sharcigu mamnuucayo."
+        },
+        {
+          "id": "staatsinrichting-5-3",
+          "prompt": "Qof ayaa online ku qoray inuu rabo inuu dhibaato u geysto Nederlandis caan ah. Ma ku jirtaa xorriyadda hadalka?",
+          "options": [
+            "Maya, hanjabaadda sharciga ayaa mamnuucaya.",
+            "Haa, online wax walba waa la oggol yahay.",
+            "Haa, haddii uu kaftan ula jeedo."
+          ],
+          "explanation": "Xorriyadda hadalka xuduud ayay leedahay: ma dhihi kartid ama qori kartid wax sharcigu mamnuucayo, sida hanjabaad."
+        },
+        {
+          "id": "staatsinrichting-5-4",
+          "prompt": "Maxay ka dhigan tahay xorriyadda diinta?",
+          "options": [
+            "Qof kastaa waa inuu leeyahay diin isku mid ah.",
+            "Masiixiyiinta oo keliya ayaa muujin kara diintooda.",
+            "Qof kastaa wuu dooran karaa diintiisa ama aragtidiisa nololeed."
+          ],
+          "explanation": "Qodobka 6 ee Dastuurka: qof kastaa xaq ayuu u leeyahay inuu si xor ah u caabudo diintiisa ama aragtidiisa nololeed."
+        },
+        {
+          "id": "staatsinrichting-5-5",
+          "prompt": "Xeer diimeed ayaa ka hor imanaya sharci Nederland. Kee ayaa horreeya?",
+          "options": [
+            "Xeerka diimeed.",
+            "Sharciga dowladda.",
+            "Waxa qoysku go'aamiyo."
+          ],
+          "explanation": "Sharciyada dowladdu waxay ka horreeyaan kuwa diinta iyo dhaqanka."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Mamnuucidda takoorka, iyo sirta shakhsiyeed",
+      "situation": "Xasan wuxuu shaqo ka codsaday shirkad. Wuxuu maqlay inay 'doorbidayaan inaysan haysan ajaanib'. Shirkaddu sidoo kale waxay weydiisanaysaa koobi baasaboorkiisa.",
+      "body": [
+        "Qodobka 1 ee Dastuurku wuxuu leeyahay: qof kasta oo Nederland jooga waa in si siman loola dhaqmaa xaaladaha isku midka ah. Takoorka ku salaysan diinta, aragtida nololeed, fikradda siyaasadeed, isirka, jinsiga, naafonimada, jihada galmada ama sabab kasta oo kale lama oggola.",
+        "Ma lagugu takooray ama ma lagaa reebay? U sheeg xafiiska takoor-diidka (Discriminatie.nl, sidoo kale taleefan) ama booliska.",
+        "Sharcigu wuxuu sidoo kale ilaaliyaa sirtaada shakhsiyeed (privacy). Dowladda iyo ururrada kale la wadaag oo keliya xogta shakhsiyeed ee ay u baahan yihiin hawshooda. Urur ma ku weydiisanayaa koobi aqoonsigaaga? Weydii sababta loogu baahan yahay oo BSN-gaaga ka dhig mid aan la akhrin karin.",
+        "Had iyo jeer waad weydiin kartaa xogta urur kaa hayo. Taas waxaa loo yaqaan xaqa eegidda (inzagerecht). Xogtaadu ma khaldan tahay? Markaas waad codsan kartaa in la saxo."
+      ],
+      "remember": "Takoorku waa mamnuuc (Qodobka 1 ee Dastuurka); sheeg. La wadaag oo keliya xogta loo baahan yahay, oo had iyo jeer waad arki kartaa xogtaada.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-6-1",
+          "prompt": "Maxay leedahay Qodobka 1 ee Dastuurku?",
+          "options": [
+            "In qof kasta si siman loola dhaqmo xaaladaha isku midka ah oo takoorku aan la oggolayn.",
+            "In boqorku had iyo jeer sax yahay.",
+            "In qof kastaa canshuur bixiyo."
+          ],
+          "explanation": "Qodobka 1: dhammaan dadka Nederland jooga waa in si siman loola dhaqmaa xaaladaha isku midka ah. Takoorka lama oggola."
+        },
+        {
+          "id": "staatsinrichting-6-2",
+          "prompt": "Xasan waxaa lagu takooray codsi shaqo asalkiisa darteed. Xaggee ka sheegi karaa?",
+          "options": [
+            "Xafiiska takoor-diidka ama booliska.",
+            "Bangiga cuntada.",
+            "Meelna; taasi waa caadi."
+          ],
+          "explanation": "Ku dhawaad dowlad hoose kasta waxay leedahay xafiis takoor-diid (Discriminatie.nl). Takoorka waxaad sidoo kale u sheegi kartaa booliska."
+        },
+        {
+          "id": "staatsinrichting-6-3",
+          "prompt": "Mulkiile guri ayaan doonayn inuu Ingrid u kireeyo sababtoo ah waa naag dumar jecel (lesbienne). Ma la oggol yahay?",
+          "options": [
+            "Haa, mulkiiluhu wuu dooran karaa.",
+            "Maya, takoorka ku salaysan jihada galmada lama oggola.",
+            "Oo keliya magaalooyinka waaweyn ma aha."
+          ],
+          "explanation": "Qodobka 1 ee Dastuurku wuxuu mamnuucayaa, iyo waxyaabo kale, takoorka ku salaysan jihada galmada."
+        },
+        {
+          "id": "staatsinrichting-6-4",
+          "prompt": "Urur ayaa ku weydiisanaya koobi aqoonsigaaga. Maxaad marka hore weydiin kartaa?",
+          "options": [
+            "Waxba; had iyo jeer waa inaad siisaa.",
+            "Lacag.",
+            "Sababta koobiga loogu baahan yahay."
+          ],
+          "explanation": "Ururka koobiga weydiinaya waa inuu sharxaa sababta loogu baahan yahay. Inta badan lambarka dukumentiga ayaa ku filan."
+        },
+        {
+          "id": "staatsinrichting-6-5",
+          "prompt": "Waxaad rabtaa inaad ogaato xogta urur kaa hayo. Ma weydiin kartaa?",
+          "options": [
+            "Haa, taasi waa xaqa eegidda.",
+            "Maya, taasi waa sir.",
+            "Oo keliya haddii aad qareen tahay."
+          ],
+          "explanation": "Waxaad urur weydiin kartaa xogta shakhsiyeed ee uu kaa isticmaalo. Haddii ay khaldan tahay, waad codsan kartaa in la beddelo."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Jidhkaaga, rabshadda iyo go'aan-ka-gaarista nafta",
+      "situation": "Deriska Fatma inta badan way qayliyaan oo Fatma waxay maqashaa garaacis. Carruurtu way ooyayaan. Fatma ma garanayso waxa ay samayso.",
+      "body": [
+        "Sharcigu wuxuu ilaaliyaa jidhkaaga. Dhammaan noocyada rabshadda iyo dhow-dhowaansho aan la rabin waa la ciqaabaa. Taasi waxay sidoo kale khusaysaa qoyska gudihiisa: rabshadda guriga, rabshadda sharafta la xiriirta, garaacista carruurta iyo gudniinka gabdhaha waa la ciqaabaa. Rabshadda wadadana waa la ciqaabaa.",
+        "Ma tahay dhibbane ama markhaati rabshad guri ama xadgudub carruur, mise waad ka shakisan tahay? Markaas wac Veilig Thuis: 0800-2000, bilaash oo la heli karo habeen iyo maalin. Waxaad ahaan kartaa qof aan la aqoon. Khatar degdeg ah ma ku jirtaa? Wac 112.",
+        "Dumarku waxay leeyihiin xaqa go'aan-ka-gaarista nafta: waxay go'aan ka gaari karaan jidhkooda iyo noloshooda. Tusaale ahaan cidda ay guursanayaan. Guurka qasabka ah waa la ciqaabaa. Naag uur aan la qorshayn leh waxay iyadu dooran kartaa ilmo-iska-soo-rid.",
+        "Qof kasta oo 18 jir ama ka weyn oo Nederland ku nool wuxuu ku jiraa Diiwaanka Deeqayaasha (Donorregister). Haddii aadan waxba buuxin, magacaaga agtiisa waxaa lagu qoraa 'diidmo kama qabo deeqidda xubnaha' oo geeridaada kadib xubnahaaga waxay u tegi karaan bukaan. Taas ma rabtid, ama qayb ahaan oo keliya? Markaas doorashadaada ku qor Donorregister."
+      ],
+      "remember": "Rabshadda, oo ay ku jirto guriga, waa la ciqaabaa; wac Veilig Thuis (0800-2000). Dumarku waxay go'aan ka gaaraan jidhkooda. Haddii aadan waxba buuxin, waxaad tahay deeqaha xubnaha.",
+      "quiz": [
+        {
+          "id": "staatsinrichting-7-1",
+          "prompt": "Fatma waxay ka shakisan tahay in deriskeedu ay xadgudbayaan carruurtooda. Yaa wici kartaa si ay talo u hesho?",
+          "options": [
+            "Veilig Thuis (0800-2000).",
+            "Xafiiska Canshuuraha.",
+            "Qofna; waa arrintooda."
+          ],
+          "explanation": "Rabshadda guriga iyo xadgudubka carruurta (ama shakigooda) waxaad bilaash u wici kartaa Veilig Thuis, habeen iyo maalin: 0800-2000."
+        },
+        {
+          "id": "staatsinrichting-7-2",
+          "prompt": "Falalkan kee ayaa Nederland lagu ciqaabaa?",
+          "options": [
+            "Inaad ilmahaaga laabto.",
+            "Gudniinka gabadh.",
+            "Inaad ilmahaaga u dirto sariirta."
+          ],
+          "explanation": "Sharcigu wuxuu ilaaliyaa jidhka. Gudniinka gabdhaha, rabshadda sharafta la xiriirta, rabshadda guriga iyo garaacista carruurta waa la ciqaabaa."
+        },
+        {
+          "id": "staatsinrichting-7-3",
+          "prompt": "Waxba kuma aadan buuxin Donorregister. Maxaa lagu qoraa magacaaga agtiisa?",
+          "options": [
+            "Deeqe ma aha.",
+            "Waxba; kuma jirtid.",
+            "Diidmo kama qabo deeqidda xubnaha."
+          ],
+          "explanation": "Haddii aadan doorasho buuxin, magacaaga agtiisa waxaa lagu qoraa 'diidmo kama qabo deeqidda xubnaha'."
+        },
+        {
+          "id": "staatsinrichting-7-4",
+          "prompt": "Ma rabtid inaad xubno deeqdo geeridaada kadib. Maxaad samaynaysaa?",
+          "options": [
+            "Doorashadaada ayaad ku qoraysaa Donorregister.",
+            "Waxba; weligeed weydiin la'aan ma dhacdo.",
+            "Deriska ayaad u sheegaysaa."
+          ],
+          "explanation": "Donorregister waxaad ku qortaa doorashadaada, online ama boosto. Waxaad diiwaangelin kartaa inaadan rabin inaad deeqe noqoto, ama qayb ahaan oo keliya."
+        },
+        {
+          "id": "staatsinrichting-7-5",
+          "prompt": "Maxay ka dhigan tahay xaqa go'aan-ka-gaarista nafta ee dumarka?",
+          "options": [
+            "Ninkeeda ayaa go'aan ka gaara jidhkeeda.",
+            "Qoyskeeda ayaa doorta cidda ay guursanayso.",
+            "Iyadu ayaa go'aan ka gaarta jidhkeeda iyo nolosheeda."
+          ],
+          "explanation": "Dumarku waxay go'aan ka gaaraan noloshooda iyo jidhkooda, tusaale ahaan cidda ay guursanayaan. Guurka qasabka ah waa la ciqaabaa."
+        }
+      ]
+    }
+  ]
+}

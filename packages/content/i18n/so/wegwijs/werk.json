@@ -1,0 +1,311 @@
+{
+  "unit": "werk",
+  "title": "Shaqo",
+  "lead": "Maalintaada koowaad ee shaqada, sheegidda jirro, wareysi shaqo iyo codsiga fasax.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Maalintaada koowaad ee shaqada",
+      "goal": "Waxaad isu barin kartaa shaqaalaha kale oo weydiin kartaa sida wax u shaqeeyaan.",
+      "speakers": [
+        "Maareeyaha",
+        "Dawit"
+      ],
+      "words": [
+        "shaqaalaha kale (collega)",
+        "maareeyaha, madaxa",
+        "nasashada",
+        "makhaayadda shaqada",
+        "jadwalka",
+        "sharraxid",
+        "dharka shaqada",
+        "bilaabid"
+      ],
+      "dialogue": [
+        "Subax wanaagsan, Dawit. Soo dhawoow! Waxaan ahay Karin, maareeyahaaga.",
+        "Subax wanaagsan. Waan ku faraxsanahay inaan halkan ka bilaabo.",
+        "Kuwani waa shaqaalaha kale, Mark iyo Sanne. Maanta wax walba ayay kuu sharxayaan.",
+        "Haye, waxaan ahay Dawit. Waan ku faraxsanahay inaan idin barto.",
+        "Nasashadu waa saacadda laba iyo tobanka, makhaayadda shaqada. Dharka shaqadaadu wuxuu ku jiraa armaajadaada yar.",
+        "Xaggee ka arki karaa jadwalkayga?",
+        "App-ka. Mark ayaa hadda ku tusaya.",
+        "Haddii aan wax fahmin?",
+        "Markaas si fudud u weydii. Taas waan jecelnahay."
+      ],
+      "phrases": [
+        "Waxaan ahay shaqaalaha cusub.",
+        "Ma i tusi kartaa sida tani u shaqayso?",
+        "Nasashadu waa saacaddee?",
+        "Mar kale ma sharxi kartaa?"
+      ],
+      "tip": "Goobo badan oo shaqo oo Nederland ah shaqaaluhu waxay isku yiraahdaan 'je' iyo 'jij' (adiga, caadi), xataa madaxa. Su'aal weydiintu waa la qiimeeyaa: waxay muujinaysaa inaad rabto inaad si sax ah wax u samayso. Waqtigeeda imow. Si fiican u akhri qandaraaskaaga shaqo oo hay.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-1-1",
+          "prompt": "Waxaad ka bilaabaysaa shirkad cusub. Maxaad shaqaalaha kale ku tiraahdaa?",
+          "options": [
+            "Hallo, ik ben de nieuwe collega. (Haye, waxaan ahay shaqaalaha cusub.)",
+            "Hallo, ik ben de baas. (Haye, waxaan ahay madaxa.)",
+            "Hallo, ik ga naar huis. (Haye, guriga ayaan aadayaa.)"
+          ],
+          "explanation": "Waxaad isu barataa sidii shaqaalaha cusub."
+        },
+        {
+          "id": "wegwijs-werk-1-2",
+          "prompt": "Sharraxaadda si fiican uma fahmin. Maxaad samaynaysaa?",
+          "options": [
+            "Waxaad weydiinaysaa: 'Mar kale ma sharxi kartaa?'",
+            "Waxba ma dhahaysid oo waxaad rajaynaysaa inay si fiican u dhacdo.",
+            "Guriga ayaad aadaysaa."
+          ],
+          "explanation": "Su'aal weydiintu waa fiican tahay. Shaqaalaha kale way ku faraxsan yihiin inay ku caawiyaan."
+        },
+        {
+          "id": "wegwijs-werk-1-3",
+          "prompt": "Waa maxay rooster?",
+          "options": [
+            "Liis maalmaha iyo saacadaha aad shaqaynayso.",
+            "Makhaayadda shaqada.",
+            "Dharka shaqadaada."
+          ],
+          "explanation": "Jadwalku wuxuu muujinayaa goorta aad shaqaynayso."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sheegidda jirro",
+      "goal": "Waxaad shaqada u wici kartaa si aad u sheegto inaad jiran tahay.",
+      "speakers": [
+        "Maareeyaha",
+        "Parisa"
+      ],
+      "words": [
+        "jiran",
+        "sheegid jirro",
+        "sheegid bogsasho",
+        "qandhada",
+        "wareegga shaqada (shift)",
+        "dhakhtarka shirkadda",
+        "Alle ha ku caafiyo",
+        "waqtigeeda"
+      ],
+      "dialogue": [
+        "Waa Karin.",
+        "Subax wanaagsan, waa Parisa. Waan jiranahay. Maanta shaqada ma iman karo.",
+        "Waa laga xumaaday. Ma ogtahay inta ay qaadanayso?",
+        "Maya, weli ma garanayo. Qandho ayaan qabaa.",
+        "Hagaag. Qof ayaan u raadinayaa wareeggaaga. Berri ma ii soo wacaysaa sida aad tahay?",
+        "Haa, waan samaynayaa.",
+        "Alle ha ku caafiyo, Parisa!",
+        "Mahadsanid. Ilaa berri."
+      ],
+      "phrases": [
+        "Waan jiranahay. Maanta ma iman karo.",
+        "Weli ma garanayo inta ay qaadanayso.",
+        "Berri ayaan mar kale wacayaa.",
+        "Waan bogsaday."
+      ],
+      "tip": "Ma jiran tahay? Sida ugu horraysa u wac loo-shaqeeyahaaga, ka hor inta uusan wareeggaagu bilaabmin. Fariin qoraal ah inta badan kuma filna: eeg xeerarka shirkaddaada. Uma baahnid inaad sheegto cudurka aad qabto. Haddii aad muddo dheer jiran tahay, waxaad la hadlaysaa dhakhtarka shirkadda. Ma bogsatay? Markaas sheeg inaad bogsatay.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-2-1",
+          "prompt": "Waad jiran tahay oo wareeggaagu wuxuu bilaabmayaa sagaalka. Goorma ayaad wacaysaa?",
+          "options": [
+            "Sida ugu horraysa, sagaalka ka hor.",
+            "Laba iyo tobanka.",
+            "Maalinta xigta."
+          ],
+          "explanation": "Jirrada sheeg ka hor inta uusan wareeggaagu bilaabmin. Markaas loo-shaqeeyahaagu wuxuu heli karaa qof kale."
+        },
+        {
+          "id": "wegwijs-werk-2-2",
+          "prompt": "Ma waa inaad sheegto cudurka aad qabto?",
+          "options": [
+            "Maya, uma baahnid.",
+            "Haa, had iyo jeer.",
+            "Haa, oo waa inaad sawir dirtaa."
+          ],
+          "explanation": "Waxaad sheegaysaa inaad jiran tahay iyo qiyaas ahaan inta ay qaadanayso. Uma baahnid inaad sheegto waxa aad qabto."
+        },
+        {
+          "id": "wegwijs-werk-2-3",
+          "prompt": "'Beterschap!' Goorma ayaad tiraahdaa?",
+          "options": [
+            "Qof jiran.",
+            "Dhalasho.",
+            "Marka qof shaqo cusub helo."
+          ],
+          "explanation": "Beterschap macnaheedu waa: waxaan rajaynayaa inaad dhakhso u bogsato."
+        },
+        {
+          "id": "wegwijs-werk-2-4",
+          "prompt": "Mar kale waad caafimaad qabtaa. Maxaad samaynaysaa?",
+          "options": [
+            "Shaqada u sheeg inaad bogsatay.",
+            "Guriga ayaad joogaysaa ilaa qof ku soo waco.",
+            "Waxba ma dhahaysid oo toddobaad kadib ayaad imanaysaa."
+          ],
+          "explanation": "Marka aad bogsato, waad sheegaysaa oo shaqada ayaad ku noqonaysaa."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Wareysi shaqo",
+      "goal": "Waxaad sheegi kartaa waxa aad awoodo iyo waxa aad hore u samaysay, oo adigu su'aal weydiin kartaa.",
+      "speakers": [
+        "Loo-shaqeeyaha",
+        "Xasan"
+      ],
+      "words": [
+        "codsi shaqo",
+        "wareysiga, wadahadalka",
+        "khibradda",
+        "tababarka, waxbarashada",
+        "CV-ga",
+        "jagada bannaan",
+        "saacadaha toddobaadkii",
+        "mushaharka"
+      ],
+      "dialogue": [
+        "Soo dhawoow, Xasan. Wax nooga sheeg naftaada.",
+        "Waxaan ahay Xasan. Laba sano ayaan Nederland ku noolahay. Suuriya waxaan ka ahaa nijaar.",
+        "Imisa sano oo khibrad ah ayaad leedahay?",
+        "Siddeed sano. Waxaan samayn jiray armaajooyin, albaabbo iyo daaqado.",
+        "Fiican. Maxaad halkan u rabtaa inaad ka shaqayso?",
+        "Waxaan jecelahay inaan alwaax ka shaqeeyo. Oo waxaan rabaa inaan shaqada ku hagaajiyo Nederlandigayga.",
+        "Adigu su'aalo ma qabtaa?",
+        "Haa. Imisa saacadood toddobaadkii ayay shaqadu tahay? Oo goorma ayaan bilaabi karaa?",
+        "Afar maalmood toddobaadkii. Jimcaha ayaan kuu soo wacayaa in shaqada aad heshay."
+      ],
+      "phrases": [
+        "Waxaan leeyahay … sano oo khibrad ah sidii …",
+        "Si fiican ayaan u … karaa",
+        "Imisa saacadood toddobaadkii ayay shaqadu tahay?",
+        "Goorma ayaan ogaanayaa inaan shaqada helay?"
+      ],
+      "tip": "Waqtigeeda imow oo keen CV-gaaga. Gacan qaad oo qofka indhaha ka eeg. Si daacad ah u sheeg waxa aad awoodo; khibradda dalkaaga sidoo kale waa la tixgeliyaa. Adigu su'aal weydii: waxay muujinaysaa inaad xiiseyneyso. Caawimaadda codsiga shaqada waxaa laga heli karaa dowladda hoose, UWV ama tabaruce.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-3-1",
+          "prompt": "'Wax nooga sheeg naftaada.' Maxaad tiraahdaa?",
+          "options": [
+            "Magacaaga, waxa aad hore u samaysay iyo waxa aad awoodo.",
+            "Cinwaankaaga oo keliya.",
+            "Inta lacag ee aad rabto."
+          ],
+          "explanation": "Si kooban u sheeg cidda aad tahay, khibradda aad leedahay iyo waxa aad ku fiican tahay."
+        },
+        {
+          "id": "wegwijs-werk-3-2",
+          "prompt": "Khibradda shaqo ee dalkaaga ma la tixgeliyaa?",
+          "options": [
+            "Haa, ka hadal.",
+            "Maya, weligeed.",
+            "Oo keliya haddii aad haysato shahaado Nederland."
+          ],
+          "explanation": "Khibradda dalkaagu waxay muujinaysaa waxa aad awoodo. Ka hadal."
+        },
+        {
+          "id": "wegwijs-werk-3-3",
+          "prompt": "'Adigu su'aalo ma qabtaa?' Waa maxay jawaab fiican?",
+          "options": [
+            "Hoeveel uur per week is de baan? (Imisa saacadood toddobaadkii ayay shaqadu tahay?)",
+            "Nee, ik wil naar huis. (Maya, guriga ayaan rabaa.)",
+            "Waarom vraagt u dat? (Maxaad taas u weydiinaysaa?)"
+          ],
+          "explanation": "Su'aal ku saabsan shaqada waxay muujinaysaa inaad xiiseyneyso."
+        },
+        {
+          "id": "wegwijs-werk-3-4",
+          "prompt": "Maxaad u qaadataa wareysi shaqo?",
+          "options": [
+            "CV-gaaga.",
+            "Qandaraaskaaga kirada.",
+            "Kaarkaaga caymiska caafimaadka."
+          ],
+          "explanation": "CV-gaagu wuxuu liis gareynayaa waxbarashadaada iyo khibraddaada shaqo."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Codsiga fasax",
+      "goal": "Waxaad weydiin kartaa inaad heli karto maalin fasax ah ama beddeli karto wareeggaaga.",
+      "speakers": [
+        "Maareeyaha",
+        "Aamina"
+      ],
+      "words": [
+        "fasax (shaqo la'aan)",
+        "maalinta fasaxa",
+        "fasaxa (holiday)",
+        "maalmaha fasaxa",
+        "codsasho",
+        "beddelid",
+        "ciidda, dabaaldegga",
+        "oggolaansho"
+      ],
+      "dialogue": [
+        "Karin, daqiiqad ma haysaa? Wax ayaan rabaa inaan ku weydiiyo.",
+        "Dabcan. Sheeg.",
+        "Bisha soo socota waa Ciidul Fidri. Maalintaas fasax ma heli karaa?",
+        "Waa taariikhdee?",
+        "Waxay ku xiran tahay dayaxa. Dhowr maalmood ka hor ayaan si hubaal ah u ogaanayaa. Waxaan rabaa inaan u qaato maalin fasax ah.",
+        "Waa suurtagal, laakiin maalintaas dad yar ayaa horay u shaqaynaya. Wareeggaaga ma la beddeli kartaa shaqaale kale?",
+        "Sanne ayaan weydiinayaa. Iyadu waxay rabtaa maalin fasax ah toddobaadka soo socda.",
+        "Fikrad fiican. Sidoo kale app-ka ka codso, markaas waan oggolaanayaa."
+      ],
+      "phrases": [
+        "Daqiiqad ma haysaa?",
+        "… fasax ma heli karaa?",
+        "Waxaan rabaa inaan qaato maalin fasax ah.",
+        "Ma ila beddelaysaa?"
+      ],
+      "tip": "Fasax waqti hore codso, haddii ay suurtagal tahay dhowr toddobaad ka hor. Xaq ayaad u leedahay maalmo fasax ah; qandaraaskaaga ama cao-gaaga ayaa sheegaya inta ay yihiin. Ma rabtaa fasax ciid diimeed? Waqti hore codso. Loo-shaqeeyahaagu wuu isku dayaa inuu tixgeliyo, laakiin wuu diidi karaa haddii shaqadu dhab ahaan aysan sugi karin.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-4-1",
+          "prompt": "Ma rabtid inaad shaqayso 20 March. Maxaad weydiisaa?",
+          "options": [
+            "Mag ik op 20 maart vrij? (Ma heli karaa fasax 20 March?)",
+            "Mag ik op 20 maart werken? (Ma shaqayn karaa 20 March?)",
+            "Waar is 20 maart? (Xaggee ku taal 20 March?)"
+          ],
+          "explanation": "Vrij zijn macnaheedu waa inaadan shaqaynayn."
+        },
+        {
+          "id": "wegwijs-werk-4-2",
+          "prompt": "Goorma ayaa ugu fiican in fasax la codsado?",
+          "options": [
+            "Dhowr toddobaad ka hor.",
+            "Isla maalinta.",
+            "Kadib."
+          ],
+          "explanation": "Waqti hore codso. Markaas loo-shaqeeyahaagu weli wuu hagaajin karaa jadwalka."
+        },
+        {
+          "id": "wegwijs-werk-4-3",
+          "prompt": "'Kun je je dienst ruilen?' Maxay ka dhigan tahay?",
+          "options": [
+            "Shaqaale kale ayaa shaqeeya wareeggaaga adiguna mid ka mid ah kuwiisa ayaad shaqaysaa.",
+            "Shaqada ayaad joojinaysaa.",
+            "Mushahar sare ayaad helaysaa."
+          ],
+          "explanation": "Ruilen: wareegyada ayaad isu beddeshaan, si dad ku filan weli u shaqeeyaan."
+        },
+        {
+          "id": "wegwijs-werk-4-4",
+          "prompt": "Xaggee ku qoran tahay inta maalmood ee fasax aad leedahay?",
+          "options": [
+            "Qandaraaskaaga shaqo ama cao-ga.",
+            "Kaarkaaga bangiga.",
+            "Warqadda dhakhtarka qoyska."
+          ],
+          "explanation": "Qandaraaskaaga ama cao-gaaga ayaa sheegaya inta maalmood ee fasax aad leedahay."
+        }
+      ]
+    }
+  ]
+}

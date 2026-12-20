@@ -62,6 +62,7 @@ export const SITE = {
     { code: "kmr", name: "Kurdî (Kurmancî)", english: "Kurdish (Kurmanji)", dir: "ltr" },
     { code: "ckb", name: "کوردی (سۆرانی)", english: "Kurdish (Sorani)", dir: "rtl" },
     { code: "fa", name: "فارسی", english: "Persian (Farsi)", dir: "rtl" },
+    { code: "so", name: "Soomaali", english: "Somali", dir: "ltr" },
   ] as const,
 };
 

@@ -1,0 +1,290 @@
+{
+  "unit": "instanties",
+  "title": "Dowladda hoose iyo hay'adaha",
+  "lead": "Miiska dowladda hoose, caawimaadda DigiD, dacwaynta booliska iyo biil aadan bixin karin.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Miiska dowladda hoose",
+      "goal": "Waxaad sheegi kartaa waxa aad u timid oo fahmi kartaa waxa aad keenayso.",
+      "speakers": [
+        "Shaqaalaha miiska",
+        "Maxamed"
+      ],
+      "words": [
+        "dowladda hoose",
+        "miiska",
+        "warqadda safka (lambar)",
+        "guurid",
+        "cinwaanka",
+        "caddaynta aqoonsiga",
+        "sharciga deganaanshaha",
+        "ballanta"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Sideen kuu caawin karaa?",
+        "Galab wanaagsan. Waan guuray. Waxaan rabaa inaan sheego cinwaankayga cusub.",
+        "Ballan ma leedahay?",
+        "Haa, saacadda labada.",
+        "Ma arki karaa caddaynta aqoonsigaaga?",
+        "Waa kan, waa sharcigayga deganaanshaha.",
+        "Mahadsanid. Qandaraaskaaga kirada ma wadataa?",
+        "Haa, waa kan.",
+        "Fiican. Cinwaankaaga cusub hadda waa la diiwaangeliyay. Warqad ayaad guriga ku helaysaa."
+      ],
+      "phrases": [
+        "Waxaan u imid …",
+        "Ballan ayaan leeyahay saacadda …",
+        "Maxaan keenaa?",
+        "Waxaan rabaa inaan sheego cinwaankayga."
+      ],
+      "tip": "Waxyaabo badan oo dowladda hoose ah marka hore waa inaad ballan qabsato, bogga ama taleefan. Had iyo jeer keen caddayn aqoonsi oo ansax ah. Ma guurtay? Cinwaankaaga cusub u sheeg dowladda hoose shan maalmood gudahood. Taas inta badan online ayaa sidoo kale lagu samayn karaa DigiD.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-1-1",
+          "prompt": "'Sideen kuu caawin karaa?' Maxaad tiraahdaa?",
+          "options": [
+            "Ik kom voor mijn nieuwe adres. (Waxaan u imid cinwaankayga cusub.)",
+            "Het gaat goed, dank u. (Waan fiicanahay, mahadsanid.)",
+            "Ik heet de gemeente. (Magacaygu waa dowladda hoose.)"
+          ],
+          "explanation": "Sheeg waxa aad u timid: 'Ik kom voor …'"
+        },
+        {
+          "id": "wegwijs-instanties-1-2",
+          "prompt": "Maxaad had iyo jeer u qaadataa dowladda hoose?",
+          "options": [
+            "Caddayn aqoonsi oo ansax ah.",
+            "Kaarkaaga bangiga iyo PIN-ka.",
+            "Warbixintaada dugsiga."
+          ],
+          "explanation": "Caddaynta aqoonsigaagu waxay muujinaysaa cidda aad tahay. Weligaa ha siin qofna PIN-kaaga."
+        },
+        {
+          "id": "wegwijs-instanties-1-3",
+          "prompt": "Waad guurtay. Goorma ayaad sheegaysaa cinwaankaaga cusub?",
+          "options": [
+            "Shan maalmood gudahood.",
+            "Sannad kadib.",
+            "Looma baahna."
+          ],
+          "explanation": "Guuritaanka u sheeg dowladda hoose shan maalmood gudahood."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Caawimaadda DigiD",
+      "goal": "Waxaad caawimaad u codsan kartaa wax aad online ku habaynayso.",
+      "speakers": [
+        "Shaqaalaha maktabadda",
+        "Rooya"
+      ],
+      "words": [
+        "DigiD (aqoonsi dijitaal)",
+        "gelid (log in)",
+        "erayga sirta ah",
+        "koodka hawlgelinta",
+        "codsasho",
+        "kombiyuutarka",
+        "barta macluumaadka",
+        "sir"
+      ],
+      "dialogue": [
+        "Subax wanaagsan. Waa inaan wax kula habeeyaa Xafiiska Canshuuraha, laakiin ma garanayo sida.",
+        "Markaas meel sax ah ayaad joogtaa, Informatiepunt Digitale Overheid. DigiD ma leedahay?",
+        "Maya, weli ma lihi.",
+        "Markaas marka hore taas ayaan wada codsanaynaa. Kaddib waxaad heleysaa warqad leh koodka hawlgelinta.",
+        "Intee ayay qaadanaysaa?",
+        "Dhowr maalmood. Kaddib soo noqo, waan ku sii caawinaynaa.",
+        "Ma waa inaan taas lacag u bixiyo?",
+        "Maya, caawimaaddu waa bilaash. Fiiro: erayga sirta ahi waa sir. Weligaa qofna ha siin."
+      ],
+      "phrases": [
+        "Ma garanayo sida tani u shaqayso.",
+        "Ma iga caawin kartaa DigiD?",
+        "Erayga sirta ah waan illoobay.",
+        "Caawimaaddu ma bilaash baa?"
+      ],
+      "tip": "DigiD waxaad ku gashaa adeegyada dowladda, sida Xafiiska Canshuuraha, dowladda hoose ama shirkaddaada caymiska caafimaad. Caawimaad ma u baahan tahay? Maktabado badan waxay leeyihiin Informatiepunt Digitale Overheid; caawimaaddu waa bilaash. DigiD-gaaga iyo erayga sirta ahi adiga oo keliya ayay kuu yihiin: weligaa ha siin qof kale, xataa qof leh wuu ku caawinayaa.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-2-1",
+          "prompt": "Maxaad u isticmaashaa DigiD?",
+          "options": [
+            "Inaad gasho adeegyada dowladda.",
+            "Inaad dukaan ku bixiso.",
+            "Inaad tareen raacdo."
+          ],
+          "explanation": "DigiD waxaad online ku muujisaa cidda aad tahay, tusaale ahaan Xafiiska Canshuuraha ama dowladda hoose."
+        },
+        {
+          "id": "wegwijs-instanties-2-2",
+          "prompt": "Qof ayaa ku soo wacay oo ku weydiinaya erayga sirta ah ee DigiD si uu kuu caawiyo. Maxaad samaynaysaa?",
+          "options": [
+            "Ha siin: erayga sirta ahi waa sir.",
+            "Sii, sababtoo ah wuu ku caawinayaa.",
+            "Kala bar oo keliya sii."
+          ],
+          "explanation": "Weligaa qofna ha siin erayga sirta ah. Dowladduna weligeed ma weydiiso."
+        },
+        {
+          "id": "wegwijs-instanties-2-3",
+          "prompt": "Xaggee caawimaad bilaash ah oo DigiD ah ka heli kartaa?",
+          "options": [
+            "Informatiepunt Digitale Overheid ee maktabadda.",
+            "Suuqa weyn.",
+            "Joogsiga baska."
+          ],
+          "explanation": "Maktabado badan Informatiepunt Digitale Overheid ayaa bilaash kuu caawiya."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Dacwaynta booliska",
+      "goal": "Waxaad sheegi kartaa waxa dhacay, goorta iyo meesha.",
+      "speakers": [
+        "Bolis",
+        "Bashiir"
+      ],
+      "words": [
+        "booliska",
+        "dacwayn (aangifte)",
+        "la xaday",
+        "dhicid",
+        "dembiilaha",
+        "caddaynta",
+        "lambarka jirka baaskiilka",
+        "markhaatiga"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Baaskiilkayga waa la xaday. Waxaan rabaa inaan dacweeyo.",
+        "Waa laga xumaaday. Goorma ayay dhacday?",
+        "Xalay, inta u dhaxaysa toddobada iyo sagaalka.",
+        "Xaggee ayuu baaskiilku taagnaa?",
+        "Jimicsiga hortiisa, Stationsstraat. Qufulka ayuu ku jiray.",
+        "Ma taqaannaa lambarka jirka (framenummer)? Inta badan rasiidka ayuu ku qoran yahay.",
+        "Haa, sawir rasiidka ah ayaan taleefankayga ku haystaa.",
+        "Aad u fiican. Wax walba waan qorayaa. Waxaad heleysaa koobi dacwadda."
+      ],
+      "phrases": [
+        "Waxaan rabaa inaan dacweeyo.",
+        "Waxay dhacday … saacadda …",
+        "… kayga waa la xaday.",
+        "Koobi ma heli karaa?"
+      ],
+      "tip": "Wax ma lagaa xaday mise ma tahay dhibbane dembi? Dacwee, saldhigga booliska ama online kiisaska qaarkood. Haddii aysan degdeg ahayn, wac 0900-8844. Xaalad degdeg ah, marka qof khatar ku jiro, wac 112. Booliska Nederland qof kasta ayay caawiyaan; waxaad ku dacwayn kartaa luqaddaada turjubaan la socdo.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-3-1",
+          "prompt": "Baaskiilkaagii waa la xaday. Maxaad ku tiraahdaa saldhigga booliska?",
+          "options": [
+            "Ik wil aangifte doen. Mijn fiets is gestolen. (Waxaan rabaa inaan dacweeyo. Baaskiilkayga waa la xaday.)",
+            "Ik wil een fiets kopen. (Waxaan rabaa inaan baaskiil iibsado.)",
+            "Ik wil mijn adres doorgeven. (Waxaan rabaa inaan cinwaankayga sheego.)"
+          ],
+          "explanation": "Aangifte doen waa inaad si rasmi ah booliska ugu sheegto waxa dhacay."
+        },
+        {
+          "id": "wegwijs-instanties-3-2",
+          "prompt": "Wax ayaa la xaday, laakiin qofna khatar kuma jiro. Lambarkee ayaad wacaysaa?",
+          "options": [
+            "0900-8844",
+            "112",
+            "Lambarka dhakhtarka qoyska."
+          ],
+          "explanation": "0900-8844 waa booliska marka aysan degdeg ahayn. 112 waa oo keliya marka qof khatar ku jiro."
+        },
+        {
+          "id": "wegwijs-instanties-3-3",
+          "prompt": "Boliisku wuxuu weydiiyay: 'Wanneer is het gebeurd?' Maxaad tiraahdaa?",
+          "options": [
+            "Gisteravond om acht uur. (Xalay saacadda siddeedda.)",
+            "In de Stationsstraat. (Stationsstraat.)",
+            "Een blauwe fiets. (Baaskiil buluug ah.)"
+          ],
+          "explanation": "'Wanneer' waxay weydiinaysaa waqtiga. 'Waar' waxay weydiinaysaa meesha."
+        },
+        {
+          "id": "wegwijs-instanties-3-4",
+          "prompt": "Weli Nederlandis yar ayaad ku hadashaa. Weli ma dacwayn kartaa?",
+          "options": [
+            "Haa, caawimaadda turjubaan.",
+            "Maya, Nederlandis oo keliya.",
+            "Maya, dadka Nederlandiska ah oo keliya ayaa dacwayn kara."
+          ],
+          "explanation": "Qof kastaa wuu dacwayn karaa. Booliska ayaa habayn kara turjubaan."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Biil aadan bixin karin",
+      "goal": "Waxaad wici kartaa si aad u sheegto inaadan waqtigeeda bixin karin biil oo codsan kartaa qorshe lacag-bixin.",
+      "speakers": [
+        "Adeegga macaamiisha",
+        "Fariida"
+      ],
+      "words": [
+        "biilka",
+        "xusuusinta",
+        "dalabka bixinta (aanmaning)",
+        "qorshaha lacag-bixinta",
+        "qaybo (termijnen)",
+        "deynta",
+        "lambarka macmiilka",
+        "caawimaadda deynta"
+      ],
+      "dialogue": [
+        "Adeegga macaamiisha, waa Lisa. Waa maxay lambarkaaga macmiilka?",
+        "Lambarkayga macmiilku waa 40 31 77. Xusuusin ayaan helay.",
+        "Waan arkaa. Waa 180 euro.",
+        "Hadda hal mar ma bixin karo. Qorshe lacag-bixin ma heli karaa?",
+        "Waa suurtagal. Imisa ayaad bishii bixin kartaa?",
+        "Lixdan euro bishii.",
+        "Fiican. Markaas saddex qaybood ayaad ku bixinaysaa. Heshiiska iimayl ayaad ku helaysaa.",
+        "Mahadsanid. Taasi aad ayay ii fududaysay."
+      ],
+      "phrases": [
+        "Biilkan waqtigeeda ma bixin karo.",
+        "Qorshe lacag-bixin ma heli karaa?",
+        "Bishii … euro ayaan bixin karaa.",
+        "Heshiiska ma ii soo diri kartaa?"
+      ],
+      "tip": "Ma bixin kartid biil? Ha sugin; isla markiiba wac. Shirkaduhu inta badan diyaar ayay u yihiin qorshe lacag-bixin. Haddii aad waqti dheer sugto, kharash dheeraad ah ayaa lagu darayaa. Deymo badan ma leedahay? Dowladda hoose bilaash ayay kaaga caawisaa caawimaadda deynta. Weydii wijkteam ama eeg bogga dowladdaada hoose.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-4-1",
+          "prompt": "Biil waqtigeeda ma bixin kartid. Maxaad samaynaysaa?",
+          "options": [
+            "Isla markiiba wac oo codso qorshe lacag-bixin.",
+            "Warqadda tuur.",
+            "Sug ilaa dalab bixineed yimaado."
+          ],
+          "explanation": "Isla markiiba wac. Haddii aad sugto, kharash dheeraad ah ayaa lagu darayaa."
+        },
+        {
+          "id": "wegwijs-instanties-4-2",
+          "prompt": "Waa maxay qorshe lacag-bixin?",
+          "options": [
+            "Lacagta qaybo ayaad ku bixisaa, tusaale ahaan bil kasta.",
+            "Mar dambe uma baahnid inaad bixiso.",
+            "Laba jibbaar ayaad bixisaa."
+          ],
+          "explanation": "Qorshe lacag-bixin waxaad ku bixisaa qaybo: qayb bil kasta."
+        },
+        {
+          "id": "wegwijs-instanties-4-3",
+          "prompt": "Deymo badan ayaad leedahay. Yaa bilaash kuu caawin kara?",
+          "options": [
+            "Caawimaadda deynta ee dowladda hoose.",
+            "Suuqa weyn.",
+            "Darawalka baska."
+          ],
+          "explanation": "Dowladda hoose bilaash ayay kaaga caawisaa deymaha. Weydii wijkteam."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "theme": "werk-en-inkomen",
+  "title": "Shaqo iyo dakhli",
+  "lead": "Nederland waxaa lagaa filayaa inaad intii aad awoodo adigu kasbato dakhligaaga. Mawduucan waxaad ku baranaysaa sida shaqo loo raadiyo, waxa ku jira qandaraaskaaga, waxa aad samayso marka aadan shaqo lahayn, waxa aad ka samayn karto takoorka iyo sida aad u bilowdo ganacsi kuu gaar ah.",
+  "indexLead": "Shaqo raadin, qandaraaskaaga, kaalmooyinka dhaqaale, takoorka shaqada iyo bilaabidda ganacsi.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Shaqo raadin iyo codsi shaqo",
+      "situation": "Samira waxay jeceshahay inay ka shaqayso suuq weyn (supermarket). Weli ma oga sida ay u hesho jago bannaan.",
+      "body": [
+        "Jago bannaan (vacature) waa shaqo furan. Jagooyin badan waxay ku jiraan internetka, bogagga shaqada. Waxaad sidoo kale is-diiwaangelin kartaa xafiis shaqo ku meel gaar ah (uitzendbureau). Xafiiskaasi wuxuu shaqo kaaga raadiyaa shirkad.",
+        "Sidoo kale u sheeg qoyskaaga, saaxiibbadaa iyo deriskaaga inaad shaqo raadinayso. Taasi waa shabakaddaada (netwerk). Dad badan waxay shaqo ku helaan qof ay yaqaanniin.",
+        "Marka aad shaqo codsanayso (solliciteren), inta badan waxaad dirtaa CV iyo warqad codsi. Mararka qaarkood waxaad buuxisaa foom online ah. CV waa liis ka kooban waxbarashadaada iyo khibraddaada shaqo.",
+        "Waa inaad isu diyaarisaa wareysiga shaqada (sollicitatiegesprek). Loo-shaqeeyayaashu inta badan waxay jecel yihiin inaad adigu dhowr su'aalood weydiiso, tusaale ahaan shaqada ama saacadaha shaqada. Loo-shaqeeyuhu shuruud ayuu dhigi karaa, tusaale ahaan sida aad Nederlandiga ugu hadasho."
+      ],
+      "remember": "Saddex hab hal mar ku raadi: online, xafiis shaqo ku meel gaar ah iyo shabakaddaada. Wareysi kasta isu diyaari oo adiguna su'aalo weydii.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-1-1",
+          "prompt": "Muxuu sameeyaa xafiiska shaqada ku meel gaarka ah (uitzendbureau)?",
+          "options": [
+            "Wuxuu shaqo kaaga raadiyaa shirkad.",
+            "Wuxuu ku siiyaa kaalmadaada dhaqaale.",
+            "Wuxuu hubiyaa shahaadadaada."
+          ],
+          "explanation": "Xafiiska shaqada ku meel gaarka ah ayaad is-diiwaangelisaa. Kaddib wuxuu shaqo kaaga raadiyaa shirkad. Kaalmada dhaqaale (uitkering) waxaad ka heshaa UWV ama dowladda hoose."
+        },
+        {
+          "id": "werk-en-inkomen-1-2",
+          "prompt": "Maxaad inta badan dirtaa marka aad shaqo codsanayso?",
+          "options": [
+            "Baasaboorkaaga iyo kaarkaaga bangiga.",
+            "CV iyo warqad codsi.",
+            "Qandaraaska kirada gurigaaga."
+          ],
+          "explanation": "Codsi shaqo inta badan waxaad dirtaa CV iyo warqad, ama waxaad buuxisaa foom online ah. Baasaboorkaaga waxaad tustaa marka aad shaqada hesho oo keliya."
+        },
+        {
+          "id": "werk-en-inkomen-1-3",
+          "prompt": "Waa maxay shabakaddaada (netwerk)?",
+          "options": [
+            "Xiriirka internetka gurigaaga.",
+            "Dadka aad taqaanno, sida qoyska, saaxiibbada iyo deriska.",
+            "Bog internet oo jagooyin bannaan leh."
+          ],
+          "explanation": "Shabakaddaadu waa dadka aad taqaanno. U sheeg inaad shaqo raadinayso: dad badan sidaas ayay shaqo ku helaan."
+        },
+        {
+          "id": "werk-en-inkomen-1-4",
+          "prompt": "Wareysi shaqo ayaad leedahay. Maxay loo-shaqeeyayaashu inta badan jecel yihiin?",
+          "options": [
+            "Inaadan waxba weydiin.",
+            "Inaad timaado adigoon isu diyaarin.",
+            "Inaad adigu dhowr su'aalood ka weydiiso shaqada."
+          ],
+          "explanation": "Loo-shaqeeyayaashu inta badan way qiimeeyaan marka aad su'aalo ka weydiiso shaqada ama shuruudaha shaqada. Waxay muujinaysaa inaad xiiseyneyso."
+        },
+        {
+          "id": "werk-en-inkomen-1-5",
+          "prompt": "Loo-shaqeeye ma shuruud ku dhigi karaa Nederlandigaaga?",
+          "options": [
+            "Haa, loo-shaqeeyuhu shuruud luqadeed ayuu dhigi karaa.",
+            "Maya, taasi had iyo jeer waa takoor.",
+            "Oo keliya haddii aad dowladda u shaqayso."
+          ],
+          "explanation": "Loo-shaqeeyuhu shuruud ayuu ku dhigi karaa waxa aad awoodo, oo ay ku jiraan xirfadahaaga luqadda iyo isgaarsiinta. Sidaas darteed way caawinaysaa inaad si fiican u barato Nederlandiga."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Fursadahaaga, shahaadadaada iyo waxbarasho",
+      "situation": "Yonas wuxuu dalkiisa ku ahaa koronto-yaqaan. Wuxuu doonayaa inuu ogaado in shahaadadiisu Nederland qiimo ku leedahay.",
+      "body": [
+        "Fursaddaada aad shaqo ku hesho waxay ku xiran tahay dhowr arrimood: waxbarashadaada, khibraddaada shaqo, goorta aad shaqayn karto, dhiirigelintaada iyo sida aad Nederlandiga ugu hadasho.",
+        "Ma leedahay shahaado dibadda laga keenay? Markaas waxaad qiimeyn kartaa qiimaha ay Nederland ku leedahay. Tan waxaa loo yaqaan qiimeynta shahaadada. Arrintaas waxaad u aadi kartaa Adeegga Qiimeynta Shahaadooyinka Caalamiga ah (IDW).",
+        "Waxbarashadu kuma dhammaato dugsiga kadib. Koorso ama waxbarasho dheeraad ah (bijscholing) waxay kordhisaa fursadahaaga shaqo.",
+        "Dadka ku jira is-dhexgalka (inburgering) waxay shaqo isugu diyaarin karaan Qaybta Suuqa Shaqada iyo Ka-qaybgalka (MAP) ama waxbarasho. Laakiin adigu sidoo kale waa inaad dadaashaa si aad dakhli u hesho."
+      ],
+      "remember": "Shahaado dibadeed ka qiimee IDW, oo wax baro: luqadda, waxbarashada iyo khibradda oo wada jira ayaa kordhiya fursaddaada shaqo.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-2-1",
+          "prompt": "Halkee lagu ogaadaa qiimaha shahaadadaada dibadeed ee Nederland?",
+          "options": [
+            "Xafiiska Canshuuraha.",
+            "Adeegga Qiimeynta Shahaadooyinka Caalamiga ah (IDW).",
+            "Dhakhtarka qoyska."
+          ],
+          "explanation": "IDW ayaa eega qiimaha ay shahaado dibadeed ku leedahay Nederland. Taas waxaad ku muujin kartaa waxa aad awoodo."
+        },
+        {
+          "id": "werk-en-inkomen-2-2",
+          "prompt": "Maxaa saameeya fursaddaada shaqo?",
+          "options": [
+            "Da'daada oo keliya.",
+            "Meesha aad ku nooshahay oo keliya.",
+            "Waxyaabo kale oo ay ka mid yihiin waxbarashadaada, khibraddaada shaqo iyo Nederlandigaaga."
+          ],
+          "explanation": "Waxbarashada, khibradda shaqo, diyaar-ahaanshaha, dhiirigelinta iyo Nederlandigaaga dhammaantood door ayay ku leeyihiin."
+        },
+        {
+          "id": "werk-en-inkomen-2-3",
+          "prompt": "Maxay muhiim u tahay waxbarasho dheeraad ah (bijscholing)?",
+          "options": [
+            "Waxay kordhisaa fursadahaaga suuqa shaqada.",
+            "Waa qasab qof kasta oo ka weyn 40.",
+            "Had iyo jeer waxay ku siisaa mushahar sare."
+          ],
+          "explanation": "Waxbarasho dheeraad ah waxaad ku barataa waxyaabo cusub. Sidaas darteed fursadahaaga shaqo way korodhaan."
+        },
+        {
+          "id": "werk-en-inkomen-2-4",
+          "prompt": "Maxay dadka is-dhexgalka ku jiraa shaqo isugu diyaarin karaan?",
+          "options": [
+            "Shatiga baabuurka.",
+            "Qaybta Suuqa Shaqada iyo Ka-qaybgalka (MAP) ama waxbarasho.",
+            "Caymiska caafimaadka."
+          ],
+          "explanation": "MAP iyo waxbarashadu waxay kaa caawiyaan inaad isu diyaariso shaqo Nederland."
+        },
+        {
+          "id": "werk-en-inkomen-2-5",
+          "prompt": "Yaa waa inuu dadaalo si dakhli loo helo?",
+          "options": [
+            "Dowladda hoose oo keliya.",
+            "Lammaanahaaga oo keliya.",
+            "Adiga laftaada."
+          ],
+          "explanation": "Nederland waxaa lagaa filayaa inaad adigu dadaasho si aad dakhli u hesho. Caawimaad way jirtaa, laakiin waxay ka bilaabataa adiga."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Shaqo la'aan: UWV ama dowladda hoose",
+      "situation": "Karim laba sano ayuu warshad ka shaqeeyay. Qandaraaskiisu wuu dhammaanayaa. Ma oga halka uu caawimaad ka codsado.",
+      "body": [
+        "Nederland waxay leedahay shabag badbaado (vangnet) oo loogu talagalay dadka aan shaqo heli karin ama aan (si buuxda) u shaqayn karin. Tusaale ahaan waxaa jira gunnada shaqo la'aanta (WW), kaalmada bulshada (bijstand), gunnada naafanimada shaqada iyo kaalmooyinka dheeraadka ah (toeslagen).",
+        "Horay ma u shaqaysay oo hadda shaqo la'aan ama shaqo karis la'aan ayaad noqotay? Markaas isla markiiba la xiriir UWV. Halkaas ayaad is-diiwaangelisaa oo kaalmo dhaqaale (uitkering) ka codsataa.",
+        "Weli Nederland kama shaqayn? Markaas isla markiiba la xiriir dowladda hoose (gemeente). Halkaas ayaad tusaale ahaan ka codsataa kaalmada bulshada (bijstand).",
+        "Kaalmo dhaqaale waxaad ku leedahay xuquuq iyo waajibaad. Mabda' ahaan waa inaad aqbashaa shaqo laguu soo bandhigo. Waa inaad sheegtaa marka dakhligaagu isbeddelo, sababtoo ah taasi waxay saameyn kartaa kaalmadaada. Waxaad sidoo kale dowladda hoose ama UWV kala hadli kartaa waxbarasho."
+      ],
+      "remember": "Horay u shaqaysay: tag UWV. Weli ma shaqayn: tag dowladda hoose. Isla markiiba samee, oo had iyo jeer sheeg isbeddellada dakhligaaga.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-3-1",
+          "prompt": "Karim laba sano ayuu shaqeeyay oo hadda shaqo la'aan ayuu noqonayaa. Xaggee isla markiiba u aadaa?",
+          "options": [
+            "UWV.",
+            "Rugta Ganacsiga.",
+            "Dhakhtarka qoyska."
+          ],
+          "explanation": "Qofka horay u shaqeeyay oo shaqo la'aan noqda wuxuu isla markiiba isku diiwaangeliyaa UWV oo halkaas ka codsadaa kaalmo dhaqaale."
+        },
+        {
+          "id": "werk-en-inkomen-3-2",
+          "prompt": "Lina weligeed Nederland kama shaqayn dakhlina ma laha. Xaggee caawimaad ka codsataa?",
+          "options": [
+            "UWV.",
+            "Dowladda hoose.",
+            "Loo-shaqeeyaha deriskeeda."
+          ],
+          "explanation": "Haddii aadan horay u shaqayn, waxaad aadaa dowladda hoose. Halkaas ayaad tusaale ahaan ka codsan kartaa kaalmada bulshada (bijstand)."
+        },
+        {
+          "id": "werk-en-inkomen-3-3",
+          "prompt": "Kaalmo dhaqaale ayaad haysataa oo shaqo ayaa laguu soo bandhigay. Maxaa mabda' ahaan khuseeya?",
+          "options": [
+            "Had iyo jeer waad diidi kartaa.",
+            "Waa inaad aqbashaa shaqada.",
+            "Waa inaad marka hore joojisaa kaalmadaada."
+          ],
+          "explanation": "Kaalmo dhaqaale waxaad sidoo kale ku leedahay waajibaad. Mid ka mid ah waa inaad mabda' ahaan aqbasho shaqo laguu soo bandhigo."
+        },
+        {
+          "id": "werk-en-inkomen-3-4",
+          "prompt": "Kaalmada bulshada (bijstand) ayaad heshaa oo toddobaadkiiba dhowr saacadood ayaad bilaabaysaa shaqo. Maxaad samaynaysaa?",
+          "options": [
+            "Waxba, dhowr saacadood muhiim ma aha.",
+            "Waad sheegaysaa, sababtoo ah dakhligaagu wuu isbeddelayaa.",
+            "Waxaad sugaysaa ilaa dhammaadka sannadka."
+          ],
+          "explanation": "Isbeddel dakhligaaga ah wuxuu saameyn karaa kaalmadaada. Sidaas darteed had iyo jeer waqtigeeda ayaad sheegtaa."
+        },
+        {
+          "id": "werk-en-inkomen-3-5",
+          "prompt": "Waa maxay kaalmada bulshada (bijstand)?",
+          "options": [
+            "Shabag badbaado oo loogu talagalay dadka aan dakhli lahayn inkasta oo ay dadaaleen.",
+            "Mushahar dheeraad ah oo qof kasta la siiyo.",
+            "Caymis aad adigu iska qaadato."
+          ],
+          "explanation": "Kaalmada bulshada waa shabag badbaado (ku meel gaar ah) oo dowladda hoose u leedahay qofka aan dakhli lahayn inkasta oo uu dadaalay."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Qandaraaskaaga shaqo",
+      "situation": "Ahmed shaqo ayuu ka helay bakhaar. Waxaa la siinayaa qandaraas uu saxiixo.",
+      "body": [
+        "Qandaraaska shaqada (arbeidsovereenkomst) wuxuu qeexayaa xuquuqda iyo waajibaadka adiga iyo loo-shaqeeyahaaga. Tusaale ahaan saacadaha shaqadaada, mushaharkaaga, fasaxa iyo waxa dhaca marka aad jiran tahay.",
+        "Qaybo badan oo shaqo waxaa jira heshiis shaqo oo wadareed (cao). Wuxuu ka kooban yahay heshiisyo loogu talagalay dhammaan shaqaalaha qaybtaas. Intaas kadib waxaad loo-shaqeeyahaaga kala xaajoon kartaa shuruudahaaga gaarka ah.",
+        "Waxaa jira qandaraasyo kala duwan: qandaraas joogto ah, qandaraas ku meel gaar ah iyo qandaraas xafiis shaqo ku meel gaar ah (uitzendbureau) laga helo. Shaqo waqti-dhiman (deeltijd), oo ah saacado ka yar toddobaad buuxa, aad ayay ugu badan tahay Nederland.",
+        "Loo-shaqeeyahaagu wuu qiimeyn karaa sida aad u shaqayso. Inta badan waxaa jira wareysi qiimeyn (beoordelingsgesprek). Waad isu diyaarin kartaa."
+      ],
+      "remember": "Akhri qandaraaskaaga ka hor inta aadan saxiixin: wuxuu ka kooban yahay xuquuqdaada iyo waajibaadkaaga. Sidoo kale hubi in qaybtaada shaqo ay leedahay cao.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-4-1",
+          "prompt": "Maxaa ku qoran qandaraaska shaqada?",
+          "options": [
+            "Xuquuqda iyo waajibaadka shaqaalaha iyo loo-shaqeeyaha.",
+            "Cinwaanka shirkadda oo keliya.",
+            "Xogtaada caafimaad."
+          ],
+          "explanation": "Qandaraaskaagu wuxuu qeexayaa xuquuqda iyo waajibaadka adiga iyo loo-shaqeeyahaaga, sida saacadaha shaqada, mushaharka iyo fasaxa."
+        },
+        {
+          "id": "werk-en-inkomen-4-2",
+          "prompt": "Waa maxay cao?",
+          "options": [
+            "Ganaax loo-shaqeeyaha ka yimid.",
+            "Heshiisyo ku saabsan shuruudaha shaqada oo loogu talagalay dhammaan shaqaalaha qayb shaqo.",
+            "Koorso loogu talagalay shaqaalaha cusub."
+          ],
+          "explanation": "Heshiiska shaqo ee wadareedka (cao) wuxuu ka kooban yahay heshiisyo loogu talagalay dhammaan shaqaalaha qayb shaqo, sida mushaharka iyo fasaxa."
+        },
+        {
+          "id": "werk-en-inkomen-4-3",
+          "prompt": "Qaybtaada shaqo waxay leedahay cao. Weli ma kala xaajoon kartaa loo-shaqeeyahaaga?",
+          "options": [
+            "Maya, taasi waa mamnuuc.",
+            "Oo keliya haddii aad leedahay qandaraas joogto ah.",
+            "Haa, waad kala xaajoon kartaa."
+          ],
+          "explanation": "Cao-ga marka laga reebo, xaq ayaad u leedahay inaad loo-shaqeeyahaaga kala xaajooto shuruudahaaga shaqo."
+        },
+        {
+          "id": "werk-en-inkomen-4-4",
+          "prompt": "Nooca qandaraas kee ayaa ka jira Nederland?",
+          "options": [
+            "Qandaraasyo joogto ah oo keliya.",
+            "Joogto, ku meel gaar ah iyo kuwa xafiis shaqo ku meel gaar ah laga helo.",
+            "Qandaraasyo hal sano ah oo keliya."
+          ],
+          "explanation": "Waxaad yeelan kartaa qandaraas joogto ah, qandaraas ku meel gaar ah ama qandaraas xafiis shaqo ku meel gaar ah laga helo."
+        },
+        {
+          "id": "werk-en-inkomen-4-5",
+          "prompt": "Maxaa aad ugu badan Nederland?",
+          "options": [
+            "Shaqo waqti-dhiman (deeltijd).",
+            "Shaqo qandaraas la'aan ah.",
+            "Shaqo toddobada maalmood ee toddobaadka."
+          ],
+          "explanation": "Dad badan oo Nederland jooga waxay shaqeeyaan waqti-dhiman: saacado ka yar toddobaad shaqo oo buuxa."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Ka qayb qaadashada go'aannada shaqada iyo warqadda mushaharka",
+      "situation": "Fatma waxay ka shaqaysaa shirkad weyn. Shaqaale kale ayaa weydiiyay inay rabto inay ku biirto ururka shaqaalaha.",
+      "body": [
+        "Shaqaaluhu waxay saameyn ku yeelan karaan shirkaddooda. Golaha shaqaalaha (OR) wuxuu maamulka kula hadlaa magaca shaqaalaha. Dugsiyada waxaa loo yaqaan golaha ka-qaybgalka (medezeggenschapsraad). Urur shaqaale oo shirkadda ka dhex jira (personeelsvereniging) sidoo kale waa nooc ka mid ah ka-qaybgalka shaqaalaha.",
+        "Ururka shaqaalaha (vakbond) wuxuu u istaagaa xuquuqda iyo danaha shaqaalaha. Ururadu waxay sidoo kale loo-shaqeeyayaasha la sameeyaan heshiisyada cao.",
+        "Loo-shaqeeyahaagu wuxuu mushaharkaaga ka jaraa canshuur iyo lacag caymis (premies), oo wuxuu u bixiyaa dowladda. Sidaas darteed lacagta aad hesho way ka yar tahay lacagta ku qoran qandaraaskaaga."
+      ],
+      "remember": "Golaha shaqaalaha iyo ururka shaqaalaha ayay shaqaaluhu saameyn ku leeyihiin. Canshuurta iyo lacagaha caymiska waxaa laga jaraa mushaharkaaga ka hor inta aadan helin.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-5-1",
+          "prompt": "Muxuu sameeyaa golaha shaqaalaha (OR)?",
+          "options": [
+            "Wuxuu bixiyaa mushaharka.",
+            "Wuxuu maamulka kula hadlaa magaca shaqaalaha.",
+            "Wuxuu raadiyaa macaamiil cusub."
+          ],
+          "explanation": "Golaha shaqaalaha wuxuu matalaa shaqaalaha oo wuxuu maamulka kala hadlaa arrimaha shirkadda."
+        },
+        {
+          "id": "werk-en-inkomen-5-2",
+          "prompt": "Muxuu sameeyaa ururka shaqaalaha (vakbond)?",
+          "options": [
+            "Wuxuu u istaagaa xuquuqda iyo danaha shaqaalaha.",
+            "Wuxuu bixiyaa shatiyada baabuurka.",
+            "Wuxuu ururiyaa canshuurta dowladda hoose."
+          ],
+          "explanation": "Ururka shaqaalaha wuxuu u istaagaa shaqaalaha oo wuxuu loo-shaqeeyayaasha la sameeyaa heshiisyada cao."
+        },
+        {
+          "id": "werk-en-inkomen-5-3",
+          "prompt": "Yaa wada sameeya heshiiska cao?",
+          "options": [
+            "Dowladda hoose iyo booliska.",
+            "Ururada shaqaalaha iyo loo-shaqeeyayaasha.",
+            "Dhakhtarka qoyska iyo farmashiyaha."
+          ],
+          "explanation": "Ururada shaqaalaha ayaa loo-shaqeeyayaasha kala xaajooda cao."
+        },
+        {
+          "id": "werk-en-inkomen-5-4",
+          "prompt": "Maxaad xisaabtaada ugu heshaa lacag ka yar mushaharka ku qoran qandaraaskaaga?",
+          "options": [
+            "Sababtoo ah loo-shaqeeyahaagu wuxuu ka jaraa canshuur iyo lacagaha caymiska.",
+            "Sababtoo ah bangigu lacag ayuu haystaa.",
+            "Sababtoo ah ururka shaqaaluhu qayb ayuu helaa."
+          ],
+          "explanation": "Loo-shaqeeyahaagu wuxuu mushaharkaaga ka jaraa canshuur iyo lacagaha caymiska oo uu sii bixiyaa. Inta hartay ayaa laguu bixiyaa."
+        },
+        {
+          "id": "werk-en-inkomen-5-5",
+          "prompt": "Sidee loogu yeeraa golaha dugsiga ka qayb qaata go'aannada magaca shaqaalaha iyo waalidiinta?",
+          "options": [
+            "Golaha dowladda hoose.",
+            "Aqalka Wakiilada.",
+            "Golaha ka-qaybgalka (medezeggenschapsraad)."
+          ],
+          "explanation": "Dugsiyada golaha ka qayb qaata go'aannada waa golaha ka-qaybgalka (medezeggenschapsraad). Shirkadaha waa golaha shaqaalaha."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Takoorka shaqada",
+      "situation": "Hamid inta badan wuu codsadaa laakiin weligiis looma yeero. Shaqaale kale ayaa kaftan ka sameeya asalkiisa.",
+      "body": [
+        "Takoorka (discriminatie) suuqa shaqada iyo goobta shaqada waxaa Nederland ka mamnuucaya sharciga. Tani waxay khusaysaa loo-shaqeeyayaasha iyo shaqaalaha kaleba.",
+        "Ma u malaynaysaa in lagu takoorayo? Markaas caawimaad ayaad codsan kartaa. Shaqada waxaad u tagi kartaa la-taliye sir-haye ah (vertrouwenspersoon). Waxaad sidoo kale u tagi kartaa ururka shaqaalaha, ama urur u shaqeeya xuquuq siman, sida xafiiska takoor-diidka (antidiscriminatievoorziening) ama Machadka Xuquuqda Aadanaha ee Nederland (College voor de Rechten van de Mens)."
+      ],
+      "remember": "Takoorka shaqadu waa mamnuuc, xataa haddii ay shaqaale kale sameeyaan. Keligaa ma tihid: la-taliye sir-haye ah, ururka shaqaalaha iyo xafiisyada takoor-diidku way ku caawin karaan.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-6-1",
+          "prompt": "Takoorka shaqadu ma mamnuuc baa?",
+          "options": [
+            "Maya, oo keliya qaybta dowladda.",
+            "Haa, loo-shaqeeyayaasha iyo shaqaalaha kaleba.",
+            "Oo keliya haddii la qoro."
+          ],
+          "explanation": "Takoorka shaqada waxaa mamnuucaya sharciga, ha sameeyo loo-shaqeeyuhu ama shaqaalaha kale."
+        },
+        {
+          "id": "werk-en-inkomen-6-2",
+          "prompt": "Shaqada yaad u tagi kartaa haddii aad u malaynayso in lagu takoorayo?",
+          "options": [
+            "La-taliye sir-haye ah (vertrouwenspersoon).",
+            "Xafiiska Canshuuraha.",
+            "Shirkadda guryaha bulshada."
+          ],
+          "explanation": "Ururro badan waxay leeyihiin la-taliye sir-haye ah. Isaga ayaad si qarsoodi ah ugala hadli kartaa takoorka."
+        },
+        {
+          "id": "werk-en-inkomen-6-3",
+          "prompt": "Urur kee ayaa u shaqeeya xuquuq siman?",
+          "options": [
+            "Rugta Ganacsiga.",
+            "UWV.",
+            "Machadka Xuquuqda Aadanaha ee Nederland."
+          ],
+          "explanation": "Machadka Xuquuqda Aadanaha ee Nederland iyo xafiisyada takoor-diidku waxay u shaqeeyaan dabeecad siman."
+        },
+        {
+          "id": "werk-en-inkomen-6-4",
+          "prompt": "Shaqaale kale ayaa had iyo jeer kaftan xanuun leh ka sameeya asalkaaga. Maxaa run ah?",
+          "options": [
+            "Waa inaad aqbashaa, waa kaftan oo keliya.",
+            "Caawimaad ayaad codsan kartaa, sababtoo ah takoorka shaqaalaha kale sidoo kale waa mamnuuc.",
+            "Loo-shaqeeyahaaga oo keliya ayaa ku takoori kara."
+          ],
+          "explanation": "Takoorka shaqaalaha kale sidoo kale waa mamnuuc. Caawimaad waxaad ka codsan kartaa la-taliye sir-haye ah ama ururka shaqaalaha."
+        },
+        {
+          "id": "werk-en-inkomen-6-5",
+          "prompt": "Ururka shaqaaluhu ma kaa caawin karaa takoorka shaqada?",
+          "options": [
+            "Haa, ururku wuxuu u istaagaa xuquuqda shaqaalaha.",
+            "Maya, ururku wuxuu ka shaqeeyaa mushaharka oo keliya.",
+            "Oo keliya haddii aad xubin ahayd toban sano."
+          ],
+          "explanation": "Ururka shaqaaluhu wuxuu u istaagaa xuquuqda shaqaalaha, xataa marka takoor jiro."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Bilaabidda ganacsi kuu gaar ah",
+      "situation": "Cali wuxuu doonayaa inuu furo goob timo-jar u gaar ah. Hadda wuxuu helaa kaalmada bulshada (bijstand).",
+      "body": [
+        "Ma rabtaa inaad bilowdo ganacsi kuu gaar ah? Markaas waa inaad iska diiwaangelisaa Rugta Ganacsiga (KVK). Taasi waa qasab. KVK sidoo kale way kaa caawin kartaa bilaabidda ganacsigaaga.",
+        "Ma heshaa kaalmo dhaqaale (uitkering)? Marka aad iska diiwaangeliso KVK, mabda' ahaan xaqaaga kaalmadu wuu dhammaanayaa. Sidaas darteed marka hore la hadal dowladda hoose ama cidda kaalmadaada bixisa.",
+        "Ganacsade ahaan waxyaabo badan adigaa iska qabanaya. Ma lihid loo-shaqeeye kuu habeeya hawlgab (pensioen) iyo caymis. Waxaad adigu iska qaadan kartaa hawlgab dheeraad ah iyo caymiska naafanimada shaqada."
+      ],
+      "remember": "Ganacsi kuu gaar ah: iska diiwaangelinta KVK waa qasab. Haddii aad kaalmo dhaqaale haysato, marka hore la hadal dowladda hoose ama UWV.",
+      "quiz": [
+        {
+          "id": "werk-en-inkomen-7-1",
+          "prompt": "Xaggee waa inaad iska diiwaangelisaa marka aad bilaabayso ganacsi kuu gaar ah?",
+          "options": [
+            "Rugta Ganacsiga (KVK).",
+            "Dhakhtarka qoyska.",
+            "Shirkadda guryaha bulshada."
+          ],
+          "explanation": "Iska diiwaangelinta KVK waa qasab marka aad ganacsi bilaabayso."
+        },
+        {
+          "id": "werk-en-inkomen-7-2",
+          "prompt": "Cali wuxuu helaa kaalmo dhaqaale oo wuxuu rabaa inuu ganacsi bilaabo. Maxuu marka hore sameeyaa?",
+          "options": [
+            "Isla markiiba ayuu is-diiwaangeliyaa oo waxba ma sheego.",
+            "Wuxuu la hadlaa dowladda hoose ama cidda kaalmadiisa bixisa.",
+            "Wuxuu weydiiyaa deriskiisa."
+          ],
+          "explanation": "Marka aad iska diiwaangeliso KVK, mabda' ahaan xaqa kaalmada dhaqaale wuu dhammaanayaa. Sidaas darteed marka hore wada hadal ayaa caqli ah."
+        },
+        {
+          "id": "werk-en-inkomen-7-3",
+          "prompt": "Yaa habeeya hawlgabka ganacsade iskiis u shaqeysta?",
+          "options": [
+            "Loo-shaqeeyaha.",
+            "Ururka shaqaalaha.",
+            "Ganacsadaha laftiisa."
+          ],
+          "explanation": "Ganacsaduhu ma laha loo-shaqeeye. Hawlgab dheeraad ah iyo caymiska naafanimada shaqada adigaa iska habeeya."
+        },
+        {
+          "id": "werk-en-inkomen-7-4",
+          "prompt": "Xaggee caawimaad ka heli kartaa bilaabidda ganacsi?",
+          "options": [
+            "KVK.",
+            "Booliska.",
+            "Farmashiyaha."
+          ],
+          "explanation": "Rugta Ganacsiga waxay caawisaa ganacsatada doonaya inay ganacsi bilaabaan."
+        },
+        {
+          "id": "werk-en-inkomen-7-5",
+          "prompt": "Maxaa mabda' ahaan ku dhaca kaalmadaada dhaqaale marka aad iska diiwaangeliso KVK?",
+          "options": [
+            "Way kordhaysaa.",
+            "Xaqaaga kaalmadu wuu dhammaanayaa.",
+            "Waxba isma beddelaan."
+          ],
+          "explanation": "Marka aad ganacsade noqoto, mabda' ahaan xaqaaga kaalmadu wuu dhammaanayaa. Sidaas darteed marka hore ka hadal."
+        }
+      ]
+    }
+  ]
+}

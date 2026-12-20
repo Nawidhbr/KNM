@@ -1,0 +1,19 @@
+{
+  "slug": "openbaar-vervoer",
+  "title": "Ku safridda gaadiidka dadweynaha",
+  "summary": "Qorshee safarkaaga, check-in iyo check-out samee: sidaas ayaad ugu safartaa tareen, bas, tram iyo metro.",
+  "sections": [
+    {
+      "heading": "Qorshaynta safarkaaga",
+      "paragraphs": [
+        "Qorsheeye safar, sida 9292 ama app-ka shirkadda gaadiidka, waxaad ku aragtaa goorta aad baxayso, halka aad ka beddelayso iyo waxa safarku ku kacayo."
+      ]
+    },
+    {
+      "heading": "Check-in iyo check-out",
+      "paragraphs": [
+        "Check-in waxaad samaysaa bilowga, check-out-na dhammaadka safarkaaga, kaarkaaga bangiga, kaarka deynta, taleefankaaga ama OV-pas. Kaarka bangiga lacagta safarkaaga waxaa laga jaraa xisaabtaada. Haddii aad inta badan safarto, rukun ayaa ka jaban karta."
+      ]
+    }
+  ]
+}

@@ -30,6 +30,7 @@ const TR_NOTE = "KNM sınavı Felemenkçedir; bu yüzden Felemenkçe metni okuyu
 const KMR_NOTE = "Îmtîhana KNM bi holendî ye; ji ber vê yekê nivîsa holendî bixwînin û wergerê tenê ji bo têgihiştinê bi kar bînin.";
 const CKB_NOTE = "تاقیکردنەوەی KNM بە هۆڵەندییە، بۆیە دەقە هۆڵەندییەکە بخوێننەوە و وەرگێڕانەکە تەنها بۆ تێگەیشتن بەکاربهێنن.";
 const FA_NOTE = "امتحان KNM به زبان هلندی است، پس متن هلندی را بخوانید و از ترجمه فقط برای فهمیدن استفاده کنید.";
+const SO_NOTE = "Imtixaanka KNM waa Nederlandis, sidaas darteed akhri qoraalka Nederlandiga oo turjumaadda u isticmaal oo keliya fahamka.";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -75,6 +76,12 @@ export const HELP: Record<string, Help[]> = {
       note: `ترجمهٔ کمکی به فارسی: زیر هر بخش، روی «فارسی» بزنید. این ترجمه هنوز بررسی نشده است. ${FA_NOTE}`,
       noteChecked: `ترجمهٔ کمکی به فارسی، بررسی‌شده توسط {by}. ${FA_NOTE}`,
       noteLang: "fa", noteDir: "rtl",
+    },
+    {
+      code: "so", lang: "so", dir: "ltr", name: "Soomaali", label: "Somalisch",
+      note: `Turjumaad caawimo oo Soomaali ah: qayb kasta hoosteeda taabo «Soomaali». Turjumaaddan weli lama hubin. ${SO_NOTE}`,
+      noteChecked: `Turjumaad caawimo oo Soomaali ah, waxaa hubiyay {by}. ${SO_NOTE}`,
+      noteLang: "so", noteDir: "ltr",
     },
   ],
   kmr: [
@@ -131,6 +138,14 @@ export const HELP: Record<string, Help[]> = {
       note: "متن اصلی هلندی: زیر هر بخش، روی «Nederlands» بزنید. امتحان KNM به زبان هلندی است، پس واژه‌های هلندی را هم یاد بگیرید.",
       noteChecked: "",
       noteLang: "fa", noteDir: "rtl",
+    },
+  ],
+  so: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "Nederlandis",
+      note: "Qoraalka asalka ah ee Nederlandiga: qayb kasta hoosteeda taabo «Nederlands». Imtixaanka KNM waa Nederlandis, sidaas darteed sidoo kale baro erayada Nederlandiga.",
+      noteChecked: "",
+      noteLang: "so", noteDir: "ltr",
     },
   ],
 };

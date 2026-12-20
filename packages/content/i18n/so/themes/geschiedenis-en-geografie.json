@@ -1,0 +1,517 @@
+{
+  "theme": "geschiedenis-en-geografie",
+  "title": "Taariikhda iyo juqraafiga",
+  "lead": "Qarnigii Dahabiga ahaa, gumeysigii hore, Dagaalkii Labaad ee Adduunka, gobollada iyo gaadiidka dadweynaha.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Qarnigii Dahabiga ahaa",
+      "situation": "Amir iyo gabadhiisu waxay booqanayaan Rijksmuseum ee Amsterdam. Waxay hor taagan yihiin sawir weyn oo askari ka buuxaan.",
+      "body": [
+        "Qarnigii toddoba iyo tobnaad Jamhuuriyadda (Republiek), sida Nederland markaas loogu yeeri jiray, waxay ku hodmatay maraakiibta iyo ganacsiga. Maraakiibtu waxay meelo fog ka keeni jireen xawaash, sonkor, qaxwo, shaah iyo maacuun dhoobo ah (porselein). 1602 waxaa la aasaasay Shirkadda Bariga Hindiya ee Midowday (VOC) si loogu ganacsado Aasiya. Kaddib waxaa timid Shirkadda Galbeedka Hindiya (WIC) oo ganacsiga Badweynta Atlantikada.",
+        "VOC ma ahayn oo keliya shirkad ganacsi. Waxay sidoo kale dagaallo gashay oo rabshad weyn ka geysatay dadka Aasiya. Taasina waa qayb ka mid ah xilligan.",
+        "Hantidaas darteed fanka iyo dhaqanku way koreen. Sawir-qaadayaal badan ayaa markaas shaqaynayay, sida Rembrandt, Johannes Vermeer iyo Frans Hals. Sawirka Rembrandt ee ugu caansan waa Ilaalada Habeenka (De Nachtwacht) oo ah 1642. Ma ahayn oo keliya dadka hodanka ah, muwaadiniinta caadiga ahna guryahooda sawirro ayay ku lahaayeen.",
+        "Xilligaas harooyin ayaa sidoo kale la qalajiyay si dhul loo helo. Beemster oo ku taal Waqooyiga Holland waxaa lagu qalajiyay 43 dabayl-mashiin (molen) oo waxay noqotay polder. Beemster hadda waxay ku jirtaa Liiska Hiddaha Adduunka ee UNESCO."
+      ],
+      "remember": "Qarnigii toddoba iyo tobnaad Nederland waxay ku hodmatay ganacsi. Xilligaas weli waxaad ku arki kartaa sawirro, sida Ilaalada Habeenka ee Rembrandt, iyo polderyada sida Beemster.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-1-1",
+          "prompt": "Maxaa Nederland ka dhigay hodan qarnigii toddoba iyo tobnaad?",
+          "options": [
+            "Saliid iyo gaas.",
+            "Maraakiibta iyo ganacsiga.",
+            "Dalxiiska."
+          ],
+          "explanation": "Qarnigii toddoba iyo tobnaad ganacsiga dalalka badda ka shisheeya wuu koray. Shirkadaha sida VOC ayaa ganacsigaas habeeyay."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-2",
+          "prompt": "Maxay ahayd VOC?",
+          "options": [
+            "Shirkad ganacsi oo loogu talagalay ganacsiga Aasiya.",
+            "Naadi kubbadda cagta.",
+            "Xisbi siyaasadeed."
+          ],
+          "explanation": "1602 waxaa la aasaasay Shirkadda Bariga Hindiya ee Midowday si loogu ganacsado Aasiya. VOC waxay noqotay shirkaddii ugu weyneyd xilligeeda."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-3",
+          "prompt": "Yaa sawiray Ilaalada Habeenka (De Nachtwacht)?",
+          "options": [
+            "Vincent van Gogh.",
+            "Piet Mondriaan.",
+            "Rembrandt."
+          ],
+          "explanation": "Ilaalada Habeenka waa sawirka ugu caansan ee Rembrandt. Wuxuu sawiray 1642."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-4",
+          "prompt": "Yaa guryahooda sawirro ku lahaa qarnigii toddoba iyo tobnaad?",
+          "options": [
+            "Boqorka oo keliya.",
+            "Muwaadiniinta caadiga ahna.",
+            "Qofna, sawirradu kaniisadaha oo keliya ayay ku jireen."
+          ],
+          "explanation": "Jamhuuriyadda malaayiin sawir ayaa lagu sameeyay. Ma ahayn dadka hodanka ah oo keliya, muwaadiniinta caadiga ahna guryahooda sawirro ayay ku lahaayeen."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-5",
+          "prompt": "Sidee Beemster u noqotay polder?",
+          "options": [
+            "Harada waxaa lagu qalajiyay dabayl-mashiinno.",
+            "Meteor ayaa ku dhacay.",
+            "Biyuhu iskood ayay u uumi-baxeen."
+          ],
+          "explanation": "Si Beemster loo qalajiyo, harada hareeraheeda waxaa laga dhisay biyo-xireen (dijk). Kaddib 43 dabayl-mashiin ayaa harada qalajiyay."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Gumeysiga iyo addoonsiga",
+      "situation": "1 Luulyo Fatima waxay magaalada ku aragtay xaflad muusik leh. Deriskeeda asal ahaan Surinaamese ah ayaa u sheegay inay tahay Keti Koti.",
+      "body": [
+        "Laga bilaabo qarnigii toddoba iyo tobnaad Nederland waxay gumeysi ku lahayd Aasiya iyo hareeraha Badweynta Atlantikada. Tusaale ahaan Hindiya Nederland (hadda Indonesia), Suriname iyo jasiiradaha Kariibiyaanka.",
+        "Ganacsatada Nederland dad ayay addoonsadeen oo ku ganacsadeen. Dadkan la addoonsaday waxay ku qasbanaayeen inay lacag la'aan uga shaqeeyaan beeraha waaweyn (plantages), macdanta iyo guryaha. Inta badan iska caabin ayaa jirtay. 1863 oo keliya ayay Nederland ka mamnuucday addoonsiga Suriname iyo jasiiradaha Kariibiyaanka. Sannad kasta 1 Luulyo tan waxaa lagu xusaa oo loogu dabaaldegaa Keti Koti, oo af Surinaamese ah macnaheeduna yahay 'silsiladihii way jabeen'.",
+        "Dagaalkii Labaad ee Adduunka kadib Indonesia waxay noqotay dal madax-bannaan; Nederland waxay aqoonsatay 1949. Suriname waxay madax-bannaanaatay 1975. Jasiiradaha Kariibiyaanka Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius iyo Saba weli waxay qayb ka yihiin Boqortooyada Nederland."
+      ],
+      "remember": "Nederland waxay lahayd gumeysi oo dad ayay addoonsatay. Addoonsiga waxaa la baabi'iyay 1863; 1 Luulyo waa Keti Koti.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-2-1",
+          "prompt": "Maxay ahayd inay sameeyaan dadka la addoonsaday ee gumeysiga?",
+          "options": [
+            "Inay lacag la'aan u shaqeeyaan, tusaale ahaan beeraha waaweyn.",
+            "Inay dugsi tagaan.",
+            "Inay canshuur ururiyaan."
+          ],
+          "explanation": "Dadka la addoonsaday mushahar ma helin oo waxaa lagu qasbay inay ka shaqeeyaan beeraha waaweyn, macdanta iyo guryaha."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-2",
+          "prompt": "Sannadkee ayay Nederland baabi'isay addoonsiga Suriname iyo jasiiradaha Kariibiyaanka?",
+          "options": [
+            "1945.",
+            "1602.",
+            "1863."
+          ],
+          "explanation": "1 Luulyo 1863 addoonsiga waxaa laga baabi'iyay gumeysiga Atlantikada."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-3",
+          "prompt": "Maxaa lagu xusaa oo loogu dabaaldegaa Keti Koti, 1 Luulyo?",
+          "options": [
+            "Dhalashada boqorka.",
+            "Baabi'inta addoonsiga.",
+            "Dhammaadka Dagaalkii Labaad ee Adduunka."
+          ],
+          "explanation": "1 Luulyo, Keti Koti ('silsiladihii way jabeen') waxaa lagu xusaa oo loogu dabaaldegaa baabi'inta addoonsiga."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-4",
+          "prompt": "Goorma ayay Suriname madax-bannaanaatay?",
+          "options": [
+            "1975.",
+            "1863.",
+            "Suriname weli waa gumeysi."
+          ],
+          "explanation": "Suriname waxay madax-bannaanaatay 1975."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-5",
+          "prompt": "Maxaa run ka ah jasiiradaha Kariibiyaanka, sida Curaçao iyo Bonaire?",
+          "options": [
+            "Waxay ka tirsan yihiin Suriname.",
+            "Weli waxay qayb ka yihiin Boqortooyada Nederland.",
+            "Weligood ma ahayn gumeysi."
+          ],
+          "explanation": "Jasiiradaha waxaa qabsaday Nederland qarnigii toddoba iyo tobnaad oo weli waxay qayb ka yihiin Boqortooyada Nederland."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "La noolaanshaha biyaha, heesta qaranka iyo calanka",
+      "situation": "Kofi baabuur ayuu ku marayaa Zeeland. Wuxuu arkayaa biyo-xireenno dhaadheer iyo biyo-xireen aad u weyn oo badda ku jira.",
+      "body": [
+        "Qayb weyn oo Nederland ah way hooseysaa, mararka qaarkood heerka badda ka hooseysaa. Dadka Nederland qarniyo ayay la noolaayeen khatarta biyaha. Sidaas darteed waxaa jira biyo-xireenno (dijken), polderyo iyo dabayl-mashiinno.",
+        "Habeenkii 31 Janaayo ilaa 1 Febraayo 1953 biyo-xireenno badan ayaa jabay duufaan culus xilligeeda Zeeland, Galbeedka Brabant iyo jasiiradaha Koonfurta Holland. Musiibadan daadka (watersnoodramp) waxaa ku dhintay 1.836 qof.",
+        "Musiibada kadib waxaa la dhisay Deltawerken: biyo-xireenno iyo albaabbo duufaan oo koonfur-galbeedka Nederland ka ilaaliya biyaha sare. Shaqada ugu weyn waa albaabka duufaanka ee Oosterschelde.",
+        "Wilhelmus waa heesta qaranka Nederland. Inta badan beydka koowaad oo keliya ayaa la qaadaa. Calanka Nederland waa casaan, caddaan iyo buluug. Ciyaaraha isboortiga dad badan oo Nederlandis ah waxay xirtaan oranji, midabka qoyska boqortooyada."
+      ],
+      "remember": "Biyo-xireennada, polderyada, dabayl-mashiinnada iyo Deltawerken waxay muujinayaan sida Nederland ula nooshahay biyaha. Heesta qaranku waa Wilhelmus; calanku waa casaan, caddaan iyo buluug.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-3-1",
+          "prompt": "Maxaa ka dhacay koonfur-galbeedka Nederland 1953?",
+          "options": [
+            "Dhul-gariir weyn.",
+            "Musiibo daad: biyo-xireenno badan ayaa jabay.",
+            "Abaar dheer."
+          ],
+          "explanation": "Habeenkii 31 Janaayo ilaa 1 Febraayo 1953 biyo-xireenno badan ayaa jabay mowjad duufaan ah. 1.836 qof ayaa dhintay."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-2",
+          "prompt": "Maxaa loo dhisay Deltawerken?",
+          "options": [
+            "Si looga hortago daad la mid ah kii 1953.",
+            "Si koronto loogu sameeyo magaalooyinka.",
+            "Si maraakiibtu u socdaan si dhakhso ah."
+          ],
+          "explanation": "Deltawerken waxaa loo dhisay si mustaqbalka looga hortago daad la mid ah kii 1953."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-3",
+          "prompt": "Maxay muujinayaan biyo-xireennada, polderyada iyo dabayl-mashiinnadu?",
+          "options": [
+            "In Nederland buuro badan leedahay.",
+            "In dadka Nederland jecel yihiin socodka.",
+            "In Nederland muddo dheer la nooshahay khatarta biyaha."
+          ],
+          "explanation": "Polderyada, dabayl-mashiinnada, biyo-xireennada iyo Deltawerken waxay markhaati u yihiin dhaqan dheer oo la noolaanshaha khatarta biyaha."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-4",
+          "prompt": "Waa maxay heesta qaranka Nederland?",
+          "options": [
+            "Wilhelmus.",
+            "Lang zal ze leven (heesta dhalashada).",
+            "La Marseillaise."
+          ],
+          "explanation": "Wilhelmus waa heesta qaranka ee rasmiga ah ee Nederland. Inta badan beydka koowaad oo keliya ayaa la qaadaa."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-5",
+          "prompt": "Midabbadee ayuu leeyahay calanka Nederland?",
+          "options": [
+            "Cagaar, caddaan iyo casaan.",
+            "Oranji, caddaan iyo cagaar.",
+            "Casaan, caddaan iyo buluug."
+          ],
+          "explanation": "Calanka Nederland waa casaan, caddaan iyo buluug. Oranji waa midabka qoyska boqortooyada."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Dagaalkii Labaad ee Adduunka",
+      "situation": "4 May saacadda siddeedda fiidnimo wadadu si lama filaan ah ayay u aamustay. Dawit wuxuu is-weydiinayaa sababta.",
+      "body": [
+        "10 May 1940 ciidanka Jarmalku waxay soo galeen Nederland. Duqeymihii Rotterdam kadib ciidanka Nederland wuu is-dhiibay. Nederland shan sano ayaa la haystay.",
+        "Qabsadayaashu waxay cadaadiyeen Yuhuudda. In ka badan boqol kun oo Yuhuud Nederlandis ah ayaa lagu dilay xeryaha jirdil-ciqaabeed iyo xeryaha baabi'inta. Yurub oo dhan Naasiyiintu waxay dileen qiyaastii lix milyan oo Yuhuud ah. Tan waxaa loo yaqaan Holocaust. Dhibbanaha ugu caansan ee Nederland waa Anne Frank; buug-xusuuseedkeedii Achterhuis waxaa laga akhriyaa adduunka oo dhan.",
+        "5 May 1945 ciidanka Jarmalku wuu is-dhiibay oo Nederland waa la xoreeyay. Sannad kasta 4 May waxaan xusnaa dhammaan dhibbanayaasha dagaalka, laba daqiiqo aamusnaan ah saacadda siddeedda fiidnimo. 5 May waxaan u dabaaldegnaa Maalinta Xorriyadda: inaan xorriyad ku noolnahay.",
+        "Nacaybka Yuhuudda (antisemitisme) iyo takoorka kale waxaa Nederland ka mamnuucaya sharciga."
+      ],
+      "remember": "Nederland waa la haystay 1940 ilaa 1945. 4 May waxaan xusnaa dhibbanayaasha, 5 May waxaan u dabaaldegnaa xoraynta.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-4-1",
+          "prompt": "Goorma ayay Jarmalku soo galeen Nederland?",
+          "options": [
+            "10 May 1940.",
+            "5 May 1945.",
+            "1 Febraayo 1953."
+          ],
+          "explanation": "10 May 1940 ciidanka Jarmalku waxay soo galeen Nederland."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-2",
+          "prompt": "Muxuu ahaa Holocaust?",
+          "options": [
+            "Daad weyn.",
+            "Dilkii malaayiin Yuhuud ah ee Naasiyiintu geysteen.",
+            "Heshiis nabadeed."
+          ],
+          "explanation": "Holocaust qiyaastii lix milyan oo Yuhuud ah ayaa lagu dilay, oo ay ku jiraan in ka badan boqol kun oo Yuhuud Nederlandis ah."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-3",
+          "prompt": "Maxaa ka dhaca Nederland 4 May?",
+          "options": [
+            "Waxaan u dabaaldegnaa dhalashada boqorka.",
+            "Waxaan u dabaaldegnaa Carnaval.",
+            "Waxaan xusnaa dhibbanayaasha dagaalka."
+          ],
+          "explanation": "Xusidda Qaranka ee 4 May waxaan wada xusnaa dhammaan dhibbanayaasha dagaalka."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-4",
+          "prompt": "Maxaan u dabaaldegnaa 5 May?",
+          "options": [
+            "Xoraynta Nederland 1945.",
+            "Dhammaadka addoonsiga.",
+            "Sannadka cusub."
+          ],
+          "explanation": "5 May waxaan u dabaaldegnaa xoraynta Nederland 1945 iyo inaan xorriyad ku noolnahay tan iyo markaas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-5",
+          "prompt": "Nacaybka Yuhuuddu ma la oggol yahay Nederland?",
+          "options": [
+            "Haa, wuxuu hoos yimaadaa xorriyadda hadalka.",
+            "Oo keliya guriga.",
+            "Maya, takoorka waxaa mamnuucaya sharciga."
+          ],
+          "explanation": "Takoorka, oo ay ku jirto ka dhanka ah Yuhuudda, waxaa mamnuucaya sharciga."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Nederland 1945 kadib: socdaalka iyo iskaashiga",
+      "situation": "Mehmet wuxuu carruurtiisa u sheegayaa in awowgood uu lixdamaadkii ka yimid Turkiga oo Nederland u yimid inuu ka shaqeeyo warshad.",
+      "body": [
+        "Dagaalkii Labaad ee Adduunka kadib dad badan ayaa Nederland yimid. Indonesia waxaa ka yimid in ka badan 300.000 oo Nederlandis ah, Indo-Nederlandis iyo Moluccan. Toddobaatamaadkii qiyaastii 300.000 Surinaamese ah ayaa yimid. Dad badan ayaa sidoo kale ka yimid jasiiradaha Kariibiyaanka.",
+        "Lixdamaadkii shaqo badan ayaa jirtay. Nederland waxay shaqaale ka keentay dalal sida Talyaaniga, Isbaanishka, Turkiga iyo Marooko. Waxaa loogu yeeri jiray 'shaqaale marti ah' (gastarbeiders), sababtoo ah dadku waxay u malaynayeen inay waqti kooban oo keliya joogi doonaan. Badankood way sii joogeen oo qoysaskooda ayay keeneen. Kaddib qaxooti iyo dad dalal kale oo EU ah ka yimid ayaa sidoo kale yimid.",
+        "Dagaalka kadib Nederland waxay bilowday inay si dhow ula shaqayso dalal kale si loo ilaaliyo nabadda iyo ammaanka. Nederland waxay ka qayb qaadatay aasaasidda Qaramada Midoobay (QM) 1945 iyo NATO 1949. 1951 waxaa bilowday iskaashiga Yurub oo mar dambe noqday Midowga Yurub (EU); Nederland bilowgii ayay ku jirtay."
+      ],
+      "remember": "1945 kadib dad ka yimid gumeysigii hore, shaqaale marti ah iyo qaxooti ayaa Nederland yimid. Nederland waxay ka shaqaysaa EU, NATO iyo QM.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-5-1",
+          "prompt": "Maxaa shaqaalaha ka yimid dalal sida Turkiga iyo Marooko loogu yeeri jiray 'shaqaale marti ah'?",
+          "options": [
+            "Sababtoo ah waxay ka shaqayn jireen hoteellada.",
+            "Sababtoo ah dadku waxay u malaynayeen inay waqti ahaan oo keliya joogi doonaan.",
+            "Sababtoo ah mushahar ma helin."
+          ],
+          "explanation": "Nederland waxay raadinaysay shaqaale ku meel gaar ah, taas ayaa magaca 'shaqaale marti ah' ka timid. Dhab ahaan badankood way sii joogeen."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-2",
+          "prompt": "Xaggee ka yimaadeen dad badan oo Nederland yimid Dagaalkii Labaad ee Adduunka kadib?",
+          "options": [
+            "Gumeysigii hore, sida Indonesia iyo Suriname.",
+            "Jarmalka oo keliya.",
+            "Ameerika oo keliya."
+          ],
+          "explanation": "Dagaalka kadib in ka badan 300.000 qof ayaa Indonesia ka yimid, toddobaatamaadkiina qiyaastii 300.000 Surinaamese ah ayaa Nederland yimid, iyo kuwo kale."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-3",
+          "prompt": "Waa maxay NATO?",
+          "options": [
+            "Iskaashi dalal u dhexeeya oo loogu talagalay nabadda iyo ammaanka.",
+            "Bangi Nederlandis ah.",
+            "Dugsi askarta."
+          ],
+          "explanation": "NATO waa iskaashi siyaasadeed iyo milatari oo u dhexeeya dalal Yurub iyo Waqooyiga Ameerika ah. Nederland waxay ka mid ahayd aasaasayaasha 1949."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-4",
+          "prompt": "Goorma ayaa la aasaasay Qaramada Midoobay?",
+          "options": [
+            "1602.",
+            "1863.",
+            "1945, Dagaalkii Labaad ee Adduunka kadib."
+          ],
+          "explanation": "QM waxaa la aasaasay 1945, Dagaalkii Labaad ee Adduunka kadib, oo ay aasaaseen 51 dal oo ay Nederland ku jirto."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-5",
+          "prompt": "Maxay dalalka Yurub dagaalka kadib u bilaabeen inay wada shaqeeyaan?",
+          "options": [
+            "Si ay hal boqor u wada doortaan.",
+            "Si looga hortago dagaal cusub.",
+            "Si xuduudaha loo xiro."
+          ],
+          "explanation": "Dagaal dambe Yurub ha ka dhicin: taasi waxay ahayd sababta ugu weyn ee iskaashiga keenay Midowga Yurub."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Xorriyadda iyo go'aan-ka-gaarista nafta",
+      "situation": "Marco shaqada wuxuu ka maqlay in shaqaale kale ay qabto xaas dumar ah. Dalkiisii asalka ahaa taasi suurtagal ma aha.",
+      "body": [
+        "Gaar ahaan laga bilaabo lixdamaadkii dad badan oo Nederlandis ah waxay aad u qiimeeyaan xorriyadda shakhsiyeed, sinnaanta (emancipatie), dulqaadka iyo go'aan-ka-gaarista nafta (zelfbeschikking). Go'aan-ka-gaarista nafta macnaheedu waa inaad go'aanno ka gaari karto noloshaada iyo jidhkaaga.",
+        "Tan waxaad ku aragtaa sharciga. Laba nin ama laba naag way is-guursan karaan. Naag uur aan la qorshayn leh waxay dooran kartaa ilmo-iska-soo-rid (abortus); arrintaas waxay u tagi kartaa tusaale ahaan dhakhtarka qoyska ama rug ilmo-iska-soo-rid.",
+        "Dil naxariiseed (euthanasie) sidoo kale sharci ayaa nidaamiya. Xaalado gaar ah dhakhtarku wuu caawin karaa bukaan inuu dhinto, laakiin oo keliya haddii bukaanku codsado iyo haddii aan waxba laga qaban karin silica. Qoyska ma codsan karaan. Dhakhtarku waa inuu raacaa xeerar adag.",
+        "Qof kasta oo Nederland jooga isku si uma fikiro mawduucyadan. Laakiin qof kastaa waa inuu sharciga ilaaliyo oo uu ixtiraamo doorashooyinka dadka kale."
+      ],
+      "remember": "Guurka isku jinsiga ah, ilmo-iska-soo-ridka iyo dilka naxariiseed waxaa Nederland ku nidaamiya sharci. Waxay muujinayaan muhiimadda ay dad badan oo Nederlandis ahi siiyaan go'aan-ka-gaarista nafta.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-6-1",
+          "prompt": "Maxay dad badan oo Nederlandis ahi qiimeeyeen tan iyo lixdamaadkii?",
+          "options": [
+            "Xorriyadda shakhsiyeed iyo go'aan-ka-gaarista nafta.",
+            "In kaniisaddu wax walba go'aamiso.",
+            "In dumarku guriga joogaan."
+          ],
+          "explanation": "Gaar ahaan tan iyo lixdamaadkii dad badan oo Nederlandis ahi waxay qiimo weyn siiyaan xorriyadda shakhsiyeed, sinnaanta, dulqaadka iyo go'aan-ka-gaarista nafta."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-2",
+          "prompt": "Laba naag ma is-guursan karaan Nederland?",
+          "options": [
+            "Maya, waa mamnuuc.",
+            "Oo keliya Amsterdam.",
+            "Haa, guurka isku jinsiga ah sharciga ayuu ku qoran yahay."
+          ],
+          "explanation": "Guurka isku jinsiga ah wuxuu ku qoran yahay sharciga Nederland."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-3",
+          "prompt": "Naag ayaa leh uur aan la qorshayn oo waxay ka fikiraysaa ilmo-iska-soo-rid. Xaggee u tagi kartaa?",
+          "options": [
+            "Meelna, ilmo-iska-soo-ridku waa mamnuuc.",
+            "Dhakhtarka qoyska ama rug ilmo-iska-soo-rid.",
+            "Booliska oo keliya."
+          ],
+          "explanation": "Qofka ka fikiraya ilmo-iska-soo-rid wuxuu u tagi karaa dhakhtarka qoyska, rug ilmo-iska-soo-rid ama hay'ad la-talin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-4",
+          "prompt": "Yaa codsan kara dil naxariiseed?",
+          "options": [
+            "Bukaanka laftiisa.",
+            "Qoyska bukaanka.",
+            "Deriska."
+          ],
+          "explanation": "Dil naxariiseed waa suurtagal oo keliya haddii bukaanku codsado. Qoyska ama saaxiibbada ma codsan karaan."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-5",
+          "prompt": "Goorma ayuu dhakhtarku samayn karaa dil naxariiseed?",
+          "options": [
+            "Had iyo jeer, haddii bukaanku da' weyn yahay.",
+            "Haddii qoysku rabo.",
+            "Oo keliya xaalado gaar ah iyo haddii dhakhtarku raaco dhammaan xeerarka."
+          ],
+          "explanation": "Dilka naxariiseed waa dembi marka laga reebo haddii dhakhtarku buuxiyo dhammaan shuruudaha Sharciga Dilka Naxariiseed."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Gobollada iyo magaalooyinka",
+      "situation": "Joanna waxay ku nooshahay Utrecht. Walaasheed ayaa booqasho u timid oo waxay rabtaa inay ogaato halka baarlamaanku yaal iyo caasimadda.",
+      "body": [
+        "Amsterdam waa caasimadda Nederland. Dowladda iyo baarlamaanku waxay ku yaalliin Den Haag. Magaalooyin kale oo waaweyn waa Rotterdam iyo Utrecht.",
+        "Nederland waxay leedahay laba iyo toban gobol (provincies): Groningen, Fryslân, Drenthe, Overijssel, Flevoland, Gelderland, Utrecht, Waqooyiga Holland, Koonfurta Holland, Zeeland, Waqooyiga Brabant iyo Limburg. Groningen, Fryslân iyo Drenthe waxay ku yaalliin waqooyiga. Zeeland waxay ku taal koonfur-galbeedka, Limburg iyo Waqooyiga Brabant koonfurta.",
+        "Gobol kastaa wuxuu leeyahay dowlad u gaar ah. Gobolku wuxuu daryeelaa tusaale ahaan waddooyinka gobolka, dabiicadda iyo gaadiidka gobolka.",
+        "Baro magaalooyinka iyo aagagga ugu muhiimsan ee gobolkaaga. Markaas si fiican ayaad u ogaanaysaa halka aad ku noolaan karto, ka shaqayn karto ama wax ku baran karto."
+      ],
+      "remember": "Amsterdam waa caasimadda; dowladdu waxay ku taal Den Haag. Nederland waxay leedahay laba iyo toban gobol.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-7-1",
+          "prompt": "Waa maxay caasimadda Nederland?",
+          "options": [
+            "Den Haag.",
+            "Rotterdam.",
+            "Amsterdam."
+          ],
+          "explanation": "Amsterdam waa caasimadda Nederland."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-2",
+          "prompt": "Magaaladee ayay dowladdu ku taal?",
+          "options": [
+            "Den Haag.",
+            "Amsterdam.",
+            "Utrecht."
+          ],
+          "explanation": "Caasimaddu waa Amsterdam, laakiin dowladdu waxay ku taal Den Haag."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-3",
+          "prompt": "Imisa gobol ayay Nederland leedahay?",
+          "options": [
+            "Siddeed.",
+            "Laba iyo toban.",
+            "Labaatan."
+          ],
+          "explanation": "Nederland waxay leedahay laba iyo toban gobol, laga bilaabo Groningen waqooyiga ilaa Limburg koonfurta."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-4",
+          "prompt": "Gobolkee ayaa ku yaal koonfur-galbeedka Nederland, badda agteeda?",
+          "options": [
+            "Groningen.",
+            "Zeeland.",
+            "Drenthe."
+          ],
+          "explanation": "Zeeland waxay ku taal koonfur-galbeedka. Halkaas ayay Deltawerken ku yaalliin."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-5",
+          "prompt": "Maxay faa'iido u leedahay inaad taqaanno magaalooyinka iyo aagagga gobolkaaga?",
+          "options": [
+            "Markaas si fiican ayaad u ogaanaysaa halka aad ku noolaan karto, ka shaqayn karto ama wax ku baran karto.",
+            "Waa shuruud shatiga baabuurka.",
+            "Markaas canshuur ma bixinaysid."
+          ],
+          "explanation": "Haddii aad taqaanno gobolkaaga, si fiican ayaad u aragtaa fursadaha guriga, shaqada iyo waxbarashada."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Ku safridda gaadiidka dadweynaha",
+      "situation": "Li waxay wareysi shaqo ku leedahay magaalo kale. Baabuur ma haysato oo waxay rabtaa inay tareen iyo bas ku tagto.",
+      "body": [
+        "Nederland waxaad ku safri kartaa tareen, bas, tram iyo metro. Safarkaaga waxaad horay ugu qorshayn kartaa qorsheeyaha safarka, tusaale ahaan 9292 ama app-ka shirkadda gaadiidka. Wuxuu muujinayaa goorta aad baxayso, halka aad ka beddelayso iyo waxa safarku ku kacayo.",
+        "Waxaa jira tigidhyo kala duwan. Waxaad ku gali kartaa oo ka bixi kartaa (in- en uitchecken) kaarkaaga bangiga, kaarka deynta (creditcard), taleefankaaga ama kaarka gaadiidka dadweynaha (OV-pas). Waxaad sidoo kale iibsan kartaa tigidh hal mar ah ama e-tigidh. Ma safartaa inta badan? Markaas rukun ayaa ka jaban karaa.",
+        "Had iyo jeer check-in samee marka aad bilowdo safarka oo check-out samee marka safarkaagu dhammaado. Kaarka bangiga lacagta safarkaaga waxaa laga jaraa xisaabtaada.",
+        "Gobolka ayaa daryeela gaadiidka gobolka, sida basaska aagga."
+      ],
+      "remember": "Safarkaaga ku qorshee qorsheeyaha safarka. Check-in samee bilowga, check-out samee dhammaadka safarkaaga.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-8-1",
+          "prompt": "Li waxay rabtaa inay ogaato goorta tareenkeedu baxayo iyo halka ay ka beddelayso. Maxay isticmaashaa?",
+          "options": [
+            "Qorsheeye safar, sida 9292.",
+            "Buugga taleefannada.",
+            "Bogga dowladda hoose."
+          ],
+          "explanation": "Qorsheeye safar sida 9292 waxaad ku qorshaysaa safarkaaga gaadiidka dadweynaha oo waxaad sidoo kale ku iibsan kartaa e-tigidh."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-2",
+          "prompt": "Maxaad ku samayn kartaa check-in iyo check-out basaska iyo tareenka?",
+          "options": [
+            "Baasaboorkaaga oo keliya.",
+            "Kaarkaaga bangiga, kaarka deynta ama OV-pas.",
+            "Kaarkaaga caymiska caafimaadka."
+          ],
+          "explanation": "Check-in iyo check-out waxaad ku samayn kartaa kaarkaaga bangiga, kaarka deynta, taleefankaaga ama OV-pas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-3",
+          "prompt": "Maxaad samaysaa marka safarkaaga basku dhammaado?",
+          "options": [
+            "Check-out ayaad samaysaa.",
+            "Kaarkaaga ayaad tuurtaa.",
+            "Waxba."
+          ],
+          "explanation": "Check-in waxaad samaysaa bilowga, check-out-na dhammaadka safarkaaga."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-4",
+          "prompt": "Li waxay check-in ku samaysay kaarkeeda bangiga. Sidee u bixisaa safarka?",
+          "options": [
+            "Mar dambe warqad ayay ka helaysaa dowladda hoose.",
+            "Darawalka ayay lacag caddaan ah siinaysaa.",
+            "Lacagta waxaa laga jarayaa xisaabteeda."
+          ],
+          "explanation": "Kaarka bangiga lacagta safarkaaga si toos ah ayaa looga jaraa xisaabtaada."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-5",
+          "prompt": "Yaa daryeela gaadiidka gobolka, sida basaska aagga?",
+          "options": [
+            "Boqorka.",
+            "Gobolka.",
+            "Dugsiga."
+          ],
+          "explanation": "Gaadiidka gobolka waa hawl gobolka u taal."
+        }
+      ]
+    }
+  ]
+}

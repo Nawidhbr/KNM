@@ -1,0 +1,283 @@
+{
+  "unit": "vrije-tijd",
+  "title": "Waqtiga firaaqada",
+  "lead": "Ku biiritaanka maktabadda iyo naadi isboorti, booqashada deriska iyo shaqada tabarucaadka.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Maktabadda",
+      "goal": "Waxaad xubin ka noqon kartaa maktabadda oo buugaag amaahan kartaa.",
+      "speakers": [
+        "Shaqaalaha maktabadda",
+        "Xaamid"
+      ],
+      "words": [
+        "maktabadda",
+        "xubin noqosho",
+        "kaarka",
+        "amaahasho",
+        "celin",
+        "bilaash",
+        "koorsada",
+        "saddex toddobaad"
+      ],
+      "dialogue": [
+        "Subax wanaagsan. Waxaan jeclaan lahaa inaan xubin noqdo.",
+        "Subax wanaagsan. Ma arki karaa caddaynta aqoonsigaaga?",
+        "Haa, waa kan. Carruurtayduna waxay rabaan inay xubin noqdaan.",
+        "Waa fiican. Carruurta waa bilaash.",
+        "Intee ayaan buug haysan karaa?",
+        "Saddex toddobaad. Kaddib waad soo celinaysaa, ama app-ka ayaad ku kordhinaysaa.",
+        "Buugaag ku qoran Nederlandis fudud ma haysaan?",
+        "Haa, halkaas daaqadda agteeda. Talaadadana waxaa jira taalcafé. Markaas bilaash ayaad Nederlandis ugu celcelinaysaa.",
+        "Waa fiican tahay! Mahadsanid."
+      ],
+      "phrases": [
+        "Waxaan jeclaan lahaa inaan xubin noqdo.",
+        "Intee ayaan buuggan haysan karaa?",
+        "Buugaag ku qoran Nederlandis fudud ma haysaan?",
+        "Xaggee ku celcelin karaa Nederlandiga?"
+      ],
+      "tip": "Maktabadda waxaad ka amaahataa buugaag, sidoo kale Nederlandis fudud ah iyo mararka qaarkood luqaddaada. Maktabadaha badankood carruurtu bilaash ayay xubin u yihiin. Maktabado badan waxay leeyihiin Taalhuis ama taalcafé: halkaas bilaash ayaad Nederlandis ugu celcelisaa. Halkaas waxaad sidoo kale caawimaad ka heli kartaa kombiyuutarka iyo DigiD.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-1-1",
+          "prompt": "Waxaad rabtaa inaad buugaag amaahato. Maxaad miiska ku tiraahdaa?",
+          "options": [
+            "Ik wil graag lid worden. (Waxaan jeclaan lahaa inaan xubin noqdo.)",
+            "Ik wil graag betalen. (Waxaan jeclaan lahaa inaan bixiyo.)",
+            "Ik wil graag een kamer. (Waxaan jeclaan lahaa qol.)"
+          ],
+          "explanation": "Si aad buugaag u amaahato, marka hore xubin ayaad ka noqonaysaa maktabadda."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-2",
+          "prompt": "Maxay ka dhigan tahay 'lenen'?",
+          "options": [
+            "Wax muddo isticmaal kaddibna celi.",
+            "Wax iibso.",
+            "Wax tuur."
+          ],
+          "explanation": "Buug aad amaahato, waad celisaa ama kordhisaa."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-3",
+          "prompt": "Xaggee maktabado badan bilaash ku celcelin kartaa Nederlandiga?",
+          "options": [
+            "Taalhuis ama taalcafé.",
+            "Khasnadda suuqa weyn.",
+            "Dhakhtarka qoyska."
+          ],
+          "explanation": "Maktabado badan waxay leeyihiin Taalhuis ama taalcafé, oo tabaruceyaal kula celceliyaan."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Naadiga isboortiga",
+      "goal": "Ilmahaaga waxaad ka diiwaangelin kartaa naadi isboorti oo weydiin kartaa qiimaha.",
+      "speakers": [
+        "Tababaraha",
+        "Fatima"
+      ],
+      "words": [
+        "naadiga isboortiga",
+        "ururka (vereniging)",
+        "tababarka",
+        "lacagta xubinnimada",
+        "diiwaangelin",
+        "isku dayid",
+        "ciyaarta (match)",
+        "caawin"
+      ],
+      "dialogue": [
+        "Haye. Wiilkaygu wuxuu rabaa inuu kubbadda cagta ciyaaro. Xubin ma noqon karaa?",
+        "Dabcan. Imisa jir ayuu yahay?",
+        "Waa sagaal jir.",
+        "Marka hore laba jeer bilaash ayuu tababarka la samayn karaa. Markaas ayuu ogaanayaa inuu jecel yahay.",
+        "Goorma ayay yihiin tababarrada?",
+        "Arbacada saacadda afarta. Sabtida ciyaar ayuu ciyaaraa.",
+        "Imisa ayay tahay lacagta xubinnimadu?",
+        "Bogga ayay ku qoran tahay. Ma bixin kartaa? Markaas dowladda hoose weydii. Inta badan way caawisaa.",
+        "Waalidiintuna way caawiyaan, tusaale ahaan gaarsiinta ciyaarta.",
+        "Taas waan jeclaan lahaa inaan sameeyo. Ilaa Arbacada!"
+      ],
+      "phrases": [
+        "Ilmahaygu wuxuu jeclaan lahaa inuu xubin noqdo.",
+        "Goorma ayay yihiin tababarrada?",
+        "Imisa ayay ku kacaysaa?",
+        "Meel ma ka caawin karaa?"
+      ],
+      "tip": "Naadi isboorti waa urur (vereniging). Xubnuhu waxay bixiyaan lacag, shaqo badanna waxaa qabta tabaruceyaal, waalidiinta oo ay ku jiraan: gaarsiinta ciyaaraha, caawinta makhaayadda ama dhaqidda dharka. Inta badan marka hore bilaash ayaad tababarka la samayn kartaa. Isboortigu ma qaali baa? Weydii dowladdaada hoose: dowlado hoose oo badan waxay ka caawiyaan kharashka isboortiga carruurta, tusaale ahaan Jeugdfonds Sport & Cultuur.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-2-1",
+          "prompt": "Waa maxay 'contributie'?",
+          "options": [
+            "Lacagta ay xubnaha ururku bixiyaan.",
+            "Abaalmarin aad guulaysato.",
+            "Tababar."
+          ],
+          "explanation": "Xubnaha ururku waxay bixiyaan lacag, inta badan sannadkii ama bishii."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-2",
+          "prompt": "Waxaad rabtaa inaad ogaato goorta ilmahaagu isboorti samayn karo. Maxaad weydiisaa?",
+          "options": [
+            "Wanneer zijn de trainingen? (Goorma ayay yihiin tababarrada?)",
+            "Waar is het station? (Xaggee ku yaal saldhiggu?)",
+            "Hoe heet u? (Magacaa?)"
+          ],
+          "explanation": "Su'aashan waxaad ku maqlaysaa maalmaha iyo saacadaha ilmahaagu tababarayo."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-3",
+          "prompt": "Isboortigu aad ayuu ugu qaali yahay qoyskaaga. Maxaad samayn kartaa?",
+          "options": [
+            "Dowladda hoose caawimaad weydii.",
+            "Ha bixin oo si kastaba u tag.",
+            "Waxba: isboortigu waa dadka hodanka ah oo keliya."
+          ],
+          "explanation": "Dowlado hoose oo badan waxay ka caawiyaan kharashka isboortiga carruurta."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Booqasho",
+      "goal": "Waxaad aqbali kartaa casuumaad, isku raaci kartaan waqti oo sheegi kartaa waxa aad cabto iyo waxa aadan cabin.",
+      "speakers": [
+        "Peter, deriska",
+        "Aamina"
+      ],
+      "words": [
+        "booqasho u tagid",
+        "casuumaadda",
+        "deriska (nin)",
+        "deriska (naag)",
+        "qaxwo",
+        "shaah",
+        "raaxo leh, fiican (gezellig)",
+        "waqtigeeda"
+      ],
+      "dialogue": [
+        "Haye Aamina! Ma jeclaan lahayd inaad Sabtida u timaaddo qaxwo?",
+        "Aad baan u jeclaan lahaa! Saacaddee?",
+        "Saddexda. Ma fiican tahay?",
+        "Haa, waa fiican tahay. Qaxwo ma cabbo. Shaah ma heli karaa?",
+        "Dabcan. Shaah sidoo kale waan haystaa. Carruurtaada ma keenaysaa?",
+        "Ma la oggol yahay?",
+        "Haa, waa fiican tahay! Cabbitaan macaan ayaan u haystaa.",
+        "Mahadsanid. Ilaa Sabtida saacadda saddexda!"
+      ],
+      "phrases": [
+        "Aad baan u jeclaan lahaa! Saacaddee?",
+        "Qaxwo ma cabbo. Shaah ma heli karaa?",
+        "Hilib doofaar ma cuno.",
+        "Toban daqiiqo ayaan ka daahayaa."
+      ],
+      "tip": "Nederland inta badan ballan ayaad qabsataa ka hor inta aadan booqasho u tagin, oo waqtiga la isku raacay ayaad timaaddaa. Haddii aad daahayso, si dhakhso ah fariin u dir. Si fudud ayaad u sheegi kartaa waxa aadan cunin ama cabbin; taasi edeb-darro ma aha. Booqashadu inta badan waa gaaban tahay: saac ama laba oo qaxwo ama shaah iyo sheeko ah.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-3-1",
+          "prompt": "Deriskaagu wuxuu weydiiyay: 'Ma jeclaan lahayd inaad Sabtida u timaaddo qaxwo?' Maxaad tiraahdaa?",
+          "options": [
+            "Graag! Hoe laat? (Aad baan u jeclaan lahaa! Saacaddee?)",
+            "Ik ben ziek. (Waan jiranahay.)",
+            "Waar is de bushalte? (Xaggee ku yaal joogsiga baska?)"
+          ],
+          "explanation": "Sidaas ayaad ku aqbashaa casuumaadda oo isla markiiba weydiisaa goorta aad imanayso."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-2",
+          "prompt": "Qaxwo ma cabtid. Maxaad samaynaysaa?",
+          "options": [
+            "Waan sheegayaa oo wax kale ayaan weydiinayaa.",
+            "Booqasho uma tagayo.",
+            "Si kastaba waan cabbayaa, sababtoo ah diidmadu waa edeb-darro."
+          ],
+          "explanation": "Si fudud ayaad u sheegi kartaa waxa aadan cabbin ama cunin. Taasi edeb-darro ma aha."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-3",
+          "prompt": "Saddexda ayaad isku raacdeen, laakiin waad soo daahaysaa. Maxaad samaynaysaa?",
+          "options": [
+            "Fariin ayaan dirayaa inaan soo daahayo.",
+            "Waxba, muhiim ma aha.",
+            "Maalinta xigta ayaan imanayaa."
+          ],
+          "explanation": "Nederland dadku waxay muhiim u arkaan in waqtiga la ilaaliyo. U sheeg haddii aad daahayso."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Shaqada tabarucaadka",
+      "goal": "Waxaad weydiin kartaa shaqo tabarucaad oo sheegi kartaa waxa aad awoodo iyo goorta aad waqti haysato.",
+      "speakers": [
+        "Isku-duwaha xarunta bulshada",
+        "Karim"
+      ],
+      "words": [
+        "shaqada tabarucaadka",
+        "tabaruceha",
+        "xarunta bulshada (buurthuis)",
+        "lacag la'aan",
+        "karis",
+        "khibradda",
+        "toddobaadkii",
+        "sheegid, ogeysiin"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Waxaan jeclaan lahaa inaan qabto shaqo tabarucaad.",
+        "Waa fiican tahay! Maxaad si fiican u samayn kartaa?",
+        "Si fiican ayaan wax u karin karaa. Dalkayga waxaan ka shaqayn jiray makhaayad.",
+        "Fiican. Khamiista waxaan wada karinnaa dadka xaafadda. Imisa waqti ayaad haysataa?",
+        "Hal galab toddobaadkii. Lacag ma la ii siinayaa?",
+        "Maya, waa lacag la'aan. Laakiin dad ayaad barataa oo Nederlandis badan ayaad ku hadashaa.",
+        "Kaalmo dhaqaale ayaan helaa. Ma la oggol yahay?",
+        "Inta badan haa. Laakiin u sheeg dowladda hoose ama UWV.",
+        "Waan samaynayaa. Markaas Khamiista ayaan imanayaa!"
+      ],
+      "phrases": [
+        "Waxaan jeclaan lahaa inaan qabto shaqo tabarucaad.",
+        "Si fiican ayaan wax u karin karaa.",
+        "Hal galab toddobaadkii ayaan waqti haystaa.",
+        "Maxaa la iga rabaa inaan sameeyo?"
+      ],
+      "tip": "Shaqada tabarucaadku waa shaqo lacag la'aan ah oo dad kale loo qabto, tusaale ahaan xarunta bulshada, naadi isboorti, dugsi ama bangiga cuntada. Dad ayaad barataa, Nederlandis ayaad ku celcelisaa oo khibrad ayaad ka helaysaa oo aad mar dambe sheegi karto marka aad shaqo raadinayso. Ma heshaa kaalmo dhaqaale? Markaas inta badan waad qaban kartaa shaqo tabarucaad, laakiin u sheeg dowladda hoose ama UWV. Jagooyinka tabaruceyaasha waxaa laga helaa xarunta tabarucaadka ee dowladdaada hoose.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-4-1",
+          "prompt": "Waa maxay shaqada tabarucaadka?",
+          "options": [
+            "Shaqo dad kale loo qabto oo aan lacag lagaa siin.",
+            "Shaqo mushahar sare leh.",
+            "Shaqo garsoore kugu amro."
+          ],
+          "explanation": "Tabaruceyaashu waxay shaqeeyaan lacag la'aan, tusaale ahaan xarunta bulshada ama naadi isboorti."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-2",
+          "prompt": "Waxaad rabtaa inaad sheegto waxa aad ku fiican tahay. Maxaad tiraahdaa?",
+          "options": [
+            "Ik kan goed koken. (Si fiican ayaan wax u karin karaa.)",
+            "Ik heb honger. (Waan gaajaysanahay.)",
+            "Ik ben moe. (Waan daalanahay.)"
+          ],
+          "explanation": "'Ik kan goed …' waxaad ku sheegtaa waxa aad ku fiican tahay."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-3",
+          "prompt": "Waxaad heshaa kaalmo dhaqaale oo waxaad rabtaa inaad qabato shaqo tabarucaad. Maxaad samaynaysaa?",
+          "options": [
+            "Dowladda hoose ama UWV ayaan u sheegayaa.",
+            "Qofna uma sheegayo.",
+            "Kaalmadayda ayaan joojinayaa."
+          ],
+          "explanation": "Shaqada tabarucaadku inta badan waa la oggol yahay, laakiin dowladda hoose ama UWV waxay rabaan inay ogaadaan."
+        }
+      ]
+    }
+  ]
+}

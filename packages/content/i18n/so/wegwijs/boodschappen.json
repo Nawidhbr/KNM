@@ -1,0 +1,308 @@
+{
+  "unit": "boodschappen",
+  "title": "Wax iibsasho",
+  "lead": "Suuqa weyn iyo suuqa furan: helidda wax, lacag bixinta, weydiinta qiimaha iyo celinta wax.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Suuqa weyn (supermarket)",
+      "goal": "Waxaad weydiin kartaa meel wax yaallaan oo fahmi kartaa jawaab gaaban.",
+      "speakers": [
+        "Shaqaalaha dukaanka",
+        "Fatima"
+      ],
+      "words": [
+        "suuqa weyn",
+        "rootiga",
+        "caanaha",
+        "bariiska",
+        "hilibka",
+        "waddada dhexe (aisle)",
+        "dhinaca dambe",
+        "dhimista qiimaha (offer)"
+      ],
+      "dialogue": [
+        "Raali ahow, xaggee ku yaal bariisku?",
+        "Waddada 4, dhinaca bidix.",
+        "Mahadsanid. Hilib xalaal ah ma haysaan?",
+        "Haa, dhinaca dambe, hilibka agtiisa. Baakadda waxaa ku qoran 'halal'.",
+        "Caanahana?",
+        "Waxay ku jiraan qaboojiyaha, farmaajada agteeda.",
+        "Fiican. Mahadsanid!"
+      ],
+      "phrases": [
+        "Raali ahow, xaggee ku yaal …?",
+        "Ma haysaan …?",
+        "Waxaan raadinayaa …",
+        "Kani ma qiimo dhimis baa?"
+      ],
+      "tip": "Badeeco kasta waxaa ku qoran waxa ku jira (ingredients) iyo ilaa goorma la cuni karo: 'ten minste houdbaar tot' (ugu fiican ka hor) ama 'te gebruiken tot' (isticmaal ilaa). Sidoo kale eeg qiimo-dhimista warqadda ama app-ka suuqa weyn: lacag ayay badbaadisaa. Keen bacdaada; bacaha caagga lacag ayay ku kacaan.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-1-1",
+          "prompt": "Rooti ayaad raadinaysaa. Maxaad weydiisaa?",
+          "options": [
+            "Pardon, waar is het brood? (Raali ahow, xaggee ku yaal rootigu?)",
+            "Pardon, wie is het brood? (Raali ahow, yaa rootiga ah?)",
+            "Pardon, hoe laat is het brood? (Raali ahow, rootigu waa saacaddee?)"
+          ],
+          "explanation": "Meel waxaad ku weydiisaa 'waar' (xaggee)."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-2",
+          "prompt": "'In pad 4, links.' Xaggee tagaysaa?",
+          "options": [
+            "Waddada afraad, dhinaca bidix.",
+            "Khasnadda.",
+            "Bannaanka."
+          ],
+          "explanation": "Pad 4 waa waddada afraad; links waa dhinaca bidix."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-3",
+          "prompt": "Kartoon caano ah waxaa ku qoran 'te gebruiken tot 12-03'. Maxay ka dhigan tahay?",
+          "options": [
+            "Caanaha cab ugu dambayn 12 March.",
+            "Caanaha waxaa la sameeyay 12 March.",
+            "Caanuhu waa 12 euro."
+          ],
+          "explanation": "'Te gebruiken tot' waa maalinta ugu dambaysa ee aad si ammaan ah u cuni karto ama u cabbi karto badeecadda."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Khasnadda",
+      "goal": "Waxaad bixin kartaa lacagta oo fahmi kartaa su'aalaha khasnajiga.",
+      "speakers": [
+        "Khasnajiga",
+        "Axmad"
+      ],
+      "words": [
+        "khasnadda",
+        "kaar ku bixin (pinnen)",
+        "lacag caddaan",
+        "rasiidka",
+        "bacda",
+        "kaarka macaamiisha",
+        "lambarka PIN",
+        "lacagta soo hadhay"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Kaarka macaamiisha ma haysataa?",
+        "Maya, ma haysto.",
+        "Bac ma rabtaa?",
+        "Maya, mahadsanid. Bacdayda ayaan wataa.",
+        "Markaas waa 23 euro iyo 45. Kaar ma ku bixinaysaa?",
+        "Haa. Ma waa inaan galiyo lambarka PIN-ka?",
+        "Maya, kaarka si fudud ayaad qalabka ugu dhawayn kartaa. Rasiidka ma rabtaa?",
+        "Haa, fadlan. Mahadsanid.",
+        "Waa kan. Maalin wanaagsan!"
+      ],
+      "phrases": [
+        "Kaar ma ku bixin karaa?",
+        "Lacag caddaan ah ayaan ku bixinayaa.",
+        "Rasiidka ma heli karaa?",
+        "Maya, mahadsanid."
+      ],
+      "tip": "Nederland dadka badankiis waxay ku bixiyaan kaarka bangiga. Hay rasiidka: waad u baahan tahay haddii aad rabto inaad wax beddesho ama celiso. Dhalooyinka iyo qasacadaha madhan waxaad ku celin kartaa suuqa weyn: markaas waxaa laguu celinayaa lacagta dammaanadda (statiegeld).",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-2-1",
+          "prompt": "'Wilt u pinnen?' Maxuu khasnajigu weydiinayaa?",
+          "options": [
+            "Inaad rabto inaad kaarkaaga bangiga ku bixiso.",
+            "Inaad bac rabto.",
+            "Inaad haysato kaarka macaamiisha."
+          ],
+          "explanation": "Pinnen waa inaad kaarkaaga bangiga ku bixiso."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-2",
+          "prompt": "Bac ma rabtid. Maxaad tiraahdaa?",
+          "options": [
+            "Nee, dank u. (Maya, mahadsanid.)",
+            "Ja, graag. (Haa, fadlan.)",
+            "Alstublieft. (Waa kan.)"
+          ],
+          "explanation": "Si edeb leh ayaad u diiddaa 'Nee, dank u.'"
+        },
+        {
+          "id": "wegwijs-boodschappen-2-3",
+          "prompt": "Maxaad u haysaa rasiidka?",
+          "options": [
+            "Si aad wax u beddesho ama u celiso.",
+            "Si aad liiska wax iibsigaaga ugu qorto.",
+            "Sababtoo ah waa qasab."
+          ],
+          "explanation": "Rasiidku wuxuu muujinayaa inaad wax ka iibsatay dukaankaas."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-4",
+          "prompt": "Maxaad ku samaysaa dhalooyinka iyo qasacadaha madhan ee dammaanadda leh?",
+          "options": [
+            "Waxaad ku celisaa suuqa weyn.",
+            "Waxaad ku tuurtaa sanduuqa quraaradda.",
+            "Waxaad la dhigtaa qashinka waaweyn."
+          ],
+          "explanation": "Ku celi suuqa weyn. Markaas lacagta dammaanaddaada ayaa laguu celinayaa."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Suuqa furan",
+      "goal": "Waxaad weydiin kartaa qiimaha wax oo sheegi kartaa inta aad rabto.",
+      "speakers": [
+        "Ganacsade suuq",
+        "Leila"
+      ],
+      "words": [
+        "suuqa",
+        "khudradda",
+        "miraha",
+        "kiilo",
+        "nus kiilo",
+        "tufaaxa",
+        "yaanyada",
+        "cusub (fresh)"
+      ],
+      "dialogue": [
+        "Subax wanaagsan! Maxaad rabtaa?",
+        "Imisa ayay yihiin yaanyadu?",
+        "Laba euro kiilo kasta. Maanta aad bay u cusub yihiin.",
+        "Nus kiilo i sii.",
+        "Wax kale?",
+        "Haa, kiilo tufaax ah, fadlan.",
+        "Wadarta waa saddex euro iyo konton.",
+        "Waa kan. Mahadsanid!"
+      ],
+      "phrases": [
+        "Imisa ayuu yahay …?",
+        "Kiilo … i sii.",
+        "Intaas ayaa ah, mahadsanid.",
+        "Wadarta waa imisa?"
+      ],
+      "tip": "Suuqa furan khudradda iyo miraha inta badan way ka jaban yihiin suuqa weyn, gaar ahaan dhammaadka maalinta. Gorgortanku Nederland caadi ma aha; qiimaha inta badan calaamad ayuu ku qoran yahay. Suuqa furan inta badan kaar ayaad sidoo kale ku bixin kartaa.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-3-1",
+          "prompt": "Waxaad rabtaa inaad ogaato qiimaha tufaaxa. Maxaad weydiisaa?",
+          "options": [
+            "Hoeveel kosten de appels? (Imisa ayuu yahay tufaaxu?)",
+            "Waar zijn de appels? (Xaggee ku yaal tufaaxu?)",
+            "Wanneer zijn de appels? (Goorma ayuu yahay tufaaxu?)"
+          ],
+          "explanation": "Qiimaha waxaad ku weydiisaa 'Hoeveel kost …?'"
+        },
+        {
+          "id": "wegwijs-boodschappen-3-2",
+          "prompt": "'Anders nog iets?' Maxuu ganacsaduhu weydiinayaa?",
+          "options": [
+            "Inaad rabto inaad wax kale iibsato.",
+            "Inaad rabto inaad si kale u bixiso.",
+            "Inaad soo noqonayso."
+          ],
+          "explanation": "'Anders nog iets?' macnaheedu waa: wax kale ma rabtaa? Dhammaatay? Markaas dheh: 'Dat is alles.'"
+        },
+        {
+          "id": "wegwijs-boodschappen-3-3",
+          "prompt": "Yaanyadu waa laba euro kiilo kasta. Imisa ayuu yahay nus kiilo?",
+          "options": [
+            "Hal euro.",
+            "Laba euro.",
+            "Afar euro."
+          ],
+          "explanation": "Nus kiilo waa kala bar kiilo, haddaba kala bar laba euro: hal euro."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-4",
+          "prompt": "Gorgortanku (weydiinta qiime hoose) ma caadi baa Nederland?",
+          "options": [
+            "Maya, inta badan waxaad bixisaa qiimaha calaamadda ku qoran.",
+            "Haa, had iyo jeer.",
+            "Oo keliya suuqa weyn."
+          ],
+          "explanation": "Nederland qiimayaashu waa go'an yihiin. Gorgortanku caadi ma aha."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Celinta wax",
+      "goal": "Waxaad sharxi kartaa waxa ka khaldan wax aad iibsatay oo codsan kartaa in la beddelo ama lacagtaada laguu celiyo.",
+      "speakers": [
+        "Iibiyaha",
+        "Reza"
+      ],
+      "words": [
+        "celin",
+        "beddelid",
+        "lacagta oo laguu celiyo",
+        "dammaanadda (garantie)",
+        "kildhiga korontada",
+        "cabbirka (size)",
+        "baakadda",
+        "kuuboonka dukaanka"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Toddobaadkii hore waxaan iibsaday kildhigan korontada. Ma shaqaynayo.",
+        "Waa laga xumaaday. Rasiidka weli ma haysataa?",
+        "Haa, rasiidku waa kan.",
+        "Ma rabtaa inaad ku beddesho mid cusub, mise lacagtaada ayaad rabtaa?",
+        "Mid cusub, fadlan.",
+        "Fiican. Mid ayaan kuu soo qaadayaa. Guriga isla markiiba tijaabi.",
+        "Waan samaynayaa. Mahadsanid caawimaaddaada."
+      ],
+      "phrases": [
+        "… ma shaqaynayo.",
+        "Ma beddeli karaa tan?",
+        "Lacagtayda ma dib u heli karaa?",
+        "Rasiidku waa kan."
+      ],
+      "tip": "Wax ma jaban yihiin mise si fiican uma shaqaynayaan? Markaas dukaanku waa inuu dayactiraa ama beddelaa ama lacagtaada celiyaa: taasi waa xaqaaga. Ma rabtaa inaad beddesho wax aan jabnayn, sida dhar cabbir kale ah? Taasi inta badan waa la oggol yahay, laakiin dukaanka ayaa markaas xeerarka dejiya. Mararka qaarkood lacag beddelkeeda waxaad helaysaa kuuboon dukaan. Haddii aad online wax ka iibsato, inta badan 14 maalmood gudahood ayaad dib u diri kartaa.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-4-1",
+          "prompt": "Taleefankaaga cusub ma shaqaynayo. Maxaa waajib ku ah dukaanka?",
+          "options": [
+            "Inuu dayactiro, beddelo ama lacagtaada celiyo.",
+            "Waxba; horay ayaad u iibsatay.",
+            "Inuu ganaax ku siiyo."
+          ],
+          "explanation": "Badeecadu waa inay si fiican u shaqayso. Haddii aysan shaqayn, xaq ayaad u leedahay dayactir, badeeco cusub ama lacagtaada oo laguu celiyo."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-2",
+          "prompt": "Maxaad wadataa marka aad wax celinayso?",
+          "options": [
+            "Rasiidka.",
+            "Baasaboorkaaga.",
+            "Warqad dowladda hoose ka timid."
+          ],
+          "explanation": "Rasiidku wuxuu muujinayaa meesha iyo goorta aad iibsatay."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-3",
+          "prompt": "'Ik wil dit ruilen.' Maxaad rabtaa?",
+          "options": [
+            "Badeeco kale oo tan beddeleysa.",
+            "Lacagtaada.",
+            "In badeecada la dayactiro."
+          ],
+          "explanation": "Ruilen: badeecada waad celinaysaa oo mid kale ayaad helaysaa, sida cabbir kale."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-4",
+          "prompt": "Kabo ayaad online ka iibsatay. Kuguma habboona. Maxaad inta badan samayn kartaa?",
+          "options": [
+            "Dib u dir 14 maalmood gudahood.",
+            "Waxba.",
+            "U qaad booliska."
+          ],
+          "explanation": "Waxa aad online ka iibsato inta badan 14 maalmood gudahood ayaad dib u diri kartaa."
+        }
+      ]
+    }
+  ]
+}

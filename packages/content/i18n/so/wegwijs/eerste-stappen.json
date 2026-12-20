@@ -1,0 +1,320 @@
+{
+  "unit": "eerste-stappen",
+  "title": "Tallaabooyinka koowaad",
+  "lead": "Isbarashada, sheegidda inaadan fahmin, weydiinta jidka iyo ballan qabsashada.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Isbarasho",
+      "goal": "Waxaad sheegi kartaa magacaaga, meesha aad ka timid iyo inta aad halkan ku noolayd.",
+      "speakers": [
+        "La-taliye",
+        "Samira"
+      ],
+      "words": [
+        "magaca",
+        "la yiraahdo (magac)",
+        "ka iman",
+        "ku noolaan",
+        "dalka",
+        "luqadda",
+        "ku hadlid",
+        "xoogaa"
+      ],
+      "dialogue": [
+        "Subax wanaagsan. Waxaan ahay Petra. Magacaa?",
+        "Subax wanaagsan. Magacaygu waa Samira.",
+        "Xaggee ka timid, Samira?",
+        "Waxaan ka imid Suuriya.",
+        "Muddo intee le'eg ayaad Nederland ku nooshahay?",
+        "Saddex bilood ayaan halkan ku noolaa.",
+        "Soo dhawoow! Xoogaa Nederlandis ma ku hadashaa?",
+        "Xoogaa. Maalin kasta waan bartaa."
+      ],
+      "phrases": [
+        "Magacaygu waa …",
+        "Waxaan ka imid …",
+        "Waxaan ku noolahay …",
+        "Xoogaa Nederlandis ayaan ku hadlaa."
+      ],
+      "tip": "Marka aad qof la kulanto, dad badan ayaa sheega magacooda koowaad oo gacan qaada. Qof kastaa ma sameeyo: madax-ruxid iyo salaan sidoo kale waa caadi. Qof aadan aqoon, sida dhakhtar ama qof dowladda hoose ka shaqeeya, waxaad ku tiraahdaa 'u' ('adiga' qaab ixtiraam leh). Deriska iyo shaqaalaha kale inta badan waxaad ku tiraahdaa 'je'.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-1-1",
+          "prompt": "Qof ayaa ku weydiiyay: 'Hoe heet je?' (Magacaa?) Maxaad tiraahdaa?",
+          "options": [
+            "Ik heet Samira. (Magacaygu waa Samira.)",
+            "Ik kom uit Syrië. (Waxaan ka imid Suuriya.)",
+            "Ik woon in Zwolle. (Waxaan ku noolahay Zwolle.)"
+          ],
+          "explanation": "'Hoe heet je?' waxay ku saabsan tahay magacaaga. Waxaad tiraahdaa: 'Ik heet …'."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-2",
+          "prompt": "Qof ayaa ku weydiiyay: 'Waar kom je vandaan?' (Xaggee ka timid?) Waa maxay jawaab fiican?",
+          "options": [
+            "Ik kom uit Eritrea. (Waxaan ka imid Eritrea.)",
+            "Ik heet Yonas. (Magacaygu waa Yonas.)",
+            "Het gaat goed. (Waan fiicanahay.)"
+          ],
+          "explanation": "'Waar kom je vandaan?' waxay ku saabsan tahay dalkaaga. Waxaad tiraahdaa: 'Ik kom uit …'."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-3",
+          "prompt": "Weli Nederlandis badan kuma hadashid. Maxaad tiraahdaa?",
+          "options": [
+            "Ik spreek een beetje Nederlands. (Xoogaa Nederlandis ayaan ku hadlaa.)",
+            "Ik woon een beetje Nederlands. (fal khaldan: 'ku noolaan')",
+            "Ik kom een beetje Nederlands. (fal khaldan: 'iman')"
+          ],
+          "explanation": "Luqad waad ku hadashaa (spreken): 'Ik spreek een beetje Nederlands.'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-1-4",
+          "prompt": "Markii ugu horreysay ayaad dhakhtarka aragtaa. Maxaad tiraahdaa?",
+          "options": [
+            "Goedemorgen, dokter. Hoe gaat het met u? (Subax wanaagsan, dhakhtar. Sidee tahay? – ixtiraam)",
+            "Hoi! Hoe gaat het met jou? (Haye! Sidee tahay? – caadi)",
+            "Hé, jij daar! (Hee, adiga!)"
+          ],
+          "explanation": "Qof aadan aqoon, sida dhakhtar, inta badan waxaad ku tiraahdaa 'u'."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ma fahmin",
+      "goal": "Waxaad sheegi kartaa inaadan fahmin oo qofka ka codsan kartaa inuu ku celiyo, si tartiib ah u dhaho ama qoro.",
+      "speakers": [
+        "Shaqaale",
+        "Yonas"
+      ],
+      "words": [
+        "fahmid",
+        "ku celin",
+        "tartiib",
+        "macnaha",
+        "erayga",
+        "qorid",
+        "fadlan; waa kan",
+        "mahadsanid"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Ma wadataa dukumentigaaga aqoonsiga?",
+        "Raali ahow, ma fahmin. Ma ku celin kartaa?",
+        "Dabcan. Ma haysataa dukumentigaaga aqoonsiga?",
+        "Fadlan, ma u hadli kartaa si tartiib ah?",
+        "Haa. Kaarkaaga. Dukumentigaaga deganaanshaha.",
+        "Aah, haa. Waa kan. Maxay ka dhigan tahay 'identiteitsbewijs'?",
+        "Waa kaar ama baasaboor ay ku jiraan sawirkaaga iyo magacaaga.",
+        "Mahadsanid!"
+      ],
+      "phrases": [
+        "Raali ahow, ma fahmin.",
+        "Ma ku celin kartaa?",
+        "Ma u hadli kartaa si tartiib ah?",
+        "Maxay ka dhigan tahay …?",
+        "Ma qori kartaa?"
+      ],
+      "tip": "Waa caadi in qof laga codsado inuu wax ku celiyo. Dhakhtarka qoyska, dowladda hoose iyo hay'adaha kale waxaad sidoo kale codsan kartaa turjubaan haddii aadan la socon karin wadahadalka. Codso marka aad ballanta qabsanayso.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-2-1",
+          "prompt": "Shaqaaluhu aad ayuu u dhakhsaa. Maxaad tiraahdaa?",
+          "options": [
+            "Kunt u wat langzamer praten? (Ma u hadli kartaa si tartiib ah?)",
+            "Kunt u wat sneller praten? (Ma u hadli kartaa si dhakhso ah?)",
+            "Ik praat langzaam. (Si tartiib ah ayaan u hadlaa.)"
+          ],
+          "explanation": "Haddii qof si dhakhso ah u hadlo, waxaad weydiisaa: 'Kunt u wat langzamer praten?'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-2",
+          "prompt": "Ma taqaannid erayga 'afspraak'. Maxaad weydiisaa?",
+          "options": [
+            "Wat betekent 'afspraak'? (Maxay ka dhigan tahay 'afspraak'?)",
+            "Waar is 'afspraak'? (Xaggee 'afspraak' ku taal?)",
+            "Hoe heet 'afspraak'? (Sidee loogu yeeraa 'afspraak'?)"
+          ],
+          "explanation": "Macnaha eray waxaad ku weydiisaa 'Wat betekent …?'."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-3",
+          "prompt": "Su'aasha si fiican uma maqlin. Maxaad tiraahdaa?",
+          "options": [
+            "Kunt u dat herhalen? (Ma ku celin kartaa?)",
+            "Dank u wel, tot ziens. (Mahadsanid, nabadgelyo.)",
+            "Ik kom uit Eritrea. (Waxaan ka imid Eritrea.)"
+          ],
+          "explanation": "'Kunt u dat herhalen?' waxaad qofka ka codsanaysaa inuu mar kale dhaho."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-2-4",
+          "prompt": "Ma rabtid inaad cinwaan illowdo. Maxaad weydiisaa?",
+          "options": [
+            "Kunt u het opschrijven? (Ma qori kartaa?)",
+            "Kunt u langzamer lopen? (Ma u socon kartaa si tartiib ah?)",
+            "Mag ik het vergeten? (Ma illoobi karaa?)"
+          ],
+          "explanation": "'Kunt u het opschrijven?' Markaas cinwaanka warqad ayaad ku haysataa."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Weydiinta jidka",
+      "goal": "Waxaad weydiin kartaa meel wax yaallaan oo fahmi kartaa tilmaamaha: toos, bidix, midig.",
+      "speakers": [
+        "Axmed",
+        "Qof marayay"
+      ],
+      "words": [
+        "toos u soco",
+        "bidix u leexo",
+        "midig u leexo",
+        "nalka taraafikada",
+        "wadada",
+        "fog",
+        "dhow",
+        "lugeyn"
+      ],
+      "dialogue": [
+        "Raali ahow, ma ku weydiin karaa wax? Xaggee ku yaal xarunta dowladda hoose?",
+        "Xarunta dowladda hoose? Halkan toos u soco.",
+        "Toos. Kaddibna?",
+        "Nalka taraafikada bidix u leexo. Markaas waxaad ku arkaysaa dhinaca midig.",
+        "Ma fog yahay?",
+        "Maya, waa dhow yahay. Shan daqiiqo oo lugeyn ah.",
+        "Mahadsanid!",
+        "Adaa mudan."
+      ],
+      "phrases": [
+        "Raali ahow, xaggee ku yaal …?",
+        "Ma fog yahay?",
+        "Intee lugeyn ah?",
+        "Ma igu tusi kartaa khariidadda?"
+      ],
+      "tip": "Taleefankaaga waxaad jidka ku heli kartaa khariidad. Bas ama tareen ma raacaysaa? Markaas isticmaal qorsheeye safar sida 9292. Wuxuu muujinayaa goorta aad baxayso iyo halka aad ka beddelayso.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-3-1",
+          "prompt": "Qof ayaa yiri: 'Ga rechtdoor.' Maxaad samaynaysaa?",
+          "options": [
+            "Je loopt rechtdoor. (Toos ayaad u socotaa.)",
+            "Je gaat naar links. (Bidix ayaad u leexanaysaa.)",
+            "Je gaat terug. (Dib ayaad u noqonaysaa.)"
+          ],
+          "explanation": "Rechtdoor macnaheedu waa: bidix iyo midig midna ma aha, laakiin toos."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-2",
+          "prompt": "Waxaad raadinaysaa saldhigga tareenka. Maxaad weydiisaa?",
+          "options": [
+            "Pardon, waar is het station? (Raali ahow, xaggee ku yaal saldhigga?)",
+            "Pardon, wie is het station? (Raali ahow, yaa saldhigga ah?)",
+            "Pardon, hoe heet het station? (Raali ahow, maxaa saldhigga loogu yeeraa?)"
+          ],
+          "explanation": "Meel waxaad ku weydiisaa 'waar' (xaggee): 'Waar is het station?'"
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-3",
+          "prompt": "'Het is dichtbij.' Maxay ka dhigan tahay?",
+          "options": [
+            "Het is niet ver. (Ma fog.)",
+            "Het is heel ver. (Aad ayuu u fog yahay.)",
+            "Het is dicht. (Waa xiran yahay.)"
+          ],
+          "explanation": "Dichtbij waa ka soo horjeedka ver (fog). Fiiro: 'dicht' macne kale ayay leedahay: xiran."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-3-4",
+          "prompt": "Waxaad rabtaa inaad ogaato inta aad lugeynayso. Maxaad weydiisaa?",
+          "options": [
+            "Hoe lang is het lopen? (Intee lugeyn ah?)",
+            "Hoe oud is het? (Imisa jir ayuu yahay?)",
+            "Hoe laat is het? (Saacaddu waa immisa?)"
+          ],
+          "explanation": "'Hoe lang is het lopen?' Jawaabtu waa tusaale ahaan: 'Vijf minuten.' (shan daqiiqo)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Ballan qabsasho",
+      "goal": "Waxaad isku raaci kartaan maalin iyo waqti oo sheegi kartaa inaad imaan karto iyo in kale.",
+      "speakers": [
+        "Shaqaale",
+        "Lina"
+      ],
+      "words": [
+        "ballanta",
+        "maalinta",
+        "waqtiga",
+        "saacadda",
+        "subaxdii",
+        "galabtii",
+        "soo booqasho",
+        "ballan joojin"
+      ],
+      "dialogue": [
+        "Goorma ayaad imaan kartaa?",
+        "Waxaan imaan karaa Talaado ama Khamiis.",
+        "Khamiista saacadda tobanka. Ma suurtagal baa?",
+        "Saacadda tobanka cashar ayaan leeyahay. Ma noqon kartaa saacadda labada?",
+        "Haa, Khamiista saacadda labada waa fiican tahay.",
+        "Haddaba Khamiista, saacadda labada galabnimo.",
+        "Sax. Ilaa Khamiista!",
+        "Ilaa Khamiista. Mahadsanid."
+      ],
+      "phrases": [
+        "Waxaan imaan karaa …",
+        "Ma noqon kartaa saacadda …?",
+        "Taasi igu habboon ma aha.",
+        "Waxaan rabaa inaan joojiyo ballantayda."
+      ],
+      "tip": "Nederland ku dhawaad had iyo jeer marka hore ballan ayaad qabsataa, waqtigeedana waad timaaddaa. Ma iman kartid? Sida ugu dhakhsaha badan u jooji, tusaale ahaan taleefan.",
+      "quiz": [
+        {
+          "id": "wegwijs-eerste-stappen-4-1",
+          "prompt": "Shaqaaluhu wuxuu weydiiyay: 'Khamiista saacadda tobanka. Ma suurtagal baa?' Tobanka ma awoodid. Maxaad tiraahdaa?",
+          "options": [
+            "Dat komt niet goed uit. Kan het ook om twee uur? (Taasi igu habboon ma aha. Ma noqon kartaa labada?)",
+            "Ja, tien uur is goed. (Haa, tobanka waa fiican yahay.)",
+            "Ik heet Lina. (Magacaygu waa Lina.)"
+          ],
+          "explanation": "Waxaad sheegaysaa inaysan kugu habboonayn oo waqti kale ayaad soo jeedinaysaa."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-2",
+          "prompt": "Waa saacaddee 'twee uur 's middags'?",
+          "options": [
+            "14.00 (labada galabnimo)",
+            "02.00 habeennimo (labada habeennimo)",
+            "12.00 (duhurka)"
+          ],
+          "explanation": "'s Middags waa duhurka kadib. Labada galabnimo waa 14.00."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-3",
+          "prompt": "Waad jiran tahay oo ma tagi kartid ballantaada. Maxaad samaynaysaa?",
+          "options": [
+            "Ik bel en zeg de afspraak af. (Waan wacayaa oo ballanta joojinayaa.)",
+            "Ik ga niet en zeg niets. (Ma tagayo oo waxba ma dhahayo.)",
+            "Ik kom een week later zonder afspraak. (Toddobaad kadib ayaan imanayaa ballan la'aan.)"
+          ],
+          "explanation": "Had iyo jeer jooji ballan aadan gudan karin, sida ugu dhakhsaha badan."
+        },
+        {
+          "id": "wegwijs-eerste-stappen-4-4",
+          "prompt": "Maalintee ayaa timaadda Talaadada (dinsdag) kadib?",
+          "options": [
+            "Woensdag (Arbaco)",
+            "Maandag (Isniin)",
+            "Vrijdag (Jimce)"
+          ],
+          "explanation": "Maalmuhu waa: maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag (Isniin ilaa Axad)."
+        }
+      ]
+    }
+  ]
+}

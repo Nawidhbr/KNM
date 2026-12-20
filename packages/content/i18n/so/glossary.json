@@ -1,0 +1,532 @@
+{
+  "entries": [
+    {
+      "id": "vacature",
+      "plain": "shaqo bannaan oo furan"
+    },
+    {
+      "id": "uitzendbureau",
+      "plain": "shirkad shaqo kaaga raadisa shirkado kale"
+    },
+    {
+      "id": "cao",
+      "plain": "heshiisyo ku saabsan mushaharka iyo shaqada oo loogu talagalay dhammaan shaqaalaha qayb shaqo"
+    },
+    {
+      "id": "uitkering",
+      "plain": "lacag dowladda ka timaadda marka aadan (muddo) dakhli lahayn"
+    },
+    {
+      "id": "bijstand",
+      "plain": "kaalmo dhaqaale oo dowladda hoose ka timaadda oo loogu talagalay qofka aan dakhli kale lahayn"
+    },
+    {
+      "id": "ww",
+      "plain": "kaalmo dhaqaale oo UWV ka timaadda marka aad shaqo la'aan noqoto shaqo kadib"
+    },
+    {
+      "id": "uwv",
+      "plain": "hay'adda shaqo la'aanta, naafanimada shaqada iyo shaqo raadinta"
+    },
+    {
+      "id": "arbeidsongeschikt",
+      "plain": "jirro ama naafonimo darteed aan (si buuxda) u shaqayn karin"
+    },
+    {
+      "id": "kvk",
+      "plain": "ururka aad ka diiwaangeliso ganacsigaaga (Rugta Ganacsiga)"
+    },
+    {
+      "id": "vertrouwenspersoon",
+      "plain": "qof shaqada jooga oo aad si qarsoodi ah ugala hadli karto dhibaatooyinka"
+    },
+    {
+      "id": "vakbond",
+      "plain": "urur u istaaga shaqaalaha"
+    },
+    {
+      "id": "ondernemingsraad",
+      "plain": "koox shaqaale ah oo magaca shaqaalaha kula hadasha maamulka"
+    },
+    {
+      "id": "deeltijd",
+      "plain": "shaqo saacado ka yar toddobaad shaqo oo buuxa"
+    },
+    {
+      "id": "toeslag",
+      "plain": "ka qayb qaadasho dowladeed kharashyadaada marka dakhligaagu hooseeyo"
+    },
+    {
+      "id": "digid",
+      "plain": "gelitaankaaga shakhsiga ah ee dowladda"
+    },
+    {
+      "id": "bsn",
+      "plain": "lambarkaaga shakhsiga ah ee dowladda"
+    },
+    {
+      "id": "leerplicht",
+      "plain": "waajibka carruurta 5 ilaa 16 jir ah inay dugsi tagaan"
+    },
+    {
+      "id": "startkwalificatie",
+      "plain": "shahaado havo, vwo ama mbo heerka 2 ama ka sarreeya"
+    },
+    {
+      "id": "diplomawaardering",
+      "plain": "ogaanshaha qiimaha shahaado dibadeed ay Nederland ku leedahay"
+    },
+    {
+      "id": "omgangsvormen",
+      "plain": "siyaabaha dadku isula dhaqmaan"
+    },
+    {
+      "id": "geregistreerd-partnerschap",
+      "plain": "xiriir rasmi ah oo dowladda hoose laga diiwaangeliyo, oo aad ugu eg guurka"
+    },
+    {
+      "id": "samenlevingscontract",
+      "plain": "qandaraas leh heshiisyo dadka wada nool iyagoon is-guursan"
+    },
+    {
+      "id": "herdenken",
+      "plain": "si wadajir ah u xusuusashada dad dhintay ama dhacdo muhiim ah"
+    },
+    {
+      "id": "kraambezoek",
+      "plain": "booqasho si loo arko ilmo dhowaan dhashay"
+    },
+    {
+      "id": "condoleren",
+      "plain": "muujinta inaad la dareemayso marka qof dhinto (tacsiyeyn)"
+    },
+    {
+      "id": "vrijwilligerswerk",
+      "plain": "shaqo aad qabato lacag la'aan, si aad dad kale u caawiso"
+    },
+    {
+      "id": "vereniging",
+      "plain": "naadi dad leh hiwaayad ama ujeeddo isku mid ah"
+    },
+    {
+      "id": "statushouder",
+      "plain": "qof qaxooti ahaan helay sharci deganaansho"
+    },
+    {
+      "id": "huurcontract",
+      "plain": "qandaraaska leh heshiisyada kiraystaha iyo mulkiilaha"
+    },
+    {
+      "id": "verhuurder",
+      "plain": "mulkiilaha guriga kuu kireeya"
+    },
+    {
+      "id": "borg",
+      "plain": "lacag aad horay u bixiso oo dib u hesho haddii aad guriga si nadiif ah uga tagto"
+    },
+    {
+      "id": "huurcommissie",
+      "plain": "urur caawiya muranka kiraystaha iyo mulkiilaha ee kirada ama dayactirka"
+    },
+    {
+      "id": "juridisch-loket",
+      "plain": "urur bixiya talo sharci oo bilaash ah"
+    },
+    {
+      "id": "woningcorporatie",
+      "plain": "urur kireeya guryaha kirada bulshada"
+    },
+    {
+      "id": "sociale-huurwoning",
+      "plain": "guri kiro ah oo leh kiro ugu badnaan, oo loogu talagalay dadka dakhligoodu hooseeyo"
+    },
+    {
+      "id": "vrije-sector",
+      "plain": "guryo kiro ah oo aan kiro ugu badnaan lahayn, oo mulkiilayaal caadi ah leeyihiin"
+    },
+    {
+      "id": "makelaar",
+      "plain": "qof caawiya iibsashada, iibinta ama kiraysiga guri"
+    },
+    {
+      "id": "meterstand",
+      "plain": "lambarka mitirka ku qoran ee muujinaya inta koronto, gaas ama biyo aad isticmaashay"
+    },
+    {
+      "id": "termijnbedrag",
+      "plain": "lacagta aad bil kasta horay ugu bixiso tamarta"
+    },
+    {
+      "id": "opzegvergoeding",
+      "plain": "lacag aad bixiso marka aad ka hor joojiso qandaraas go'an"
+    },
+    {
+      "id": "gft",
+      "plain": "qashinka khudradda, miraha iyo beerta"
+    },
+    {
+      "id": "pmd",
+      "plain": "baakadaha caagga iyo birta iyo kartoonnada cabbitaanka"
+    },
+    {
+      "id": "restafval",
+      "plain": "qashinka haraa marka aad wax walba kala soocdo"
+    },
+    {
+      "id": "praktijkondersteuner",
+      "plain": "bixiye daryeel oo xafiiska dhakhtarka qoyska jooga oo sidoo kale ka caawiya cabashooyinka muddada dheer iyo kuwa maskaxda"
+    },
+    {
+      "id": "beroepsgeheim",
+      "plain": "waajibka dhakhtarka inuu qarsoodi ka dhigo waxa aad u sheegto"
+    },
+    {
+      "id": "verwijsbrief",
+      "plain": "warqad dhakhtarka qoyska ka timaadda oo aad ku aadi karto dhakhtar takhasus leh"
+    },
+    {
+      "id": "specialist",
+      "plain": "dhakhtar isbitaalka jooga oo loogu talagalay hal nooc oo cudur ama hal qayb oo jidhka ah"
+    },
+    {
+      "id": "recept",
+      "plain": "warqad ama fariin dhakhtarka ka timaadda oo aad farmashiyaha kaga hesho daawo"
+    },
+    {
+      "id": "drogist",
+      "plain": "dukaan alaabta daryeelka iyo daawooyinka aan warqadda u baahnayn"
+    },
+    {
+      "id": "verloskundige",
+      "plain": "bixiye daryeel (umulisad) oo baarta dumarka uurka leh oo caawisa dhalmada"
+    },
+    {
+      "id": "kraamzorg",
+      "plain": "caawimaad guriga ah dhalmada kadib, hooyada iyo ilmaha"
+    },
+    {
+      "id": "consultatiebureau",
+      "plain": "meel bilaash ah oo lagula socdo koritaanka iyo horumarka ilmaha yaryar iyo carruurta"
+    },
+    {
+      "id": "huisartsenpost",
+      "plain": "dhakhtarka qoyska ee degdegga fiidkii, habeenkii iyo dhammaadka toddobaadka"
+    },
+    {
+      "id": "spoedeisende-hulp",
+      "plain": "qaybta isbitaalka ee degdegga culus"
+    },
+    {
+      "id": "basisverzekering",
+      "plain": "caymiska caafimaadka qasabka ah ee daryeelka xirmada aasaasiga ah"
+    },
+    {
+      "id": "aanvullende-verzekering",
+      "plain": "caymis caafimaad dheeraad ah oo ikhtiyaari ah"
+    },
+    {
+      "id": "eigen-risico",
+      "plain": "lacagta aad sannadkii marka hore adigu ka bixiso daryeelka xirmada aasaasiga ah"
+    },
+    {
+      "id": "eigen-bijdrage",
+      "plain": "qayb ka mid ah kharashka daryeel qaarkood oo aad had iyo jeer adigu bixiso"
+    },
+    {
+      "id": "wmo",
+      "plain": "sharciga iyo miiska caawimaadda dowladda hoose si aad guriga ugu sii noolaato"
+    },
+    {
+      "id": "wijkteam",
+      "plain": "koox dowladda hoose oo ka caawisa daryeelka, lacagta iyo dhibaatooyin kale"
+    },
+    {
+      "id": "machtigen",
+      "plain": "qof kale oggolaansho siinta inuu wax kuu habeeyo"
+    },
+    {
+      "id": "nibud",
+      "plain": "machad madax-bannaan oo bixiya sharraxaad iyo talooyin ku saabsan lacagta"
+    },
+    {
+      "id": "voedselbank",
+      "plain": "urur cunto bilaash ah siiya dadka lacagta yar"
+    },
+    {
+      "id": "ggd",
+      "plain": "adeegga caafimaadka gobolka, tusaale ahaan tallaallada"
+    },
+    {
+      "id": "cjg",
+      "plain": "meel loogu talagalay su'aalaha barbaarinta iyo horumarka carruurta"
+    },
+    {
+      "id": "brp",
+      "plain": "liiska dowladda hoose ee leh xogta dhammaan dadka ku nool"
+    },
+    {
+      "id": "ozb",
+      "plain": "canshuur dowladda hoose oo ku saabsan guryaha iyo dhismayaasha"
+    },
+    {
+      "id": "afvalstoffenheffing",
+      "plain": "lacag aad dowladda hoose u bixiso qaadista qashinka"
+    },
+    {
+      "id": "ind",
+      "plain": "Adeegga Socdaalka iyo Dhalasho-siinta, sharciyada deganaanshaha iyo dhalasho-qaadashada"
+    },
+    {
+      "id": "naturalisatie",
+      "plain": "noqoshada Nederlandis (dhalasho-qaadasho)"
+    },
+    {
+      "id": "brutoloon",
+      "plain": "mushaharkaaga ka hor inta aan canshuurta iyo lacagaha caymiska laga jarin"
+    },
+    {
+      "id": "nettoloon",
+      "plain": "mushaharka aad dhab ahaan ku hesho xisaabtaada"
+    },
+    {
+      "id": "jaaropgave",
+      "plain": "dulmar mushaharkaaga iyo canshuurta laga jaray sannad dhan"
+    },
+    {
+      "id": "kinderbijslag",
+      "plain": "lacag SVB ka timaadda oo waalidiinta loo siiyo kharashka carruurta"
+    },
+    {
+      "id": "aangifte-politie",
+      "plain": "si rasmi ah booliska ama Xafiiska Canshuuraha ugu sheegid waxa dhacay"
+    },
+    {
+      "id": "bezwaar",
+      "plain": "sheegidda inaadan ku raacsanayn go'aan dowladeed (diidmo)"
+    },
+    {
+      "id": "ombudsman",
+      "plain": "hay'ad madax-bannaan oo loogu talagalay cabashooyinka ku saabsan dowladda"
+    },
+    {
+      "id": "rechtsbijstand",
+      "plain": "caawimaad qareen, oo qayb ahaan dowladdu bixiso"
+    },
+    {
+      "id": "aansprakelijkheidsverzekering",
+      "plain": "caymis bixiya khasaaraha aad si lama filaan ah ugu geysato qof kale"
+    },
+    {
+      "id": "wa-verzekering",
+      "plain": "caymiska qasabka ah ee baabuurkaaga ama brommer-kaaga ee khasaaraha dadka kale"
+    },
+    {
+      "id": "opstalverzekering",
+      "plain": "caymis loogu talagalay khasaaraha guriga laftiisa"
+    },
+    {
+      "id": "staatshoofd",
+      "plain": "wakiilka ugu sarreeya ee dal; Nederland waa boqorka"
+    },
+    {
+      "id": "parlement",
+      "plain": "Tweede Kamer iyo Eerste Kamer oo wada jira"
+    },
+    {
+      "id": "tweede-kamer",
+      "plain": "qaybta baarlamaanka ee muwaadiniintu si toos ah u doortaan"
+    },
+    {
+      "id": "eerste-kamer",
+      "plain": "qaybta baarlamaanka ee mar kale hubisa sharciyada"
+    },
+    {
+      "id": "minister-president",
+      "plain": "hoggaamiyaha wasiirrada, sidoo kale premier (ra'iisul wasaare)"
+    },
+    {
+      "id": "wetsvoorstel",
+      "plain": "qorshe sharci cusub (hindise sharci)"
+    },
+    {
+      "id": "rechtsstaat",
+      "plain": "dal qof kastaa waa inuu sharciga raacaa, xataa dowladdu"
+    },
+    {
+      "id": "trias-politica",
+      "plain": "kala qaybinta awoodda: sharci-dejin, fulin iyo garsoor"
+    },
+    {
+      "id": "hoger-beroep",
+      "plain": "kiis mar kale u gudbin garsoore ka sarreeya (racfaan)"
+    },
+    {
+      "id": "kiesrecht",
+      "plain": "xaqa aad codka ku bixiso iyo in lagu doorto"
+    },
+    {
+      "id": "gemeenteraad",
+      "plain": "xubnaha la doortay ee go'aan ka gaara qorshayaasha iyo xeerarka dowladda hoose"
+    },
+    {
+      "id": "waterschap",
+      "plain": "dowlad daryeesha biyo-xireennada iyo biyaha nadiifta ah"
+    },
+    {
+      "id": "grondwet",
+      "plain": "sharciga ugu muhiimsan ee Nederland, oo leh xuquuqda aasaasiga ah (dastuurka)"
+    },
+    {
+      "id": "levensovertuiging",
+      "plain": "waxa aad rumaysan tahay ama muhiim u aragto nolosha, diin leh ama diin la'aan"
+    },
+    {
+      "id": "persoonsgegevens",
+      "plain": "xogta adiga ku saabsan, sida magacaaga, cinwaankaaga iyo taariikhda dhalashadaada"
+    },
+    {
+      "id": "veilig-thuis",
+      "plain": "barta talada iyo warbixinta rabshadda guriga iyo xadgudubka carruurta"
+    },
+    {
+      "id": "huwelijksdwang",
+      "plain": "qof lagu qasbo inuu guursado"
+    },
+    {
+      "id": "donorregister",
+      "plain": "diiwaanka ku qoran inaad rabto inaad xubno bixiso geeridaada kadib"
+    },
+    {
+      "id": "kinderopvang",
+      "plain": "xannaanada carruurta inta waalidiintu shaqaynayaan ama wax baranayaan"
+    },
+    {
+      "id": "bso",
+      "plain": "daryeelka ardayda dugsiga ka hor iyo kadib"
+    },
+    {
+      "id": "vve",
+      "plain": "caawimaad dheeraad ah oo carruurta yaryar, gaar ahaan luqadda Nederlandiga"
+    },
+    {
+      "id": "schooladvies",
+      "plain": "talada fasalka 8 ee ku saabsan dugsiga sare ee ku habboon"
+    },
+    {
+      "id": "vmbo",
+      "plain": "waxbarashada sare ee xirfadeed ee diyaarinta ah: dugsi sare oo u diyaariya mbo"
+    },
+    {
+      "id": "havo",
+      "plain": "waxbarashada sare ee guud: dugsi sare oo 5 sano ah, diyaarinta hbo"
+    },
+    {
+      "id": "vwo",
+      "plain": "waxbarashada cilmiyeed ee diyaarinta ah: dugsi sare oo 6 sano ah, diyaarinta jaamacadda"
+    },
+    {
+      "id": "mbo",
+      "plain": "waxbarashada xirfadeed ee dhexe: tababar xirfad"
+    },
+    {
+      "id": "hbo",
+      "plain": "waxbarashada xirfadeed ee sare"
+    },
+    {
+      "id": "speciaal-onderwijs",
+      "plain": "waxbarasho loogu talagalay carruurta u baahan taageero dheeraad ah"
+    },
+    {
+      "id": "bijzondere-school",
+      "plain": "dugsi wax ku bara diin ama aragti waxbarasho"
+    },
+    {
+      "id": "openbare-school",
+      "plain": "dugsi qof kasta loogu talagalay, oo aan diin ku salaysnayn"
+    },
+    {
+      "id": "kwalificatieplicht",
+      "plain": "waajibka inaad dugsi tagto ilaa 18 jir haddii aadan weli haysan shahaado aasaasi ah"
+    },
+    {
+      "id": "ouderbijdrage",
+      "plain": "lacag tabaruc ah oo waalidiintu dugsiga u bixiyaan hawlaha dheeraadka ah"
+    },
+    {
+      "id": "ondertoezichtstelling",
+      "plain": "tallaabo garsoore oo waalidiinta lagu siiyo caawimaad barbaarin oo qasab ah"
+    },
+    {
+      "id": "duo",
+      "plain": "Dienst Uitvoering Onderwijs, oo habeeya iyo waxyaabo kale deeqda waxbarashada"
+    },
+    {
+      "id": "studiefinanciering",
+      "plain": "lacag DUO ka timaadda oo loogu talagalay ardayda mbo, hbo ama jaamacadda"
+    },
+    {
+      "id": "voc",
+      "plain": "Shirkadda Bariga Hindiya ee Midowday, shirkad ganacsi oo weyn oo qarnigii toddoba iyo tobnaad"
+    },
+    {
+      "id": "kolonie",
+      "plain": "aag qaarad kale ku yaal oo dal maamuli jiray (gumeysi)"
+    },
+    {
+      "id": "plantage",
+      "plain": "beer weyn, tusaale ahaan sonkor ama qaxwo"
+    },
+    {
+      "id": "keti-koti",
+      "plain": "dabaaldegga 1 Luulyo ee lagu xuso oo loogu dabaaldego baabi'inta addoonsiga"
+    },
+    {
+      "id": "polder",
+      "plain": "dhul hooseeya oo hore biyo ahaa oo biyo-xireenno lagu qalaliyo"
+    },
+    {
+      "id": "deltawerken",
+      "plain": "biyo-xireenno iyo albaabbo ku yaal koonfur-galbeedka oo dalka ka ilaaliya badda"
+    },
+    {
+      "id": "wilhelmus",
+      "plain": "heesta qaranka Nederland"
+    },
+    {
+      "id": "holocaust",
+      "plain": "dilkii Naasiyiintu u geysteen qiyaastii lix milyan oo Yuhuud ah"
+    },
+    {
+      "id": "bezetting",
+      "plain": "dal kale ayaa awood ku lahaa Nederland (qabsasho)"
+    },
+    {
+      "id": "gastarbeider",
+      "plain": "shaqaale dibadda ka yimid oo Nederland loo keenay inuu shaqeeyo"
+    },
+    {
+      "id": "navo",
+      "plain": "iskaashi dalal Yurub iyo Waqooyiga Ameerika ah oo ammaanka loogu talagalay (NATO)"
+    },
+    {
+      "id": "zelfbeschikking",
+      "plain": "inaad adigu go'aan ka gaarto noloshaada iyo jidhkaaga"
+    },
+    {
+      "id": "euthanasie",
+      "plain": "dhakhtar ayaa caawiya bukaan si culus u jiran inuu dhinto codsigiisa"
+    },
+    {
+      "id": "provincie",
+      "plain": "mid ka mid ah laba iyo tobanka qaybood ee waaweyn ee Nederland, oo leh maamul u gaar ah (gobol)"
+    },
+    {
+      "id": "inchecken",
+      "plain": "kaarkaaga u dhawayn tiirka ama akhriyaha bilowga iyo dhammaadka safarkaaga"
+    },
+    {
+      "id": "streekvervoer",
+      "plain": "basaska iyo gaadiidka dadweynaha kale ee gobol"
+    }
+  ]
+}

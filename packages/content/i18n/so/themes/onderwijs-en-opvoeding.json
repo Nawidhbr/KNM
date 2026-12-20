@@ -1,0 +1,391 @@
+{
+  "theme": "onderwijs-en-opvoeding",
+  "title": "Waxbarashada iyo barbaarinta",
+  "lead": "Nidaamka dugsiyada, waxbarashada qasabka ah, xannaanada carruurta, waalidiinta iyo dugsiga, caawimaadda barbaarinta iyo kharashka dugsiga.",
+  "indexLead": "Nidaamka dugsiyada, waxbarashada qasabka ah, xannaanada carruurta, doorka waalidiinta iyo kharashka dugsiga.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Nidaamka waxbarashada Nederland",
+      "situation": "Mustafa wuxuu leeyahay gabar 3 jir ah iyo wiil 11 jir ah. Wuxuu rabaa inuu ogaado dugsiyada jira iyo sida wiilkiisu ugu gudbo dugsiga sare.",
+      "body": [
+        "Carruurta ka yar 4 jir waxay tagi karaan xannaanada carruurta (kinderopvang). Ilmo yar ma ku adag tahay luqadda? Markaas wuxuu heli karaa waxbarasho ka hor dugsiga (voorschoolse educatie). Inta badan waxaad ka maqashaa consultatiebureau.",
+        "Carruurta badankoodu waxay dugsiga hoose (basisschool) bilaabaan 4 jir. Dugsiga hoose wuxuu leeyahay 8 fasal (groepen). Fasalka 8 ilmahaagu wuxuu helaa talo dugsi (schooladvies). Taladaas ayaad ilmahaaga kaga diiwaangelisaa dugsi sare.",
+        "Waxbarashada sare waxaa jira noocyo dugsi oo kala duwan: waxbarasho xirfadeed (praktijkonderwijs), vmbo, havo iyo vwo. Kaddib dhallinyaradu way sii baran karaan, tusaale ahaan mbo, hbo ama jaamacad. Waxbarashada xigta waxay yeelan kartaa shuruudo gelitaan.",
+        "Ilmo ma u baahan yahay taageero gaar ah oo uusan dugsi caadi ahi bixin karin? Markaas waxaa jira waxbarasho gaar ah (speciaal onderwijs), tusaale ahaan carruurta indha la'aanta ah, dhegoolaha ah ama naafonimo maskaxeed leh."
+      ],
+      "remember": "Dugsiga hoose (8 fasal) kadib ilmahaagu wuxuu helaa talo praktijkonderwijs, vmbo, havo ama vwo. Carruurta u baahan taageero dheeraad ah waxaa jira waxbarasho gaar ah.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-1-1",
+          "prompt": "Gabadha Mustafa ee 3 jirka ah Nederlandiga ayaa ku adag. Maxaa caawin kara?",
+          "options": [
+            "Waxbarasho ka hor dugsiga (voorschoolse educatie).",
+            "Vwo.",
+            "Deeqda waxbarashada (studiefinanciering)."
+          ],
+          "explanation": "Waxbarashada ka hor dugsigu waxay u tahay carruurta yaryar ee 2.5 ilaa 4 jir ah oo laga yaabo inay (luqad ahaan) dib u dhac qabaan."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-2",
+          "prompt": "Goorma ayuu ardaygu helaa talada dugsiga sare?",
+          "options": [
+            "Fasalka 1.",
+            "Fasalka 8.",
+            "Imtixaannada kama dambaysta kadib."
+          ],
+          "explanation": "Ardaydu waxay talo dugsi ka helaan fasalka 8 ee dugsiga hoose. Waxay ugu baahan yihiin gelitaanka dugsiga sare."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-3",
+          "prompt": "Noocyadee dugsi ayaa ka jira waxbarashada sare?",
+          "options": [
+            "Gymnasium oo keliya.",
+            "Xannaanada iyo kooxda ciyaarta.",
+            "Praktijkonderwijs, vmbo, havo iyo vwo."
+          ],
+          "explanation": "Waxbarashada sare waxaa jira noocyo dugsi oo kala duwan: praktijkonderwijs, vmbo, havo iyo vwo."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-4",
+          "prompt": "Ilmo ayaa dhegoole ah oo u baahan taageero gaar ah oo uusan dugsi caadi ahi bixin karin. Maxaa jira?",
+          "options": [
+            "Waxba; ilmuhu guriga ayuu joogaa.",
+            "Waxbarasho gaar ah.",
+            "Casharro dheeraad ah oo keliya."
+          ],
+          "explanation": "Waxbarashada gaarka ah (sare) waxay u tahay ardayda u baahan taageero takhasus leh, tusaale ahaan ardayda dhegoolaha ah ama maqalka culus."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-5",
+          "prompt": "Da'dee ayay carruurta badankoodu bilaabaan dugsiga hoose?",
+          "options": [
+            "4 jir.",
+            "7 jir.",
+            "12 jir."
+          ],
+          "explanation": "Carruurta badankoodu 4 jir ayay dugsi tagaan. Waxbarashada qasabka ahi waxay bilaabataa oo keliya marka ay 5 jir noqdaan."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Doorashada dugsi iyo waxbarashada qasabka ah",
+      "situation": "Qoyska Bakri waxay rabaan inay saddex toddobaad bisha May booqdaan qaraabo dibadda joogta. Carruurtooda 7 iyo 15 jirka ah waxay tagaan dugsi.",
+      "body": [
+        "Nederland waxaa ka jirta xorriyadda waxbarashada. Waxaa jira dugsiyo dadweyne (openbare scholen): u furan qof kasta oo aan diin ku salaysnayn. Waxaa sidoo kale jira dugsiyo gaar ah (bijzondere scholen): waxay wax ku baraan diin, aragti nololeed ama aragti waxbarasho, sida dugsi Masiixi ah, Islaami ah ama Montessori. Dowladda ayaa bixisa labada nooc.",
+        "Carruurta 5 ilaa 16 jir ah waa waxbarasho qasab ku ah (leerplichtig): waa inay dugsi tagaan. Waalidiintu waa inay ilmahooda ka diiwaangeliyaan dugsi oo hubiyaan inuu dhab ahaan tago. Waalidiinta guriga ku haya ilmo waxbarasho qasab ku tahay waxay galayaan dembi.",
+        "Dhallinyarada 16 iyo 17 jirka ah ee aan haysan shahaado aasaasi ah (startkwalificatie) waa inay waxbarasho ku sii jiraan. Shahaadada aasaasiga ahi waa ugu yaraan shahaado havo, vwo ama mbo heerka 2. Ilaa ay hesho, waa inay dugsi tagaan.",
+        "Fasaxyada dugsigu go'aamiyo waxay khuseeyaan qof kasta. Ilmo waxbarasho qasab ku tahay uma qaadi kartid fasax dibadda fasaxyada dugsiga; haddii aad samayso, ganaax ayaa lagu siin karaa. Oo keliya haddii shaqadaadu ay kaa diido inaad fasax kasta oo dugsi ka baxdo ayaad maamulaha dugsiga ka codsan kartaa oggolaansho."
+      ],
+      "remember": "Carruurta 5 ilaa 16 jir ah waa inay dugsi tagaan; 16 ilaa 18 waa inay u shaqeeyaan shahaado. Fasax waxaad u baxdaa fasaxyada dugsiga.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-2-1",
+          "prompt": "Waa maxay dugsi 'bijzondere' ah?",
+          "options": [
+            "Dugsi carruurta hodanka ah oo keliya.",
+            "Dugsi wax ku bara diin, aragti nololeed ama aragti waxbarasho.",
+            "Dugsi aan macallimiin lahayn."
+          ],
+          "explanation": "Dugsiyada bijzondere waxay wax ku baraan diin, aragti nololeed ama aragti ku saabsan waxbarashada."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-2",
+          "prompt": "Yaa bixiya labada dugsi ee dadweynaha iyo bijzondere?",
+          "options": [
+            "Dowladda.",
+            "Waalidiinta oo keliya.",
+            "Kaniisadda ama masjidka."
+          ],
+          "explanation": "Dowladdu waxay bixisaa labada nooc ee waxbarasho, inta dugsiyadu shuruudaha buuxinayaan."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-3",
+          "prompt": "Da'dee ilaa da'dee ayuu dugsigu qasab yahay?",
+          "options": [
+            "2 ilaa 10.",
+            "5 ilaa 16.",
+            "12 ilaa 21."
+          ],
+          "explanation": "Dhammaan carruurta 5 ilaa 16 jir ah ee Nederland ku nool waa inay dugsi tagaan, oo ay ku jiraan carruurta dhalashooyin kale leh."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-4",
+          "prompt": "Wiil 16 jir ah weli ma haysto shahaado havo, vwo ama mbo 2. Ma ka bixi karaa dugsiga oo si buuxda u shaqayn karaa?",
+          "options": [
+            "Haa, laga bilaabo 16 had iyo jeer waa la oggol yahay.",
+            "Haa, haddii waalidkiis oggolaadaan.",
+            "Maya, waa inuu waxbarasho ku sii jiraa ilaa uu helo shahaado aasaasi ah ama 18 jir noqdo."
+          ],
+          "explanation": "Dhallinyarada 16 ilaa 18 jir ah ee aan haysan shahaado aasaasi ah waa inay waxbarasho ku sii jiraan. Si buuxda uma shaqayn karaan."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-5",
+          "prompt": "Qoyska Bakri waxay rabaan inay saddex toddobaad bisha May fasax u baxaan, fasaxyada dugsiga dibaddooda, iyagoo wata carruurtooda waxbarashadu qasabka ku tahay. Ma la oggol yahay?",
+          "options": [
+            "Haa, haddii ay dugsiga u diraan kaar boosto.",
+            "Haa, saddex toddobaad had iyo jeer waa la oggol yahay.",
+            "Maya, lama oggola; ganaax ayaa la siin karaa."
+          ],
+          "explanation": "Ilmo waxbarasho qasab ku tahay uma qaadi kartid fasax fasaxyada dugsiga dibaddooda. Ganaax ayaa lagu siin karaa. Oo keliya si gaar ah, shaqadaada darteed, maamuluhu wuxuu bixin karaa ilaa 10 maalmood oo fasax ah."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Xannaanada carruurta iyo waxbarashada galmada ee dugsiga",
+      "situation": "Joyce waxay dib ugu noqonaysaa shaqada. Wiilkeeda 2 jirka ah wuxuu u baahan yahay xannaano, gabadheeda 6 jirka ahna daryeel dugsiga kadib.",
+      "body": [
+        "Waxaa jira xannaanada carruurta (kinderopvang) oo loogu talagalay carruurta aan weli dugsi tagin, iyo daryeelka dugsiga kadib (bso) oo loogu talagalay ardayda dugsiga ka hor iyo kadib iyo fasaxyada.",
+        "Xannaanada carruurtu lacag ayay ku kacdaa. Ma shaqaysaa, wax ma bartaa mise is-dhexgal qasab ah ayaad ku jirtaa? Ilmahaagu ma tagaa xannaano diiwaangashan? Markaas waxaad heli kartaa kinderopvangtoeslag, ka qayb qaadasho kharashka.",
+        "Waxbarashada ka hor dugsiga iyo carruurnimada hore (vve) waxay u tahay carruurta yaryar ee 2.5 ilaa 4 jir ah oo laga yaabo inay (luqad ahaan) dib u dhac qabaan. Dowladda hoose ayaa go'aamisa carruurta hela. Macluumaad waxaad ka heshaa consultatiebureau iyo bogga dowladdaada hoose.",
+        "Dugsiyada hoose iyo kuwa sare waa ku waajib inay wax ka baraan xiriirrada, galmada iyo kala duwanaanshaha galmada. Carruurtu waxay bartaan tusaale ahaan saaxiibtinimada, xuduud dejinta iyo ixtiraamka dadka ka duwan. Casharradu waxay ku habboon yihiin da'da carruurta. Kormeerka Waxbarashada (Inspectie van het Onderwijs) ayaa hubiya."
+      ],
+      "remember": "Xannaanada carruurta waxaad u heli kartaa kinderopvangtoeslag; vve weydii consultatiebureau iyo dowladda hoose. Waxbarashada galmadu waa qayb qasab ah oo waxbarashada ka mid ah.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-3-1",
+          "prompt": "Gabadha Joyce ee 6 jirka ah waxay u baahan tahay daryeel dugsiga kadib. Xaggee tagi kartaa?",
+          "options": [
+            "Daryeelka dugsiga kadib (bso).",
+            "Mbo.",
+            "Consultatiebureau."
+          ],
+          "explanation": "Daryeelka dugsiga kadib (bso) wuxuu u yahay ardayda dugsiga, dugsiga ka hor iyo kadib."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-2",
+          "prompt": "Joyce way shaqaysaa oo wiilkeedu wuxuu tagaa xannaano diiwaangashan. Maxay codsan kartaa?",
+          "options": [
+            "Lacagta carruurta dugsiga.",
+            "Kaalmo dhaqaale UWV.",
+            "Kinderopvangtoeslag."
+          ],
+          "explanation": "Ilmahaagu ma tagaa xannaano maalinle ah ama bso diiwaangashan oo ma shaqaysaa? Markaas waxaa laga yaabaa inaad hesho kinderopvangtoeslag."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-3",
+          "prompt": "Xaggee inta badan ka maqashaa in ilmahaaga yar uu heli karo waxbarasho ka hor dugsiga?",
+          "options": [
+            "Xafiiska Canshuuraha.",
+            "Consultatiebureau.",
+            "Booliska."
+          ],
+          "explanation": "Consultatiebureau ayaa kuu sheega in ilmahaagu xaq u leeyahay waxbarasho ka hor dugsiga. Dowladda hoose ayaa go'aamisa shuruudaha."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-4",
+          "prompt": "Dugsiyadu ma waa inay wax ka baraan xiriirrada iyo galmada?",
+          "options": [
+            "Maya, taasi waa waalidiinta oo keliya.",
+            "Oo keliya jaamacadda.",
+            "Haa, dugsiyada hoose iyo kuwa sare waa ku waajib."
+          ],
+          "explanation": "Yoolalka waxbarasho ee qaranka darteed, dugsiyadu waa ku waajib inay fiiro siiyaan xiriirrada iyo waxbarashada galmada."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-5",
+          "prompt": "Maxay ku saabsan yihiin casharrada waxbarashada galmada, tusaale ahaan?",
+          "options": [
+            "Saaxiibtinimada, xuduud dejinta iyo ixtiraamka dadka ka duwan.",
+            "Baabuur wadista.",
+            "Bixinta canshuurta."
+          ],
+          "explanation": "Waxay sidoo kale ku saabsan yihiin saaxiibtinimada, jacaylka, xuduud iyo rabitaan dejinta, iyo la dhaqanka dadka kaa duwan."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Waalidiinta, carruurta iyo dugsiga",
+      "situation": "Wiilka Bilal (10 jir) ayaa kubbad ku jebiyay daaqadda deriska. Toddobaad kadib Bilal wuxuu casuumaad u helay kulan uu la yeelanayo macallinka.",
+      "body": [
+        "Waalidiintu waxay mas'uul ka yihiin dabeecadda carruurtooda. Ilmo ka yar 14 jir ma khasaare geystay? Markaas waalidiinta ayaa mas'uul ah (aansprakelijk). Haddii ilmuhu yahay 14 ama 15 jir, ilmaha ayaa mas'uul ah, laakiin mararka qaarkood waalidiintuna. Ilmo ka yar 16 jir ma helay ganaax, tusaale ahaan gaadiidka? Markaas waalidiinta ayaa bixiya. Caymiska mas'uuliyadda ayaa bixin kara khasaaraha.",
+        "Dugsiyadu waxay waalidiinta ka filayaan inay ku lug yeeshaan horumarka ilmahooda. Waxaa jira kulamo u dhexeeya macallimiinta iyo waalidiinta, tusaale ahaan natiijooyinka iyo dabeecadda ilmahaaga. U tag.",
+        "Dugsigu wuxuu kaa filan karaa inaad dugsiga u sheegto waxyaabaha muhiimka ah ee guriga, inaad guriga u diyaariso meel xasilloon oo shaqada guriga lagu sameeyo iyo inaad si fiican ula shaqayso dugsiga.",
+        "Waalidiintu waxay sidoo kale dugsiga ka caawin karaan si tabaruc ah, tusaale ahaan safar dugsi ama waalid akhriya (voorleesouder). Ma rabtaa inaad saameyn ku yeelato siyaasadda dugsiga? Markaas ku biir golaha waalidiinta (ouderraad) ama golaha ka-qaybgalka (medezeggenschapsraad)."
+      ],
+      "remember": "Waalidiintu waxay mas'uul ka yihiin khasaaraha carruurta ka yar 14. U tag kulamada macallinka oo la shaqee dugsiga.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-4-1",
+          "prompt": "Wiilka Bilal waa 10 jir oo si lama filaan ah ayuu daaqad u jebiyay. Yaa mas'uul ka ah khasaaraha?",
+          "options": [
+            "Qofna.",
+            "Dugsiga.",
+            "Bilal, waalidka."
+          ],
+          "explanation": "Ilmahaagu ma ka yar yahay 14? Markaas waalidiinta ayaa mas'uul ah. Caymiska mas'uuliyadda inta badan wuu bixin karaa khasaaraha."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-2",
+          "prompt": "Ilmo 13 jir ah ayaa ganaax ku helay baaskiil-wadis nal la'aan. Yaa bixiya?",
+          "options": [
+            "Waalidiinta.",
+            "Dowladda hoose.",
+            "Dukaanka baaskiilada."
+          ],
+          "explanation": "Ilmahaagu ma ka yar yahay 16 oo ganaax ma helay, tusaale ahaan khalad yar oo gaadiid? Markaas waalidka ayaa waa inuu bixiyaa."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-3",
+          "prompt": "Macallinka wiilka Bilal ayaa u yeeray kulan. Maxaa laga filayaa Bilal?",
+          "options": [
+            "Inuusan iman; dugsigu waa shaqada macallinka.",
+            "Inuu yimaado oo ka hadlo horumarka wiilkiisa.",
+            "Inuu qareen keeno."
+          ],
+          "explanation": "Dugsiyadu waxay waalidiinta ka filayaan inay ku lug yeeshaan. Waxaa jira kulamo macallimiinta iyo waalidiinta ku saabsan horumarka ilmaha."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-4",
+          "prompt": "Maxaa dugsigu ka filan karaa waalidiinta?",
+          "options": [
+            "Inay sameeyaan shaqada guriga ee ilmahooda.",
+            "Inay dugsiga u sheegaan waxyaabaha muhiimka ah ee guriga.",
+            "Inay macallinka lacag siiyaan."
+          ],
+          "explanation": "Dugsigu wuxuu kaa filan karaa inaad u sheegto horumarka muhiimka ah ee guriga iyo inaad diyaariso meel xasilloon oo shaqada guriga loogu talagalay."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-5",
+          "prompt": "Sidee waalidiintu si tabaruc ah uga caawin karaan dugsiga hoose?",
+          "options": [
+            "Inay raacaan safar dugsi ama noqdaan waalid akhriya.",
+            "Inay beddelaan dhibcaha.",
+            "Inay wax baraan macallinka beddelkiisa."
+          ],
+          "explanation": "Dugsiga hoose waxaad tusaale ahaan raaci kartaa safarrada dugsiga ama noqon kartaa waalid akhriya."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Caawimaadda barbaarinta",
+      "situation": "Gabadha Caasha (12 jir) inta badan guriga way ku xanaaqdaa, si xun ayay u seexataa oo mar dambe ma rabto inay dugsi tagto. Caasha mar dambe ma garanayso waxa ay samayso.",
+      "body": [
+        "Barbaarintu had iyo jeer ma fududa. Su'aalo ama dhibaatooyin ma ka qabtaa barbaarinta, guriga ama dugsiga? Meelo badan ayaad u tagi kartaa: Xarunta Dhallinyarada iyo Qoyska (CJG), kooxda bulshada xaafadda ama kooxda dhallinyarada ee dowladda hoose, dhakhtarka qoyska iyo dugsiga.",
+        "CJG wuxuu ka caawiyaa su'aalaha barbaarinta iyo horumarka ilmahaaga, tusaale ahaan dhibaatooyinka hurdada ama cuntada ama dabeecad adag. Kooxda bulshada xaafadda (wijkteam) waxay caawin kartaa muddo oo sidoo kale habayn kartaa daryeel dhallinyaro oo xoog leh (jeugdzorg). Weydii dowladdaada hoose kooxda aad u tagi karto.",
+        "Horumarka ilmo ma khatar weyn ku jiraa, oo caawimaadda tabaruca ahi ma shaqaynayso? Markaas Guddiga Ilaalinta Carruurta (Raad voor de Kinderbescherming) ayaa baari kara. Oo keliya marka walaac weyn jiro ayuu Guddigu maxkamadda carruurta ka codsadaa tallaabo. Garsooraha carruurta (kinderrechter) ayaa go'aamiya, tusaale ahaan amar kormeer (ondertoezichtstelling): waalidiintu markaas waxay helaan caawimaad barbaarin oo qasab ah."
+      ],
+      "remember": "Caawimaadda barbaarinta u tag CJG, wijkteam, dhakhtarka qoyska ama dugsiga. Ilaalinta carruurtu waxay faragelisaa oo keliya xaalado culus, maxkamadda.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-5-1",
+          "prompt": "Caasha su'aalo ayay ka qabtaa dabeecadda gabadheeda. Xaggee had iyo jeer u tagi kartaa?",
+          "options": [
+            "Xarunta Dhallinyarada iyo Qoyska ama wijkteam.",
+            "Xafiiska Canshuuraha.",
+            "IND."
+          ],
+          "explanation": "Su'aalaha barbaarinta iyo dabeecadda had iyo jeer waxaad u tagi kartaa CJG iyo kooxda bulshada xaafadda ama dhallinyarada."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-2",
+          "prompt": "Kuwan kee ayaa sidoo kale waalidiinta ka caawin kara dhibaatooyinka barbaarinta?",
+          "options": [
+            "La-taliyaha canshuurta.",
+            "Dhakhtarka qoyska.",
+            "Dilaalka guryaha."
+          ],
+          "explanation": "Waalidiintu waxay caawimaad ka heli karaan hay'adaha sida dowladda hoose, daryeelka dhallinyarada, dhakhtarka qoyska iyo dugsiga."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-3",
+          "prompt": "Maxay samayn kartaa kooxda bulshada xaafaddu?",
+          "options": [
+            "Oo keliya ganaax bixin.",
+            "Ilmahaaga dugsiga ka saar.",
+            "Muddo caawin oo haddii loo baahdo habayn caawimaad xoog leh."
+          ],
+          "explanation": "Kooxda bulshada xaafaddu waxay bixin kartaa taageero ku meel gaar ah oo sidoo kale habaysaa caawimaad xoog leh."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-4",
+          "prompt": "Goorma ayay ilaalinta carruurtu faragelisaa?",
+          "options": [
+            "Marka ilmuhu warbixin xun helo.",
+            "Marka walaac weyn jiro oo caawimaadda tabaruca ahi aysan shaqaynayn.",
+            "Had iyo jeer marka waalidiintu kala tagaan."
+          ],
+          "explanation": "Haddii caawimaadda tabaruca ahi aysan saameyn lahayn oo horumarka ilmuhu khatar weyn ku jiro, Guddiga Ilaalinta Carruurta wuxuu maxkamadda carruurta ka codsan karaa tallaabo."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-5",
+          "prompt": "Yaa go'aamiya in ilmo la geliyo kormeer?",
+          "options": [
+            "Garsooraha carruurta.",
+            "Deriska.",
+            "Macallinka."
+          ],
+          "explanation": "Garsooraha carruurta ayaa go'aamiya in tallaabo ilaalin carruur, sida amar kormeer, ay lagama maarmaan tahay."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Kharashka dugsiga iyo waxbarashada",
+      "situation": "Monique dakhli hooseeya ayay leedahay. Wiilkeedu wuxuu tagaa dugsi sare oo dugsigu lacag ayuu weydiinayaa safar dugsi. Gabadheeda ayaa 18 jir noqonaysa oo waxay tagaysaa mbo.",
+      "body": [
+        "Dugsiga iyo waxbarashadu kharash ayay leeyihiin, tusaale ahaan agabka waxbarashada, safarka, lacagta dugsiga ama waxbarashada (lesgeld, collegegeld), iyo lacag waalid oo tabaruc ah (ouderbijdrage) oo loogu talagalay hawlo dheeraad ah.",
+        "Lacagta waalidka ee hawlaha dheeraadka ah, sida safar dugsi ama maalin isboorti, waa tabaruc. Uma baahnid inaad bixiso mana aha inaad sababta sharaxdo. Ilmahaagu weli wuu ka qayb geli karaa. Kharashyada kale waxaad dugsiga ka codsan kartaa dhimis ama ka dhaafid.",
+        "Dakhli hooseeya ma leedahay? Markaas waxaa jira nidaamyo loogu talagalay kharashka dugsiga, waxbarashada, daryeelka ama xannaanada carruurta. Dowladda hoose waxay caawisaa tusaale ahaan marka carruurtu aysan ka qayb geli karin lacag la'aan darteed. Weydii dowladdaada hoose.",
+        "Ma tahay 18 jir ama ka weyn oo waxaad ku jirtaa vmbo, havo ama vwo waqti buuxa? Markaas waxaad heli kartaa kaalmada ardayda (tegemoetkoming scholieren). Ma ku baranaysaa mbo, hbo ama jaamacad? Markaas waxaad heli kartaa deeqda waxbarashada (studiefinanciering). Labadaba waxaad ka codsataa DUO (Hay'adda Fulinta Waxbarashada), Mijn DUO iyo DigiD-gaaga."
+      ],
+      "remember": "Lacagta waalidku waa tabaruc. Haddii aad dakhli hooseeya leedahay, dowladda hoose way ku caawin kartaa. Studiefinanciering iyo tegemoetkoming scholieren waxaad ka codsataa DUO.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-6-1",
+          "prompt": "Kharashyadee ayaad la kulmi kartaa marka ilmahaagu dugsi tago?",
+          "options": [
+            "Agabka waxbarashada, kharashka safarka iyo lacagta waalidka.",
+            "Midna; dugsigu had iyo jeer gebi ahaanba waa bilaash.",
+            "Mushaharka macallinka oo keliya."
+          ],
+          "explanation": "Waxbarashadu waxay leedahay kharashyo, sida lacagta dugsiga, lacagta waalidka ee tabaruca ah, agabka waxbarashada iyo safarka."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-2",
+          "prompt": "Monique ma bixin karto lacagta tabaruca ah ee safarka dugsiga. Wiilkeedu ma tagi karaa?",
+          "options": [
+            "Maya, carruurta lacag bixisa oo keliya ayaa tagta.",
+            "Haa, carruurta waalidiintoodu aysan bixin had iyo jeer way ka qayb geli karaan.",
+            "Oo keliya haddii ay warqad ku qorto sababta."
+          ],
+          "explanation": "Lacagta waalidka ee tabaruca ahi qasab ma aha. Carruurta waalidiintoodu aysan bixin had iyo jeer way ka qayb geli karaan."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-3",
+          "prompt": "Monique dakhli hooseeya ayay leedahay oo si dhib leh ayay u bixisaa isboortiga iyo agabka dugsiga carruurteeda. Xaggee caawimaad ka codsan kartaa?",
+          "options": [
+            "Dowladda hoose.",
+            "IND.",
+            "Booliska."
+          ],
+          "explanation": "Dowladaha hoose way caawin karaan marka carruurtu aysan la jaan qaadi karin asaagood sababtoo ah waalidiintoodu lacag la'aan yihiin."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-4",
+          "prompt": "Gabadha Monique waxay tagaysaa mbo. Xaggee ka codsataa deeqda waxbarashada?",
+          "options": [
+            "Dugsiga.",
+            "Dowladda hoose.",
+            "DUO."
+          ],
+          "explanation": "Ma ka diiwaangashan tahay mbo, hbo ama jaamacad? Markaas deeqda waxbarashada waxaad ka codsan kartaa DUO."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-5",
+          "prompt": "Arday 18 jir ah ayaa ku jira havo waqti buuxa. Nidaamkee DUO ah ayuu codsan karaa?",
+          "options": [
+            "Kinderopvangtoeslag.",
+            "Kaalmada ardayda (tegemoetkoming scholieren).",
+            "Gunnada shaqo la'aanta."
+          ],
+          "explanation": "Ma tahay 18 jir ama ka weyn oo waxaad ku jirtaa vmbo, havo ama vwo waqti buuxa? Markaas waxaad heli kartaa kaalmada ardayda. Waxaad ka codsataa Mijn DUO."
+        }
+      ]
+    }
+  ]
+}

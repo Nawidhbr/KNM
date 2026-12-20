@@ -1,0 +1,392 @@
+{
+  "theme": "omgangsvormen",
+  "title": "Habka la isula dhaqmo, qiyamka iyo caadooyinka",
+  "lead": "Ballan qabsasho, siyaabaha wada noolaanshaha, ciidaha iyo munaasabadaha qoyska.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Sidee dadku isula dhaqmaan?",
+      "situation": "Fatima hadda ayay bilowday shaqo xafiis. Shaqaale kale ayaa ku yiri: 'Qorshahaagu wanaagsan uma muuqdo.' Fatima way naxday.",
+      "body": [
+        "Nederland dad badan ayaa si toos ah u sheega waxa ay u malaynayaan. Xataa marka ay wax jeclaan waayaan. Taasi inta badan looma jeedo edeb-darro. Inta badan sababta ayay sidoo kale sharxaan.",
+        "Habka la isula dhaqmo (omgangsvormen) waa sida dadku isula dhaqmaan. Meel kasta isku mid ma aha. Way ku kala duwan yihiin koox, gobol iyo jiil. Shaqada mararka qaarkood way ka duwan tahay naadiga isboortiga ama qoyska.",
+        "Ma ogtahay waxa caadiga ah? Markaas eeg sida dadka kale u sameeyaan, ama weydii. Dadka badankiis way jecel yihiin inaad weydiiso."
+      ],
+      "remember": "Erayada tooska ah inta badan Nederland waxaa loola jeedaa daacadnimo. Ma ogid waxa lagaa filayo? Hareerahaaga eeg ama weydii.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-1-1",
+          "prompt": "Shaqaale kale ayaa yiri: 'Fikraddan wanaagsan uma muuqato.' Maxaa inta badan Nederland dhaca?",
+          "options": [
+            "Wuxuu rabaa inuu kula dagaallamo.",
+            "Si daacad ah ayuu u sheegayaa waxa uu u malaynayo.",
+            "Wuxuu rabaa in lagu eryo."
+          ],
+          "explanation": "Dad badan oo Nederland jooga si toos ah ayay u sheegaan waxa ay u malaynayaan. Taasi inta badan waxaa loola jeedaa daacadnimo, ma aha edeb-darro."
+        },
+        {
+          "id": "omgangsvormen-1-2",
+          "prompt": "Habka la isula dhaqmo ma isku mid baa meel kasta oo Nederland ah?",
+          "options": [
+            "Haa, qof kastaa isku si ayuu u sameeyaa.",
+            "Maya, ragga iyo dumarka oo keliya ayaa si kala duwan u sameeya.",
+            "Maya, way ku kala duwan yihiin koox, gobol iyo jiil."
+          ],
+          "explanation": "Habka la isula dhaqmo wuxuu ku kala duwanaan karaa koox bulsho, gobol, jiil iyo heer."
+        },
+        {
+          "id": "omgangsvormen-1-3",
+          "prompt": "Xaflad ayaad joogtaa oo ma ogid waxa caadiga ah. Maxaa ugu fiican inaad samayso?",
+          "options": [
+            "Eeg sida dadka kale u sameeyaan, ama weydii.",
+            "Isla markiiba bax.",
+            "Samee waxa aad dalkaagii hore ku samayn jirtay."
+          ],
+          "explanation": "Daawashada iyo weydiintu waa habka ugu fiican ee aad ku barato waxa caadiga ah. Dadka Nederland way jecel yihiin inaad weydiiso."
+        },
+        {
+          "id": "omgangsvormen-1-4",
+          "prompt": "Maxay dad badan oo Nederlandis ahi si toos ah ugu sheegaan inay wax jeclayn?",
+          "options": [
+            "Sababtoo ah daacadnimadu waxay muhiim u tahay dad badan.",
+            "Sababtoo ah waa xeer dowladeed.",
+            "Sababtoo ah waqti ay ku hadlaan ma haystaan."
+          ],
+          "explanation": "Dad badan oo Nederlandis ah waxay qiimeeyaan daacadnimada. Sidaas darteed si toos ah ayay u sheegaan waxa ay u malaynayaan, inta badan sababta la socoto."
+        },
+        {
+          "id": "omgangsvormen-1-5",
+          "prompt": "Markii ugu horreysay ayaad tagaysaa naadi isboorti. Sidee ugu fiican u baranaysaa habka la isula dhaqmo ee halkaas?",
+          "options": [
+            "Adigoo akhriya buug ku saabsan dalkaaga.",
+            "Adigoo weydiiya dadka naadiga oo daawanaya sida ay u sameeyaan.",
+            "Adigoo wacaya dowladda hoose."
+          ],
+          "explanation": "Koox kastaa waxay leedahay hab u gaar ah oo la isula dhaqmo. Waxaad sida ugu fiican uga baranaysaa dadka kooxdaas ku jira."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ballan qabsasho iyo waqtiga oo la ilaaliyo",
+      "situation": "Yuusuf berri saacadda 10:00 ballan ayuu la leeyahay dowladda hoose. Caawa ayuu jirranayaa.",
+      "body": [
+        "Nederland inta badan ballan ayaad horay u qabsataa. Taas waxaad la samaysaa dhakhtarka qoyska, dowladda hoose iyo hay'adaha kale. Shaqada sidoo kale inta badan kulan ayaa horay loo qorsheeyaa. Dad badan waxay isticmaalaan buug ballamaad (agenda).",
+        "Inta badan ballan waxaad ku qabsataa online, bog internet ama app. Waad sidoo kale wici kartaa. Shaqaalaha kale waqti ayaad wada go'aamisaan.",
+        "Dad badan waxay muhiim u arkaan inaad waqtigeeda timaado. Ma iman kartid? Markaas sida ugu dhakhsaha badan u jooji ballanta. Dad badan waxay taas u arkaan edeb iyo arrin muhiim ah."
+      ],
+      "remember": "Marka hore ballan qabso, waqtigeeda imow, oo waqti hore jooji haddii aadan iman karin.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-2-1",
+          "prompt": "Yuusuf berri ballan ayuu la leeyahay dowladda hoose, laakiin wuu jiran yahay. Maxuu sameeyaa?",
+          "options": [
+            "Maalin kadib ayuu tagaa, ballan la'aan.",
+            "Guriga ayuu joogaa oo waxba ma sheego.",
+            "Sida ugu dhakhsaha badan ayuu u joojiyaa ballanta."
+          ],
+          "explanation": "Haddii aadan iman karin, waqti hore jooji ballanta. Dad badan oo Nederland jooga waxay taas u arkaan muhiim."
+        },
+        {
+          "id": "omgangsvormen-2-2",
+          "prompt": "Waxaad rabtaa inaad dhakhtarka qoyska kala hadasho cabasho. Degdeg ma aha. Maxaad samaynaysaa?",
+          "options": [
+            "Marka hore ballan ayaad qabsanaysaa.",
+            "Waxaad tagaysaa markii kugu habboon.",
+            "Waxaad sugaysaa ilaa dhakhtarku ku soo waco."
+          ],
+          "explanation": "Dhakhtarka qoyska iyo hay'adaha ballan ayaad horay ula qabsataa, tusaale ahaan online ama taleefan."
+        },
+        {
+          "id": "omgangsvormen-2-3",
+          "prompt": "Wareysi shaqo ayaad leedahay saacadda 14:00. Goormaad timaadaa?",
+          "options": [
+            "Qiyaastii 14:30, muhiim ma aha.",
+            "14:00 ama dhowr daqiiqo ka hor.",
+            "Markaad dhammayso wax iibsigaaga."
+          ],
+          "explanation": "Dad badan oo Nederlandis ah waxay muhiim u arkaan inaad waqtigeeda timaado, gaar ahaan wareysi shaqo."
+        },
+        {
+          "id": "omgangsvormen-2-4",
+          "prompt": "Maxaad waqti hore u joojisaa ballan haddii aadan tagi karin?",
+          "options": [
+            "Sababtoo ah dad badan ayaa taas u arka muhiim iyo edeb.",
+            "Sababtoo ah booliska ayaa hubiya.",
+            "Uma baahnid, qofna dan kama laha."
+          ],
+          "explanation": "Dad badan oo Nederland jooga waxay qiimeeyaan in waqtiga la ilaaliyo iyo in ballamaha waqti hore la joojiyo."
+        },
+        {
+          "id": "omgangsvormen-2-5",
+          "prompt": "Waxaad rabtaa inaad shaqaale kale kala hadasho shaqadaada. Maxaa caadi ah?",
+          "options": [
+            "Waxaad gelaysaa kulankiisa.",
+            "Waxaad sugaysaa ilaa uu kuu yimaado.",
+            "Waqti ayaad horay u wada go'aamisaan."
+          ],
+          "explanation": "Shaqada sidoo kale waa caadi in ballan horay loo qabsado."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Wada noolaansho, guur iyo iskaashi diiwaangashan",
+      "situation": "Sanne iyo Mark shan sano ayay wada noolaayeen. Isma guursan oo laba carruur ah ayay leeyihiin. Deriskooda Peter iyo Cali waa is-qabaan.",
+      "body": [
+        "Nederland dadku siyaabo kala duwan ayay u wada noolaadaan. Lammaanayaal badan ayaa wada nool iyagoon is-guursan. Taasi waa caadi.",
+        "Laba qof waxay is-guursan karaan ama gali karaan iskaashi diiwaangashan (geregistreerd partnerschap). Labaduba sharci ayaa nidaamiya oo aad ayay isugu eg yihiin. Markaas si toos ah ayaad xuquuq iyo waajibaad isu leedihiin, sida waajibka inaad is-daryeeshaan.",
+        "Dhowr farqi ayaa jira. Guurka lammaanuhu waxay dhahaan 'haa' (het ja-woord). Dadka is-qaba ee doonaya inay furtaan had iyo jeer waa inay maxkamad tagaan.",
+        "Laba nin ama laba naag sidoo kale way is-guursan karaan ama gali karaan iskaashi diiwaangashan. Taasna sharci ayaa nidaamiya.",
+        "Haddii laba qof ay wada noolyihiin guur ama iskaashi la'aan, si toos ah xuquuq iyo waajibaad isuma laha. Heshiisyo waxay ku qori karaan qandaraas wada noolaansho (samenlevingscontract)."
+      ],
+      "remember": "Wada noolaanshaha, guurka iyo iskaashiga diiwaangashan dhammaantood waa caadi Nederland, xataa laba nin ama laba naag.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-3-1",
+          "prompt": "Sanne iyo Mark way wada nool yihiin laakiin isma guursan. Maxaa run ah?",
+          "options": [
+            "Taasi waa caadi Nederland.",
+            "Taasi waa mamnuuc Nederland.",
+            "Waa la oggol yahay oo keliya haddii dowladda hoose ogolaato."
+          ],
+          "explanation": "Wada noolaansho guur la'aan ah waa caadi Nederland."
+        },
+        {
+          "id": "omgangsvormen-3-2",
+          "prompt": "Laba naag ma is-guursan karaan Nederland?",
+          "options": [
+            "Maya, nin iyo naag oo keliya ayaa is-guursan kara.",
+            "Haa, sharci ayaa nidaamiya.",
+            "Oo keliya haddii ay Amsterdam ku nool yihiin."
+          ],
+          "explanation": "Nederland lammaanayaal isku jinsi ah sidoo kale way is-guursan karaan ama gali karaan iskaashi diiwaangashan."
+        },
+        {
+          "id": "omgangsvormen-3-3",
+          "prompt": "Maxaa aad ugu eg guurka?",
+          "options": [
+            "Qandaraas kiro.",
+            "Qandaraas shaqo.",
+            "Iskaashi diiwaangashan."
+          ],
+          "explanation": "Guurka iyo iskaashiga diiwaangashan aad ayay isugu eg yihiin. Dhowr farqi oo keliya ayaa jira."
+        },
+        {
+          "id": "omgangsvormen-3-4",
+          "prompt": "Waa maxay farqiga u dhexeeya guurka iyo iskaashiga diiwaangashan?",
+          "options": [
+            "Guurka waxaad is-tiraahdaan 'haa'.",
+            "Iskaashiga carruur lama yeelan karo.",
+            "Iskaashiga sharci ma nidaamiyo."
+          ],
+          "explanation": "Guurka lammaanuhu waxay dhahaan 'haa'; iskaashiga diiwaangashan looma baahna."
+        },
+        {
+          "id": "omgangsvormen-3-5",
+          "prompt": "Axmed iyo Lina way wada nool yihiin iyagoon is-guursan. Sidee u qori karaan heshiisyada lacagtooda iyo hantidooda?",
+          "options": [
+            "Heshiis shaqo oo wadareed (cao).",
+            "Qandaraas wada noolaansho (samenlevingscontract).",
+            "Dhakhtarka qoyska."
+          ],
+          "explanation": "Dadka wada nool guur ama iskaashi la'aan waxay heshiisyo ku qori karaan qandaraas wada noolaansho."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Ciidaha iyo maalmaha xusuusta",
+      "situation": "Waa 4 May, saacadda siddeedda fiidnimo. Rania ayaa wadada ku socota. Si lama filaan ah dad badan ayaa istaaga oo wax walba way aamusaan.",
+      "body": [
+        "Nederland waxay leedahay ciido rasmi ah: Maalinta Sannadka Cusub (1 Janaayo), Jimcaha Wanaagsan (Goede Vrijdag), Easter (Pasen), Maalinta Boqorka (Koningsdag), Maalinta Xorriyadda (5 May), Maalinta Kor-u-bixidda (Hemelvaartsdag), Pinksteren iyo Kirismaska (25 iyo 26 Diseembar). 31 Diseembar dad badan ayaa dabaaldega Sannadka Cusub (Oud en Nieuw).",
+        "Ciid rasmi ah had iyo jeer ma aha maalin fasax ah. In aad fasax tahay waxay ku qoran tahay heshiiska shaqo ee wadareedka (cao) ama qandaraaskaaga shaqo.",
+        "Maalinta Boqorka, 27 Abriil, Nederland waxay u dabaaldegtaa dhalashada boqorka. Haddii 27 Abriil ku beegmo Axad, Maalinta Boqorku maalin ka hor ayay noqotaa.",
+        "4 May waxaan xusnaa dhibbanayaashii Dagaalkii Labaad ee Adduunka iyo dagaallo iyo howlgallo nabadeed oo dambe. Saacadda 20:00 meel kasta laba daqiiqo aamusnaan ah ayaa la sameeyaa. 5 May, Maalinta Xorriyadda (Bevrijdingsdag), waxaan u dabaaldegnaa in Nederland la xoreeyay 1945.",
+        "Dabaaldegyo kale ayaa muhiim u ah kooxo qaarkood. Sinterklaas, 5 Diseembar, carruurtu hadiyado ayay helaan. Waxaa kale oo jira Carnaval, Ciidul Fidri (Suikerfeest) iyo Keti Koti. Keti Koti, 1 Luulyo, dadku waxay xusaan oo u dabaaldegaan baabi'inta addoonsiga Suriname iyo Antillesta Nederland 1863."
+      ],
+      "remember": "4 May saacadda 20:00 laba daqiiqo ayaad aamusaysaa. 5 May waxaan u dabaaldegnaa xorriyadda.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-4-1",
+          "prompt": "Waa 4 May, 20:00. Maxaa ka dhaca Nederland oo dhan?",
+          "options": [
+            "Rashaash dab (vuurwerk) ayaa la ridaa.",
+            "Dukaamada ayaa u furma dabaaldeg.",
+            "Laba daqiiqo aamusnaan ah ayaa la sameeyaa."
+          ],
+          "explanation": "4 May saacadda 20:00 meel kasta laba daqiiqo aamusnaan ah ayaa la sameeyaa si loo xuso dhibbanayaasha dagaalka."
+        },
+        {
+          "id": "omgangsvormen-4-2",
+          "prompt": "Maxay Nederland u dabaaldegtaa 5 May?",
+          "options": [
+            "Xoraynta 1945.",
+            "Dhalashada boqorka.",
+            "Bilowga xagaaga."
+          ],
+          "explanation": "5 May, Maalinta Xorriyadda, waxaan u dabaaldegnaa in Nederland la xoreeyay 1945."
+        },
+        {
+          "id": "omgangsvormen-4-3",
+          "prompt": "Maxaan u dabaaldegnaa Maalinta Boqorka?",
+          "options": [
+            "Dhammaadka dagaalka.",
+            "Dhalashada boqorka.",
+            "Sannadka cusub."
+          ],
+          "explanation": "Maalinta Boqorku waa ciidda qaranka ee lagu dabaaldego dhalashada boqorka, 27 Abriil."
+        },
+        {
+          "id": "omgangsvormen-4-4",
+          "prompt": "Maxay dadku xusaan oo u dabaaldegaan Keti Koti, 1 Luulyo?",
+          "options": [
+            "Baabi'inta addoonsiga.",
+            "Xoraynta 1945.",
+            "Dhalashada boqorka."
+          ],
+          "explanation": "Keti Koti dadku waxay xusaan baabi'inta addoonsiga Suriname iyo Antillesta Nederland 1863."
+        },
+        {
+          "id": "omgangsvormen-4-5",
+          "prompt": "Ciid rasmi ah ma had iyo jeer maalin fasax baa u ah shaqaalaha?",
+          "options": [
+            "Haa, taasi sharciga ayay ku qoran tahay.",
+            "Haa, laakiin dadka dowladda u shaqeeya oo keliya.",
+            "Maya, taasi waxay ku qoran tahay cao-gaaga ama qandaraaskaaga."
+          ],
+          "explanation": "Sharci ma jiro oo dhahaya ciidda rasmiga ahi waa maalin fasax. Cao-ga ama qandaraaska shaqada ayaa go'aamiya."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Ururada iyo shaqada tabarucaadka",
+      "situation": "Kofi hadda ayuu u guuray magaalo cusub. Weli dad badan ma yaqaan oo wuxuu jeclaan lahaa inuu dad la kulmo.",
+      "body": [
+        "Nederland ururro iyo hay'ado badan ayaa ka shaqeeya. Ka fikir naadiyada isboortiga, ururrada muusikada, xarumaha bulshada iyo hay'adaha dadka caawiya.",
+        "Shaqada tabarucaadka (vrijwilligerswerk) waa shaqo aad samayso lacag la'aan oo aan qasab ahayn. Waxaad u samaysaa dad kale ama bulshada. Tusaale ahaan qof cidlo ah, naadi isboorti ama hoyga xayawaanka.",
+        "Ku biiritaanka urur ama tabarucaad waxay kaa caawisaa inaad dad la kulanto. Sidaas ayaad ku dhisataa shabakad bulsho.",
+        "Shaqo tabarucaad waxaad ka heli kartaa dowladda hoose, xarun tabarucaad ama hay'adda aad rabto inaad caawiso."
+      ],
+      "remember": "Ku biir urur ama samee shaqo tabarucaad: sidaas ayaad dad ku la kulantaa.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-5-1",
+          "prompt": "Kofi wuxuu rabaa inuu dad kula kulmo magaaladiisa cusub. Maxaa caawin kara?",
+          "options": [
+            "Ku biiritaanka urur ama shaqo tabarucaad.",
+            "Sugidda ilaa dowladda hoose ay casuumto.",
+            "Online kula sheekaysiga saaxiibbadiisii hore oo keliya."
+          ],
+          "explanation": "Tabarucaadka iyo ka qaybgalka ururrada waxay caawiyaan in la dhisto shabakad bulsho."
+        },
+        {
+          "id": "omgangsvormen-5-2",
+          "prompt": "Waa maxay shaqada tabarucaadka?",
+          "options": [
+            "Shaqo xafiis shaqo ku meel gaar ah laga helo.",
+            "Shaqo aad lacag la'aan iyo doonistaada u qabato dad kale.",
+            "Shaqo garsoore kugu amro."
+          ],
+          "explanation": "Shaqada tabarucaadka waxaad u qabataa lacag la'aan iyo doonistaada, dad kale ama bulshada."
+        },
+        {
+          "id": "omgangsvormen-5-3",
+          "prompt": "Xaggee shaqo tabarucaad ka heli kartaa?",
+          "options": [
+            "Xafiiska Canshuuraha.",
+            "Booliska oo keliya.",
+            "Dowladda hoose ama xarun tabarucaad."
+          ],
+          "explanation": "Weydii dowladda hoose, xarun tabarucaad ama hay'adda aad rabto inaad caawiso."
+        },
+        {
+          "id": "omgangsvormen-5-4",
+          "prompt": "Kuwan kee baa urur (vereniging) ah?",
+          "options": [
+            "Naadi kubbadda cagta.",
+            "UWV.",
+            "Dowladda hoose."
+          ],
+          "explanation": "Naadi isboorti, sida naadi kubbadda cagta, waa urur. UWV iyo dowladda hoose waa hay'ado dowladeed."
+        },
+        {
+          "id": "omgangsvormen-5-5",
+          "prompt": "Maxay inta badan kuu keentaa ka qaybgalka urur?",
+          "options": [
+            "Kaalmo dhaqaale oo ka sarreysa.",
+            "Sharci deganaansho.",
+            "Xiriirro cusub iyo shabakad bulsho."
+          ],
+          "explanation": "Ururrada iyo tabarucaadka ayaad dad ku la kulantaa oo shabakad ku dhisataa."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Dhalashooyin, dhalmo, aroosyo iyo geeri",
+      "situation": "Gabadha deriska Maria ayaa toban jir noqonaysa. Maria waxaa lagu casuumay xafladda dhalashada.",
+      "body": [
+        "Dhalasho (verjaardag) waxaad hambalyeysaa qofka dhalashadiisa la dabaaldegayo. Nederland inta badan waxaad sidoo kale hambalyeysaa qoyska iyo martida kale: 'Hambalyo gabadhaada!'",
+        "Ilmo dhashay kadib inta badan kaar ayaad heshaa. Markaas waad booqan kartaa si aad ilmaha u aragto (kraambezoek). Waxaa fiican inaad marka hore wacdo. Booqashadaas inta badan waxaa lagu siiyaa buskud leh xabbad-yaryar anise ah (beschuit met muisjes): buluug wiil, casaan-khafiif gabar.",
+        "Qof imtixaan ma ku gudbay? Markaas waad hambalyeysaa.",
+        "Guurka si rasmi ah ayaa loogu xiraa dowladda hoose. Dadka qaarkood waxay sidoo kale sameeyaan xaflad diimeed.",
+        "Marka qof dhinto, qoysku inta badan ogeysiis ayay wargeyska ku qoraan ama kaar tacsi ayay diraan. Aaska kadib inta badan qaxwo iyo keeg ayaa la bixiyaa. Markaas waad u tacsiyeyn kartaa qoyska (condoleren)."
+      ],
+      "remember": "Dhalasho, sidoo kale hambalyee qoyska, oo marka hore wac ka hor inta aadan booqan ilmo cusub.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-6-1",
+          "prompt": "Waxaad joogtaa dhalashada deriskaaga. Ninkeeda ayaa agteeda jooga. Maxaad inta badan ku dhahdaa?",
+          "options": [
+            "'Tacsi.'",
+            "'Hambalyo xaaskaaga!'",
+            "'Ciid wanaagsan.'"
+          ],
+          "explanation": "Nederland ma hambalyeysid oo keliya qofka dhalashadiisa la dabaaldegayo, laakiin sidoo kale qoyska."
+        },
+        {
+          "id": "omgangsvormen-6-2",
+          "prompt": "Shaqaale kale ayaa ilmo dhalay. Waxaad rabtaa inaad ilmaha aragto. Maxaa edeb ah?",
+          "options": [
+            "Marka hore wac si aad u weydiiso inay ku habboon tahay.",
+            "Bartamaha habeenka u tag.",
+            "Toddobaad dhan maalin kasta u tag adigoon waxba dhihin."
+          ],
+          "explanation": "Waa edeb inaad wacdo ka hor inta aadan booqan ilmo cusub."
+        },
+        {
+          "id": "omgangsvormen-6-3",
+          "prompt": "Maxaa inta badan lagu siiyaa marka aad booqato ilmo cusub?",
+          "options": [
+            "Oliebollen (doolsho kubbad ah).",
+            "Pepernoten (buskud udgoon).",
+            "Buskud leh xabbad-yaryar anise ah (beschuit met muisjes)."
+          ],
+          "explanation": "Booqashada ilmo cusub inta badan waxaa lagu siiyaa beschuit met muisjes: buluug wiil, casaan-khafiif gabar."
+        },
+        {
+          "id": "omgangsvormen-6-4",
+          "prompt": "Xaggee guurka si rasmi ah loogu xiraa Nederland?",
+          "options": [
+            "Dowladda hoose.",
+            "Booliska.",
+            "Dhakhtarka qoyska."
+          ],
+          "explanation": "Guurka si rasmi ah ayaa loogu xiraa dowladda hoose. Xaflad diimeed sidoo kale waa la qaban karaa."
+        },
+        {
+          "id": "omgangsvormen-6-5",
+          "prompt": "Aabbaha shaqaale kale ayaa dhintay. Maxaa caadi ah?",
+          "options": [
+            "Waad hambalyeysaa shaqaalaha.",
+            "Waad u tacsiyeysaa shaqaalaha, tusaale ahaan kaar.",
+            "Waxba kama dhahdid."
+          ],
+          "explanation": "Marka qof dhinto waad u tacsiyeysaa qoyska, tusaale ahaan kaar ama aaska kadib."
+        }
+      ]
+    }
+  ]
+}

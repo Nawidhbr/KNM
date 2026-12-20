@@ -2,7 +2,7 @@
 /**
  * The QR code and A4 poster of a location with a licence (api/_licences.js).
  *
- *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr,ti,kmr,ckb,fa]
+ *   ACCESS_SECRET=… npm run licence -- <id> [--site https://www.nederlands.app] [--langs nl,en,fa-af,ar,tr,ti,kmr,ckb,fa,so]
  *
  * ACCESS_SECRET must be the one in Vercel (Production), or the code will not be accepted. Writes to
  * out/licences/<id>/: link.txt (the address the QR code opens), qr.svg and qr.png (for a slide or a flyer),
@@ -26,7 +26,7 @@ const opt = (name, fallback) => {
 const id = args.find((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 const site = opt("site", process.env.SITE_URL || "https://www.nederlands.app").replace(/\/+$/, "");
 // The poster's languages: Dutch first and largest, then the others in columns (two rows when there are more than four).
-const langs = opt("langs", "nl,en,fa-af,ar,tr,ti,kmr,ckb,fa").split(",").map((s) => s.trim()).filter(Boolean);
+const langs = opt("langs", "nl,en,fa-af,ar,tr,ti,kmr,ckb,fa,so").split(",").map((s) => s.trim()).filter(Boolean);
 
 const fail = (msg) => {
   console.error(msg);

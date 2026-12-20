@@ -1,0 +1,289 @@
+{
+  "unit": "bank-en-telefoon",
+  "title": "Bangiga iyo taleefanka",
+  "lead": "Furidda xisaab bangi, xiridda kaarkaaga, aqoonsiga fariimaha been-abuurka ah iyo doorashada qorshe taleefan.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Furidda xisaab bangi",
+      "goal": "Waxaad furi kartaa xisaab bangi oo weydiin kartaa waxa aad u baahan tahay.",
+      "speakers": [
+        "Shaqaalaha bangiga",
+        "Axmad"
+      ],
+      "words": [
+        "bangiga",
+        "xisaabta bangiga",
+        "kaarka bangiga",
+        "lambarka PIN",
+        "caddaynta aqoonsiga",
+        "lambarka adeegga muwaadinka (BSN)",
+        "sir",
+        "bishii"
+      ],
+      "dialogue": [
+        "Galab wanaagsan. Waxaan jeclaan lahaa inaan furo xisaab bangi.",
+        "Galab wanaagsan. Waa suurtagal. Caddayn aqoonsi ma wadataa?",
+        "Haa, waa kan dukumentigayga deganaanshaha.",
+        "Mahadsanid. Waa maxay lambarkaaga adeegga muwaadinka?",
+        "Wuxuu ku qoran yahay warqaddan dowladda hoose.",
+        "Fiican. Kaarkaaga bangiga dhowr maalmood kadib ayaad guriga ku helaysaa. Lambarka PIN-ku warqad gaar ah ayuu ku imanayaa.",
+        "Ma waa inaan wax bixiyo?",
+        "Xisaabta bishii lacag yar ayaad ku bixinaysaa.",
+        "Oo maxaan ku sameeyaa lambarka PIN-ka?",
+        "Si fiican u xusuuso. Lambarkaaga PIN waa sir: qofna ha u sheegin."
+      ],
+      "phrases": [
+        "Waxaan rabaa inaan furo xisaab bangi.",
+        "Maxaan keenaa?",
+        "Bishii imisa ayay ku kacaysaa?",
+        "Si tartiib ah ma ugu celin kartaa?"
+      ],
+      "tip": "Mushahar, kaalmo dhaqaale ama toeslagen waxaad u baahan tahay xisaab bangi oo Nederland ah. Keen caddayn aqoonsi oo ansax ah, sida dukumentigaaga deganaanshaha, iyo lambarkaaga adeegga muwaadinka (BSN). Qof kasta oo si sharci ah Nederland ugu nool wuxuu xaq u leeyahay xisaab lacag-bixin oo fudud: basisbetaalrekening. Lambarkaaga PIN waa sir: ha ku qorin kaarka oo weligaa qofna ha siin.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-1-1",
+          "prompt": "Maxaad wadataa marka aad furayso xisaab bangi?",
+          "options": [
+            "Caddayn aqoonsi oo ansax ah.",
+            "Shahaadadaada.",
+            "Sawir gurigaaga."
+          ],
+          "explanation": "Bangigu wuxuu rabaa inuu arko cidda aad tahay. BSN-gaagana keen."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-2",
+          "prompt": "Shaqaaluhu wuxuu weydiiyay: 'Waa maxay lambarkaaga adeegga muwaadinka?' Maxaad tiraahdaa?",
+          "options": [
+            "Dat staat op deze brief. (Warqaddan ayuu ku qoran yahay.)",
+            "Ik woon in Utrecht. (Waxaan ku noolahay Utrecht.)",
+            "Mijn pincode is 1234. (Lambarkayga PIN waa 1234.)"
+          ],
+          "explanation": "BSN-gaagu wuxuu ku qoran yahay tusaale ahaan dukumentigaaga deganaanshaha ama warqad dowladda hoose. Weligaa ha sheegin PIN-kaaga."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-3",
+          "prompt": "Yaa ogaan kara lambarkaaga PIN?",
+          "options": [
+            "Adiga oo keliya.",
+            "Shaqaalaha bangiga.",
+            "Deriskaaga."
+          ],
+          "explanation": "Lambarkaaga PIN waa sir. Bangiguna weligiis ma weydiiyo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Kaarkaagii bangiga waa lumay",
+      "goal": "Waxaad wici kartaa bangigaaga oo sheegi kartaa in kaarkaagu lumay.",
+      "speakers": [
+        "Shaqaalaha bangiga",
+        "Samira"
+      ],
+      "words": [
+        "lumay (kwijt)",
+        "xirid (blokkeren)",
+        "la xaday",
+        "meel ka dhacay (verloren)",
+        "taariikhda dhalashada",
+        "kaarka cusub",
+        "isla markiiba",
+        "lacag-bixinta"
+      ],
+      "dialogue": [
+        "Subax wanaagsan, waxaad la hadlaysaa bangiga. Sideen kuu caawin karaa?",
+        "Subax wanaagsan. Kaarkaygii bangiga waa lumay.",
+        "Waa laga xumaaday. Markaas kaarkaaga isla markiiba waan xiraynaa. Magacaa iyo taariikhda dhalashadaada?",
+        "Samira Haddad. Waxaan dhashay 10 May 1990.",
+        "Mahadsanid. Kaarkaagu hadda waa xiran yahay. Qofna mar dambe kuma bixin karo.",
+        "Kaar cusub ma helayaa?",
+        "Haa, dhowr maalmood kadib boosto ayuu ku imanayaa. Kaarkaaga ma la xaday?",
+        "Maya, waxaan u malaynayaa inaan meel ka dhigay.",
+        "App-ka ka eeg inay jiraan lacag-bixinno aadan aqoon.",
+        "Waan samaynayaa. Mahadsanid."
+      ],
+      "phrases": [
+        "Kaarkaygii bangiga waa lumay.",
+        "Ma xiri kartaa kaarkayga?",
+        "Kaarkayga waa la xaday.",
+        "Goorma ayaan helayaa kaar cusub?"
+      ],
+      "tip": "Kaarkaagii bangiga ma lumay mise waa la xaday? Isla markiiba xir: app-ka bangigaaga ama adigoo wacaya bangigaaga. Lambarka taleefanku wuxuu ku qoran yahay bogga bangigaaga. Haddii kaarkaaga la xaday, sidoo kale u sheeg booliska. Kaddib eeg lacag-bixinno aadan adigu samayn, oo u sheeg bangigaaga.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-2-1",
+          "prompt": "Kaarkaagii bangiga waa lumay. Maxaad marka hore samaynaysaa?",
+          "options": [
+            "Isla markiiba ayaan xiraa kaarkayga.",
+            "Toddobaad ayaan sugayaa.",
+            "Boorso cusub ayaan iibsanayaa."
+          ],
+          "explanation": "Isla markiiba xir kaarkaaga. Markaas qof kale kuma bixin karo."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-2",
+          "prompt": "Bangiga ayaad wacaysaa. Maxaad tiraahdaa?",
+          "options": [
+            "Mijn bankpas is kwijt. (Kaarkaygii bangiga waa lumay.)",
+            "Mijn bankpas is mooi. (Kaarkayga bangigu waa qurux badan yahay.)",
+            "Ik wil een pas kopen. (Waxaan rabaa inaan kaar iibsado.)"
+          ],
+          "explanation": "'Kwijt' macnaheedu waa inaadan mar dambe haysan wax oo aadan heli karin."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-3",
+          "prompt": "Kaarkaaga waa la xaday. Xaggee sidoo kale u sheegaysaa?",
+          "options": [
+            "Booliska.",
+            "Dhakhtarka qoyska.",
+            "Suuqa weyn."
+          ],
+          "explanation": "Xatooyada waxaad u sheegtaa booliska. Kaarkaaga bangiga ayaa kuu xira."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Fariin la yaab leh",
+      "goal": "Waxaad aqoonsanaysaa fariin been-abuur ah oo ka timid 'bangiga' ama 'ilmahaaga' oo waad ogtahay waxa aad samaynayso.",
+      "speakers": [
+        "Ellen, deriska",
+        "Yonas"
+      ],
+      "words": [
+        "fariinta",
+        "SMS-ka",
+        "link-ga",
+        "riixid (klikken)",
+        "been-abuur (nep)",
+        "khiyaanaysane (oplichter)",
+        "koodka gelitaanka",
+        "tirtirid"
+      ],
+      "dialogue": [
+        "Ellen, ma ku weydiin karaa wax? SMS ayaan ka helay bangigayga.",
+        "Maxaa ku qoran?",
+        "Kaarkaygu wuu dhacay. Waa inaan riixo link oo bixiyo koodkayga gelitaanka.",
+        "Ha samayn! Taasi malaha waa been-abuur. Bangi weligiis ma weydiiyo koodhadhkaaga.",
+        "Laakiin waxaa ku qoran inay maanta tahay.",
+        "Khiyaanaysanayaashu waxay rabaan inaad degdegto. Adigu wac bangigaaga, lambarka bogga ku qoran.",
+        "Link-gana?",
+        "Ha riixin. Tirtir fariinta.",
+        "Shalayna fariin ayaa ii timid: 'Haye aabbe, kani waa lambarkayga cusub. Lacag ma ii soo diri kartaa?'",
+        "Taasna ka taxaddar. Ilmahaaga ku wac lambarkii hore oo weydii inay run tahay.",
+        "Waa fiican tahay inaan weydiiyay. Mahadsanid!"
+      ],
+      "phrases": [
+        "Fariintani ma run baa?",
+        "Link-ga ma riixayo.",
+        "Anigu ayaan wacayaa bangigayga.",
+        "Koodhadhkayga qofna ma siinayo."
+      ],
+      "tip": "Khiyaanaysanayaashu waxay diraan fariimo u eg fariin bangigaaga, dowladda ama xubin qoyska ka mid ah. Bangi weligiis ma weydiiyo PIN-kaaga ama koodhadhka gelitaanka mana kaa codsado inaad lacag u wareejiso 'xisaab ammaan ah'. Ha riixin link-yada fariimahaas ku jira. Shaki ma ku jiraa? Adigu wac bangigaaga, lambarka bogga ama kaarkaaga ku qoran. Ma lagu khiyaameeyay? Isla markiiba wac bangigaaga oo u sheeg booliska.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-3-1",
+          "prompt": "SMS ayaad ka heshay 'bangiga': riix link-ga oo bixi koodkaaga gelitaanka. Maxaad samaynaysaa?",
+          "options": [
+            "Ma riixayo, oo anigu ayaan bangiga wacayaa.",
+            "Si dhakhso ah ayaan u riixayaa, sababtoo ah waa inay maanta tahay.",
+            "Koodka ayaan dirayaa."
+          ],
+          "explanation": "Bangi weligiis kuguma weydiiyo koodhadhkaaga SMS, iimayl ama app. Shaki ma ku jiraa, adigu wac bangigaaga."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-2",
+          "prompt": "Goorma ayuu bangigu weydiiyaa PIN-kaaga?",
+          "options": [
+            "Weligiis.",
+            "Had iyo jeer SMS.",
+            "Marka ay degdeg tahay."
+          ],
+          "explanation": "PIN-kaagu adiga oo keliya ayuu kuu yahay. Qofka weydiiya waa khiyaanaysane."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-3",
+          "prompt": "WhatsApp ayaa kuu yimid: 'Haye hooyo, kani waa lambarkayga cusub. Lacag ma ii soo diri kartaa?' Maxaad samaynaysaa?",
+          "options": [
+            "Ilmahayga ayaan ku wacayaa lambarkii hore.",
+            "Isla markiiba lacag ayaan dirayaa.",
+            "PIN-kayga ayaan dirayaa."
+          ],
+          "explanation": "Khiyaanaysanayaashu waxay iska dhigaan qoys. Ilmahaaga ku wac lambarka aad taqaanno oo weydii inay run tahay."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Qorshe taleefan",
+      "goal": "Dukaan waxaad ka weydiin kartaa kaarka SIM ama qorshe oo fahmi kartaa waxa aad bixinayso.",
+      "speakers": [
+        "Iibiyaha",
+        "Fariida"
+      ],
+      "words": [
+        "kaarka SIM",
+        "rukunka, qorshaha",
+        "prepaid (horay loo bixiyo)",
+        "credit-ka wicitaanka",
+        "qandaraaska",
+        "joojin",
+        "ka fikirid",
+        "saxiixid"
+      ],
+      "dialogue": [
+        "Haye, ma ku caawin karaa?",
+        "Haa, waxaan raadinayaa kaarka SIM taleefankayga.",
+        "Prepaid mise rukun ayaad rabtaa?",
+        "Waa maxay farqigu?",
+        "Prepaid credit ayaad horay u bixisaa. Rukun bil kasta ayaad bixisaa.",
+        "Imisa ayuu yahay rukunku?",
+        "Rukunkani waa laba iyo toban euro bishii. Qandaraasku wuxuu socdaa sannad.",
+        "Maxaad iga u baahan tahay?",
+        "Caddaynta aqoonsigaaga iyo xisaabtaada bangiga. Lacagta bil kasta si toos ah ayaa looga jarayaa xisaabtaada.",
+        "Marka hore ma ka fikiri karaa?",
+        "Dabcan. Qaado warqaddan."
+      ],
+      "phrases": [
+        "Waxaan raadinayaa kaarka SIM.",
+        "Bishii imisa ayay ku kacaysaa?",
+        "Qandaraasku intee buu socdaa?",
+        "Marka hore waxaan rabaa inaan ka fikiro."
+      ],
+      "tip": "Prepaid waxaad horay u bixisaa oo waxba kuguma xira. Rukun inta badan waxaad u baahan tahay caddayn aqoonsi iyo xisaab bangi oo Nederland ah. Eeg inta aad bishii bixinayso iyo inta qandaraasku socdo. Muddada qandaraaska koowaad kadib rukun waxaad ku joojin kartaa ogeysiis bil ah. Ha saxiixin wax aadan fahmin: had iyo jeer marka hore waad ka fikiri kartaa.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-4-1",
+          "prompt": "Waa maxay prepaid?",
+          "options": [
+            "Credit ayaad horay u bixisaa.",
+            "Bil kasta ayaad bixisaa, sannad.",
+            "Wicitaanku waa bilaash."
+          ],
+          "explanation": "Prepaid marka hore credit ayaad iibsataa. Marka uu dhammaado, mid kale ayaad iibsataa."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-2",
+          "prompt": "Maxaad dukaanka ka weydiisaa rukunka?",
+          "options": [
+            "Hoe lang duurt het contract? (Qandaraasku intee buu socdaa?)",
+            "Hoe lang duurt de film? (Filimku intee buu socdaa?)",
+            "Hoe laat is het? (Saacaddu waa immisa?)"
+          ],
+          "explanation": "Had iyo jeer weydii inta aad bishii bixinayso iyo inta qandaraasku socdo."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-3",
+          "prompt": "Iibiyuhu wuxuu rabaa inaad isla markiiba saxiixdo, laakiin qandaraaska ma fahmin. Maxaad samaynaysaa?",
+          "options": [
+            "Waxaan dhahayaa marka hore waxaan rabaa inaan ka fikiro.",
+            "Si kastaba waan saxiixayaa.",
+            "PIN-kayga ayaan siinayaa."
+          ],
+          "explanation": "Ha saxiixin wax aadan fahmin. Qandaraaska qaado oo qof caawimaad weydii."
+        }
+      ]
+    }
+  ]
+}

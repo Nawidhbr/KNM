@@ -1,0 +1,648 @@
+{
+ "meta": {
+  "tagline": "Nederlandiga maalin kasta iyo imtixaanka KNM",
+  "homeDescription": "Baro Nederlandiga aad maalin kasta u baahan tahay oo ku celceli imtixaanka KNM ee is-dhexgalka. Bilaash, sharaxaad luqaddaada ah.",
+  "titleSuffix": "Meedoen in Nederland"
+ },
+ "nav": {
+  "main": "Liiska ugu weyn",
+  "home": "Bogga hore",
+  "study": "Waxbarasho",
+  "studyShort": "Baro",
+  "topics": "Kaydka aqoonta",
+  "news": "Waxa isbeddelaya",
+  "newsShort": "War",
+  "about": "Ku saabsan",
+  "practice": "Dib u eegis",
+  "glossary": "Erayo",
+  "themes": "Mawduucyo",
+  "contact": "Xiriir",
+  "privacy": "Sirta",
+  "exam": "Imtixaan tijaabo",
+  "wegwijs": "Wegwijs"
+ },
+ "header": {
+  "search": "Raadi",
+  "settings": "Dejinta",
+  "darkTheme": "Muuqaal madow",
+  "install": "U rakib sidii app",
+  "installIos": "Safari gudihiisa, taabo Wadaag (Share) oo dooro 'Ku dar shaashadda hore' (Add to Home Screen).",
+  "installOther": "Liiska browser-kaaga, dooro 'Rakib app' ama 'Ku dar shaashadda hore'.",
+  "language": "Luqad",
+  "inPreparation": "Waa la diyaarinayaa",
+  "langNote": "Dhammaan sharaxaadyadu waa qabyo ilaa macallin u qalma uu eego. Meesha turjumaad weli ka maqan tahay, waxaad arkaysaa Nederlandiga."
+ },
+ "footer": {
+  "draft": "Boggan waa la dhisayaa. Dhammaan casharrada iyo boggaggu waa qabyo uu weli eegi doono macallin u qalma. Boggu xiriir lama laha DUO ama dowladda.",
+  "privacy": "Sirta",
+  "terms": "Shuruudaha",
+  "accessibility": "Helitaanka"
+ },
+ "search": {
+  "placeholder": "Raadi mawduuc, cashar ama eray",
+  "close": "Xir",
+  "hint": "Qor si aad u raadiso casharrada, kaydka aqoonta iyo erayada.",
+  "none": "Waxba lama helin. Isku day eray kale.",
+  "results": "Natiijooyinka raadinta"
+ },
+ "home": {
+  "kicker": "Nederlandiga maalin kasta iyo imtixaanka KNM",
+  "title": "Jidkaaga ka hel Nederland, laga bilaabo maalinta koowaad",
+  "lead": "Ku celceli wadahadallo gaagaaban oo maalin kasta ah: dhakhtarka qoyska, dugsiga, dowladda hoose iyo dukaanka. Oo tallaabo tallaabo isugu diyaari imtixaanka KNM ee is-dhexgalka. Nederlandis fudud, sharaxaad luqaddaada ah.",
+  "start": "Nederlandiga maalin kasta",
+  "knmStart": "Isu diyaari imtixaanka KNM",
+  "continueTo": "Ku sii wad: {name}",
+  "searchLabel": "Raadi casharrada iyo kaydka aqoonta",
+  "themesTitle": "Isu diyaarinta imtixaanka KNM",
+  "themesLead": "Imtixaanka KNM waa qayb muhiim ah oo ka mid ah is-dhexgalka, sidaas darteed si qoto dheer ayaan u eegnaa: siddeed mawduuc oo leh casharro gaagaaban iyo imtixaanno yaryar. Ka bilow meesha aad rabto; mawduuc kasta casharradiisu midba mar ayay furmaan.",
+  "topicsTitle": "Kaydka aqoonta",
+  "topicsLead": "Mawduucyo imtixaanka ka mid ah, si deggan loo sharxay.",
+  "allTopics": "Dhammaan mawduucyada",
+  "newsTitle": "Waxa isbeddelaya",
+  "allNews": "Dhammaan isbeddellada",
+  "examTitle": "Sidee buu u shaqeeyaa imtixaanka KNM?",
+  "examLead": "45 daqiiqo oo kombiyuutar ah oo DUO ah, su'aalo doorasho leh oo sawirro leh, Nederlandis fudud.",
+  "examCta": "Akhri sida imtixaanku u shaqeeyo",
+  "steps": [
+   "Dooro luqaddaada",
+   "Ku celceli wadahadallada maalin kasta",
+   "Isu diyaari imtixaanka KNM, mawduuc mawduuc",
+   "Dib u eeg khaladaadkaaga oo samee imtixaan tijaabo ah"
+  ],
+  "stepsTitle": "Sida ay u shaqeyso"
+ },
+ "study": {
+  "title": "Waxbarasho",
+  "description": "Mawduuc mawduuc ugu celceli imtixaanka KNM: casharro gaagaaban oo leh imtixaan shan su'aalood ah. Laba xiddigood markaad hesho, casharka xiga ayaa furma.",
+  "lead": "Dooro mawduuc. Mawduuc kasta gudihiisa casharradu midba mar ayay furmaan: imtixaanka ka hel ugu yaraan laba xiddigood (7 ka mid ah 10) oo casharka xiga ayaa furma.",
+  "themeLabel": "Mawduuca {n}",
+  "lessons": "{n} cashar",
+  "soon": "Waa la diyaarinayaa",
+  "soonLong": "Mawduucan dhowaan ayuu imanayaa. Inta la sugayo akhri kaydka aqoonta.",
+  "progress": "{n} ka mid ah {m} waa la gudbay",
+  "start": "Ka bilow casharka 1",
+  "continue": "Ku sii wad casharka {n}",
+  "allDone": "Dhammaan casharrada waa la gudbay",
+  "practiceCta": "Dib u eeg waxa aad gudubtay",
+  "lessonsTitle": "Casharrada",
+  "eindtermenTitle": "Waxa imtixaanku weydiiyo",
+  "eindtermenLead": "Mawduucan wuxuu raacayaa yoolalka imtixaanka KNM (Staatscourant 2024, 15802). Su'aal kasta waxay ka tirsan tahay yool.",
+  "themeSeoTitle": "KNM {theme}: casharro iyo su'aalo tababar",
+  "lessonSeoTitle": "{lesson} – KNM {theme}"
+ },
+ "lesson": {
+  "of": "Casharka {n} ee {m}",
+  "situation": "Xaaladda",
+  "theLesson": "Casharka",
+  "remember": "Xusuuso",
+  "sources": "Ilaha",
+  "eindtermen": "Yoolalka imtixaanka",
+  "next": "Casharka xiga:",
+  "continue": "Sii wad",
+  "themeDone": "Waxaad gudubtay dhammaan casharrada {theme}.",
+  "backToTheme": "Ku noqo {theme}",
+  "toThemes": "U gudub mawduucyada",
+  "quizIntro": "Shan su'aalood oo ku saabsan casharkan. 7 ka mid ah 10 (laba xiddigood) markaad hesho, casharka xiga ayaa furma.",
+  "quizPassed": "Waad gudubtay! Casharka xiga waa furan yahay.",
+  "quizFailed": "Weli ma gudbin. Mar kale akhri casharka oo isku day.",
+  "themeDoneQuiz": "Waad gudubtay! Waxaad gudubtay dhammaan casharrada mawduucan.",
+  "translated": "Casharkan waxaa laga turjumay Nederlandiga. Turjumaadda weli ma eegin qof Soomaali ku hadla."
+ },
+ "lock": {
+  "title": "Weli ma furna",
+  "lessonBody": "Casharkan wuxuu furmayaa markaad {name} ku gudubto ugu yaraan laba xiddigood.",
+  "page": "Casharkan wuxuu furmayaa markaad casharka ka horreeya ku gudubto ugu yaraan laba xiddigood.",
+  "cta": "U gudub casharka {name}"
+ },
+ "quiz": {
+  "title": "Imtixaan yar",
+  "intro": "{n} su'aalood. Laba xiddigood markaad hesho, casharka xiga ayaa furma.",
+  "score": "{score} ka mid ah 10",
+  "passed": "Waad gudubtay!",
+  "failed": "Weli ma gudbin. Mar kale isku day.",
+  "best": "Dhibcahaaga ugu fiican: {score} ka mid ah 10",
+  "starsLabel": "{n} ka mid ah 3 xiddigood",
+  "again": "Mar kale"
+ },
+ "practice": {
+  "title": "Dib u eegis",
+  "description": "Dib u eeg casharrada aad gudubtay: dooro casharro, isku qas su'aalaha iyo jawaabaha, oo samee imtixaan dib u eegis ah.",
+  "lead": "Dib u eegistu waa habka ugu fiican ee wax loo xusuusto. Halkan waxaad dib u eegaysaa oo keliya casharrada aad horay u gudubtay.",
+  "howTitle": "Sida ay u shaqeyso",
+  "how": [
+   "Dooro hal cashar ama dhowr cashar oo aad gudubtay.",
+   "Su'aalaha iyo jawaabaha waa la isku qasaa.",
+   "Samee imtixaanka oo arag dhibcahaaga."
+  ],
+  "emptyTitle": "Weli wax dib loo eego ma jiraan",
+  "emptyBody": "Marka hore cashar ku gudub ugu yaraan laba xiddigood. Markaas halkan ayaad dib ugu eegi kartaa.",
+  "emptyCta": "U gudub mawduucyada",
+  "count": "{n} su'aalood",
+  "none": "Dooro hal cashar ama dhowr.",
+  "chosen": "{n} la doortay",
+  "right": "Sax!",
+  "wrong": "Sax ma aha.",
+  "passedOf": "{n} ka mid ah {m} waa la gudbay",
+  "notYet": "{n} weli lama gudbin",
+  "selectAll": "Dooro dhammaan",
+  "selectBook": "Dooro mawduuca oo dhan",
+  "start": "Bilow dib u eegista",
+  "options": "Doorashooyin",
+  "shuffleQuestions": "Isku qas su'aalaha",
+  "shuffleAnswers": "Isku qas jawaabaha",
+  "toBook": "U gudub {book}",
+  "reshuffle": "Mar kale isku qas",
+  "choose": "Dooro casharro kale",
+  "question": "Su'aasha {n}",
+  "yourPath": "",
+  "otherPaths": "",
+  "smartTitle": "Dib u eegis caqli leh",
+  "smartDue": "{n} su'aalood oo aad hore u khaldantay ayaa diyaar u ah dib u eegis.",
+  "smartOne": "1 su'aal oo aad hore u khaldantay ayaa diyaar u ah dib u eegis.",
+  "smartLater": "Hadda wax dib loo eego ma jiraan. Dib u eegistaada xigta: {date}.",
+  "smartHow": "Su'aal aad khaldato way soo noqotaa: isla markiiba, kadibna 1, 3 iyo 7 maalmood kadib. Afar jeer oo sax ah kadib way dhammaatay.",
+  "smartStart": "Dib u eeg khaladaadkaaga",
+  "examCta": "Samee imtixaan tijaabo ah",
+  "examLead": "Diyaar ma u tahay imtixaan ay dhammaan mawduucyadu isku jiraan?",
+  "transferCta": "U qaado horumarkaaga qalab kale"
+ },
+ "term": {
+  "draft": "Qabyo · weli macallin ma eegin",
+  "reviewedBy": "Waxaa eegay {name} · {date}"
+ },
+ "topics": {
+  "title": "Kaydka aqoonta",
+  "description": "Mawduucyo imtixaanka KNM ka mid ah oo luqad fudud ah: DigiD, dhakhtarka qoyska, kaalmooyinka lacageed, waxbarashada qasabka ah, baarlamaanka iyo wax ka badan.",
+  "lead": "Mawduucyo imtixaanka KNM ka mid ah, si deggan loo sharxay. Bog kasta wuxuu magacaabaa yoolalka imtixaanka iyo ilaha rasmiga ah.",
+  "eindtermen": "Yoolalka imtixaanka",
+  "checked": "La hubiyay {date}",
+  "sources": "Ilaha",
+  "theme": "Mawduuc",
+  "study": "Ku celceli mawduucan",
+  "general": "Ku saabsan imtixaanka"
+ },
+ "news": {
+  "title": "Waxa isbeddelaya",
+  "description": "Isbeddellada is-dhexgalka iyo imtixaanka KNM, mid kasta oo leh ishiisa rasmiga ah.",
+  "lead": "Isbeddellada xeerarka is-dhexgalka iyo imtixaanka KNM, mid kasta oo leh isha rasmiga ah.",
+  "readAt": "Ka akhri {site}"
+ },
+ "glossary": {
+  "title": "Erayo",
+  "description": "Erayada adag ee casharrada KNM, oo luqad fudud lagu sharxay.",
+  "lead": "Erayada adag ee casharrada, oo sharaxaad fudud leh. Casharrada gudahooda waad taaban kartaa erayadan.",
+  "filter": "Raadi eray",
+  "topicLink": "Wax badan akhri"
+ },
+ "gloss": {
+  "label": "Sharaxaad",
+  "close": "Xir"
+ },
+ "about": {
+  "title": "Ku saabsan boggan",
+  "description": "Waxa boggani yahay, sida casharrada loo sameeyo iyo cidda ka dambaysa.",
+  "lead": "Boggani wuxuu ka caawiyaa dadka cusub inay ka qayb qaataan nolosha Nederland: Nederlandiga ay maalin kasta u baahan yihiin, iyo ku celcelinta imtixaanka Aqoonta Bulshada Nederland (KNM) ee is-dhexgalka.",
+  "body": [
+   "Casharradu waxay raacayaan yoolalka imtixaanka KNM ee dhaqan galay laga bilaabo 1 Luulyo 2025 (Staatscourant 2024, 15802). Su'aal kasta oo imtixaan ah waxay ka tirsan tahay yool, cashar kasta iyo bog kastana wuxuu magacaabaa ilihiisa.",
+   "Casharrada waxaa lagu qoraa caawimaadda AI, waxaana lagu hubiyaa yoolalka imtixaanka iyo ilaha rasmiga ah. Waxay ahaanayaan qabyo ilaa macallin u qalma oo Nederlandiga sida luqad labaad u dhiga uu eego.",
+   "Boggu ma isticmaalo su'aalo imtixaan oo dhab ah, xiriirna lama laha DUO ama dowladda. Imtixaanka tijaabada rasmiga ah, aad inburgeren.nl.",
+   "Khalad ma aragtay? Noogu soo sheeg bogga xiriirka."
+  ]
+ },
+ "privacy": {
+  "title": "Sirta",
+  "description": "Waxa boggani kaydiyo iyo waxa uusan kaydin: horumarkaagu wuxuu ku jiraa browser-kaaga.",
+  "body": [
+   "Horumarkaaga (dhibcahaaga, casharrada furan iyo su'aalaha aad weli dib u eegi doonto) iyo dejintaada (muuqaalka madow, turjumaadda caawimada) waxaa lagu kaydiyaa oo keliya browser-kaaga (localStorage). Weligeen ma aragno.",
+   "Haddii aad samayso link aad horumarkaaga ugu qaadato qalab kale, horumarkaagu wuxuu ku jiraa link-ga laftiisa (calaamadda # kadib). Browser-kaagu qaybtaas cinwaanka uma diro server-keenna.",
+   "Nederlandiga waxaa lagu akhriyaa duubisyo ku jira boggeenna. Luqadaha kale waxaa akhriya browser-kaaga ama qalabkaaga; taas waxba uma dirno. Browser-yada qaarkood codadkooda waxay u isticmaalaan adeeg online ah oo uu leeyahay shirkadda browser-ka samaysay.",
+   "Bogga tooska ah waxaan ku tirinnaa booqashooyinka iyadoon cookies la isticmaalin (Vercel Web Analytics), iyo dhowr tallaabo: imtixaan ama imtixaan tijaabo ah oo la dhammeeyay (la gudbay ama aan la gudbin), lacag-bixin la bilaabay ama la dhammeeyay. Waxba lama kaydiyo oo lagu aqoonsan karo.",
+   "Haddii script bog ku jira uu khaldamo, warbixin khalad oo gaaban ayaa loo diraa server-keenna: bogga, fariinta, nooca bogga iyo magaca browser-kaaga. Waxba kuma saabsana adiga.",
+   "Haddii aad app-ka ku furto QR code-ka goob (tusaale ahaan xarun soo dhaweyn), browser-kaagu wuxuu kaydiyaa code-ka iyo magaca goobtaas, si wax walba u furnaadaan. Toddobaadkiiba mar browser-kaagu wuxuu server-keenna weydiiyaa in shatiga goobtu weli socdo; code-kaas oo keliya ayaa la diraa. Waxaan tirinnaa inta jeer ee code goob la furo, iyadoon waxba kaa la ogaan.",
+   "Haddii aad isticmaasho foomka xiriirka, fariintaada iimayl ahaan ayaa noo la soo diraa. Boggu ma kaydiyo."
+  ],
+  "payments": [
+   "Haddii aad gelitaan iibsato, waxaad ku bixisaa Mollie. Mollie ayaa lacag-bixintaada habeeya; annagu waxaan aragnaa oo keliya inaad bixisay iyo goorta, iyo cinwaanka iimaylka aad bixiso. Waxaan u isticmaalnaa oo keliya inaan kuu dirno link-ga gelitaanka iyo xaqiijinta iibsashadaada (Resend). Ma hayno kayd macaamiil oo noo gaar ah: lacag-bixintu waxay ku jirtaa Mollie, halkaas oo aan ku haynno toddoba sano sababo canshuureed darteed.",
+   "Gelitaankaaga (code iyo taariikhda dhammaadka) waxaa lagu kaydiyaa oo keliya browser-kaaga (localStorage)."
+  ]
+ },
+ "contact": {
+  "title": "Xiriir",
+  "description": "Nala soo xiriir: su'aal, khalad cashar ku jira, ama iskaashi sida dugsi luqadeed.",
+  "lead": "Dhammaan casharradu waa qabyo ilaa macallin uu eego. Waan ku faraxsanahay inaan kaa maqalno.",
+  "emailLabel": "Ama si toos ah iimayl u dir",
+  "reasonsTitle": "Maxaad wax ka qori kartaa?",
+  "reasons": [
+   "Su'aal ku saabsan cashar ama mawduuc",
+   "Khalad ku jira cashar, su'aal ama turjumaad (magacaw bogga)",
+   "Iskaashi sida dugsi luqadeed, dowlad hoose ama urur"
+  ],
+  "reply": "Fariin kasta waan akhrinnaa, laakiin ma ballan qaadi karno inaan si dhakhso ah uga jawaabno.",
+  "form": {
+   "title": "Dir fariin",
+   "name": "Magac",
+   "email": "Cinwaanka iimaylka",
+   "emailHint": "Si aan kuugu jawaabno. Wax kale uma isticmaalno.",
+   "topic": "Mawduuc",
+   "topics": {
+    "question": "Su'aal ku saabsan cashar ama mawduuc",
+    "correction": "Khalad ku jira cashar ama su'aal",
+    "school": "Iskaashi sida dugsi ama urur",
+    "other": "Wax kale"
+   },
+   "page": "Bogga kee? (ikhtiyaari)",
+   "pageHint": "Cinwaanka ama magaca bogga.",
+   "message": "Fariintaada",
+   "send": "Dir",
+   "sending": "Waa la dirayaa…",
+   "sent": "Mahadsanid, fariintaada waa la diray.",
+   "invalid": "Fadlan buuxi magacaaga, cinwaan iimayl oo sax ah iyo fariin.",
+   "failed": "Fariinta halkan lagama diri karo. Barnaamijka iimaylkaaga ayaa furmaya oo fariintu ku qoran tahay; ama si toos ah noogu soo dir {email}.",
+   "note": "Fariintaada waxaa loo diraa {email}. Boggan kuma kaydsana."
+  }
+ },
+ "offline": {
+  "title": "Internet ma lihid",
+  "description": "Boggan looma kaydin isticmaal internet la'aan ah.",
+  "body": "Boggan weli laguma kaydin qalabkaaga. Casharrada aad horay u furtay internet la'aan ayaa lagu akhrin karaa."
+ },
+ "notFound": {
+  "title": "Bogga lama helin",
+  "description": "Boggani ma jiro (mar dambe).",
+  "body": "Boggani ma jiro (mar dambe). U gudub mawduucyada ama raadi waxa aad u baahan tahay."
+ },
+ "seo": {
+  "/": {
+   "title": "Meedoen in Nederland: Nederlandis maalinle iyo tababarka KNM",
+   "description": "App bilaash ah oo loogu talagalay dadka cusub: baro Nederlandiga maalin kasta oo leh wadahadallo gaagaaban, isuna diyaari imtixaanka KNM. Luqaddaada."
+  },
+  "/study/": {
+   "title": "Su'aalo tababar KNM mawduuc mawduuc: shaqo, guri, caafimaad",
+   "description": "Mawduuc mawduuc ugu celceli imtixaanka KNM: shaqo iyo dakhli, guri, caafimaad, hay'adaha dowladda iyo wax ka badan. Casharro gaagaaban oo imtixaan leh."
+  },
+  "/practice/": {
+   "title": "Imtixaan tababar KNM: dib u eeg su'aalahaaga",
+   "description": "Samee imtixaan tababar oo leh su'aalaha KNM ee casharrada aad gudubtay. Dooro mawduuc ama dhammaan, oo ku celceli ilaa aad hubiso."
+  },
+  "/topics/": {
+   "title": "Kaydka aqoonta KNM: nolosha Nederland oo la sharxay",
+   "description": "Sharaxaad fudud oo ku saabsan DigiD, dhakhtarka qoyska, kaalmooyinka, dowladda hoose, shaqada iyo baarlamaanka: waxa aad u baahan tahay imtixaanka KNM."
+  },
+  "/glossary/": {
+   "title": "Liiska erayada KNM: erayo Nederlandis adag oo la sharxay",
+   "description": "Erayada adag ee imtixaanka KNM oo luqad fudud lagu sharxay: laga bilaabo eigen risico ilaa toeslag, iyo laga bilaabo BSN ilaa uitkering."
+  },
+  "/news/": {
+   "title": "Is-dhexgalka iyo imtixaanka KNM: maxaa isbeddelaya?",
+   "description": "Isbeddellada is-dhexgalka iyo imtixaanka KNM, si kooban loo sharxay, mid kasta oo leh ishiisa rasmiga ah."
+  },
+  "/exam/": {
+   "title": "Imtixaan tijaabo KNM: 40 su'aalood 45 daqiiqo gudahood",
+   "description": "Samee imtixaan tijaabo KNM ah oo leh su'aalo dhammaan mawduucyada ah iyo saacad 45 daqiiqo ah. Arag dhibcahaaga mawduuc kasta iyo sharaxaadda khaladaadkaaga."
+  },
+  "/wegwijs/": {
+   "title": "Nederlandis maalinle ah oo dadka cusub: wadahadallo gaagaaban",
+   "description": "Baro Nederlandiga aad maalin kasta u baahan tahay: u wac dhakhtarka, weydii jidka, dowladda hoose, dukaanka iyo dugsiga. Wadahadallo gaagaaban oo leh erayo iyo imtixaan."
+  },
+  "/organisations/": {
+   "title": "Meedoen in Nederland: app loogu talagalay COA, dowladaha hoose iyo dugsiyada",
+   "description": "App bilaash ah oo loogu talagalay dadka cusub: Nederlandis maalinle ah iyo tababarka imtixaanka KNM, oo leh wadahadallo wada jir loogu celcelin karo."
+  }
+ },
+ "buy": {
+  "title": "Gelitaan dhammaan mawduucyada",
+  "description": "Ku celceli dhammaan mawduucyada imtixaanka KNM €{price}, sannad dhan. Hal lacag-bixin, rukun ma jiro.",
+  "lead": "Mawduuca 1 iyo kaydka aqoontu waa bilaash. €{price} waxaad ku celcelinaysaa dhammaan mawduucyada kale sannad, oo leh casharro, imtixaanno iyo dib u eegis.",
+  "points": [
+   "Dhammaan mawduucyada imtixaanka KNM, oo leh casharro gaagaaban iyo su'aalo tababar",
+   "Dib u eegis caqli leh oo khaladaadkaaga ah, iyo imtixaan tijaabo oo leh dhammaan mawduucyada",
+   "Sannad gelitaan ah, sidoo kale taleefankaaga ama kombiyuutar kale",
+   "Hal lacag-bixin, rukun ma jiro"
+  ],
+  "priceLine": "Hal lacag-bixin, VAT-ku ku jiro",
+  "email": "Cinwaanka iimaylkaaga",
+  "emailHint": "Halkan ayaan kuugu soo dirnaa link-ga gelitaanka.",
+  "consent": "Waan aqbalay shuruudaha waxaanan rabaa gelitaan isla markiiba. Sidaas darteed xaqayga 14-ka maalmood ee ka noqoshadu wuu dhacayaa.",
+  "termsLink": "Akhri shuruudaha",
+  "pay": "Bixi: €{price}",
+  "payNote": "Waxaad si ammaan ah ugu bixisaa Mollie, iDEAL, kaar ama hab kale.",
+  "guarantee": "Ma ku faraxsanid? 14 maalmood gudahood noo soo qor oo lacagtaada ayaa laguu celinayaa.",
+  "haveCode": "Horay ma u bixisay?",
+  "haveCodeBody": "Ku fur link-ga iimaylkaaga qalabkan, ama halkan ku dheji.",
+  "codeLabel": "Link ama code gelitaan",
+  "redeem": "Fur",
+  "checking": "Waa la hubinayaa…",
+  "redirecting": "Waxaa laguu gudbinayaa bogga lacag-bixinta…",
+  "pending": "Lacag-bixintaadu weli ma imaan. Dhowr ilbiriqsi kadib ayaan mar kale eegaynaa.",
+  "pendingLong": "Lacag-bixintaadu weli ma imaan. Mar dambe fur link-ga iimaylkaaga, ama u qor {email}.",
+  "failed": "Lacag-bixintani ma dhicin ama waa la joojiyay. Waxba lagaa ma jarin.",
+  "refunded": "Lacag-bixintan waa la celiyay, sidaas darteed gelitaan ma siiso.",
+  "invalid": "Code-kani sax ma aha. Koobiyee link-ga oo dhan ee iimaylkaaga.",
+  "missing": "Buuxi cinwaanka iimaylkaaga oo calaamadee sanduuqa.",
+  "error": "Wax baa khaldamay. Mar dambe isku day ama u qor {email}.",
+  "off": "Iibsashadu weli suurtagal ma aha. Mawduuca 1 iyo kaydka aqoonta hadda bilaash ayaad u isticmaali kartaa.",
+  "done": "Waa dhammaatay! Gelitaan ayaad leedahay ilaa {date}.",
+  "doneLink": "Ma rabtaa inaad qalab kale ku celceliso? Halkaas ku fur link-ga iimaylkaaga.",
+  "already": "Horay ayaad gelitaan u leedahay, ilaa {date}.",
+  "start": "U gudub mawduucyada",
+  "lockTitle": "Gelitaan leh",
+  "lessonBody": "Casharkan wuxuu ka tirsan yahay mawduucyada gelitaanka leh. €{price} waxaad ku celcelinaysaa dhammaan mawduucyada sannad. Mawduuca 1 waa bilaash.",
+  "themeBody": "Mawduucan wuxuu ka tirsan yahay mawduucyada gelitaanka leh. €{price} waxaad ku celcelinaysaa dhammaan mawduucyada sannad. Mawduuca 1 waa bilaash.",
+  "cta": "Gelitaan €{price}",
+  "tryFree": "Bilaash isku day mawduuca 1",
+  "tag": "Gelitaan leh",
+  "bannerTitle": "Dhammaan mawduucyada €{price}",
+  "bannerBody": "Mawduuca 1 waa bilaash. Mawduucyada kale hal mar ayaad bixinaysaa €{price} oo sannad ayaad ku celcelinaysaa.",
+  "licence": "Wax walba waa kuu furan yihiin iyadoo loo marayo {name}."
+ },
+ "terms": {
+  "title": "Shuruudaha",
+  "description": "Shuruudaha gelitaanka dhammaan mawduucyada: waxa aad iibsanayso, keenista, ka noqoshada, celinta lacagta iyo cidda aan nahay.",
+  "missing": "Xogta shirkadda ayaa dib u imanaysa.",
+  "binding": "Tani waa turjumaadda Soomaaliga ee shuruudaha. Haddii ay kala duwanaansho ka jirto qoraalkan iyo qoraalka Nederlandiga, qoraalka Nederlandiga ayaa ansax ah.",
+  "sections": [
+   {
+    "h": "Cidda aan nahay",
+    "p": [
+     "{site} (nederlands.app) waa adeeg ay bixiso {company}, {address}. Lambarka Rugta Ganacsiga (KvK) {kvk}, lambarka VAT {vat}. Iimayl: {email}."
+    ]
+   },
+   {
+    "h": "Waxa aad iibsanayso",
+    "p": [
+     "€{price} ({vatRate}% VAT ku jiro) waxaad ku helaysaa {days} maalmood oo gelitaan ah dhammaan mawduucyada bogga, laga bilaabo marka aad bixiso. Waa hal lacag-bixin, ma aha rukun: {days} maalmood kadib gelitaanku si fudud ayuu u dhammaanayaa.",
+     "Mawduuca 1 iyo kaydka aqoontu had iyo jeer waa bilaash."
+    ]
+   },
+   {
+    "h": "Keenista",
+    "p": [
+     "Bixinta kadib isla markiiba gelitaan ayaad ku leedahay qalabka aad ku bixisay. Waxaad sidoo kale helaysaa iimayl leh link; link-gaas wuxuu ku siinayaa gelitaan qalabkaaga kale.",
+     "Gelitaankaaga waxaa lagu kaydiyaa browser-kaaga. Haddii aad tirtirto xogta browser-kaaga, mar kale fur link-ga iimaylkaaga."
+    ]
+   },
+   {
+    "h": "Ka noqosho iyo celinta lacagta",
+    "p": [
+     "Waxaad codsanaysaa gelitaan isla markiiba. Sidaas darteed xaqaaga sharci ee 14-ka maalmood ee ka noqoshadu wuu dhacayaa marka aad gelitaan hesho (qodobka 6:230p ee Sharciga Madaniga ah ee Nederland).",
+     "Hase yeeshee lacagta waan kuu celinaynaa haddii aad u qorto {email} 14 maalmood gudahood iibsashada kadib. Markaas gelitaankaagu wuu dhammaanayaa."
+    ]
+   },
+   {
+    "h": "Ku saabsan nuxurka",
+    "p": [
+     "Casharradu waa qabyo uu weli eegi doono macallin u qalma. Waxaan isku daynaa inaan wax walba sax iyo cusub ka dhigno, laakiin ma dammaanad qaadno inaad imtixaanka ku gudubto.",
+     "Boggu xiriir lama laha DUO ama dowladda, mana isticmaalo su'aalo imtixaan oo dhab ah."
+    ]
+   },
+   {
+    "h": "Lacag-bixinta",
+    "p": [
+     "Lacag-bixintu waxay marta Mollie. Ma aragno xogta bangiga ama lambarrada kaarka; waxaan ogaannaa oo keliya inaad bixisay iyo goorta."
+    ]
+   },
+   {
+    "h": "Su'aalo iyo cabashooyin",
+    "p": [
+     "U qor {email}. Waxaan kuugu jawaabaynaa shan maalmood oo shaqo gudahood."
+    ]
+   },
+   {
+    "h": "Sharci",
+    "p": [
+     "Shuruudahan iyo iibsashadaada waxaa xukuma sharciga Nederland."
+    ]
+   }
+  ]
+ },
+ "exam": {
+  "title": "Imtixaan tijaabo KNM",
+  "description": "Samee imtixaan tijaabo KNM ah: 40 su'aalood oo dhammaan mawduucyada ah 45 daqiiqo gudahood. Dhammaadka waxaad arkaysaa dhibcahaaga mawduuc kasta iyo sharaxaadda khaladaadkaaga.",
+  "lead": "U celceli sida imtixaanka: su'aalo dhammaan mawduucyada ah oo isku qasan, saacad leh. Jawaabaha saxda ah waxaad arkaysaa oo keliya dhammaadka.",
+  "how": [
+   "{n} su'aalood oo ka socda dhammaan {themes}-da mawduuc",
+   "Waxaad haysataa {min} daqiiqo, sida imtixaanka dhabta ah",
+   "Waad ku noqon kartaa su'aal oo beddeli kartaa jawaabtaada",
+   "Dhammaadka: dhibcahaaga mawduuc kasta iyo sharaxaadda khaladaadkaaga"
+  ],
+  "start": "Bilow imtixaanka tijaabada",
+  "note": "Imtixaanka tijaabadu ma aha imtixaan dhab ah mana sheegayo inaad DUO ku gudbi doonto. Wuxuu kaa caawinayaa inaad aragto waxa aad horay u taqaanno.",
+  "position": "Su'aasha {n} ee {m}",
+  "timer": "Waqtiga haray",
+  "prev": "Hore",
+  "next": "Xiga",
+  "submit": "Gudbi",
+  "submitSure": "Hadana gudbi",
+  "unanswered": "Weli kama jawaabin {n} su'aalood.",
+  "overview": "Dulmar su'aalaha",
+  "timeUp": "Waqtigii waa dhammaaday. Jawaabahaaga waa la gudbiyay.",
+  "resultTitle": "Natiijadaada",
+  "score": "{n} ka mid ah {m} sax ({pct}%)",
+  "pass": "Si fiican! Waxaad saxday 70% ama ka badan.",
+  "fail": "Weli kuma filna: waxaad saxday wax ka yar 70%. Ku celceli mawduucyada khaladaadka ugu badan leh.",
+  "perTheme": "Mawduuc kasta",
+  "themeScore": "{n} ka mid ah {m}",
+  "practiceTheme": "Ku celceli mawduucan",
+  "mistakes": "Khaladaadkaaga",
+  "noMistakes": "Wax walba waad saxday!",
+  "yourAnswer": "Jawaabtaada: {a}",
+  "noAnswer": "Jawaab ma jirto",
+  "rightAnswer": "Jawaabta saxda ah: {a}",
+  "again": "Imtixaan tijaabo kale",
+  "toReview": "Dib u eeg khaladaadkaaga",
+  "loading": "Su'aalaha waa la soo rarayaa…",
+  "lockBody": "Imtixaanka tijaabadu wuxuu leeyahay su'aalo dhammaan mawduucyada ah. Wuxuu la socdaa gelitaanka buuxa, {price}."
+ },
+ "transfer": {
+  "title": "Horumarkaaga qaado",
+  "description": "Horumarkaaga u qaado qalab kale adigoo isticmaalaya link, akoon la'aan.",
+  "lead": "Horumarkaagu wuxuu ku kaydsan yahay oo keliya browser-kan. Ma rabtaa inaad ku sii wado taleefankaaga ama kombiyuutar kale? Samee link oo ku fur qalabka kale.",
+  "make": "Samee link",
+  "copy": "Koobiyee link-ga",
+  "copied": "Waa la koobiyeeyay",
+  "warn": "Link-gani wuxuu ka kooban yahay dhibcahaaga iyo, haddii aad leedahay, gelitaankaaga. Ha la wadaagin dad kale.",
+  "summary": "{lessons} cashar oo la gudbay, {review} su'aalood oo dib loo eego",
+  "foundTitle": "Horumar la helay",
+  "found": "Link-gani wuxuu ka kooban yahay: {summary}. Ma rabtaa inaad horumarkan qalabkan ku qaadato? Waxa aad halkan horay u haysatay waa la hayaa: dhibcaha ugu fiican ayaa la tixgeliyaa.",
+  "take": "Qaado horumarka",
+  "done": "Waa dhammaatay! Horumarkaagu hadda wuxuu sidoo kale ku jiraa qalabkan.",
+  "broken": "Link-gani ansax ma aha (mar dambe). Ku samee link cusub qalabkaaga kale.",
+  "toStudy": "Sii wad waxbarashada"
+ },
+ "say": {
+  "lesson": "Kor u akhri casharka",
+  "question": "Kor u akhri",
+  "stop": "Jooji",
+  "listen": "Dhageyso",
+  "dialogue": "Dhageyso wadahadalka"
+ },
+ "help": {
+  "label": "turjumaad caawimo",
+  "toggle": "Turjumaad caawimo",
+  "setting": "Turjumaad caawimo {lang}"
+ },
+ "wegwijs": {
+  "title": "Wegwijs",
+  "fullTitle": "Wegwijs: Nederlandiga maalin kasta",
+  "description": "Baro Nederlandiga aad maalin kasta u baahan tahay: u wac dhakhtarka, weydii jidka, wax iibso, faham warqad dowladda hoose ka timid. Wadahadallo gaagaaban oo leh erayo iyo imtixaan.",
+  "lead": "Nederlandiga aad maalin kasta u baahan tahay. Xaalad kasta waxay leedahay wadahadal gaaban, erayada muhiimka ah, jumlado aad isticmaali karto, talo ku saabsan sida waxyaabaha Nederland uga shaqeeyaan iyo imtixaan gaaban. Nederlandiga had iyo jeer waa la muujiyaa, macnihiisana Soomaali.",
+  "unitLabel": "Qaybta {n}",
+  "situations": "{n} xaaladood",
+  "of": "Xaaladda {n} ee {m}",
+  "goal": "Casharkan kadib waxaad awoodaa:",
+  "dialogue": "Wadahadalka",
+  "words": "Erayo",
+  "phrases": "Sida loo dhaho",
+  "tip": "Waa wanaagsan tahay in la ogaado",
+  "knm": "Wax badan oo ku saabsan imtixaanka KNM:",
+  "next": "Xaaladda xigta:",
+  "unitDone": "Waxaad dhammaysay dhammaan xaaladaha {unit}.",
+  "toIndex": "U gudub Wegwijs",
+  "quizIntro": "{n} su'aalood oo ku saabsan xaaladdan.",
+  "quizPassed": "Si fiican!",
+  "quizFailed": "Mar kale akhri wadahadalka oo isku day.",
+  "seoTitle": "{situation} – Nederlandis maalinle",
+  "unitSeoTitle": "{unit} – Wegwijs: Nederlandiga maalin kasta",
+  "levels": {
+   "A0": "Erayada ugu horreeya",
+   "A1": "Bilow (A1)",
+   "A2": "Xoogaa ka sii fog (A2)"
+  },
+  "homeTitle": "Wegwijs: Nederlandiga maalin kasta",
+  "homeLead": "Wadahadallo gaagaaban oo loogu talagalay xarunta soo dhaweynta, dhakhtarka qoyska, dowladda hoose, dukaanka iyo dugsiga. U celceli sida ciyaar door ah, keligaa ama wada jir.",
+  "homeCta": "U gudub Wegwijs",
+  "start": "Ka bilow xaaladda 1",
+  "dutchTitle": "Nederlandis ahaan:",
+  "roleplay": {
+   "title": "Ku celceli wadahadalka",
+   "intro": "Ciyaar wadahadalka. Dooro doorkaaga: app-ku wuxuu dhahayaa jumladaha qofka kale, adiguna jumladahaaga kor ugu dhah Nederlandis. Kaddib ayaad arkaysaa inaad saxday.",
+   "as": "Anigu waxaan ahay {name}",
+   "together": "Wada jir ku celceli",
+   "togetherNote": "Wada jir ku celceli: labadiinna hal taleefan. Mid kastaa door ayuu qaadanayaa oo taleefanka ayaad isu dhiibaysaan.",
+   "yourTurn": "Waa kaa",
+   "turnOf": "Waa {name}",
+   "sayIt": "Jumladda kor ugu dhah Nederlandis. Kaddib taabo si aad u hubiso.",
+   "reveal": "Tus jumladda",
+   "next": "Xiga",
+   "finish": "Dhammaatay",
+   "stop": "Jooji",
+   "again": "Mar kale",
+   "done": "Si fiican! Hadda isku day doorka kale.",
+   "step": "Jumladda {n} ee {m}"
+  }
+ },
+ "orgs": {
+  "title": "Loogu talagalay COA, dowladaha hoose iyo dugsiyada luqadda",
+  "description": "Meedoen in Nederland: app bilaash ah oo loogu talagalay dadka cusub oo leh Nederlandis maalinle ah iyo tababarka imtixaanka KNM. Waxa dadka degan helaan iyo waxa ay ururkaaga u keento.",
+  "lead": "App ka caawiya dadka cusub inay ka qayb qaataan nolosha Nederland, oo bilaash u ah dadka degan. Nederlandis maalinle ah, oo loogu talagalay qof kasta oo degan laga bilaabo maalinta koowaad. Maadaama imtixaanka KNM uu yahay qayb muhiim ah oo ka mid ah is-dhexgalka, app-ku si gaar ah oo qoto dheer ayuu u eegaa. Dadka degan waxay wax ku bartaan keligood iyo wada jir, shaqaalahaaguna waqti ayay helaan.",
+  "partsTitle": "Waxa dadka degan helaan",
+  "parts": [
+   {
+    "title": "Wegwijs: Nederlandiga maalin kasta",
+    "text": "{units} qaybood oo leh {situations} xaaladood: ku noolaanshaha xarunta soo dhaweynta, dhakhtarka qoyska, dugsiga, shaqada, dukaanka, bangiga, booliska, dowladda hoose iyo waqtiga firaaqada."
+   },
+   {
+    "title": "Imtixaanka KNM",
+    "text": "{themes} mawduuc iyo {lessons} cashar oo raacaya yoolalka imtixaanka, oo leh imtixaanno, dib u eegis caqli leh iyo imtixaan tijaabo."
+   },
+   {
+    "title": "Ku celcelinta wadahadallada",
+    "text": "Ciyaar door ah oo la socota wadahadal kasta: app-ku wuxuu ciyaaraa qofka kale, qofka deganna jumladihiisa ayuu kor u dhahaa. Sidoo kale laba qof oo hal taleefan isticmaalaya."
+   },
+   {
+    "title": "Luqaddooda",
+    "text": "Wax walba Nederlandis fudud ah, oo turjumaaddu dhinac ku jirto sidii caawimo. Ingiriis, Dari, Faarsi, Carabi, Turki, Tigrinya, Kurdi (Kurmanji iyo Sorani), Soomaali, Isbaanish iyo Faransiis."
+   },
+   {
+    "title": "Loogu talagalay shaqaalaha",
+    "text": "Mawduuc kasta iyo qayb kasta qorshe kulan oo la daabici karo iyo bandhig loogu talagalay projector ama TV, oo leh codka Nederlandiga iyo turjumaad hoosta ku qoran."
+   }
+  ],
+  "gainsTitle": "Waxa ay ururkaaga u keento",
+  "gains": [
+   "Waqti yar oo turjubaan iyo shaqaale: dadka degan keligood ayay ku celceliyaan inta u dhexeysa kulamada kooxda.",
+   "Dadka degan si dhakhso ah ayay keligood isu maamulaan dhakhtarka qoyska, dugsiga iyo miiska adeegga.",
+   "Wuxuu ku shaqeeyaa taleefan, boggaggii horay loo furayna internet la'aan ayay ku shaqeeyaan.",
+   "Akoon iyo magacyo ma jiraan: horumarku wuxuu ku jiraa qalabka, oo link ayuu ugu gudbaa qalab kale.",
+   "Jumlad kasta oo Nederlandis ah waa la maqli karaa; waxaa lagu tijaabiyay helitaanka (WCAG 2.1 AA)."
+  ],
+  "togetherTitle": "Wada jir wax u barashada",
+  "together": "Waxbarashadu way ka fiican tahay marka la wada jiro. Dadka guriga wadaaga ayaa wadahadallo isku celcelin kara, hoggaamiye kooxeedna xaalad ayuu la samayn karaa kooxda oo dhan: marka hore wada jir u dhageysta, kaddib ciyaarta doorka lammaane lammaane.",
+  "accessTitle": "Sida dadka degan u helaan gelitaanka",
+  "access": [
+   "Goob kasta waxay helaysaa QR code u gaar ah, oo ku yaal boodhka A4 ah oo la dhejin karo, oo sharaxaaddu ku qoran tahay Nederlandis, Ingiriis, Dari, Faarsi, Carabi, Turki, Tigrinya, Kurdi, Soomaali, Isbaanish iyo Faransiis.",
+   "Dadka degan waxay code-ka ku iskaan gareeyaan taleefankooda, luqaddooda ayay doortaan, wax walbana isla markiiba waa u furan yihiin: akoon, magac iyo iimayl midna ma jiro.",
+   "Inta shatigu socdo, wax walba way furnaanayaan. App-ku si iskiis ah ayuu toddobaad kasta u hubiyaa, goob kastana waxaan aragnaa inta jeer ee code-ka la furay."
+  ],
+  "docsTitle": "Wax la akhriyo oo la gudbiyo",
+  "docs": {
+   "staff": "Loogu talagalay shaqaalaha: qorshayaal kulan iyo bandhigyo",
+   "sheet": "Warqadda alaabta (A4, la daabaco)",
+   "privacy": "Sirta iyo xogta ururada",
+   "a11y": "Helitaanka"
+  },
+  "nextTitle": "Waxa ururada loogu diyaarinayo",
+  "next": [
+   "Dulmar bille ah oo aan magac lahayn goob kasta: inta cashar iyo imtixaan la sameeyay, iyadoon xog dad ku saabsan la isticmaalin"
+  ],
+  "howTitle": "Sida ay u shaqeyso",
+  "how": "App-ku waa bilaash dadka degan. Ururadu waxay qaataan shati, si dhammaan dadkooda degan wax walba ugu furnaadaan, iyaguna ay helaan qaybta shaqaalaha iyo dulmarka. Waan ku faraxsanahay inaan ku bilowno tijaabo dhowr goobood.",
+  "cta": "Codso tijaabo",
+  "draft": "Dhammaan casharradu waa qabyo ilaa macallin u qalma uu eego. App-ku xiriir lama laha DUO, COA ama dowladda.",
+  "footer": "Loogu talagalay ururada"
+ },
+ "share": {
+  "title": "Wada jir wax u barta",
+  "text": "U dir app-ka qof aad guri wadaagtaan ama saaxiib. Wada jir ku celcelintu way ka fiican tahay, waana bilaash.",
+  "button": "Dir app-ka",
+  "whatsapp": "WhatsApp",
+  "copied": "Link-ga waa la koobiyeeyay",
+  "message": "Bilaash u baro Nederlandiga maalin kasta oo ku celceli imtixaanka KNM:"
+ },
+ "start": {
+  "title": "Soo dhawoow",
+  "description": "Ka bilow Nederlandiga maalin kasta oo ku celceli imtixaanka KNM.",
+  "lead": "Bilaash u baro Nederlandiga aad maalin kasta u baahan tahay oo ku celceli imtixaanka KNM. Dooro luqaddaada oo bilow.",
+  "checking": "Code-ka waa la hubinayaa…",
+  "welcome": "Soo dhawoow! Iyadoo loo marayo {name} wax walba waa kuu furan yihiin.",
+  "renews": "Inta {name} ka qayb qaadanayso, wax walba way furnaanayaan. Waxba uma baahnid inaad samayso, akoonna uma baahnid.",
+  "invalid": "Code-kani sax ma aha. Mar kale iskaan garee QR code-ka, ama weydii shaqaale.",
+  "unknown": "Goobtani (weli) kama qayb qaadato. Weydii shaqaale. Mawduuca 1 iyo qaybta koowaad ee Wegwijs had iyo jeer waa bilaash.",
+  "expired": "Goobtani hadda kama qayb qaadato. Mawduuca 1 iyo qaybta koowaad ee Wegwijs waa bilaash.",
+  "error": "Hadda ma suurtoobin. Hubi xiriirka internetkaaga oo mar kale iskaan garee code-ka.",
+  "languageTitle": "Dooro luqaddaada",
+  "languageNote": "Casharradu waa Nederlandis fudud, oo turjumaad caawimo leh. Imtixaanku waa Nederlandis.",
+  "knmTitle": "Isu diyaari imtixaanka KNM",
+  "knmText": "Siddeed mawduuc oo leh casharro gaagaaban iyo imtixaanno, iyo imtixaan tijaabo.",
+  "wegwijsTitle": "Wegwijs: Nederlandiga maalin kasta",
+  "wegwijsText": "Wadahadallo gaagaaban oo loogu talagalay xarunta soo dhaweynta, dhakhtarka qoyska, dowladda hoose, dukaanka iyo dugsiga.",
+  "installTitle": "App-ka saar taleefankaaga",
+  "installText": "Markaas hal taabasho ayaad ku furaysaa, casharrada aad horay u furtayna internet la'aan ayay ku shaqeeyaan."
+ },
+ "poster": {
+  "title": "Nederlandis maalinle ah, bilaash",
+  "lead": "Iyo tababarka imtixaanka KNM. Taleefankaaga, luqaddaada.",
+  "scan": "Code-ka ku iskaan garee kamaradda taleefankaaga",
+  "place": "Loogu talagalay dadka deggan {name}"
+ },
+ "download": {
+  "title": "Wax walba taleefankaaga",
+  "description": "Dhammaan casharrada iyo Wegwijs saar taleefankaaga, si ay internet la'aan ugu shaqeeyaan.",
+  "lead": "Dhammaan casharrada iyo Wegwijs saar taleefankaaga. Markaas internet la'aan ayay ku shaqeeyaan, tusaale ahaan marka wifi-ga xarunta soo dhaweyntu liito. Samee tan inta aad wifi haysato.",
+  "pages": "Casharrada iyo Wegwijs: {n} ka mid ah {m} bog",
+  "audio": "Codka: {n} ka mid ah {m} duubis",
+  "withAudio": "Codka sidoo kale ({size})",
+  "start": "Soo deji",
+  "busyPages": "Casharrada… {n} ka mid ah {m}",
+  "busyAudio": "Codka… {n} ka mid ah {m}",
+  "progress": "Horumar",
+  "done": "Waa dhammaatay! Wax walba waxay ku jiraan taleefankaaga.",
+  "doneNoAudio": "Waa dhammaatay! Casharradu waxay ku jiraan taleefankaaga. Codku wuxuu ku shaqeeyaa oo keliya internet.",
+  "failed": "Wax walba ma shaqayn. Mar kale isku day; waxa horay u galay waa kaydsan yihiin.",
+  "offline": "Hadda internet ma lihid. Mar kale isku day marka aad wifi haysato.",
+  "unsupported": "Browser-kani ma kaydin karo casharrada. Ku fur bogga Chrome, Safari ama Edge.",
+  "waiting": "Daqiiqad, app-ka waa la diyaarinayaa. Dib u soo rar bogga haddii ay dheeraato.",
+  "iphone": "iPhone ama iPad, wax walba waxaa la kaydiyaa oo keliya haddii aad app-ka saarto shaashadda hore.",
+  "menu": "Soo deji wax walba"
+ }
+}

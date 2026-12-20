@@ -1,0 +1,391 @@
+{
+  "theme": "wonen",
+  "title": "Guri",
+  "lead": "Guri raadin, xuquuqdaada kiraystaha ahaan, tamarta iyo biyaha, iyo kala soocidda qashinka.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Gurigaaga koowaad iyo qandaraaskaaga kirada",
+      "situation": "Hamid wuxuu haystaa sharci deganaansho. Weli wuxuu ku nool yahay xarunta magangelyo-doonka (azc) oo wuxuu sugayaa guri.",
+      "body": [
+        "Dadka sharciga deganaanshaha haysta (statushouders) inta badan gurigooda koowaad waxay ka helaan dowladda hoose. Dowladaha hoose waa inay guri siiyaan dadka sharciga haysta. Waxaad sidoo kale adigu guri raadin kartaa, tusaale ahaan qoyska ama saaxiibbada. Haddii aad u timaaddo inaad la noolaato lammaanahaaga sidii muhaajir qoys, inta badan gurigiisa ama gurigeeda ayaad ku noolaataa.",
+        "Guri ma kiraysataa? Markaas waxaad heshaa qandaraas kiro (huurcontract). Wuxuu ka kooban yahay heshiisyada adiga iyo mulkiilaha guriga. Tusaale ahaan inta kiradu tahay, goorta aad bixiso, inta dammaanadda (borg) tahay iyo xeerarka degganayaasha khuseeya. Mulkiiluhu waa inuu qandaraaska kirada qoraal ka dhigaa.",
+        "Si fiican u akhri qandaraaska kirada ka hor inta aadan saxiixin. Wax ma kuu caddayn? Caawimaad codso, tusaale ahaan dowladda hoose ama Xafiiska Caawimaadda Sharciga (Juridisch Loket).",
+        "Suuqa guryaha meel kasta isku mid ma aha. Waqtiga sugitaanka guri kiro ah wuu ku kala duwan yahay dowlad hoose kasta."
+      ],
+      "remember": "Si fiican u akhri qandaraaskaaga kirada ka hor inta aadan saxiixin: wuxuu ka kooban yahay kirada, dammaanadda iyo heshiisyada mulkiilahaaga.",
+      "quiz": [
+        {
+          "id": "wonen-1-1",
+          "prompt": "Hamid wuxuu haystaa sharci deganaansho oo weli wuxuu ku nool yahay azc. Yaa inta badan siiya gurigiisa koowaad?",
+          "options": [
+            "Booliska.",
+            "Dowladda hoose.",
+            "Loo-shaqeeyihiisa."
+          ],
+          "explanation": "Dowladaha hoose waa inay guri ku habboon siiyaan dadka sharciga deganaanshaha haysta."
+        },
+        {
+          "id": "wonen-1-2",
+          "prompt": "Maxaa ku qoran qandaraaska kirada?",
+          "options": [
+            "Heshiisyada adiga iyo mulkiilaha, sida kirada.",
+            "Mushaharkaaga iyo saacadahaaga shaqo.",
+            "Caymiskaaga caafimaad."
+          ],
+          "explanation": "Qandaraaska kiradu wuxuu ka kooban yahay heshiisyada kiraystaha iyo mulkiilaha, tusaale ahaan kirada, dammaanadda iyo taariikhda bilowga."
+        },
+        {
+          "id": "wonen-1-3",
+          "prompt": "Mulkiiluhu ma waa inuu qandaraaska kirada qoraal ka dhigaa?",
+          "options": [
+            "Maya, heshiis afka ah ayaa ku filan.",
+            "Oo keliya haddii kiraystuhu codsado.",
+            "Haa, qandaraaska kiradu waa inuu qoraal ahaadaa."
+          ],
+          "explanation": "Mulkiiluhu waa inuu sameeyaa qandaraas kiro oo qoraal ah."
+        },
+        {
+          "id": "wonen-1-4",
+          "prompt": "Waqtiga sugitaanka guri kiro ah ma isku mid baa meel kasta oo Nederland ah?",
+          "options": [
+            "Maya, wuu ku kala duwan yahay dowlad hoose kasta.",
+            "Haa, meel kasta sanad sax ah.",
+            "Haa, dowladda ayaa dalka oo dhan u go'aamisa."
+          ],
+          "explanation": "Suuqa guryaha wuu ku kala duwan yahay dowlad hoose kasta. Sidaas darteed waqtiga sugitaanku meel kasta wuu kala duwan yahay."
+        },
+        {
+          "id": "wonen-1-5",
+          "prompt": "Waxaad heshay qandaraas kiro, laakiin qayb ka mid ah ma fahmin. Maxaad samaynaysaa?",
+          "options": [
+            "Isla markiiba waad saxiixaysaa; malaha waa sax.",
+            "Ka hor saxiixa caawimaad ayaad codsanaysaa, tusaale ahaan dowladda hoose ama Juridisch Loket.",
+            "Ma saxiixaysid oo mulkiilaha waxba uma sheegaysid."
+          ],
+          "explanation": "Su'aalo ma ka qabtaa qandaraaskaaga kirada? Waxaad u tagi kartaa dowladda hoose, Juridisch Loket ama Guddiga Kirada (Huurcommissie)."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Xuquuqdaada kiraystaha ahaan",
+      "situation": "Kululeeyaha guriga ay Olga kirayso toddobaadyo ayuu jabnaa. Mulkiiluhu waxba kama qabto.",
+      "body": [
+        "Kiraystaha ahaan waajibaad ayaad leedahay. Kirada waqtigeeda ayaad bixisaa oo guriga si fiican ayaad u daryeeshaa. Dayactirka yar adigaa sameeya, sida kursi musqul cusub ama giraanta tuubada biyaha (kraan).",
+        "Xuquuq sidoo kale ayaad leedahay. Mulkiiluhu waa inuu dayactiraa guriga. Dayactirka weyn waa mulkiilaha, sida kululeeye cusub (cv-ketel) ama rinjiga dibadda. Mulkiiluhu sidoo kale si fudud uma geli karo gurigaaga.",
+        "Waxaad leedahay ilaalinta kirada (huurbescherming): mulkiiluhu si fudud uma joojin karo kirada. Waxaad sidoo kale ka ilaalisan tahay takoor iyo cabsigelin mulkiilaha.",
+        "Kordhin kiro ma khaldan tahay? Markaas waxaad diidmo u gudbin kartaa mulkiilahaaga. Ma heshiin kartaan, tusaale ahaan kirada ama dayactirka? Markaas inta badan waxaad u tagi kartaa Guddiga Kirada (Huurcommissie). Talo waxaad sidoo kale ka heli kartaa dowladda hoose ama Juridisch Loket."
+      ],
+      "remember": "Dayactirka weyn waa mulkiilaha. Ma heshiin kartaan? Caawimaad ka codso Huurcommissie, dowladda hoose ama Juridisch Loket.",
+      "quiz": [
+        {
+          "id": "wonen-2-1",
+          "prompt": "Kululeeyaha (cv-ketel) guriga aad kiraysato gebi ahaanba wuu jabay. Yaa bixiya mid cusub?",
+          "options": [
+            "Adiga kiraystaha ahaan.",
+            "Dowladda hoose.",
+            "Mulkiilaha."
+          ],
+          "explanation": "Dayactirka weyn, sida kululeeye cusub, waxaa bixiya mulkiilaha."
+        },
+        {
+          "id": "wonen-2-2",
+          "prompt": "Tuubadaada biyaha (kraan) waxay u baahan tahay giraan cusub. Yaa qabta?",
+          "options": [
+            "Adiga kiraystaha ahaan.",
+            "Mulkiilaha.",
+            "Shirkadda biyaha."
+          ],
+          "explanation": "Dayactirka maalinlaha ah, sida giraanta tuubada, kiraystaha ayaa sameeya."
+        },
+        {
+          "id": "wonen-2-3",
+          "prompt": "Waxaad heshay kordhin kiro oo aad u malaynayso inay khaldan tahay. Maxaad samayn kartaa?",
+          "options": [
+            "Jooji bixinta kirada.",
+            "U gudbi diidmo mulkiilahaaga.",
+            "Wac booliska."
+          ],
+          "explanation": "Kordhin kiro diidmo ayaad u gudbin kartaa mulkiilahaaga. Ha joojin bixinta: kirada waqtigeeda bixinteedu waa waajibkaaga."
+        },
+        {
+          "id": "wonen-2-4",
+          "prompt": "Adiga iyo mulkiilahaagu kuma heshiin kartaan dayactirka. Xaggee inta badan u tagi kartaa?",
+          "options": [
+            "Xafiiska Canshuuraha.",
+            "UWV.",
+            "Guddiga Kirada (Huurcommissie)."
+          ],
+          "explanation": "Khilaaf ku saabsan kirada, kordhinta kirada ama dayactirka inta badan marka hore waxaad u tagi kartaa Huurcommissie."
+        },
+        {
+          "id": "wonen-2-5",
+          "prompt": "Mulkiilahaagu si fudud ma u geli karaa gurigaaga?",
+          "options": [
+            "Haa, waa gurigiisa.",
+            "Maya, xaq ayaad u leedahay inaad si nabad ah u noolaato.",
+            "Haa, haddii uu fure haysto."
+          ],
+          "explanation": "Kiraystaha ahaan xaq ayaad u leedahay inaad si nabad ah oo aan laguu carqaladeyn u noolaato. Mulkiiluhu si fudud uma soo geli karo."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Raadinta guri kale",
+      "situation": "Nadia iyo ninkeedu waxay kiraystaan aqal yar. Ilmo labaad ayay dhalayaan oo guri ka weyn ayay rabaan.",
+      "body": [
+        "Waxaa jira saddex nooc oo guryo ah: guryo kiro bulsho (sociale huur), guryo kiro oo qaybta gaarka ah (vrije sector) iyo guryo la iibsado (koopwoningen).",
+        "Guryaha kirada bulshadu waxay u yihiin dadka dakhligoodu hooseeyo oo waxay leeyihiin kiro ugu badnaan. Waxaad ka kiraysataa shirkad guryeed (woningcorporatie). Taas darteed marka hore waa inaad isu diiwaangelisaa guri-raadiye. Sida ugu dhakhsaha badan samee: inta badan waqti dheer ayaad sugaysaa.",
+        "Shirkadaha guryuhu shuruud ayay dhigaan, tusaale ahaan dakhligaaga iyo baaxadda qoyskaaga. Guri kiro oo qaybta gaarka ah waxaad ka heli kartaa tusaale ahaan dilaal guryeed (makelaar) ama xayeysiisyo. Iibsashada guri inta badan waxay martaa dilaal.",
+        "Raadi guri ku habboon xaaladdaada iyo dakhligaaga. Dowladda hoose waxay ku siisaa macluumaad ku saabsan mulkiilayaasha aaggaaga."
+      ],
+      "remember": "Sida ugu dhakhsaha badan isu diiwaangeli guri-raadiye: waqtiga sugitaanka guri kiro bulsho inta badan waa dheer yahay.",
+      "quiz": [
+        {
+          "id": "wonen-3-1",
+          "prompt": "Saddexdee nooc ee guryo ayaa Nederland ka jira?",
+          "options": [
+            "Guryo magaalo, guryo tuulo iyo beero.",
+            "Guryo kiro oo dowladda hoose oo keliya.",
+            "Kiro bulsho, qaybta gaarka ah iyo guryo la iibsado."
+          ],
+          "explanation": "Guri waxaad ku heli kartaa kiro bulsho, qaybta kirada gaarka ah ama iibsashada guri."
+        },
+        {
+          "id": "wonen-3-2",
+          "prompt": "Maxaad marka hore samaysaa haddii aad rabto guri kiro bulsho?",
+          "options": [
+            "Waxaad iska diiwaangelisaa shirkad guryeed.",
+            "Waxaad lacag siisaa dilaal guryeed.",
+            "Waxaad warqad u dirtaa boqorka."
+          ],
+          "explanation": "Guri kiro bulsho waa inaad iska diiwaangelisaa shirkad guryeed ama hay'ad kale oo guryahaas bixisa."
+        },
+        {
+          "id": "wonen-3-3",
+          "prompt": "Maxaad sida ugu dhakhsaha badan isu diiwaangelisaa guri-raadiye?",
+          "options": [
+            "Sababtoo ah mar dambe lama diiwaangelin karo.",
+            "Sababtoo ah inta badan waqti dheer ayaad guri sugaysaa.",
+            "Sababtoo ah markaas kiro ma bixinaysid."
+          ],
+          "explanation": "Waqtiga sugitaanka guri kiro bulsho inta badan waa dheer yahay. Inta aad horay isu diiwaangeliso, ayaa fiican."
+        },
+        {
+          "id": "wonen-3-4",
+          "prompt": "Yaa guri kiro bulsho shuruud ku dhigi kara dakhligaaga?",
+          "options": [
+            "Suuqa weyn.",
+            "Dugsiga carruurtaada.",
+            "Shirkadda guryaha."
+          ],
+          "explanation": "Shirkadaha guryuhu shuruud ayay ku dhigi karaan dakhligaaga iyo baaxadda qoyskaaga."
+        },
+        {
+          "id": "wonen-3-5",
+          "prompt": "Xaggee ka heli kartaa macluumaad ku saabsan mulkiilayaasha aaggaaga?",
+          "options": [
+            "Dowladda hoose.",
+            "Dhakhtarka qoyska.",
+            "Ururka shaqaalaha."
+          ],
+          "explanation": "Dowladda hoose waxay bixisaa macluumaad ku saabsan guryaha kirada iyo mulkiilayaasha aaggaaga."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Habaynta tamarta, biyaha iyo internetka",
+      "situation": "Tesfay wuxuu helay furaha gurigiisa cusub. Weli internet ma jiro oo ma oga cidda korontadiisa siisa.",
+      "body": [
+        "Marka aad guri hesho, adigaa iska habeeya ku xirnaanshaha tamarta, biyaha iyo internetka. Adigaa dooranaya shirkadda tamarta iyo shirkadda internetka. Isbarbardhig dhowr shirkadood ka hor inta aadan qandaraas saxiixin.",
+        "Marka qandaraaskaagu bilaabmo, inta badan waxaad shirkadda u gudbisaa akhrinta mitirrada (meterstanden). Waxaad ka akhrisaa mitirrada korontada, gaaska iyo biyaha.",
+        "Koronto ama gaas ma go'an yihiin, mise gaas ayaad urinaysaa? Markaas wac lambarka bilaashka ah ee cilladaha 0800 - 9009. Internetkaagu ma shaqaynayo? Markaas wac shirkadda internetkaaga.",
+        "Wax guriga ku jira ma jabay? Waqtigeeda samee dayactirka. Guri kiro ah dayactirka weyn waxaad u sheegtaa mulkiilaha; dayactirka yar adigaa sameeya."
+      ],
+      "remember": "Tamarta, biyaha iyo internetka adigaa iska habeeya. Koronto ama gaas go'an, ama haddii aad gaas urinayso, bilaash u wac 0800 - 9009.",
+      "quiz": [
+        {
+          "id": "wonen-4-1",
+          "prompt": "Waxaad heshay guri cusub. Yaa habeeya ku xirnaanshaha tamarta iyo internetka?",
+          "options": [
+            "Dowladda hoose ayaa had iyo jeer habaysa.",
+            "Adigaa iska habeeya.",
+            "Deriskaaga ayaa habeeya."
+          ],
+          "explanation": "Adiga ayaa mas'uul ka ah ku xirnaanshaha tamarta, biyaha iyo internetka."
+        },
+        {
+          "id": "wonen-4-2",
+          "prompt": "Korontadu way ka go'an tahay wadadaada. Lambar kee ayaad wacdaa?",
+          "options": [
+            "112.",
+            "Lambarka dowladda hoose.",
+            "Lambarka cilladaha 0800 - 9009."
+          ],
+          "explanation": "Koronto ama gaas go'an waxaad wacdaa lambarka qaranka ee bilaashka ah ee cilladaha 0800 - 9009."
+        },
+        {
+          "id": "wonen-4-3",
+          "prompt": "Qandaraaskaaga tamarta cusub ayaa bilaabmaya. Maxaad inta badan u gudbisaa shirkadda?",
+          "options": [
+            "Akhrinta mitirradaada.",
+            "Warqaddaada mushaharka.",
+            "Shahaadadaada."
+          ],
+          "explanation": "Waxaad akhrisaa mitirrada oo u gudbisaa shirkadda."
+        },
+        {
+          "id": "wonen-4-4",
+          "prompt": "Sidee u doorataa shirkad tamar?",
+          "options": [
+            "Dowladda hoose ayaa kuu dooranaysa.",
+            "Had iyo jeer waxaad qaadataa iibiyaha albaabka garaaca.",
+            "Marka hore waxaad isbarbardhigtaa shirkado iyo qandaraasyo kala duwan."
+          ],
+          "explanation": "Waa caqli inaad isbarbardhigto shirkadaha tamarta iyo qandaraasyada ka hor inta aadan qandaraas saxiixin."
+        },
+        {
+          "id": "wonen-4-5",
+          "prompt": "Gaas ayaad ku urinaysaa gurigaaga. Maxaad samaynaysaa?",
+          "options": [
+            "Waxaad wacaysaa lambarka cilladaha 0800 - 9009.",
+            "Waad seexanaysaa oo berri ayaad eegaysaa.",
+            "Waxaad sugaysaa ilaa mulkiiluhu yimaado."
+          ],
+          "explanation": "Gaas ma urinaysaa? Isla markiiba wac lambarka bilaashka ah ee cilladaha 0800 - 9009."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Biilkaaga tamarta iyo badbaadinta tamarta",
+      "situation": "Dhammaadka sannadka Ana waxay heshay biilka shirkadda tamarteeda. Lacag badan oo dheeraad ah ayay bixinaysaa.",
+      "body": [
+        "Tamarta iyo biyuhu lacag ayay ku kacaan, qiimahuna wuu isbeddeli karaa, mararka qaarkood aad. Biilkaaga tamarta wuxuu muujinayaa inta aad isticmaashay iyo qiimaha: kharashyo go'an, kharashka isticmaalkaaga iyo canshuuro.",
+        "Bil kasta waxaad bixisaa lacag go'an: qaybta bileed (termijnbedrag). Ma isticmaashaa wax ka badan intii la filayay, mise qiimaha ayaa kordhay? Markaas waqtigeeda kordhi qaybtaada bileed. Sidaas ayaadan si lama filaan ah ugu bixin lacag badan dhammaadka sannadka.",
+        "Waxaa jira qandaraasyo qiime go'an leh iyo qiime isbeddela leh. Qiime go'an, qiimuhu isku mid ayuu ahaanayaa inta qandaraasku socdo. Qiime isbeddela, shirkaddu way kordhin kartaa ama dhimi kartaa qiimaha. Qandaraasyadu sidoo kale muddooyin kala duwan ayay socdaan. Qandaraas go'an ma ka hor joojinaysaa? Markaas inta badan ganaax joojin (opzegboete) ayaad bixisaa.",
+        "Badbaadinta tamartu way u fiican tahay deegaanka iyo jeebkaagaba. Tusaale ahaan kululeeyaha maalintii ku dhig 19 darajo, habeenkiina 15 darajo. Ha ku maydhin wax ka badan 5 daqiiqo, dharkaagana ku dhaq heerkul hoose."
+      ],
+      "remember": "Waqtigeeda hagaaji qaybtaada bileed oo badbaadi tamarta: taasi waxay ka hortagtaa biil sare.",
+      "quiz": [
+        {
+          "id": "wonen-5-1",
+          "prompt": "Ana dhammaadka sannadka lacag badan oo dheeraad ah ayay bixinaysaa. Sidee uga hortagi lahayd?",
+          "options": [
+            "Iyadoon gudbin akhrinta mitirradeeda.",
+            "Iyadoo waqtigeeda kordhisa qaybteeda bileed.",
+            "Iyadoon furin biilka."
+          ],
+          "explanation": "Haddii aad wax badan isticmaasho ama qiimuhu kordho, waqtigeeda kordhi qaybtaada bileed. Markaas mar dambe si lama filaan ah lacag badan uma bixinaysid."
+        },
+        {
+          "id": "wonen-5-2",
+          "prompt": "Waa maxay farqiga u dhexeeya qiime go'an iyo qiime isbeddela?",
+          "options": [
+            "Qiime go'an qiimuhu isku mid ayuu ahaadaa; qiime isbeddela wuu isbeddeli karaa.",
+            "Qiime go'an had iyo jeer waa bilaash.",
+            "Farqi ma jiro."
+          ],
+          "explanation": "Qiime go'an, qiimuhu isma beddelo inta qandaraasku socdo. Qiime isbeddela, shirkaddu way beddeli kartaa qiimaha."
+        },
+        {
+          "id": "wonen-5-3",
+          "prompt": "Talo kee ayaa caawisa badbaadinta tamarta?",
+          "options": [
+            "Jiilaalka daaqadaha maalinta oo dhan furan u daa.",
+            "Waqti dheer ku maydh.",
+            "Habeenkii kululeeyaha hoos u dhig."
+          ],
+          "explanation": "Habeenkii hoos u dhig kululeeyaha, tusaale ahaan 15 darajo. Taasi waxay badbaadisaa tamar iyo lacag."
+        },
+        {
+          "id": "wonen-5-4",
+          "prompt": "Maxay u fiican tahay badbaadinta tamarta iyo biyaha?",
+          "options": [
+            "Sababtoo ah mulkiilaha ayaa ku amra.",
+            "Sababtoo ah markaas tamartu bilaash ayay noqotaa.",
+            "Waxay u fiican tahay deegaanka, biilkaaguna wuu yaraanayaa."
+          ],
+          "explanation": "Isticmaalka tamarta iyo biyaha si dhaqaale leh wuu u fiican yahay deegaanka oo biilkaaga ayuu sida ugu hooseysa ka dhigaa."
+        },
+        {
+          "id": "wonen-5-5",
+          "prompt": "Maxaad ku aragtaa biilkaaga tamarta?",
+          "options": [
+            "Isticmaalkaaga iyo waxa uu ku kacayo.",
+            "Kiradaada.",
+            "Caymiskaaga caafimaad."
+          ],
+          "explanation": "Biilka tamartu wuxuu muujinayaa isticmaalkaaga iyo kharashyada: kharashyo go'an, kharashka isticmaalka iyo canshuuro."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Kala soocidda qashinka",
+      "situation": "Yuusuf wuxuu haystaa weel macaan (jam) oo madhan, wargeysyo duug ah iyo diirka khudradda. Ma oga sanduuqa uu wax walba geliyo.",
+      "body": [
+        "Nederland qashinkeenna waan kala soocnaa. Warqadda, quraaradda, caagga iyo baytariyada intooda badan dib ayaa loo isticmaali karaa. Taasi waxay badbaadisaa alaab ceeriin, tamar iyo lacag. Taasi waxay u fiican tahay deegaanka.",
+        "Waxaa jira sanaadiiq ama bacooyin gaar ah: qashinka khudradda, miraha iyo beerta (gft), sida diirka iyo haraaga qaxwada; warqadda iyo kartoonka; quraaradda; dowlado hoose oo badanna caagga, baakadaha birta ah iyo kartoonnada cabbitaanka (pmd). Inta hartay waa qashinka kale (restafval).",
+        "Xeerarku way ku kala duwan yihiin dowlad hoose kasta. Dowladdaada hoose ayaa kuu sheegaysa sanduuq walba waxa uu u yahay iyo goorta qashinka la qaado. Mararka qaarkood adigaa u qaadaya weel dhow.",
+        "Qalab jaban ha ku tuurin qashinka kale. Qalabka yar waxaad ku dhiibi kartaa sanduuq ururin oo dukaamada ama dukaamada qalabka ku yaal. Dharka aadan mar dambe xiran waxay galaan sanduuqa dharka ama dukaan alaab la isticmaalay."
+      ],
+      "remember": "Qashinkaaga u kala sooc sida xeerarka dowladdaada hoose: sidaas wax badan ayaa dib loo isticmaali karaa.",
+      "quiz": [
+        {
+          "id": "wonen-6-1",
+          "prompt": "Maxaan u kala soocnaa qashinka?",
+          "options": [
+            "Si alaabta dib loogu isticmaalo.",
+            "Si aad kiro yar u bixiso.",
+            "Sababtoo ah qashinku markaas wuu yaraanayaa urtiisa."
+          ],
+          "explanation": "Qashinka la kala sooco intiisa badan dib ayaa loo isticmaali karaa. Taasi waxay badbaadisaa alaab ceeriin, tamar iyo lacag."
+        },
+        {
+          "id": "wonen-6-2",
+          "prompt": "Xaggee ku tuurtaa diirka tufaaxa iyo haraaga qaxwada?",
+          "options": [
+            "Quraaradda.",
+            "Qashinka gft.",
+            "Warqadda."
+          ],
+          "explanation": "Diirka, haraaga qaxwada iyo qashinka kale ee khudradda, miraha iyo beertu waxay ka tirsan yihiin gft."
+        },
+        {
+          "id": "wonen-6-3",
+          "prompt": "Yaa go'aamiya xeerarka qashinka magaaladaada?",
+          "options": [
+            "Suuqa weyn.",
+            "Loo-shaqeeyahaaga.",
+            "Dowladda hoose."
+          ],
+          "explanation": "Xeerarka qaadista iyo kala soocidda qashinku waa kuwo maxalli ah: dowladdaada hoose ayaa go'aamisa."
+        },
+        {
+          "id": "wonen-6-4",
+          "prompt": "Rootiyeeyahaagii hore (toaster) wuu jabay. Maxaad ku samaynaysaa?",
+          "options": [
+            "Waxaad ku tuuraysaa sanduuqa gft.",
+            "Waad dhiibaysaa, tusaale ahaan sanduuq ururin oo dukaan ku yaal.",
+            "Waxaad dhigaysaa weelka wadada agtiisa."
+          ],
+          "explanation": "Qalabka jaban kama tirsana qashinka caadiga ah. Qalabka yar waad dhiibtaa, tusaale ahaan sanaadiiqda dukaamada."
+        },
+        {
+          "id": "wonen-6-5",
+          "prompt": "Waa maxay pmd?",
+          "options": [
+            "Baakadaha caagga iyo birta iyo kartoonnada cabbitaanka.",
+            "Warqad, caano iyo sanduuqyo.",
+            "Qashinka beerta."
+          ],
+          "explanation": "Pmd waxay u taagan tahay baakadaha caagga iyo birta iyo kartoonnada cabbitaanka. Dowlado hoose oo badan waad wada dhiibtaa."
+        }
+      ]
+    }
+  ]
+}
