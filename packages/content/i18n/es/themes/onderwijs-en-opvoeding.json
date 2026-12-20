@@ -1,0 +1,391 @@
+{
+  "theme": "onderwijs-en-opvoeding",
+  "title": "Educación y crianza",
+  "lead": "El sistema escolar, la escolarización obligatoria, la guardería, los padres y la escuela, la ayuda con la crianza y los costes escolares.",
+  "indexLead": "El sistema escolar, la escolarización obligatoria, la guardería, el papel de los padres y los costes escolares.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "El sistema escolar neerlandés",
+      "situation": "Mustafa tiene una hija de 3 años y un hijo de 11. Quiere saber qué escuelas hay y cómo pasa su hijo a la secundaria.",
+      "body": [
+        "Los niños menores de 4 años pueden ir a la guardería (kinderopvang). ¿A un niño pequeño le cuesta el idioma? Entonces puede recibir educación preescolar (voorschoolse educatie). Normalmente te enteras a través del consultatiebureau.",
+        "La mayoría de los niños empieza la escuela primaria (basisschool) a los 4 años. La primaria tiene 8 grupos (groepen). En el grupo 8 tu hijo recibe una recomendación escolar (schooladvies). Con esa recomendación inscribes a tu hijo en una escuela secundaria.",
+        "En la secundaria hay distintos tipos de escuela: formación práctica (praktijkonderwijs), vmbo, havo y vwo. Después los jóvenes pueden seguir estudiando, por ejemplo en el mbo, el hbo o la universidad. La formación posterior puede tener requisitos de acceso.",
+        "¿Necesita un niño un apoyo especializado que una escuela normal no puede dar? Entonces existe la educación especial (speciaal onderwijs), por ejemplo para niños ciegos o sordos o con discapacidad intelectual."
+      ],
+      "remember": "Después de la primaria (8 grupos) tu hijo recibe una recomendación para praktijkonderwijs, vmbo, havo o vwo. Para los niños que necesitan apoyo extra existe la educación especial.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-1-1",
+          "prompt": "A la hija de 3 años de Mustafa le cuesta el neerlandés. ¿Qué puede ayudarla?",
+          "options": [
+            "La educación preescolar.",
+            "El vwo.",
+            "La beca de estudios."
+          ],
+          "explanation": "La educación preescolar es para niños de 2,5 a 4 años con un posible retraso (de idioma)."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-2",
+          "prompt": "¿Cuándo recibe un alumno la recomendación para la secundaria?",
+          "options": [
+            "En el grupo 1.",
+            "En el grupo 8.",
+            "Después de los exámenes finales."
+          ],
+          "explanation": "Los alumnos reciben una recomendación escolar en el grupo 8 de la primaria. La necesitan para entrar en la secundaria."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-3",
+          "prompt": "¿Qué tipos de escuela hay en la secundaria?",
+          "options": [
+            "Solo el gymnasium.",
+            "Guardería y grupo de juego.",
+            "Praktijkonderwijs, vmbo, havo y vwo."
+          ],
+          "explanation": "En la secundaria hay distintos tipos de escuela: praktijkonderwijs, vmbo, havo y vwo."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-4",
+          "prompt": "Un niño es sordo y necesita un apoyo especial que una escuela normal no puede dar. ¿Qué hay?",
+          "options": [
+            "Nada; el niño se queda en casa.",
+            "La educación especial.",
+            "Solo clases particulares."
+          ],
+          "explanation": "La educación especial (secundaria) es para alumnos que necesitan apoyo especializado, por ejemplo alumnos sordos o con problemas de audición."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-1-5",
+          "prompt": "¿A qué edad empiezan la mayoría de los niños la escuela primaria?",
+          "options": [
+            "A los 4.",
+            "A los 7.",
+            "A los 12."
+          ],
+          "explanation": "La mayoría de los niños ya va a la escuela a los 4. La escolarización obligatoria empieza a los 5."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Elegir escuela y la escolarización obligatoria",
+      "situation": "La familia Bakri quiere visitar a familiares en el extranjero tres semanas en mayo. Sus hijos de 7 y 15 años van a la escuela.",
+      "body": [
+        "En los Países Bajos hay libertad de enseñanza. Hay escuelas públicas (openbare scholen): abiertas a todos y que no enseñan desde una religión. También hay escuelas especiales (bijzondere scholen): enseñan desde una religión, una convicción o una visión de la educación, como una escuela cristiana, islámica o Montessori. El Estado paga las dos.",
+        "Los niños de 5 a 16 años tienen escolarización obligatoria (leerplicht): deben ir a la escuela. Los padres deben inscribir a su hijo en una escuela y asegurarse de que de verdad vaya. Los padres que dejan en casa a un niño en edad escolar obligatoria cometen una infracción.",
+        "Los jóvenes de 16 y 17 años sin una titulación básica (startkwalificatie) deben seguir estudiando. Una titulación básica es como mínimo un diploma havo, vwo o mbo de nivel 2. Hasta que lo tengan, deben ir a la escuela.",
+        "Las vacaciones que fija la escuela valen para todos. No puedes llevarte de vacaciones a un niño en edad escolar obligatoria fuera de las vacaciones escolares; si lo haces, te pueden multar. Solo si por tu trabajo no puedes irte en ninguna vacación escolar puedes pedir permiso al director."
+      ],
+      "remember": "Los niños de 5 a 16 años deben ir a la escuela; de 16 a 18 deben trabajar por una titulación. Te vas de vacaciones en las vacaciones escolares.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-2-1",
+          "prompt": "¿Qué es una escuela 'bijzondere'?",
+          "options": [
+            "Una escuela solo para niños ricos.",
+            "Una escuela que enseña desde una religión, una convicción o una visión de la educación.",
+            "Una escuela sin profesores."
+          ],
+          "explanation": "Las escuelas bijzondere enseñan desde una religión, una convicción o una visión de la educación."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-2",
+          "prompt": "¿Quién paga las escuelas públicas y las bijzondere?",
+          "options": [
+            "El Estado.",
+            "Solo los padres.",
+            "La iglesia o la mezquita."
+          ],
+          "explanation": "El Estado paga los dos tipos de enseñanza, siempre que las escuelas cumplan las condiciones."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-3",
+          "prompt": "¿De qué edad a qué edad es obligatoria la escuela?",
+          "options": [
+            "De 2 a 10.",
+            "De 5 a 16.",
+            "De 12 a 21."
+          ],
+          "explanation": "Todos los niños de 5 a 16 años que viven en los Países Bajos deben ir a la escuela, también los de otras nacionalidades."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-4",
+          "prompt": "Un chico de 16 años todavía no tiene diploma havo, vwo ni mbo 2. ¿Puede dejar la escuela y trabajar a jornada completa?",
+          "options": [
+            "Sí, desde los 16 siempre se puede.",
+            "Sí, si sus padres están de acuerdo.",
+            "No, debe seguir estudiando hasta tener una titulación básica o cumplir 18."
+          ],
+          "explanation": "Los jóvenes de 16 a 18 años sin titulación básica deben seguir estudiando. No pueden trabajar a jornada completa."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-2-5",
+          "prompt": "La familia Bakri quiere irse tres semanas de vacaciones en mayo, fuera de las vacaciones escolares, con sus hijos en edad escolar. ¿Está permitido?",
+          "options": [
+            "Sí, si envían una postal a la escuela.",
+            "Sí, tres semanas siempre se puede.",
+            "No, no está permitido; les pueden multar."
+          ],
+          "explanation": "No puedes llevarte de vacaciones a un niño en edad escolar obligatoria fuera de las vacaciones escolares. Te pueden multar. Solo excepcionalmente, por tu trabajo, el director puede dar hasta 10 días libres."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "La guardería y la educación sexual en la escuela",
+      "situation": "Joyce vuelve a trabajar. Su hijo de 2 años necesita guardería y su hija de 6 necesita cuidado después del colegio.",
+      "body": [
+        "Hay guardería (kinderopvang) para niños que todavía no van a la escuela, y cuidado extraescolar (bso) para escolares antes y después de clase y en vacaciones.",
+        "La guardería cuesta dinero. ¿Trabajas, estudias o haces la integración obligatoria? ¿Y va tu hijo a una guardería registrada? Entonces puedes recibir la ayuda para guardería (kinderopvangtoeslag), una contribución a los costes.",
+        "La educación preescolar y de primera infancia (vve) es para niños de 2,5 a 4 años con un posible retraso (de idioma). El municipio decide qué niños la reciben. Te informan en el consultatiebureau y en la web de tu municipio.",
+        "Las escuelas primarias y secundarias están obligadas a enseñar sobre relaciones, sexualidad y diversidad sexual. Los niños aprenden, por ejemplo, sobre la amistad, poner límites y tratar con respeto a las personas diferentes. Las clases se adaptan a la edad de los niños. La Inspección de Educación lo controla."
+      ],
+      "remember": "Para la guardería puedes recibir kinderopvangtoeslag; para la vve pregunta en el consultatiebureau y el municipio. La educación sexual es una parte obligatoria de la enseñanza.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-3-1",
+          "prompt": "La hija de 6 años de Joyce necesita cuidado después del colegio. ¿Adónde puede ir?",
+          "options": [
+            "Al cuidado extraescolar (bso).",
+            "Al mbo.",
+            "Al consultatiebureau."
+          ],
+          "explanation": "El cuidado extraescolar (bso) es para escolares, antes y después de clase."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-2",
+          "prompt": "Joyce trabaja y su hijo va a una guardería registrada. ¿Qué puede solicitar?",
+          "options": [
+            "La prestación por hijos en la escuela.",
+            "Una prestación del UWV.",
+            "La kinderopvangtoeslag."
+          ],
+          "explanation": "¿Va tu hijo a una guardería o bso registrada y trabajas? Entonces quizá recibas la kinderopvangtoeslag."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-3",
+          "prompt": "¿Dónde te enteras normalmente de si tu hijo pequeño puede recibir educación preescolar?",
+          "options": [
+            "En la Agencia Tributaria.",
+            "En el consultatiebureau.",
+            "En la policía."
+          ],
+          "explanation": "El consultatiebureau te dice si tu hijo puede recibir educación preescolar. El municipio fija las condiciones."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-4",
+          "prompt": "¿Deben enseñar las escuelas sobre relaciones y sexualidad?",
+          "options": [
+            "No, eso es solo cosa de los padres.",
+            "Solo en la universidad.",
+            "Sí, las escuelas primarias y secundarias están obligadas."
+          ],
+          "explanation": "Por los objetivos nacionales de la enseñanza, las escuelas están obligadas a tratar las relaciones y la educación sexual."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-3-5",
+          "prompt": "¿De qué tratan, por ejemplo, las clases de educación sexual?",
+          "options": [
+            "De la amistad, poner límites y el respeto a las personas diferentes.",
+            "De conducir un coche.",
+            "De pagar impuestos."
+          ],
+          "explanation": "También tratan de la amistad, enamorarse, poner límites y deseos, y tratar con personas diferentes a ti."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Padres, hijos y escuela",
+      "situation": "El hijo de Bilal (10 años) rompe la ventana de los vecinos con un balón. Una semana después Bilal recibe una invitación para una reunión con la maestra.",
+      "body": [
+        "Los padres son responsables del comportamiento de sus hijos. ¿Un niño menor de 14 años causa daños? Entonces los padres son responsables (aansprakelijk). Si el niño tiene 14 o 15 años, el responsable es el niño, pero a veces también los padres. ¿Un niño menor de 16 recibe una multa, por ejemplo de tráfico? Entonces la pagan los padres. Un seguro de responsabilidad civil puede pagar los daños.",
+        "Las escuelas esperan que los padres participen en el desarrollo de su hijo. Hay reuniones entre profesores y padres, por ejemplo sobre los resultados y el comportamiento de tu hijo. Ve a ellas.",
+        "Una escuela puede esperar que informes a la escuela de cosas importantes en casa, que ofrezcas en casa un lugar tranquilo para los deberes y que colabores bien con la escuela.",
+        "Los padres también pueden ayudar voluntariamente en la escuela, por ejemplo en una excursión o como padre lector (voorleesouder). ¿Quieres opinar sobre la política de la escuela? Entonces únete al consejo de padres (ouderraad) o al consejo de participación (medezeggenschapsraad)."
+      ],
+      "remember": "Los padres son responsables de los daños de niños menores de 14. Ve a las reuniones con el profesor y colabora con la escuela.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-4-1",
+          "prompt": "El hijo de Bilal tiene 10 años y rompe una ventana sin querer. ¿Quién es responsable de los daños?",
+          "options": [
+            "Nadie.",
+            "La escuela.",
+            "Bilal, el padre."
+          ],
+          "explanation": "¿Tu hijo es menor de 14? Entonces los padres son responsables. Un seguro de responsabilidad civil a menudo puede pagar los daños."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-2",
+          "prompt": "Un niño de 13 años recibe una multa por ir en bici sin luz. ¿Quién la paga?",
+          "options": [
+            "Los padres.",
+            "El municipio.",
+            "La tienda de bicis."
+          ],
+          "explanation": "¿Tu hijo es menor de 16 y recibe una multa, por ejemplo por una infracción leve de tráfico? Entonces la paga el padre o la madre."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-3",
+          "prompt": "La maestra del hijo de Bilal lo invita a una reunión. ¿Qué se espera de Bilal?",
+          "options": [
+            "Que no vaya; la escuela es trabajo de la maestra.",
+            "Que vaya y hable del desarrollo de su hijo.",
+            "Que lleve un abogado."
+          ],
+          "explanation": "Las escuelas esperan que los padres participen. Hay reuniones entre profesores y padres sobre el desarrollo del niño."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-4",
+          "prompt": "¿Qué puede esperar una escuela de los padres?",
+          "options": [
+            "Que hagan los deberes de su hijo.",
+            "Que informen a la escuela de cosas importantes en casa.",
+            "Que paguen al profesor."
+          ],
+          "explanation": "Una escuela puede esperar que la informes de cambios importantes en casa y que ofrezcas un lugar tranquilo para los deberes."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-4-5",
+          "prompt": "¿Cómo pueden ayudar voluntariamente los padres en la escuela primaria?",
+          "options": [
+            "Yendo de excursión o siendo padre lector.",
+            "Cambiando las notas.",
+            "Dando clase en lugar del profesor."
+          ],
+          "explanation": "En la primaria puedes, por ejemplo, acompañar las excursiones o ser padre lector."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Ayuda con la crianza",
+      "situation": "La hija de Aisha (12 años) está a menudo enfadada en casa, duerme mal y ya no quiere ir a la escuela. Aisha ya no sabe qué hacer.",
+      "body": [
+        "Criar no siempre es fácil. ¿Tienes preguntas o problemas con la crianza, en casa o en la escuela? Hay muchos lugares adonde ir: el Centro de Juventud y Familia (CJG), el equipo social de barrio o el equipo de juventud del municipio, el médico de cabecera y la escuela.",
+        "El CJG ayuda con preguntas sobre la crianza y el desarrollo de tu hijo, por ejemplo problemas de sueño o de comida o comportamientos difíciles. El equipo social de barrio (wijkteam) puede ayudar durante un tiempo y también organizar atención a la juventud más intensa (jeugdzorg). Pregunta a tu municipio a qué equipo puedes ir.",
+        "¿Está el desarrollo de un niño en grave peligro y no funciona la ayuda voluntaria? Entonces el Consejo de Protección de la Infancia (Raad voor de Kinderbescherming) puede investigar. Solo cuando hay preocupaciones graves el Consejo pide una medida al juez de menores. El juez de menores (kinderrechter) decide, por ejemplo sobre una medida de supervisión (ondertoezichtstelling): los padres reciben entonces ayuda obligatoria con la crianza."
+      ],
+      "remember": "Para ayuda con la crianza ve al CJG, al wijkteam, al médico de cabecera o a la escuela. La protección de la infancia solo interviene en casos graves, a través del juez.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-5-1",
+          "prompt": "Aisha tiene preguntas sobre el comportamiento de su hija. ¿Adónde puede ir siempre?",
+          "options": [
+            "Al Centro de Juventud y Familia o al wijkteam.",
+            "A la Agencia Tributaria.",
+            "Al IND."
+          ],
+          "explanation": "Con preguntas sobre crianza y comportamiento siempre puedes ir al CJG y al equipo social de barrio o de juventud."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-2",
+          "prompt": "¿Quién de estos también puede ayudar a los padres con problemas de crianza?",
+          "options": [
+            "El asesor fiscal.",
+            "El médico de cabecera.",
+            "El agente inmobiliario."
+          ],
+          "explanation": "Los padres pueden recibir ayuda de organismos como el municipio, la atención a la juventud, el médico de cabecera y la escuela."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-3",
+          "prompt": "¿Qué puede hacer el equipo social de barrio?",
+          "options": [
+            "Solo poner multas.",
+            "Sacar a tu hijo de la escuela.",
+            "Ayudar durante un tiempo y organizar ayuda más intensa si hace falta."
+          ],
+          "explanation": "El equipo social de barrio puede ofrecer apoyo temporal y también organiza ayuda más intensa."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-4",
+          "prompt": "¿Cuándo interviene la protección de la infancia?",
+          "options": [
+            "Cuando un niño tiene malas notas.",
+            "Cuando hay preocupaciones graves y la ayuda voluntaria no funciona.",
+            "Siempre que los padres se divorcian."
+          ],
+          "explanation": "Si la ayuda voluntaria no tiene efecto y el desarrollo del niño está en grave peligro, el Consejo de Protección de la Infancia puede pedir una medida al juez de menores."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-5-5",
+          "prompt": "¿Quién decide si un niño queda bajo supervisión?",
+          "options": [
+            "El juez de menores.",
+            "Los vecinos.",
+            "El profesor."
+          ],
+          "explanation": "El juez de menores decide si es necesaria una medida de protección de la infancia, como una medida de supervisión."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Los costes de la escuela y los estudios",
+      "situation": "Monique tiene ingresos bajos. Su hijo va a la secundaria y la escuela pide dinero para una excursión. Su hija cumple 18 y va a ir al mbo.",
+      "body": [
+        "La escuela y los estudios tienen costes, por ejemplo material escolar, transporte, tasas escolares o de matrícula (lesgeld, collegegeld) y una contribución voluntaria de los padres (ouderbijdrage) para actividades extra.",
+        "La contribución de los padres para actividades extra, como una excursión o un día deportivo, es voluntaria. No tienes que pagarla ni explicar por qué. Tu hijo puede participar igualmente. Para otros costes puedes pedir a la escuela una reducción o exención.",
+        "¿Tienes ingresos bajos? Entonces hay ayudas para los costes de la escuela, los estudios, la atención o la guardería. El municipio ayuda, por ejemplo, cuando los niños no pueden participar por falta de dinero. Pregunta en tu municipio.",
+        "¿Tienes 18 años o más y estudias vmbo, havo o vwo a tiempo completo? Entonces puedes recibir una ayuda para alumnos (tegemoetkoming scholieren). ¿Estudias en el mbo, el hbo o la universidad? Entonces puedes recibir una beca de estudios (studiefinanciering). Las dos las solicitas a DUO (Agencia Ejecutiva de Educación), con Mijn DUO y tu DigiD."
+      ],
+      "remember": "La contribución de los padres es voluntaria. Si tienes ingresos bajos, el municipio puede ayudar. La beca de estudios y la ayuda para alumnos las solicitas a DUO.",
+      "quiz": [
+        {
+          "id": "onderwijs-en-opvoeding-6-1",
+          "prompt": "¿Qué costes puedes tener cuando tu hijo va a la escuela?",
+          "options": [
+            "Material escolar, transporte y una contribución de los padres.",
+            "Ninguno; la escuela siempre es totalmente gratis.",
+            "Solo el sueldo del profesor."
+          ],
+          "explanation": "La enseñanza tiene costes, como tasas escolares, una contribución voluntaria de los padres, material escolar y transporte."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-2",
+          "prompt": "Monique no puede pagar la contribución voluntaria de la excursión. ¿Puede ir su hijo?",
+          "options": [
+            "No, solo van los niños que pagan.",
+            "Sí, los hijos de padres que no pagan siempre pueden participar.",
+            "Solo si escribe una carta con el motivo."
+          ],
+          "explanation": "La contribución voluntaria de los padres no es obligatoria. Los hijos de padres que no pagan siempre pueden participar."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-3",
+          "prompt": "Monique tiene ingresos bajos y apenas puede pagar el deporte y el material escolar de sus hijos. ¿Dónde puede pedir ayuda?",
+          "options": [
+            "En el municipio.",
+            "En el IND.",
+            "En la policía."
+          ],
+          "explanation": "Los municipios pueden ayudar cuando los niños no pueden participar como sus compañeros porque sus padres no tienen dinero."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-4",
+          "prompt": "La hija de Monique va al mbo. ¿Dónde solicita la beca de estudios?",
+          "options": [
+            "En la escuela.",
+            "En el municipio.",
+            "En DUO."
+          ],
+          "explanation": "¿Estás matriculado en el mbo, el hbo o la universidad? Entonces puedes solicitar la beca de estudios en DUO."
+        },
+        {
+          "id": "onderwijs-en-opvoeding-6-5",
+          "prompt": "Un alumno de 18 años estudia havo a tiempo completo. ¿Qué ayuda de DUO puede solicitar?",
+          "options": [
+            "La kinderopvangtoeslag.",
+            "La ayuda para alumnos (tegemoetkoming scholieren).",
+            "La prestación por desempleo."
+          ],
+          "explanation": "¿Tienes 18 años o más y estudias vmbo, havo o vwo a tiempo completo? Entonces puedes recibir la ayuda para alumnos. La solicitas con Mijn DUO."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "unit": "vrije-tijd",
+  "title": "Tiempo libre",
+  "lead": "Hacerte socio de la biblioteca y de un club deportivo, visitar a los vecinos y hacer voluntariado.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "En la biblioteca",
+      "goal": "Puedes hacerte socio de la biblioteca y llevarte libros prestados.",
+      "speakers": [
+        "Empleada de la biblioteca",
+        "Hamid"
+      ],
+      "words": [
+        "la biblioteca",
+        "hacerse socio",
+        "el carné",
+        "tomar prestado",
+        "devolver",
+        "gratis",
+        "el curso",
+        "tres semanas"
+      ],
+      "dialogue": [
+        "Buenos días. Me gustaría hacerme socio.",
+        "Buenos días. ¿Puedo ver su documento de identidad?",
+        "Sí, aquí tiene. Mis hijos también quieren hacerse socios.",
+        "Muy bien. Para los niños es gratis.",
+        "¿Cuánto tiempo puedo tener un libro?",
+        "Tres semanas. Después lo devuelve, o lo renueva en la app.",
+        "¿Tienen también libros en neerlandés fácil?",
+        "Sí, ahí junto a la ventana. Y los martes hay un café de idiomas (taalcafé). Allí practica neerlandés gratis.",
+        "¡Qué bien! Muchas gracias."
+      ],
+      "phrases": [
+        "Me gustaría hacerme socio.",
+        "¿Cuánto tiempo puedo tener este libro?",
+        "¿Tienen libros en neerlandés fácil?",
+        "¿Dónde puedo practicar neerlandés?"
+      ],
+      "tip": "En la biblioteca tomas libros prestados, también en neerlandés fácil y a veces en tu propio idioma. En la mayoría de las bibliotecas los niños son socios gratis. Muchas bibliotecas tienen un Taalhuis o un taalcafé: allí practicas neerlandés gratis. También te ayudan con el ordenador y con DigiD.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-1-1",
+          "prompt": "Quieres llevarte libros prestados. ¿Qué dices en el mostrador?",
+          "options": [
+            "Ik wil graag lid worden. (Me gustaría hacerme socio.)",
+            "Ik wil graag betalen. (Me gustaría pagar.)",
+            "Ik wil graag een kamer. (Me gustaría una habitación.)"
+          ],
+          "explanation": "Para llevarte libros primero te haces socio de la biblioteca."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-2",
+          "prompt": "¿Qué significa 'lenen'?",
+          "options": [
+            "Usar algo un tiempo y después devolverlo.",
+            "Comprar algo.",
+            "Tirar algo."
+          ],
+          "explanation": "Un libro que tomas prestado lo devuelves o lo renuevas."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-1-3",
+          "prompt": "¿Dónde puedes practicar neerlandés gratis en muchas bibliotecas?",
+          "options": [
+            "En el Taalhuis o el taalcafé.",
+            "En la caja del supermercado.",
+            "En el médico de cabecera."
+          ],
+          "explanation": "Muchas bibliotecas tienen un Taalhuis o un taalcafé, con voluntarios que practican contigo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "En el club deportivo",
+      "goal": "Puedes inscribir a tu hijo en un club deportivo y preguntar cuánto cuesta.",
+      "speakers": [
+        "Entrenador",
+        "Fatima"
+      ],
+      "words": [
+        "el club deportivo",
+        "la asociación",
+        "el entrenamiento",
+        "la cuota de socio",
+        "inscribir",
+        "probar",
+        "el partido",
+        "ayudar"
+      ],
+      "dialogue": [
+        "Hola. Mi hijo quiere jugar al fútbol. ¿Puede hacerse socio?",
+        "Claro. ¿Cuántos años tiene?",
+        "Tiene nueve.",
+        "Primero puede entrenar dos veces gratis. Así sabe si le gusta.",
+        "¿Cuándo son los entrenamientos?",
+        "Los miércoles a las cuatro. Los sábados juega un partido.",
+        "¿Cuánto es la cuota?",
+        "Está en la web. ¿No puede pagarla? Entonces pregunte en el municipio. A menudo ayudan.",
+        "Y los padres también ayudan, por ejemplo llevando a los niños a los partidos.",
+        "Me gustaría hacerlo. ¡Hasta el miércoles!"
+      ],
+      "phrases": [
+        "Mi hijo quiere hacerse socio.",
+        "¿Cuándo son los entrenamientos?",
+        "¿Cuánto cuesta?",
+        "¿Puedo ayudar en algo?"
+      ],
+      "tip": "Un club deportivo es una asociación. Los socios pagan una cuota, y mucho del trabajo lo hacen voluntarios, también los padres: llevar a los partidos, ayudar en la cantina o lavar la ropa. A menudo puedes entrenar primero gratis. ¿El deporte es demasiado caro? Pregunta a tu municipio: muchos municipios ayudan con el coste del deporte de los niños, por ejemplo a través del Jeugdfonds Sport & Cultuur.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-2-1",
+          "prompt": "¿Qué es la 'contributie'?",
+          "options": [
+            "El dinero que pagan los socios de una asociación.",
+            "Un premio que ganas.",
+            "Un entrenamiento."
+          ],
+          "explanation": "Los socios de una asociación pagan una cuota, normalmente al año o al mes."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-2",
+          "prompt": "Quieres saber cuándo puede hacer deporte tu hijo. ¿Qué preguntas?",
+          "options": [
+            "Wanneer zijn de trainingen? (¿Cuándo son los entrenamientos?)",
+            "Waar is het station? (¿Dónde está la estación?)",
+            "Hoe heet u? (¿Cómo se llama?)"
+          ],
+          "explanation": "Con esta pregunta sabes qué días y a qué horas entrena tu hijo."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-2-3",
+          "prompt": "El deporte es demasiado caro para tu familia. ¿Qué puedes hacer?",
+          "options": [
+            "Pedir ayuda al municipio.",
+            "No pagar e ir igualmente.",
+            "Nada: el deporte es solo para ricos."
+          ],
+          "explanation": "Muchos municipios ayudan con el coste del deporte de los niños."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "De visita",
+      "goal": "Puedes aceptar una invitación, acordar una hora y decir qué bebes y qué no.",
+      "speakers": [
+        "Peter, el vecino",
+        "Amina"
+      ],
+      "words": [
+        "ir de visita",
+        "la invitación",
+        "el vecino",
+        "la vecina",
+        "café",
+        "té",
+        "agradable, acogedor (gezellig)",
+        "puntual"
+      ],
+      "dialogue": [
+        "¡Hola Amina! ¿Te apetece venir el sábado a tomar café?",
+        "¡Con mucho gusto! ¿A qué hora?",
+        "A las tres. ¿Te va bien?",
+        "Sí, me va bien. No tomo café. ¿Puedo tomar té?",
+        "Claro. También tengo té. ¿Traes a tus hijos?",
+        "¿Puedo?",
+        "¡Sí, qué bien! Tengo limonada para ellos.",
+        "Muchas gracias. ¡Hasta el sábado a las tres!"
+      ],
+      "phrases": [
+        "¡Con mucho gusto! ¿A qué hora?",
+        "No tomo café. ¿Puedo tomar té?",
+        "No como cerdo.",
+        "Llego diez minutos más tarde."
+      ],
+      "tip": "En los Países Bajos normalmente quedas antes de ir de visita, y llegas a la hora acordada. Si llegas tarde, envía un mensaje. Puedes decir sin problema lo que no comes o no bebes; no es de mala educación. Una visita suele ser corta: una o dos horas de café o té y charla.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-3-1",
+          "prompt": "Tu vecino pregunta: '¿Te apetece venir el sábado a tomar café?' ¿Qué dices?",
+          "options": [
+            "Graag! Hoe laat? (¡Con mucho gusto! ¿A qué hora?)",
+            "Ik ben ziek. (Estoy enfermo.)",
+            "Waar is de bushalte? (¿Dónde está la parada del autobús?)"
+          ],
+          "explanation": "Así aceptas la invitación y preguntas enseguida a qué hora ir."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-2",
+          "prompt": "No tomas café. ¿Qué haces?",
+          "options": [
+            "Lo digo y pido otra cosa.",
+            "No voy de visita.",
+            "Me lo tomo igualmente, porque decir que no es de mala educación."
+          ],
+          "explanation": "Puedes decir sin problema lo que no bebes o no comes. No es de mala educación."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-3-3",
+          "prompt": "Quedasteis a las tres, pero llegarás tarde. ¿Qué haces?",
+          "options": [
+            "Envío un mensaje diciendo que llego más tarde.",
+            "Nada, no importa.",
+            "Voy al día siguiente."
+          ],
+          "explanation": "En los Países Bajos la puntualidad es importante. Avisa si llegas tarde."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Voluntariado",
+      "goal": "Puedes preguntar por voluntariado y decir qué sabes hacer y cuándo tienes tiempo.",
+      "speakers": [
+        "Coordinadora del centro de barrio",
+        "Karim"
+      ],
+      "words": [
+        "el voluntariado",
+        "el voluntario",
+        "el centro de barrio",
+        "sin cobrar",
+        "cocinar",
+        "la experiencia",
+        "a la semana",
+        "avisar, comunicar"
+      ],
+      "dialogue": [
+        "Buenas tardes. Me gustaría hacer voluntariado.",
+        "¡Qué bien! ¿Qué se le da bien?",
+        "Cocino bien. En mi país trabajaba en un restaurante.",
+        "Estupendo. Los jueves cocinamos juntos para gente del barrio. ¿Cuánto tiempo tiene?",
+        "Una tarde a la semana. ¿Me pagan por ello?",
+        "No, es sin cobrar. Pero conoce gente y habla mucho neerlandés.",
+        "Recibo una prestación. ¿Puedo hacerlo?",
+        "Normalmente sí. Pero avíselo al municipio o al UWV.",
+        "Lo haré. ¡Entonces vengo el jueves!"
+      ],
+      "phrases": [
+        "Me gustaría hacer voluntariado.",
+        "Cocino bien.",
+        "Tengo una tarde a la semana.",
+        "¿Qué tengo que hacer?"
+      ],
+      "tip": "El voluntariado es trabajo sin cobrar para otros, por ejemplo en un centro de barrio, un club deportivo, una escuela o el banco de alimentos. Conoces gente, practicas neerlandés y ganas experiencia que puedes mencionar más tarde cuando busques trabajo. ¿Recibes una prestación? Entonces normalmente puedes hacer voluntariado, pero avisa al municipio o al UWV. Las ofertas de voluntariado están en el centro de voluntariado de tu municipio.",
+      "quiz": [
+        {
+          "id": "wegwijs-vrije-tijd-4-1",
+          "prompt": "¿Qué es el voluntariado?",
+          "options": [
+            "Trabajo para otros por el que no cobras.",
+            "Trabajo con un sueldo alto.",
+            "Trabajo que te impone un juez."
+          ],
+          "explanation": "Los voluntarios trabajan sin cobrar, por ejemplo en un centro de barrio o en un club deportivo."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-2",
+          "prompt": "Quieres decir en qué eres bueno. ¿Qué dices?",
+          "options": [
+            "Ik kan goed koken. (Cocino bien.)",
+            "Ik heb honger. (Tengo hambre.)",
+            "Ik ben moe. (Estoy cansado.)"
+          ],
+          "explanation": "Con 'Ik kan goed …' dices en qué eres bueno."
+        },
+        {
+          "id": "wegwijs-vrije-tijd-4-3",
+          "prompt": "Recibes una prestación y quieres hacer voluntariado. ¿Qué haces?",
+          "options": [
+            "Aviso al municipio o al UWV.",
+            "No se lo digo a nadie.",
+            "Dejo mi prestación."
+          ],
+          "explanation": "El voluntariado normalmente está permitido, pero el municipio o el UWV quieren saberlo."
+        }
+      ]
+    }
+  ]
+}

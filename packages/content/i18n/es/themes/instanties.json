@@ -1,0 +1,583 @@
+{
+  "theme": "instanties",
+  "title": "Organismos públicos",
+  "lead": "DigiD, el municipio, los impuestos y las ayudas, la policía, la ayuda jurídica y los seguros.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Tratar con la administración en línea",
+      "situation": "Ahmed recibe una carta: tiene que hacer un trámite con el municipio. La carta dice que se puede hacer en línea, con DigiD.",
+      "body": [
+        "En los Países Bajos el contacto con la administración es sobre todo digital. Haces trámites en línea con, por ejemplo, el municipio, la Agencia Tributaria (Belastingdienst) y el UWV. Las citas también las pides a menudo en línea. El correo de la administración puede llegar al Buzón de Mensajes de MijnOverheid (Berichtenbox).",
+        "Para entrar usas tu DigiD. Muestra quién eres. Nunca des tus datos de acceso de DigiD a otra persona. ¿Alguien quiere ayudarte? Entonces puedes autorizarlo (machtigen); entra con su propio DigiD.",
+        "Tu número de servicio al ciudadano (BSN) es tu número personal ante la administración. Ten cuidado con él. No entregues sin más una copia de tu documento de identidad. Si tienes que hacerlo, haz ilegible tu BSN en la copia.",
+        "¿No te las arreglas en línea? En el Punto de Información de la Administración Digital (Informatiepunt Digitale Overheid), a menudo en la biblioteca, recibes ayuda gratis. También puedes llamar gratis a la DigiHulplijn."
+      ],
+      "remember": "El contacto con la administración es sobre todo digital, con DigiD. Nunca compartas tus datos de acceso y pide ayuda en el Informatiepunt Digitale Overheid.",
+      "quiz": [
+        {
+          "id": "instanties-1-1",
+          "prompt": "¿Cómo suele ser el contacto con la administración en los Países Bajos?",
+          "options": [
+            "Digital, por ejemplo a través de una web.",
+            "Solo a través del periódico.",
+            "Solo yendo en persona."
+          ],
+          "explanation": "La información y el contacto con los organismos públicos son sobre todo digitales."
+        },
+        {
+          "id": "instanties-1-2",
+          "prompt": "¿Para qué usas DigiD?",
+          "options": [
+            "Para pagar en una tienda.",
+            "Para demostrar en línea quién eres, por ejemplo ante la administración.",
+            "Para llamar por teléfono."
+          ],
+          "explanation": "Con tu DigiD muestras quién eres cuando haces un trámite en línea, por ejemplo con la administración o en la atención sanitaria."
+        },
+        {
+          "id": "instanties-1-3",
+          "prompt": "Un vecino quiere ayudarte con un formulario en línea. Te pide tu contraseña de DigiD. ¿Qué haces?",
+          "options": [
+            "No le das tu contraseña; en su lugar puedes autorizarlo.",
+            "Le das tu contraseña.",
+            "Escribes la contraseña en la puerta."
+          ],
+          "explanation": "No tienes que dar tus datos de acceso de DigiD. Quien te ayuda entra con su propio DigiD a través de DigiD Machtigen."
+        },
+        {
+          "id": "instanties-1-4",
+          "prompt": "Una empresa quiere una copia de tu documento de identidad. ¿Qué haces si de verdad tienes que darla?",
+          "options": [
+            "Haces ilegible tu BSN en la copia.",
+            "Entregas tu documento original.",
+            "Escribes tu PIN en ella."
+          ],
+          "explanation": "Haz una copia segura: haz ilegible tu número de servicio al ciudadano y escribe para quién es y la fecha."
+        },
+        {
+          "id": "instanties-1-5",
+          "prompt": "A Ahmed le cuesta hacer un trámite en línea con el municipio. ¿Dónde puede recibir ayuda gratis?",
+          "options": [
+            "En un banco, pagando.",
+            "En ningún sitio.",
+            "En el Informatiepunt Digitale Overheid, por ejemplo en la biblioteca."
+          ],
+          "explanation": "El Informatiepunt Digitale Overheid te ayuda a usar servicios digitales, por ejemplo de los municipios, el UWV y la Agencia Tributaria."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ayuda con el dinero, la salud y la crianza",
+      "situation": "Sara está divorciada y vive sola con dos hijos. A final de mes no le queda dinero para la compra. Su hijo está a menudo enfadado en la escuela.",
+      "body": [
+        "Además de la administración hay muchas organizaciones que pueden ayudarte. El Nibud da información independiente y consejos prácticos sobre el dinero y el presupuesto de tu hogar.",
+        "¿No tienes dinero para comida? El banco de alimentos (voedselbank) da comida gratis a quien la necesita. ¿Tienes deudas? Entonces puedes ir al municipio para recibir ayuda con deudas (schuldhulp).",
+        "El GGD (servicio de salud pública) se ocupa de la salud de todos en una región, por ejemplo con vacunas y el médico infantil. ¿Preguntas sobre la crianza o el comportamiento de tu hijo? Entonces ve al Centro de Juventud y Familia (CJG) o al equipo social de barrio (wijkteam). También pueden organizar atención a la juventud (jeugdzorg).",
+        "Los trabajadores sociales, las organizaciones de bienestar y los asesores sociales también ayudan con preguntas sobre dinero, normas y formularios. Para preguntas jurídicas está el Juridisch Loket."
+      ],
+      "remember": "No estás solo: el Nibud, el banco de alimentos, el GGD, el wijkteam, el trabajo social y el Juridisch Loket pueden ayudar.",
+      "quiz": [
+        {
+          "id": "instanties-2-1",
+          "prompt": "Sara quiere aprender a manejar mejor su dinero. ¿Qué organización da consejos independientes sobre eso?",
+          "options": [
+            "El Nibud.",
+            "El IND.",
+            "El RDW."
+          ],
+          "explanation": "El Nibud investiga las finanzas de los hogares y da información y consejos prácticos."
+        },
+        {
+          "id": "instanties-2-2",
+          "prompt": "A Sara no le queda dinero para comida. ¿Quién puede ayudarla con comida gratis?",
+          "options": [
+            "La Agencia Tributaria.",
+            "El banco de alimentos.",
+            "El médico de cabecera."
+          ],
+          "explanation": "El banco de alimentos da comida sana y gratis a personas que necesitan ayuda extra."
+        },
+        {
+          "id": "instanties-2-3",
+          "prompt": "Sara está preocupada por el comportamiento de su hijo. ¿Adónde puede ir?",
+          "options": [
+            "Al supermercado.",
+            "Al notario.",
+            "Al Centro de Juventud y Familia o al wijkteam."
+          ],
+          "explanation": "Con preguntas sobre crianza, comportamiento y desarrollo siempre puedes ir al CJG y al equipo social de barrio."
+        },
+        {
+          "id": "instanties-2-4",
+          "prompt": "¿Para qué sirve el GGD?",
+          "options": [
+            "Para la salud de todos en una región.",
+            "Para cobrar impuestos.",
+            "Para dar clases de conducir."
+          ],
+          "explanation": "Los GGD trabajan en la salud pública: la salud de todas las personas de una región."
+        },
+        {
+          "id": "instanties-2-5",
+          "prompt": "Sara necesita ayuda para rellenar formularios de una ayuda (toeslag). ¿Adónde puede ir?",
+          "options": [
+            "Solo a un abogado.",
+            "A servicios sociales, como organizaciones de bienestar y asesores sociales.",
+            "A la policía."
+          ],
+          "explanation": "Para ayuda con las toeslagen puedes ir a un punto de ayuda cercano, como organizaciones de bienestar, asesores sociales y wijkteams."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "El municipio: tus datos y los impuestos locales",
+      "situation": "Yasmin y Daan van a vivir juntos. Se mudan a otra ciudad. Un mes después reciben una liquidación de impuestos del municipio.",
+      "body": [
+        "El municipio guarda tus datos en el Registro de Datos Personales (BRP). ¿Cambia algo en tu familia u hogar? Entonces lo comunicas. Por ejemplo un nacimiento, un matrimonio, empezar a vivir juntos, un divorcio, un fallecimiento, una mudanza o irte del país.",
+        "Una mudanza la comunicas al municipio donde vas a vivir, como muy tarde 5 días después de mudarte. Un nacimiento lo registras en el municipio donde nació el niño, en 3 días laborables. ¿No estáis casados ni sois pareja registrada? Entonces el padre o la pareja reconoce al niño (erkennen) en el municipio.",
+        "Atención: un cambio en tu hogar puede afectar a una prestación o una ayuda. Así que comunícalo también allí a tiempo.",
+        "El municipio también cobra impuestos, como el impuesto sobre bienes inmuebles (ozb), el estacionamiento y el impuesto sobre perros. También pagas tasas, como la tasa de basuras (afvalstoffenheffing) y la tasa de alcantarillado. Las cantidades varían según el municipio."
+      ],
+      "remember": "Comunica los cambios en tu hogar al municipio (BRP). El municipio cobra sus propios impuestos, como la tasa de basuras.",
+      "quiz": [
+        {
+          "id": "instanties-3-1",
+          "prompt": "Yasmin se muda a otra ciudad. ¿Cuándo lo comunica al nuevo municipio?",
+          "options": [
+            "Como muy tarde 5 días después de mudarse.",
+            "En el plazo de un año.",
+            "No hace falta."
+          ],
+          "explanation": "Comunica tu mudanza al municipio donde vas a vivir, como muy tarde 5 días después de mudarte."
+        },
+        {
+          "id": "instanties-3-2",
+          "prompt": "Ha nacido un bebé. ¿Dónde registras el nacimiento?",
+          "options": [
+            "En el hospital.",
+            "En el municipio donde nació el niño.",
+            "En la Agencia Tributaria."
+          ],
+          "explanation": "Registras el nacimiento en el municipio donde nació el niño, en 3 días laborables."
+        },
+        {
+          "id": "instanties-3-3",
+          "prompt": "Yasmin recibe toeslagen y se va a vivir con Daan. ¿Por qué debe comunicarlo también a Toeslagen?",
+          "options": [
+            "Porque así le hacen una fiesta.",
+            "No hace falta.",
+            "Porque puede afectar a sus ayudas."
+          ],
+          "explanation": "Los cambios en la composición del hogar pueden afectar a las ayudas."
+        },
+        {
+          "id": "instanties-3-4",
+          "prompt": "¿Qué impuesto cobra el municipio?",
+          "options": [
+            "El impuesto sobre la renta.",
+            "El impuesto sobre bienes inmuebles (ozb).",
+            "El IVA."
+          ],
+          "explanation": "El ozb, el estacionamiento y el impuesto sobre perros son ejemplos de impuestos municipales."
+        },
+        {
+          "id": "instanties-3-5",
+          "prompt": "¿Por qué pagas la tasa de basuras?",
+          "options": [
+            "Para que el municipio recoja y procese la basura.",
+            "Por tu seguro médico.",
+            "Por el transporte público."
+          ],
+          "explanation": "La tasa de basuras es una tasa municipal. El municipio usa el dinero para los costes de la basura."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Documentos, residencia y naturalización",
+      "situation": "Abebe lleva más de cinco años en los Países Bajos. Quiere hacerse neerlandés. Además acaba de aprobar el examen de conducir.",
+      "body": [
+        "Un pasaporte o documento de identidad lo solicitas en el municipio donde estás inscrito. Debes hacerlo en persona. ¿No tienes la nacionalidad neerlandesa pero sí un permiso de residencia? Entonces en algunos casos puedes conseguir un pasaporte de extranjero (vreemdelingenpaspoort), también en el municipio.",
+        "¿Has aprobado el examen de conducir? Entonces solicitas tu carné de conducir (rijbewijs) en el municipio. Solo puedes conducir cuando hayas recogido el carné.",
+        "Para un permiso de residencia (verblijfsvergunning) vas al IND (Servicio de Inmigración y Naturalización). Hay distintos tipos de permisos de residencia, por ejemplo para vivir con tu pareja, para trabajar o para estudiar. El que necesitas depende de tu situación.",
+        "¿Llevas 5 años o más viviendo legalmente en los Países Bajos? Entonces puedes solicitar la naturalización (naturalisatie) en tu municipio. Si te haces neerlandés, a partir de los 18 años normalmente tienes que renunciar a tu otra nacionalidad. Hay excepciones."
+      ],
+      "remember": "Un pasaporte, un documento de identidad y el carné de conducir los solicitas en el municipio. El permiso de residencia lo gestionas con el IND; la naturalización la solicitas en el municipio.",
+      "quiz": [
+        {
+          "id": "instanties-4-1",
+          "prompt": "¿Dónde solicitas un pasaporte o documento de identidad?",
+          "options": [
+            "En la policía.",
+            "En correos.",
+            "En el municipio donde estás inscrito."
+          ],
+          "explanation": "Un pasaporte o documento de identidad lo solicitas en persona en el municipio donde estás inscrito."
+        },
+        {
+          "id": "instanties-4-2",
+          "prompt": "Abebe ha aprobado el examen de conducir. ¿Dónde solicita su carné?",
+          "options": [
+            "En el municipio.",
+            "En la autoescuela.",
+            "En el IND."
+          ],
+          "explanation": "Después del examen solicitas la tarjeta del carné en el municipio. Solo puedes conducir cuando la hayas recogido."
+        },
+        {
+          "id": "instanties-4-3",
+          "prompt": "¿Qué organismo se ocupa de los permisos de residencia?",
+          "options": [
+            "El UWV.",
+            "El IND.",
+            "El GGD."
+          ],
+          "explanation": "Los permisos de residencia los solicitas en el IND. El permiso que necesitas depende de tu situación."
+        },
+        {
+          "id": "instanties-4-4",
+          "prompt": "Abebe lleva más de cinco años viviendo legalmente en los Países Bajos y quiere hacerse neerlandés. ¿Dónde lo solicita?",
+          "options": [
+            "En su empleador.",
+            "En la Cámara de Representantes.",
+            "En su municipio."
+          ],
+          "explanation": "¿Llevas 5 años o más viviendo legalmente en los Países Bajos? Entonces puedes solicitar la naturalización en tu municipio."
+        },
+        {
+          "id": "instanties-4-5",
+          "prompt": "Abebe tiene 35 años y se hace neerlandés por naturalización. ¿Qué debe hacer normalmente con su otra nacionalidad?",
+          "options": [
+            "Nada, siempre conserva las dos.",
+            "Renunciar a ella.",
+            "Dársela a sus hijos."
+          ],
+          "explanation": "¿Tienes 18 años o más? Entonces después de la naturalización en principio debes renunciar a tu otra nacionalidad. Hay excepciones."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Sueldo e impuestos",
+      "situation": "Katarzyna recibe su primera nómina. La cantidad en su cuenta es menor que el sueldo de su contrato.",
+      "body": [
+        "Tu empleador te da una nómina (loonstrook), a menudo digital. Muestra cómo se compone tu sueldo. El sueldo bruto (bruto) es tu sueldo antes de los descuentos. Tu empleador descuenta el impuesto sobre el salario y las cotizaciones. Lo que queda es el sueldo neto (netto): eso llega a tu cuenta.",
+        "A principios de año recibes un certificado anual (jaaropgave) con tu sueldo y los impuestos retenidos del año anterior. Guarda tus certificados anuales y nóminas al menos 5 años: la Agencia Tributaria puede reclamar impuestos hasta ese tiempo atrás.",
+        "A menudo tienes que presentar la declaración del impuesto sobre la renta (belastingaangifte); normalmente recibes una invitación de la Agencia Tributaria. Después de declarar a veces tienes que pagar más, pero a veces te devuelven dinero.",
+        "Ayuda con tu declaración puedes recibir, por ejemplo, de la BelastingTelefoon, en una cita con la Agencia Tributaria o en algunas bibliotecas. Con el dinero de los impuestos el Estado paga, entre otras cosas, la educación, la sanidad, las carreteras y los diques, la policía y los tribunales."
+      ],
+      "remember": "Neto es bruto menos impuestos y cotizaciones. Guarda tus certificados anuales al menos 5 años y declara cuando la Agencia Tributaria lo pida.",
+      "quiz": [
+        {
+          "id": "instanties-5-1",
+          "prompt": "¿Cuál es la diferencia entre sueldo bruto y neto?",
+          "options": [
+            "El neto es el sueldo después de descontar impuestos y cotizaciones.",
+            "El neto siempre es mayor que el bruto.",
+            "No hay diferencia."
+          ],
+          "explanation": "De tu sueldo bruto se descuentan los impuestos sobre el salario. Lo que queda es tu sueldo neto."
+        },
+        {
+          "id": "instanties-5-2",
+          "prompt": "¿Cuánto tiempo debes guardar tu certificado anual?",
+          "options": [
+            "Una semana.",
+            "Al menos 5 años.",
+            "Puedes tirarlo enseguida."
+          ],
+          "explanation": "La Agencia Tributaria puede reclamar impuestos hasta 5 años atrás. Por eso guarda tus documentos al menos 5 años."
+        },
+        {
+          "id": "instanties-5-3",
+          "prompt": "¿Qué pasa a veces después de presentar tu declaración de la renta?",
+          "options": [
+            "Siempre recibes una multa.",
+            "Pierdes tu trabajo.",
+            "Te devuelven dinero o tienes que pagar más."
+          ],
+          "explanation": "Después de declarar recibes una liquidación. A veces tienes que pagar impuestos, a veces te devuelven dinero."
+        },
+        {
+          "id": "instanties-5-4",
+          "prompt": "Katarzyna quiere ayuda con su declaración. ¿Adónde puede ir, por ejemplo?",
+          "options": [
+            "Al médico de cabecera.",
+            "A algunas bibliotecas.",
+            "Al banco de alimentos."
+          ],
+          "explanation": "Algunas bibliotecas ayudan con trámites digitales de la administración, por ejemplo tu declaración de la renta."
+        },
+        {
+          "id": "instanties-5-5",
+          "prompt": "¿En qué gasta el Estado el dinero de los impuestos?",
+          "options": [
+            "En educación, sanidad, carreteras y policía.",
+            "Solo en la casa real.",
+            "En los sueldos de las empresas."
+          ],
+          "explanation": "Con el dinero de los impuestos los Países Bajos pagan, entre otras cosas, la administración, las carreteras y los diques, la sanidad, la policía, los servicios sociales y la educación."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Ayudas (toeslagen) y prestación por hijos",
+      "situation": "Rania trabaja a tiempo parcial y alquila una vivienda social. Tiene una hija de dos años que va a la guardería.",
+      "body": [
+        "¿Tienes ingresos bajos o medios? Entonces quizá puedas recibir una ayuda (toeslag): una contribución a los costes de tu seguro médico (zorgtoeslag), tu alquiler (huurtoeslag), la guardería (kinderopvangtoeslag) o tus hijos (kindgebonden budget). Las ayudas vienen de Dienst Toeslagen, parte de la Agencia Tributaria.",
+        "Una ayuda la solicitas tú, en línea con Mijn toeslagen y tu DigiD. Solo tienes que solicitarla una vez; mientras sigas cumpliendo las condiciones, continúa automáticamente.",
+        "Una ayuda es un anticipo basado en tus ingresos previstos. ¿Cambian tus ingresos? Entonces comunícalo tú a tiempo. Si no, quizá tengas que devolver dinero más tarde.",
+        "La prestación por hijos (kinderbijslag) es otra cosa: la recibes del Banco de Seguros Sociales (SVB). Después de registrar el nacimiento, el SVB te envía una carta sobre cómo solicitar la prestación por hijos."
+      ],
+      "remember": "Las ayudas las solicitas en Dienst Toeslagen. Comunica a tiempo un cambio de ingresos. La prestación por hijos la recibes del SVB.",
+      "quiz": [
+        {
+          "id": "instanties-6-1",
+          "prompt": "¿Qué ayuda es una contribución a los costes del alquiler?",
+          "options": [
+            "La huurtoeslag.",
+            "La zorgtoeslag.",
+            "La kinderbijslag."
+          ],
+          "explanation": "Las ayudas son una contribución a los costes del seguro médico, los hijos, el alquiler y la guardería. Para el alquiler está la huurtoeslag."
+        },
+        {
+          "id": "instanties-6-2",
+          "prompt": "¿Cómo solicitas una ayuda?",
+          "options": [
+            "El municipio lo hace automáticamente.",
+            "La solicitas tú, en línea con Mijn toeslagen.",
+            "La solicita tu empleador."
+          ],
+          "explanation": "Una ayuda la solicitas con Mijn toeslagen. Solo tienes que hacerlo una vez; después continúa mientras cumplas las condiciones."
+        },
+        {
+          "id": "instanties-6-3",
+          "prompt": "Rania tendrá más horas y ganará más. ¿Qué debe hacer?",
+          "options": [
+            "Nada, nadie se dará cuenta.",
+            "Dejar su ayuda y no volver a pedirla nunca.",
+            "Comunicar a tiempo sus nuevos ingresos."
+          ],
+          "explanation": "Una ayuda es un anticipo sobre tus ingresos previstos. ¿Cambian tus ingresos? Entonces comunícalo tú."
+        },
+        {
+          "id": "instanties-6-4",
+          "prompt": "Rania recibe una ayuda. ¿Debe solicitarla otra vez cada año?",
+          "options": [
+            "Sí, cada año.",
+            "No, si sigue cumpliendo las condiciones, continúa.",
+            "Sí, cada mes."
+          ],
+          "explanation": "Una ayuda solo la solicitas una vez. Continúa automáticamente en el año nuevo."
+        },
+        {
+          "id": "instanties-6-5",
+          "prompt": "¿A qué organismo solicitas la prestación por hijos?",
+          "options": [
+            "Al Banco de Seguros Sociales (SVB).",
+            "A la escuela.",
+            "Al IND."
+          ],
+          "explanation": "Después de inscribir a tu hijo en el municipio, el SVB te envía una carta sobre cómo solicitar la prestación por hijos."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "La policía",
+      "situation": "Pieter llega a casa y ve que han entrado a robar. Su portátil ha desaparecido.",
+      "body": [
+        "La policía protege a las personas, vigila y se asegura de que todos cumplan la ley. Debes seguir las indicaciones de la policía.",
+        "Puedes pedir ayuda a la policía, por ejemplo, por molestias (overlast), un accidente, un robo, un allanamiento, violencia, fraude o discriminación. En una emergencia llamas al 112.",
+        "¿Eres víctima o testigo de un delito? Entonces puedes poner una denuncia (aangifte) o hacer una notificación (melding). Con una denuncia pides que se persiga al autor. Algunos delitos graves, como el asesinato o el homicidio, es obligatorio denunciarlos.",
+        "Todo el que tiene 14 años o más debe poder mostrar un documento de identidad válido cuando la policía lo pide. No es estrictamente obligatorio llevarlo siempre, pero en la práctica lo necesitas. Si no puedes mostrarlo, te pueden multar."
+      ],
+      "remember": "Sigue las indicaciones de la policía y lleva tu documento de identidad. Ante un delito pones una denuncia.",
+      "quiz": [
+        {
+          "id": "instanties-7-1",
+          "prompt": "Un policía te dice que dejes de ir en bici por la acera. ¿Qué haces?",
+          "options": [
+            "Haces lo que dice el policía.",
+            "Sigues como si nada.",
+            "Discutes y no escuchas."
+          ],
+          "explanation": "Debes seguir las indicaciones de la policía."
+        },
+        {
+          "id": "instanties-7-2",
+          "prompt": "Han entrado a robar en casa de Pieter y le han robado el portátil. ¿Qué puede hacer?",
+          "options": [
+            "Nada, la policía no ayuda con eso.",
+            "Poner una denuncia en la policía.",
+            "Enviar una carta al municipio."
+          ],
+          "explanation": "¿Eres víctima de un delito, como un robo? Entonces puedes poner una denuncia en la policía."
+        },
+        {
+          "id": "instanties-7-3",
+          "prompt": "¿Cuándo es obligatorio denunciar un delito?",
+          "options": [
+            "Por una bici robada.",
+            "Por una discusión con los vecinos.",
+            "Por un delito grave, como un asesinato."
+          ],
+          "explanation": "En algunos casos es obligatorio denunciar, por ejemplo un asesinato o un homicidio."
+        },
+        {
+          "id": "instanties-7-4",
+          "prompt": "¿A partir de qué edad debes poder mostrar un documento de identidad a la policía?",
+          "options": [
+            "A partir de los 14.",
+            "A partir de los 21.",
+            "A partir de los 65."
+          ],
+          "explanation": "Todo el que tiene 14 años o más debe poder mostrar un documento de identidad válido cuando la policía lo pide."
+        },
+        {
+          "id": "instanties-7-5",
+          "prompt": "Te discriminan e insultan en la calle. ¿Puedes pedir ayuda a la policía?",
+          "options": [
+            "No, la policía no está para eso.",
+            "Solo si estás herido.",
+            "Sí, la policía también ayuda con la discriminación."
+          ],
+          "explanation": "Puedes pedir ayuda a la policía, entre otras cosas, por molestias, accidentes, robos, violencia, fraude y discriminación."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Quejas, objeciones y ayuda jurídica",
+      "situation": "El municipio rechaza la solicitud de asistencia especial de Omar. Él cree que es injusto. Además, en la ventanilla lo trataron de forma maleducada.",
+      "body": [
+        "¿No estás de acuerdo con una decisión de la administración? Entonces puedes presentar una objeción (bezwaar) ante el organismo que la tomó. Debes hacerlo en 6 semanas. En tu objeción explicas por qué no estás de acuerdo.",
+        "¿Te trató mal o te discriminó la administración, por ejemplo el municipio, el UWV o la policía? Entonces presenta primero una queja (klacht) ante ese organismo. ¿No estás satisfecho con cómo se trató tu queja? Entonces puedes ir gratis al Defensor del Pueblo Nacional (Nationale Ombudsman) o al defensor de tu municipio.",
+        "La corrupción en la administración y la policía está prohibida y es delito. Un funcionario o policía no puede aceptar dinero ni regalos para arreglarte algo.",
+        "Para asesoramiento jurídico puedes ir al Juridisch Loket o a un abogado (advocaat). ¿Tienes ingresos bajos? Entonces puedes recibir asistencia jurídica subvencionada. Pagas una contribución propia que depende de tus ingresos y tu patrimonio."
+      ],
+      "remember": "La objeción la presentas en 6 semanas. Una queja va primero al propio organismo, después al defensor del pueblo. Hay ayuda jurídica en el Juridisch Loket o con un abogado.",
+      "quiz": [
+        {
+          "id": "instanties-8-1",
+          "prompt": "Omar no está de acuerdo con la decisión del municipio. ¿Qué puede hacer?",
+          "options": [
+            "Presentar una objeción, en 6 semanas.",
+            "Nada, una decisión siempre es definitiva.",
+            "Dar dinero al funcionario."
+          ],
+          "explanation": "Puedes presentar una objeción a una decisión de la administración ante el organismo que la tomó, en 6 semanas."
+        },
+        {
+          "id": "instanties-8-2",
+          "prompt": "Omar presentó una queja en el municipio pero no está satisfecho con cómo se trató. ¿Adónde puede ir entonces?",
+          "options": [
+            "Al supermercado.",
+            "Al Defensor del Pueblo Nacional o al defensor municipal.",
+            "A ningún sitio."
+          ],
+          "explanation": "¿No estás satisfecho con cómo se trató tu queja? Entonces puedes ir al Nationale Ombudsman o al defensor de tu municipio."
+        },
+        {
+          "id": "instanties-8-3",
+          "prompt": "Un funcionario dice que tu permiso estará listo antes si le das 100 euros. ¿Qué es cierto?",
+          "options": [
+            "Es normal en los Países Bajos.",
+            "Está permitido si lo pides con educación.",
+            "Es corrupción y es delito."
+          ],
+          "explanation": "La corrupción en la administración y la policía está prohibida y se castiga."
+        },
+        {
+          "id": "instanties-8-4",
+          "prompt": "Tienes un problema jurídico y quieres consejo. ¿Adónde puedes ir?",
+          "options": [
+            "A la farmacia.",
+            "Al Juridisch Loket o a un abogado.",
+            "A la Agencia Tributaria."
+          ],
+          "explanation": "Para ayuda jurídica puedes ir al Juridisch Loket o a un abogado."
+        },
+        {
+          "id": "instanties-8-5",
+          "prompt": "Omar tiene ingresos bajos y necesita un abogado. ¿Qué es cierto?",
+          "options": [
+            "Puede recibir asistencia jurídica subvencionada y paga una contribución acorde a sus ingresos.",
+            "Siempre debe pagar al abogado él solo por completo.",
+            "Las personas con ingresos bajos no pueden tener abogado."
+          ],
+          "explanation": "¿No puedes pagar la ayuda jurídica? Entonces puedes recibir asistencia jurídica subvencionada. Casi siempre pagas una contribución que depende de tus ingresos y tu patrimonio."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Seguros",
+      "situation": "El hijo pequeño de Lucas tira sin querer una televisión cara en casa de unos amigos. Los amigos preguntan quién pagará los daños.",
+      "body": [
+        "En los Países Bajos es normal asegurarse contra ciertos riesgos. Algunos seguros son obligatorios. El seguro médico es obligatorio. ¿Tienes coche, moto o ciclomotor (brommer)? Entonces debes tener un seguro de responsabilidad civil para vehículos (WA-verzekering); paga los daños que causas a otros con tu vehículo. Por un coche también pagas el impuesto de circulación.",
+        "El seguro de responsabilidad civil privada (aansprakelijkheidsverzekering) no es obligatorio, pero es muy sensato. Paga los daños que tú o tus hijos causáis sin querer a otra persona. Esos daños pueden ser muy altos.",
+        "¿Tienes una vivienda en propiedad con hipoteca? Entonces el prestamista suele exigir un seguro del edificio (opstalverzekering). Paga los daños en la propia casa, por ejemplo por incendio o tormenta. El seguro del hogar (inboedelverzekering) paga los daños en tus pertenencias.",
+        "Contratas un seguro con una aseguradora, a menudo en línea. ¿Tienes daños? Comunícalo lo antes posible a tu aseguradora, con fotos y recibos. ¿Cambia tu situación, por ejemplo al vivir juntos o tener un hijo? Entonces ajusta tus seguros."
+      ],
+      "remember": "El seguro médico y el seguro de responsabilidad civil de tu coche son obligatorios. El seguro de responsabilidad civil privada no es obligatorio, pero sí sensato.",
+      "quiz": [
+        {
+          "id": "instanties-9-1",
+          "prompt": "¿Qué seguro es obligatorio para todo el que vive o trabaja en los Países Bajos?",
+          "options": [
+            "El seguro de viaje.",
+            "El seguro médico.",
+            "El seguro del hogar."
+          ],
+          "explanation": "El seguro médico es obligatorio."
+        },
+        {
+          "id": "instanties-9-2",
+          "prompt": "El hijo de Lucas rompe sin querer la televisión de unos amigos. ¿Qué seguro lo paga?",
+          "options": [
+            "El seguro de responsabilidad civil.",
+            "El seguro médico.",
+            "El seguro del edificio de Lucas."
+          ],
+          "explanation": "El seguro de responsabilidad civil privada paga los daños que causas sin querer a otra persona."
+        },
+        {
+          "id": "instanties-9-3",
+          "prompt": "¿Es obligatorio el seguro de responsabilidad civil privada?",
+          "options": [
+            "Sí, la policía lo controla.",
+            "Sí, a partir de los 65.",
+            "No, pero es sensato."
+          ],
+          "explanation": "El seguro de responsabilidad civil no es obligatorio, pero es sensato tenerlo."
+        },
+        {
+          "id": "instanties-9-4",
+          "prompt": "Nadia se compra un coche. ¿Qué seguro debe tener?",
+          "options": [
+            "Ninguno; los seguros son voluntarios.",
+            "El seguro de responsabilidad civil para vehículos (WA).",
+            "Solo un seguro de viaje."
+          ],
+          "explanation": "Para tu coche, moto o ciclomotor debes tener un seguro WA."
+        },
+        {
+          "id": "instanties-9-5",
+          "prompt": "Compras una casa con hipoteca. ¿Qué seguro suele exigir el banco?",
+          "options": [
+            "El seguro del edificio.",
+            "El seguro de viaje.",
+            "El seguro de decesos."
+          ],
+          "explanation": "El seguro del edificio no lo exige la ley, pero tu prestamista hipotecario puede exigir que lo contrates."
+        }
+      ]
+    }
+  ]
+}

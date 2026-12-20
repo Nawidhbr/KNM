@@ -1,0 +1,308 @@
+{
+  "unit": "boodschappen",
+  "title": "Hacer la compra",
+  "lead": "En el supermercado y el mercado: encontrar algo, pagar, preguntar el precio y devolver algo.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "En el supermercado",
+      "goal": "Puedes preguntar dónde está algo y entender una respuesta corta.",
+      "speakers": [
+        "Dependiente",
+        "Fatima"
+      ],
+      "words": [
+        "el supermercado",
+        "el pan",
+        "la leche",
+        "el arroz",
+        "la carne",
+        "el pasillo",
+        "al fondo",
+        "la oferta"
+      ],
+      "dialogue": [
+        "Perdone, ¿dónde está el arroz?",
+        "En el pasillo 4, a la izquierda.",
+        "Gracias. ¿Y tienen carne halal?",
+        "Sí, al fondo, en la carne. En el envase pone 'halal'.",
+        "¿Y la leche?",
+        "Está en la nevera, al lado del queso.",
+        "Estupendo. ¡Muchas gracias!"
+      ],
+      "phrases": [
+        "Perdone, ¿dónde está …?",
+        "¿Tienen …?",
+        "Busco …",
+        "¿Esto está en oferta?"
+      ],
+      "tip": "En cada producto pone qué lleva (los ingredientes) y hasta cuándo puedes comerlo: 'ten minste houdbaar tot' (consumir preferentemente antes de) o 'te gebruiken tot' (fecha de caducidad). Mira también las ofertas en el folleto o la app del supermercado: así ahorras. Lleva tu propia bolsa; las bolsas de plástico cuestan dinero.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-1-1",
+          "prompt": "Buscas pan. ¿Qué preguntas?",
+          "options": [
+            "Pardon, waar is het brood? (Perdone, ¿dónde está el pan?)",
+            "Pardon, wie is het brood? (Perdone, ¿quién es el pan?)",
+            "Pardon, hoe laat is het brood? (Perdone, ¿a qué hora es el pan?)"
+          ],
+          "explanation": "Por un lugar preguntas con 'waar' (dónde)."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-2",
+          "prompt": "'In pad 4, links.' ¿Adónde vas?",
+          "options": [
+            "Al cuarto pasillo, a la izquierda.",
+            "A la caja.",
+            "Fuera."
+          ],
+          "explanation": "Pad 4 es el cuarto pasillo; links es a la izquierda."
+        },
+        {
+          "id": "wegwijs-boodschappen-1-3",
+          "prompt": "En un brik de leche pone 'te gebruiken tot 12-03'. ¿Qué significa?",
+          "options": [
+            "Bebe la leche como muy tarde el 12 de marzo.",
+            "La leche se hizo el 12 de marzo.",
+            "La leche cuesta 12 euros."
+          ],
+          "explanation": "'Te gebruiken tot' es el último día en que puedes comer o beber el producto con seguridad."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "En la caja",
+      "goal": "Puedes pagar y entender las preguntas del cajero.",
+      "speakers": [
+        "Cajera",
+        "Ahmad"
+      ],
+      "words": [
+        "la caja",
+        "pagar con tarjeta (pinnen)",
+        "en efectivo",
+        "el tique",
+        "la bolsa",
+        "la tarjeta de cliente",
+        "el PIN",
+        "el cambio"
+      ],
+      "dialogue": [
+        "Buenas tardes. ¿Tiene tarjeta de cliente?",
+        "No, no tengo.",
+        "¿Quiere una bolsa?",
+        "No, gracias. Tengo mi propia bolsa.",
+        "Entonces son 23 euros con 45. ¿Paga con tarjeta?",
+        "Sí. ¿Tengo que marcar el PIN?",
+        "No, solo tiene que acercar la tarjeta al aparato. ¿Quiere el tique?",
+        "Sí, por favor. Muchas gracias.",
+        "Aquí tiene. ¡Que tenga buen día!"
+      ],
+      "phrases": [
+        "¿Puedo pagar con tarjeta?",
+        "Pago en efectivo.",
+        "¿Me da el tique?",
+        "No, gracias."
+      ],
+      "tip": "En los Países Bajos la mayoría de la gente paga con tarjeta bancaria. Guarda el tique: lo necesitas si quieres cambiar o devolver algo. Las botellas y latas vacías las puedes devolver en el supermercado: así te devuelven el depósito (statiegeld).",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-2-1",
+          "prompt": "'Wilt u pinnen?' ¿Qué pregunta la cajera?",
+          "options": [
+            "Si quieres pagar con tu tarjeta bancaria.",
+            "Si quieres una bolsa.",
+            "Si tienes tarjeta de cliente."
+          ],
+          "explanation": "Pinnen es pagar con tu tarjeta bancaria."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-2",
+          "prompt": "No quieres bolsa. ¿Qué dices?",
+          "options": [
+            "Nee, dank u. (No, gracias.)",
+            "Ja, graag. (Sí, por favor.)",
+            "Alstublieft. (Aquí tiene.)"
+          ],
+          "explanation": "Rechazas con educación con 'Nee, dank u.'"
+        },
+        {
+          "id": "wegwijs-boodschappen-2-3",
+          "prompt": "¿Por qué guardas el tique?",
+          "options": [
+            "Para poder cambiar o devolver algo.",
+            "Para escribir en él tu lista de la compra.",
+            "Porque es obligatorio."
+          ],
+          "explanation": "El tique muestra que compraste algo en esa tienda."
+        },
+        {
+          "id": "wegwijs-boodschappen-2-4",
+          "prompt": "¿Qué haces con las botellas y latas vacías con depósito?",
+          "options": [
+            "Las devuelves en el supermercado.",
+            "Las tiras al contenedor de vidrio.",
+            "Las sacas con los muebles viejos."
+          ],
+          "explanation": "Devuélvelas en el supermercado. Así te devuelven el depósito."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "En el mercado",
+      "goal": "Puedes preguntar cuánto cuesta algo y decir cuánto quieres.",
+      "speakers": [
+        "Vendedor del mercado",
+        "Leila"
+      ],
+      "words": [
+        "el mercado",
+        "la verdura",
+        "la fruta",
+        "el kilo",
+        "medio kilo",
+        "la manzana",
+        "el tomate",
+        "fresco"
+      ],
+      "dialogue": [
+        "¡Buenos días! ¿Qué le pongo?",
+        "¿Cuánto cuestan los tomates?",
+        "Dos euros el kilo. Hoy están muy frescos.",
+        "Póngame medio kilo.",
+        "¿Algo más?",
+        "Sí, un kilo de manzanas, por favor.",
+        "En total son tres euros cincuenta.",
+        "Aquí tiene. ¡Muchas gracias!"
+      ],
+      "phrases": [
+        "¿Cuánto cuesta …?",
+        "Póngame un kilo de …",
+        "Eso es todo, gracias.",
+        "¿Cuánto es en total?"
+      ],
+      "tip": "En el mercado la verdura y la fruta suelen ser más baratas que en el supermercado, sobre todo al final del día. Regatear no es habitual en los Países Bajos; el precio suele estar en un cartel. En el mercado también puedes pagar a menudo con tarjeta.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-3-1",
+          "prompt": "Quieres saber el precio de las manzanas. ¿Qué preguntas?",
+          "options": [
+            "Hoeveel kosten de appels? (¿Cuánto cuestan las manzanas?)",
+            "Waar zijn de appels? (¿Dónde están las manzanas?)",
+            "Wanneer zijn de appels? (¿Cuándo son las manzanas?)"
+          ],
+          "explanation": "El precio lo preguntas con 'Hoeveel kost …?'"
+        },
+        {
+          "id": "wegwijs-boodschappen-3-2",
+          "prompt": "'Anders nog iets?' ¿Qué pregunta el vendedor?",
+          "options": [
+            "Si quieres comprar algo más.",
+            "Si quieres pagar de otra forma.",
+            "Si volverás."
+          ],
+          "explanation": "'Anders nog iets?' significa: ¿quieres algo más? ¿Ya está? Entonces di: 'Dat is alles.'"
+        },
+        {
+          "id": "wegwijs-boodschappen-3-3",
+          "prompt": "Los tomates cuestan dos euros el kilo. ¿Cuánto cuesta medio kilo?",
+          "options": [
+            "Un euro.",
+            "Dos euros.",
+            "Cuatro euros."
+          ],
+          "explanation": "Medio kilo es la mitad de un kilo, así que la mitad de dos euros: un euro."
+        },
+        {
+          "id": "wegwijs-boodschappen-3-4",
+          "prompt": "¿Es normal regatear (pedir un precio más bajo) en los Países Bajos?",
+          "options": [
+            "No, normalmente pagas el precio del cartel.",
+            "Sí, siempre.",
+            "Solo en el supermercado."
+          ],
+          "explanation": "En los Países Bajos los precios son fijos. Regatear no es habitual."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Devolver algo",
+      "goal": "Puedes explicar qué le pasa a algo que compraste y pedir cambiarlo o que te devuelvan el dinero.",
+      "speakers": [
+        "Dependiente",
+        "Reza"
+      ],
+      "words": [
+        "devolver (llevar de vuelta)",
+        "cambiar",
+        "que te devuelvan el dinero",
+        "la garantía",
+        "el hervidor de agua",
+        "la talla",
+        "el envase",
+        "el vale de la tienda"
+      ],
+      "dialogue": [
+        "Buenas tardes. La semana pasada compré este hervidor. No funciona.",
+        "Qué fastidio. ¿Todavía tiene el tique?",
+        "Sí, aquí está el tique.",
+        "¿Quiere cambiarlo por uno nuevo o quiere que le devolvamos el dinero?",
+        "Uno nuevo, por favor.",
+        "Perfecto. Le traigo uno. Pruébelo enseguida en casa.",
+        "Lo haré. Gracias por su ayuda."
+      ],
+      "phrases": [
+        "… no funciona.",
+        "¿Puedo cambiar esto?",
+        "¿Me pueden devolver el dinero?",
+        "Aquí está el tique."
+      ],
+      "tip": "¿Algo está roto o no funciona bien? Entonces la tienda debe repararlo, cambiarlo o devolverte el dinero: es tu derecho. ¿Quieres cambiar algo que no está roto, como ropa de otra talla? A menudo se puede, pero entonces la tienda pone las normas. A veces recibes un vale en lugar de dinero. Si compras en línea, normalmente puedes devolverlo en 14 días.",
+      "quiz": [
+        {
+          "id": "wegwijs-boodschappen-4-1",
+          "prompt": "Tu teléfono nuevo no funciona. ¿Qué debe hacer la tienda?",
+          "options": [
+            "Repararlo, cambiarlo o devolverte el dinero.",
+            "Nada; ya lo has comprado.",
+            "Ponerte una multa."
+          ],
+          "explanation": "Un producto debe funcionar bien. Si no, tienes derecho a una reparación, un producto nuevo o tu dinero."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-2",
+          "prompt": "¿Qué llevas cuando devuelves algo?",
+          "options": [
+            "El tique.",
+            "Tu pasaporte.",
+            "Una carta del municipio."
+          ],
+          "explanation": "El tique muestra dónde y cuándo lo compraste."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-3",
+          "prompt": "'Ik wil dit ruilen.' ¿Qué quieres?",
+          "options": [
+            "Otro producto en lugar de este.",
+            "Que te devuelvan el dinero.",
+            "Reparar el producto."
+          ],
+          "explanation": "Ruilen: devuelves el producto y recibes otro, por ejemplo de otra talla."
+        },
+        {
+          "id": "wegwijs-boodschappen-4-4",
+          "prompt": "Compraste zapatos en línea. No te quedan bien. ¿Qué puedes hacer normalmente?",
+          "options": [
+            "Devolverlos en 14 días.",
+            "Nada.",
+            "Llevarlos a la policía."
+          ],
+          "explanation": "Lo que compras en línea normalmente lo puedes devolver en 14 días."
+        }
+      ]
+    }
+  ]
+}

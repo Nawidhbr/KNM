@@ -1,0 +1,532 @@
+{
+  "entries": [
+    {
+      "id": "vacature",
+      "plain": "un puesto de trabajo libre"
+    },
+    {
+      "id": "uitzendbureau",
+      "plain": "una empresa que te busca trabajo en otras empresas"
+    },
+    {
+      "id": "cao",
+      "plain": "acuerdos sobre sueldo y trabajo para todos los trabajadores de un sector"
+    },
+    {
+      "id": "uitkering",
+      "plain": "dinero del Estado cuando (temporalmente) no tienes ingresos"
+    },
+    {
+      "id": "bijstand",
+      "plain": "una prestación del municipio para quien no tiene otros ingresos"
+    },
+    {
+      "id": "ww",
+      "plain": "una prestación del UWV si te quedas en paro después de un trabajo"
+    },
+    {
+      "id": "uwv",
+      "plain": "el organismo del desempleo, la incapacidad laboral y la búsqueda de trabajo"
+    },
+    {
+      "id": "arbeidsongeschikt",
+      "plain": "no poder trabajar (del todo) por enfermedad o discapacidad"
+    },
+    {
+      "id": "kvk",
+      "plain": "la organización donde inscribes tu empresa (Cámara de Comercio)"
+    },
+    {
+      "id": "vertrouwenspersoon",
+      "plain": "una persona en tu trabajo con quien puedes hablar de problemas de forma confidencial"
+    },
+    {
+      "id": "vakbond",
+      "plain": "una organización que defiende a los trabajadores (sindicato)"
+    },
+    {
+      "id": "ondernemingsraad",
+      "plain": "un grupo de trabajadores que habla con la dirección en nombre del personal (comité de empresa)"
+    },
+    {
+      "id": "deeltijd",
+      "plain": "trabajar menos horas que una semana laboral completa"
+    },
+    {
+      "id": "toeslag",
+      "plain": "una contribución del Estado a tus gastos si tus ingresos son bajos"
+    },
+    {
+      "id": "digid",
+      "plain": "tu acceso personal a la administración"
+    },
+    {
+      "id": "bsn",
+      "plain": "tu número personal ante la administración"
+    },
+    {
+      "id": "leerplicht",
+      "plain": "la obligación de los niños de 5 a 16 años de ir a la escuela"
+    },
+    {
+      "id": "startkwalificatie",
+      "plain": "un diploma havo, vwo o mbo de nivel 2 o superior"
+    },
+    {
+      "id": "diplomawaardering",
+      "plain": "averiguar qué valor tiene un diploma extranjero en los Países Bajos"
+    },
+    {
+      "id": "omgangsvormen",
+      "plain": "las formas en que las personas se tratan"
+    },
+    {
+      "id": "geregistreerd-partnerschap",
+      "plain": "una unión oficial en el municipio, muy parecida a un matrimonio"
+    },
+    {
+      "id": "samenlevingscontract",
+      "plain": "un contrato con acuerdos entre personas que viven juntas sin casarse"
+    },
+    {
+      "id": "herdenken",
+      "plain": "recordar juntos a personas que han muerto o un acontecimiento importante"
+    },
+    {
+      "id": "kraambezoek",
+      "plain": "una visita para ver a un bebé recién nacido"
+    },
+    {
+      "id": "condoleren",
+      "plain": "mostrar que acompañas en el sentimiento cuando alguien ha muerto (dar el pésame)"
+    },
+    {
+      "id": "vrijwilligerswerk",
+      "plain": "trabajo que haces sin cobrar, para ayudar a otros"
+    },
+    {
+      "id": "vereniging",
+      "plain": "un club de personas con la misma afición o el mismo objetivo"
+    },
+    {
+      "id": "statushouder",
+      "plain": "alguien que, como refugiado, ha recibido un permiso de residencia"
+    },
+    {
+      "id": "huurcontract",
+      "plain": "el contrato con los acuerdos entre inquilino y arrendador"
+    },
+    {
+      "id": "verhuurder",
+      "plain": "el propietario que te alquila la vivienda"
+    },
+    {
+      "id": "borg",
+      "plain": "dinero que pagas por adelantado y recuperas si dejas la vivienda en buen estado (fianza)"
+    },
+    {
+      "id": "huurcommissie",
+      "plain": "una organización que ayuda en conflictos entre inquilino y arrendador sobre el alquiler o el mantenimiento"
+    },
+    {
+      "id": "juridisch-loket",
+      "plain": "una organización que da asesoramiento jurídico gratuito"
+    },
+    {
+      "id": "woningcorporatie",
+      "plain": "una organización que alquila viviendas sociales"
+    },
+    {
+      "id": "sociale-huurwoning",
+      "plain": "una vivienda de alquiler con un alquiler máximo, para personas con ingresos más bajos"
+    },
+    {
+      "id": "vrije-sector",
+      "plain": "viviendas de alquiler sin alquiler máximo, de arrendadores normales"
+    },
+    {
+      "id": "makelaar",
+      "plain": "alguien que ayuda a comprar, vender o alquilar una vivienda (agente inmobiliario)"
+    },
+    {
+      "id": "meterstand",
+      "plain": "el número del contador que muestra cuánta electricidad, gas o agua has consumido"
+    },
+    {
+      "id": "termijnbedrag",
+      "plain": "la cantidad que pagas cada mes por adelantado por la energía"
+    },
+    {
+      "id": "opzegvergoeding",
+      "plain": "dinero que pagas si terminas antes un contrato fijo"
+    },
+    {
+      "id": "gft",
+      "plain": "restos de verdura, fruta y jardín"
+    },
+    {
+      "id": "pmd",
+      "plain": "envases de plástico y metal y briks"
+    },
+    {
+      "id": "restafval",
+      "plain": "la basura que queda cuando lo has separado todo"
+    },
+    {
+      "id": "praktijkondersteuner",
+      "plain": "un profesional de la consulta del médico de cabecera que también ayuda con molestias de larga duración y psíquicas"
+    },
+    {
+      "id": "beroepsgeheim",
+      "plain": "la obligación de un médico de guardar en secreto lo que le cuentas"
+    },
+    {
+      "id": "verwijsbrief",
+      "plain": "una carta del médico de cabecera con la que puedes ir a un especialista (volante)"
+    },
+    {
+      "id": "specialist",
+      "plain": "un médico del hospital para un tipo de enfermedad o una parte del cuerpo"
+    },
+    {
+      "id": "recept",
+      "plain": "una nota o mensaje del médico con el que recibes un medicamento en la farmacia (receta)"
+    },
+    {
+      "id": "drogist",
+      "plain": "una tienda de cuidado personal y medicamentos sin receta (droguería)"
+    },
+    {
+      "id": "verloskundige",
+      "plain": "una profesional que controla a las embarazadas y ayuda en el parto (matrona)"
+    },
+    {
+      "id": "kraamzorg",
+      "plain": "ayuda en casa después del parto, para la madre y el bebé"
+    },
+    {
+      "id": "consultatiebureau",
+      "plain": "un lugar gratuito donde se sigue el crecimiento y el desarrollo de bebés y niños pequeños"
+    },
+    {
+      "id": "huisartsenpost",
+      "plain": "el médico de cabecera de urgencias por la tarde, por la noche y el fin de semana"
+    },
+    {
+      "id": "spoedeisende-hulp",
+      "plain": "el servicio del hospital para urgencias graves"
+    },
+    {
+      "id": "basisverzekering",
+      "plain": "el seguro médico obligatorio para la atención del paquete básico"
+    },
+    {
+      "id": "aanvullende-verzekering",
+      "plain": "un seguro médico extra y voluntario"
+    },
+    {
+      "id": "eigen-risico",
+      "plain": "la cantidad que pagas tú primero cada año por la atención del paquete básico (franquicia)"
+    },
+    {
+      "id": "eigen-bijdrage",
+      "plain": "una parte del coste de cierta atención que siempre pagas tú"
+    },
+    {
+      "id": "wmo",
+      "plain": "la ley y la ventanilla de ayuda del municipio para poder seguir viviendo en casa"
+    },
+    {
+      "id": "wijkteam",
+      "plain": "un equipo del municipio que ayuda con la atención, el dinero y otros problemas"
+    },
+    {
+      "id": "machtigen",
+      "plain": "dar permiso a otra persona para hacer un trámite por ti"
+    },
+    {
+      "id": "nibud",
+      "plain": "un instituto independiente que da explicaciones y consejos sobre el dinero"
+    },
+    {
+      "id": "voedselbank",
+      "plain": "una organización que da comida gratis a personas con poco dinero (banco de alimentos)"
+    },
+    {
+      "id": "ggd",
+      "plain": "el servicio de salud de la región, por ejemplo para las vacunas"
+    },
+    {
+      "id": "cjg",
+      "plain": "un lugar para preguntas sobre la crianza y el desarrollo de los niños"
+    },
+    {
+      "id": "brp",
+      "plain": "la lista del municipio con los datos de todos los habitantes"
+    },
+    {
+      "id": "ozb",
+      "plain": "un impuesto del municipio sobre casas y edificios"
+    },
+    {
+      "id": "afvalstoffenheffing",
+      "plain": "dinero que pagas al municipio por la recogida de basura"
+    },
+    {
+      "id": "ind",
+      "plain": "el Servicio de Inmigración y Naturalización, para permisos de residencia y naturalización"
+    },
+    {
+      "id": "naturalisatie",
+      "plain": "hacerse neerlandés"
+    },
+    {
+      "id": "brutoloon",
+      "plain": "tu sueldo antes de descontar impuestos y cotizaciones"
+    },
+    {
+      "id": "nettoloon",
+      "plain": "el sueldo que de verdad recibes en tu cuenta"
+    },
+    {
+      "id": "jaaropgave",
+      "plain": "un resumen de tu sueldo y de los impuestos retenidos durante todo un año"
+    },
+    {
+      "id": "kinderbijslag",
+      "plain": "dinero del SVB para los padres, para los gastos de los hijos"
+    },
+    {
+      "id": "aangifte-politie",
+      "plain": "contar oficialmente a la policía o a la Agencia Tributaria lo que ha pasado"
+    },
+    {
+      "id": "bezwaar",
+      "plain": "decir que no estás de acuerdo con una decisión de la administración (objeción)"
+    },
+    {
+      "id": "ombudsman",
+      "plain": "un organismo independiente para quejas sobre la administración"
+    },
+    {
+      "id": "rechtsbijstand",
+      "plain": "ayuda de un abogado, en parte pagada por el Estado"
+    },
+    {
+      "id": "aansprakelijkheidsverzekering",
+      "plain": "un seguro que paga los daños que causas sin querer a otra persona"
+    },
+    {
+      "id": "wa-verzekering",
+      "plain": "el seguro obligatorio de tu coche o ciclomotor para los daños a otros"
+    },
+    {
+      "id": "opstalverzekering",
+      "plain": "un seguro para los daños en la propia casa"
+    },
+    {
+      "id": "staatshoofd",
+      "plain": "el representante más alto de un país; en los Países Bajos, el rey"
+    },
+    {
+      "id": "parlement",
+      "plain": "la Tweede Kamer y la Eerste Kamer juntas"
+    },
+    {
+      "id": "tweede-kamer",
+      "plain": "la parte del parlamento que eligen directamente los ciudadanos"
+    },
+    {
+      "id": "eerste-kamer",
+      "plain": "la parte del parlamento que vuelve a revisar las leyes"
+    },
+    {
+      "id": "minister-president",
+      "plain": "el jefe de los ministros, también llamado primer ministro"
+    },
+    {
+      "id": "wetsvoorstel",
+      "plain": "un plan para una ley nueva (proyecto de ley)"
+    },
+    {
+      "id": "rechtsstaat",
+      "plain": "un país donde todos deben cumplir la ley, también la administración"
+    },
+    {
+      "id": "trias-politica",
+      "plain": "la división del poder en legislativo, ejecutivo y judicial"
+    },
+    {
+      "id": "hoger-beroep",
+      "plain": "hacer que un tribunal superior vuelva a ver un caso (apelación)"
+    },
+    {
+      "id": "kiesrecht",
+      "plain": "el derecho a votar y a ser elegido"
+    },
+    {
+      "id": "gemeenteraad",
+      "plain": "los miembros elegidos que deciden sobre los planes y las normas del municipio"
+    },
+    {
+      "id": "waterschap",
+      "plain": "una administración que se ocupa de los diques y del agua limpia"
+    },
+    {
+      "id": "grondwet",
+      "plain": "la ley más importante de los Países Bajos, con los derechos fundamentales (Constitución)"
+    },
+    {
+      "id": "levensovertuiging",
+      "plain": "lo que crees o consideras importante en la vida, con o sin religión"
+    },
+    {
+      "id": "persoonsgegevens",
+      "plain": "datos sobre ti, como tu nombre, dirección y fecha de nacimiento"
+    },
+    {
+      "id": "veilig-thuis",
+      "plain": "el punto de consejo y denuncia de la violencia doméstica y el maltrato infantil"
+    },
+    {
+      "id": "huwelijksdwang",
+      "plain": "obligar a alguien a casarse"
+    },
+    {
+      "id": "donorregister",
+      "plain": "el registro donde consta si quieres donar órganos después de tu muerte"
+    },
+    {
+      "id": "kinderopvang",
+      "plain": "cuidado de niños mientras los padres trabajan o estudian (guardería)"
+    },
+    {
+      "id": "bso",
+      "plain": "cuidado de escolares antes y después de clase"
+    },
+    {
+      "id": "vve",
+      "plain": "ayuda extra para niños pequeños, sobre todo con el neerlandés"
+    },
+    {
+      "id": "schooladvies",
+      "plain": "la recomendación del grupo 8 sobre qué escuela secundaria encaja"
+    },
+    {
+      "id": "vmbo",
+      "plain": "secundaria profesional preparatoria: escuela secundaria que prepara para el mbo"
+    },
+    {
+      "id": "havo",
+      "plain": "secundaria general superior: escuela secundaria de 5 años, preparación para el hbo"
+    },
+    {
+      "id": "vwo",
+      "plain": "secundaria preuniversitaria: escuela secundaria de 6 años, preparación para la universidad"
+    },
+    {
+      "id": "mbo",
+      "plain": "formación profesional media: una formación para una profesión"
+    },
+    {
+      "id": "hbo",
+      "plain": "formación profesional superior"
+    },
+    {
+      "id": "speciaal-onderwijs",
+      "plain": "enseñanza para niños que necesitan apoyo extra"
+    },
+    {
+      "id": "bijzondere-school",
+      "plain": "una escuela que enseña desde una religión o una visión de la educación"
+    },
+    {
+      "id": "openbare-school",
+      "plain": "una escuela para todos, no basada en una religión"
+    },
+    {
+      "id": "kwalificatieplicht",
+      "plain": "la obligación de ir a la escuela hasta los 18 si todavía no tienes titulación básica"
+    },
+    {
+      "id": "ouderbijdrage",
+      "plain": "dinero voluntario que los padres dan a la escuela para actividades extra"
+    },
+    {
+      "id": "ondertoezichtstelling",
+      "plain": "una medida del juez por la que los padres reciben ayuda obligatoria con la crianza"
+    },
+    {
+      "id": "duo",
+      "plain": "Dienst Uitvoering Onderwijs, que entre otras cosas gestiona la beca de estudios"
+    },
+    {
+      "id": "studiefinanciering",
+      "plain": "dinero de DUO para estudiantes del mbo, el hbo o la universidad"
+    },
+    {
+      "id": "voc",
+      "plain": "la Compañía Neerlandesa de las Indias Orientales, una gran empresa comercial del siglo XVII"
+    },
+    {
+      "id": "kolonie",
+      "plain": "un territorio en otro continente gobernado por un país"
+    },
+    {
+      "id": "plantage",
+      "plain": "una gran explotación agrícola, por ejemplo de azúcar o café"
+    },
+    {
+      "id": "keti-koti",
+      "plain": "la fiesta del 1 de julio en la que se recuerda y celebra la abolición de la esclavitud"
+    },
+    {
+      "id": "polder",
+      "plain": "tierra baja que antes era agua y se mantiene seca con diques"
+    },
+    {
+      "id": "deltawerken",
+      "plain": "presas y barreras en el suroeste que protegen el país del mar"
+    },
+    {
+      "id": "wilhelmus",
+      "plain": "el himno nacional de los Países Bajos"
+    },
+    {
+      "id": "holocaust",
+      "plain": "el asesinato de unos seis millones de judíos por los nazis"
+    },
+    {
+      "id": "bezetting",
+      "plain": "otro país tenía el poder en los Países Bajos (ocupación)"
+    },
+    {
+      "id": "gastarbeider",
+      "plain": "un trabajador del extranjero traído a los Países Bajos para trabajar"
+    },
+    {
+      "id": "navo",
+      "plain": "una cooperación de países de Europa y América del Norte para la seguridad (OTAN)"
+    },
+    {
+      "id": "zelfbeschikking",
+      "plain": "poder decidir tú mismo sobre tu propia vida y tu propio cuerpo"
+    },
+    {
+      "id": "euthanasie",
+      "plain": "un médico ayuda a morir a un paciente muy enfermo a petición propia"
+    },
+    {
+      "id": "provincie",
+      "plain": "una de las doce grandes partes de los Países Bajos, con su propio gobierno"
+    },
+    {
+      "id": "inchecken",
+      "plain": "acercar tu tarjeta al poste o lector al principio y al final de tu viaje"
+    },
+    {
+      "id": "streekvervoer",
+      "plain": "autobuses y otro transporte público de una región"
+    }
+  ]
+}

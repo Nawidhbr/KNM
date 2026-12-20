@@ -1,0 +1,290 @@
+{
+  "unit": "school",
+  "title": "Escuela e hijos",
+  "lead": "Inscribir a tu hijo, avisar de que tu hijo está enfermo, entender un mensaje de la escuela y hablar con el profesor.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Inscribir a tu hijo",
+      "goal": "Puedes preguntar si tu hijo puede ir a una escuela y qué necesitas para ello.",
+      "speakers": [
+        "Director",
+        "Zainab"
+      ],
+      "words": [
+        "la escuela primaria",
+        "inscribir",
+        "el formulario",
+        "el grupo (curso)",
+        "el profesor",
+        "ver la escuela",
+        "la escolarización obligatoria",
+        "el número de servicio al ciudadano (BSN)"
+      ],
+      "dialogue": [
+        "Buenos días. Mi hijo tiene seis años. ¿Puede venir a esta escuela?",
+        "¡Bienvenida! Sí, todavía hay plaza en el grupo 3. ¿Cómo se llama?",
+        "Se llama Yasin. Todavía habla poco neerlandés.",
+        "No es problema. Recibirá ayuda extra con el idioma.",
+        "¿Qué necesita de mí?",
+        "Rellene este formulario. También necesito su número de servicio al ciudadano.",
+        "¿Podemos ver la escuela primero?",
+        "Claro. Le enseño la clase."
+      ],
+      "phrases": [
+        "Mi hijo tiene … años.",
+        "¿Todavía hay plaza?",
+        "¿Qué necesita de mí?",
+        "¿Podemos ver la escuela?"
+      ],
+      "tip": "Los niños deben ir a la escuela desde el primer día lectivo del mes siguiente a su quinto cumpleaños: es la escolarización obligatoria. La mayoría de los niños ya va desde los cuatro. Puedes elegir tú la escuela. Primero visítala y pregunta cómo ayuda la escuela con el aprendizaje del neerlandés.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-1-1",
+          "prompt": "Quieres saber si tu hija puede ir a la escuela. ¿Qué preguntas?",
+          "options": [
+            "Is er nog plaats voor mijn dochter? (¿Todavía hay plaza para mi hija?)",
+            "Waar is mijn dochter? (¿Dónde está mi hija?)",
+            "Hoe laat is mijn dochter? (¿Qué hora es mi hija?)"
+          ],
+          "explanation": "'Is er nog plaats?' pregunta si la escuela todavía puede aceptar a un niño."
+        },
+        {
+          "id": "wegwijs-school-1-2",
+          "prompt": "¿Desde qué edad debe un niño ir a la escuela?",
+          "options": [
+            "Desde los cinco.",
+            "Desde los ocho.",
+            "Desde los doce."
+          ],
+          "explanation": "La escolarización obligatoria empieza a los cinco. La mayoría de los niños ya va a la escuela desde los cuatro."
+        },
+        {
+          "id": "wegwijs-school-1-3",
+          "prompt": "Tu hijo todavía habla poco neerlandés. ¿Puede ir a una escuela primaria normal?",
+          "options": [
+            "Sí, y a menudo recibe ayuda extra con el idioma.",
+            "No, primero debe aprender neerlandés.",
+            "No, nunca."
+          ],
+          "explanation": "Todo niño puede ir a la escuela. Las escuelas o las clases de idioma ayudan a aprender neerlandés."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Avisar de que tu hijo está enfermo",
+      "goal": "Puedes llamar a la escuela para decir que tu hijo está enfermo.",
+      "speakers": [
+        "Secretaría de la escuela",
+        "Halima"
+      ],
+      "words": [
+        "avisar de enfermedad",
+        "el dolor de barriga",
+        "quedarse en casa",
+        "la clase",
+        "la maestra, el maestro",
+        "ausente",
+        "antes de las ocho y media",
+        "volver a la escuela"
+      ],
+      "dialogue": [
+        "Escuela primaria De Regenboog, buenos días.",
+        "Buenos días, le habla Halima, la madre de Sara.",
+        "Buenos días. ¿En qué grupo está Sara?",
+        "En el grupo 5, con la maestra Anne. Sara está enferma. Tiene dolor de barriga.",
+        "Qué fastidio. Se lo digo a la maestra Anne. ¿Se queda hoy en casa?",
+        "Sí. Si está mejor, mañana vuelve a la escuela.",
+        "Perfecto. ¡Que se mejore Sara!",
+        "Muchas gracias. ¡Adiós!"
+      ],
+      "phrases": [
+        "Le habla …, la madre (el padre) de …",
+        "Mi hijo está en el grupo …",
+        "… está enfermo y se queda hoy en casa.",
+        "Mañana … vuelve a la escuela."
+      ],
+      "tip": "Avisa de que tu hijo está enfermo por la mañana antes de que empiece la escuela: por teléfono o con la app para padres de la escuela. Si no lo haces, la escuela te llamará. Las vacaciones fuera de las vacaciones escolares no están permitidas; para una fiesta religiosa puedes pedir permiso al director. Hazlo con tiempo.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-2-1",
+          "prompt": "Tu hija está enferma. ¿Cuándo avisas a la escuela?",
+          "options": [
+            "Por la mañana, antes de que empiece la escuela.",
+            "Por la noche.",
+            "Nunca; no hace falta."
+          ],
+          "explanation": "Avisa de la enfermedad de tu hijo antes de que empiece la escuela, para que el profesor lo sepa."
+        },
+        {
+          "id": "wegwijs-school-2-2",
+          "prompt": "¿Qué dices cuando llamas a la escuela?",
+          "options": [
+            "Tu nombre, el nombre de tu hijo, el grupo y que el niño está enfermo.",
+            "Solo 'hola'.",
+            "Tu dirección y tu número de teléfono."
+          ],
+          "explanation": "Di quién eres, por qué niño llamas, en qué grupo está y qué le pasa."
+        },
+        {
+          "id": "wegwijs-school-2-3",
+          "prompt": "¿Puedes irte de vacaciones con tus hijos fuera de las vacaciones escolares?",
+          "options": [
+            "No, no está permitido.",
+            "Sí, siempre.",
+            "Sí, si no se lo dices a nadie."
+          ],
+          "explanation": "Por la escolarización obligatoria tu hijo no puede faltar sin más. Para una fiesta religiosa puedes pedir permiso."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Un mensaje de la escuela",
+      "goal": "Entiendes un mensaje corto de la escuela y sabes qué tienes que hacer.",
+      "speakers": [
+        "Omar",
+        "Otra madre"
+      ],
+      "words": [
+        "la app para padres",
+        "la excursión escolar",
+        "la contribución de los padres",
+        "voluntario",
+        "el permiso",
+        "la comida para llevar",
+        "el día de formación (sin clase)",
+        "llevar"
+      ],
+      "dialogue": [
+        "Hola. He recibido un mensaje en la app para padres. ¿Tú lo entiendes?",
+        "A ver. El 14 de junio el grupo 4 va de excursión al zoo.",
+        "¿Tengo que pagar por eso?",
+        "La escuela pide 15 euros. ¿No puedes pagarlo? Entonces tu hijo puede ir igualmente.",
+        "¿Qué tiene que llevar?",
+        "Comida y algo de beber. Y tienes que dar permiso en la app.",
+        "Y aquí pone 'studiedag op vrijdag'. ¿Qué es eso?",
+        "Entonces los niños no tienen clase. Los profesores tienen un curso."
+      ],
+      "phrases": [
+        "¿Tú entiendes este mensaje?",
+        "¿Tengo que pagar algo?",
+        "¿Qué tiene que llevar mi hijo?",
+        "¿Hay clase ese día?"
+      ],
+      "tip": "Las escuelas envían muchos mensajes por una app o por correo electrónico. Léelos cada semana. La contribución de los padres es voluntaria: si no puedes pagar, tu hijo puede participar igualmente en excursiones y fiestas. ¿No entiendes un mensaje? Pregunta al profesor o a otro padre.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-3-1",
+          "prompt": "No puedes pagar la contribución de los padres. ¿Puede tu hijo ir a la excursión?",
+          "options": [
+            "Sí, la contribución es voluntaria.",
+            "No, entonces se queda en casa.",
+            "Solo si pagas después."
+          ],
+          "explanation": "La contribución es voluntaria. No se puede excluir a un niño porque sus padres no paguen."
+        },
+        {
+          "id": "wegwijs-school-3-2",
+          "prompt": "El mensaje dice: 'Vrijdag is een studiedag.' ¿Qué significa?",
+          "options": [
+            "El viernes los niños no tienen clase.",
+            "El viernes los niños tienen un examen.",
+            "El viernes los niños tienen que quedarse más tiempo."
+          ],
+          "explanation": "En un studiedag los profesores aprenden; los niños no tienen clase."
+        },
+        {
+          "id": "wegwijs-school-3-3",
+          "prompt": "'Da permiso en la app.' ¿Qué haces?",
+          "options": [
+            "Indicar en la app que tu hijo puede ir.",
+            "Transferir dinero.",
+            "Llamar a la escuela para quejarte."
+          ],
+          "explanation": "Toestemming geven significa decir que está bien."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Hablar con el profesor",
+      "goal": "Puedes preguntar cómo le va a tu hijo en la escuela y contar algo tú.",
+      "speakers": [
+        "Profesor",
+        "Nasrin"
+      ],
+      "words": [
+        "la reunión de padres",
+        "el boletín de notas",
+        "leer",
+        "matemáticas (cálculo)",
+        "avanzar, mejorar",
+        "practicar",
+        "tímido",
+        "la biblioteca"
+      ],
+      "dialogue": [
+        "Me alegro de que haya venido. Quiero contarle cómo le va a Ali.",
+        "Por favor. ¿Cómo le va?",
+        "Bien. Está avanzando en matemáticas. Con la lectura todavía le cuesta un poco.",
+        "¿Qué puedo hacer en casa?",
+        "Lean juntos un cuarto de hora todos los días. Puede pedir libros prestados gratis en la biblioteca.",
+        "Yo todavía no leo bien neerlandés.",
+        "No importa. Entonces lea en su propio idioma. Eso también ayuda.",
+        "En casa está contento, pero dice que en la escuela es tímido.",
+        "Bien que me lo cuente. Lo tendré en cuenta y volvemos a vernos dentro de un mes."
+      ],
+      "phrases": [
+        "¿Cómo le va a mi hijo?",
+        "¿Qué puedo hacer en casa?",
+        "¿Puede decirlo más despacio?",
+        "Me gustaría contarle algo sobre …"
+      ],
+      "tip": "Para las escuelas es importante que los padres participen. Ve a las reuniones de padres, aunque tu neerlandés todavía no sea bueno: puedes llevar a alguien que te ayude con el idioma, o preguntar si la escuela puede organizar un intérprete. Cuenta también cómo van las cosas en casa: eso ayuda al profesor.",
+      "quiz": [
+        {
+          "id": "wegwijs-school-4-1",
+          "prompt": "Todavía hablas poco neerlandés. ¿Vas a la reunión de padres?",
+          "options": [
+            "Sí, y puedes llevar a alguien que te ayude con el idioma.",
+            "No, eso es solo para neerlandeses.",
+            "No, a la escuela no le importa."
+          ],
+          "explanation": "Las escuelas quieren hablar con todos los padres. Lleva a alguien o pregunta por un intérprete."
+        },
+        {
+          "id": "wegwijs-school-4-2",
+          "prompt": "'Hij gaat vooruit met rekenen.' ¿Qué significa?",
+          "options": [
+            "Está mejorando en matemáticas.",
+            "No le gustan las matemáticas.",
+            "Ya no tiene matemáticas."
+          ],
+          "explanation": "Vooruitgaan significa mejorar."
+        },
+        {
+          "id": "wegwijs-school-4-3",
+          "prompt": "Tú todavía no lees bien neerlandés. ¿Cómo ayudas a tu hijo con la lectura?",
+          "options": [
+            "Leyendo juntos en vuestro propio idioma.",
+            "No leyendo; eso lo hace la escuela.",
+            "Viendo solo la televisión."
+          ],
+          "explanation": "Leer en tu propio idioma también ayuda: tu hijo aprende a entender lo que lee."
+        },
+        {
+          "id": "wegwijs-school-4-4",
+          "prompt": "El profesor habla demasiado rápido. ¿Qué dices?",
+          "options": [
+            "Kunt u dat langzamer zeggen? (¿Puede decirlo más despacio?)",
+            "Kunt u dat harder zeggen? (¿Puede decirlo más alto?)",
+            "Ik ga weg. (Me voy.)"
+          ],
+          "explanation": "Langzamer significa menos rápido."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "digid",
+  "title": "DigiD",
+  "summary": "Con DigiD entras de forma segura en la administración, tu aseguradora de salud y otros organismos. Cómo usarlo con seguridad.",
+  "sections": [
+    {
+      "heading": "¿Qué es DigiD?",
+      "paragraphs": [
+        "DigiD es tu identidad digital. La usas para entrar en webs de la administración, por ejemplo la Agencia Tributaria, el municipio, DUO y tu aseguradora de salud.",
+        "Gran parte del contacto con la administración en los Países Bajos se hace por internet. Por eso casi siempre necesitas DigiD, también para solicitar atención o ayudas."
+      ]
+    },
+    {
+      "heading": "Usarlo con seguridad",
+      "paragraphs": [
+        "Tu DigiD es personal. No des nunca tu contraseña ni tu código a otra persona, tampoco a la familia, ni a alguien que dice ser de la administración.",
+        "Tu número de servicio al ciudadano (BSN) solo lo compartes con organismos que lo necesitan. Usa preferiblemente la app de DigiD."
+      ]
+    },
+    {
+      "heading": "Ayuda",
+      "paragraphs": [
+        "¿No te las arreglas? Muchas bibliotecas públicas tienen un Informatiepunt Digitale Overheid. Te ayudan gratis con DigiD y trámites en línea."
+      ]
+    }
+  ]
+}

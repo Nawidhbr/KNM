@@ -1,0 +1,311 @@
+{
+  "unit": "werk",
+  "title": "Trabajo",
+  "lead": "Tu primer día de trabajo, avisar de que estás enfermo, una entrevista de trabajo y pedir un día libre.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Tu primer día de trabajo",
+      "goal": "Puedes presentarte a tus compañeros y preguntar cómo funciona algo.",
+      "speakers": [
+        "Jefa",
+        "Dawit"
+      ],
+      "words": [
+        "el compañero",
+        "el jefe, la jefa",
+        "la pausa",
+        "el comedor",
+        "el horario (de turnos)",
+        "explicar",
+        "la ropa de trabajo",
+        "empezar"
+      ],
+      "dialogue": [
+        "Buenos días, Dawit. ¡Bienvenido! Soy Karin, tu jefa.",
+        "Buenos días. Me alegra empezar aquí.",
+        "Estos son tus compañeros, Mark y Sanne. Hoy te lo explican todo.",
+        "Hola, soy Dawit. Encantado de conoceros.",
+        "La pausa es a las doce, en el comedor. Tu ropa de trabajo está en tu taquilla.",
+        "¿Dónde puedo ver mi horario?",
+        "En la app. Mark te lo enseña ahora.",
+        "¿Y si no entiendo algo?",
+        "Entonces simplemente pregunta. Nos parece bien."
+      ],
+      "phrases": [
+        "Soy el compañero nuevo.",
+        "¿Me enseñas cómo funciona esto?",
+        "¿A qué hora es la pausa?",
+        "¿Me lo puedes explicar otra vez?"
+      ],
+      "tip": "En muchos trabajos neerlandeses los compañeros se tratan de 'je' y 'jij' (tú), también al jefe. Hacer preguntas se valora: muestra que quieres hacerlo bien. Sé puntual. Lee bien tu contrato de trabajo y guárdalo.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-1-1",
+          "prompt": "Empiezas en una empresa nueva. ¿Qué dices a tus compañeros?",
+          "options": [
+            "Hallo, ik ben de nieuwe collega. (Hola, soy el compañero nuevo.)",
+            "Hallo, ik ben de baas. (Hola, soy el jefe.)",
+            "Hallo, ik ga naar huis. (Hola, me voy a casa.)"
+          ],
+          "explanation": "Te presentas como el compañero nuevo."
+        },
+        {
+          "id": "wegwijs-werk-1-2",
+          "prompt": "No entiendes del todo la explicación. ¿Qué haces?",
+          "options": [
+            "Preguntas: '¿Me lo puedes explicar otra vez?'",
+            "No dices nada y esperas que salga bien.",
+            "Te vas a casa."
+          ],
+          "explanation": "Hacer preguntas está bien. Tus compañeros te ayudan con gusto."
+        },
+        {
+          "id": "wegwijs-werk-1-3",
+          "prompt": "¿Qué es un rooster?",
+          "options": [
+            "Una lista de los días y horas en que trabajas.",
+            "El comedor.",
+            "Tu ropa de trabajo."
+          ],
+          "explanation": "El horario muestra cuándo tienes que trabajar."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Avisar de que estás enfermo",
+      "goal": "Puedes llamar al trabajo para decir que estás enfermo.",
+      "speakers": [
+        "Jefa",
+        "Parisa"
+      ],
+      "words": [
+        "enfermo",
+        "darse de baja por enfermedad",
+        "darse de alta (volver)",
+        "la fiebre",
+        "el turno",
+        "el médico de empresa",
+        "que te mejores",
+        "a tiempo"
+      ],
+      "dialogue": [
+        "Soy Karin.",
+        "Buenos días, soy Parisa. Estoy enferma. Hoy no puedo ir a trabajar.",
+        "Qué fastidio. ¿Ya sabes cuánto durará?",
+        "No, todavía no lo sé. Tengo fiebre.",
+        "Vale. Busco a alguien para tu turno. ¿Me llamas mañana para decirme cómo estás?",
+        "Sí, lo haré.",
+        "¡Que te mejores, Parisa!",
+        "Gracias. Hasta mañana."
+      ],
+      "phrases": [
+        "Estoy enfermo. Hoy no puedo ir.",
+        "Todavía no sé cuánto durará.",
+        "Mañana vuelvo a llamar.",
+        "Ya estoy mejor."
+      ],
+      "tip": "¿Estás enfermo? Llama a tu empleador lo antes posible, antes de que empiece tu turno. Un mensaje a menudo no basta: mira las normas de tu empresa. No tienes que decir qué enfermedad tienes. Si estás enfermo mucho tiempo, hablas con el médico de empresa. ¿Ya estás bien? Entonces avisa de que vuelves.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-2-1",
+          "prompt": "Estás enfermo y tu turno empieza a las nueve. ¿Cuándo llamas?",
+          "options": [
+            "Lo antes posible, antes de las nueve.",
+            "A las doce.",
+            "Al día siguiente."
+          ],
+          "explanation": "Avisa de la enfermedad antes de que empiece tu turno. Así tu empleador puede buscar a otra persona."
+        },
+        {
+          "id": "wegwijs-werk-2-2",
+          "prompt": "¿Tienes que decir qué enfermedad tienes?",
+          "options": [
+            "No, no tienes que hacerlo.",
+            "Sí, siempre.",
+            "Sí, y tienes que enviar una foto."
+          ],
+          "explanation": "Dices que estás enfermo y más o menos cuánto durará. No tienes que decir qué tienes."
+        },
+        {
+          "id": "wegwijs-werk-2-3",
+          "prompt": "'Beterschap!' ¿Cuándo lo dices?",
+          "options": [
+            "A alguien que está enfermo.",
+            "En un cumpleaños.",
+            "Cuando alguien tiene un trabajo nuevo."
+          ],
+          "explanation": "Beterschap significa: espero que te mejores pronto."
+        },
+        {
+          "id": "wegwijs-werk-2-4",
+          "prompt": "Vuelves a estar sano. ¿Qué haces?",
+          "options": [
+            "Avisas en el trabajo de que vuelves.",
+            "Te quedas en casa hasta que alguien llame.",
+            "No dices nada y vuelves una semana después."
+          ],
+          "explanation": "Cuando estás mejor, avisas y vuelves al trabajo."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Una entrevista de trabajo",
+      "goal": "Puedes decir qué sabes hacer y qué hacías antes, y hacer una pregunta tú.",
+      "speakers": [
+        "Empleador",
+        "Hassan"
+      ],
+      "words": [
+        "presentarse a un puesto",
+        "la entrevista, la conversación",
+        "la experiencia",
+        "la formación, los estudios",
+        "el CV",
+        "la vacante",
+        "horas a la semana",
+        "el sueldo"
+      ],
+      "dialogue": [
+        "Bienvenido, Hassan. Cuéntame algo de ti.",
+        "Soy Hassan. Vivo en los Países Bajos desde hace dos años. En Siria trabajaba como carpintero.",
+        "¿Cuántos años de experiencia tienes?",
+        "Ocho años. Hacía armarios, puertas y ventanas.",
+        "Muy bien. ¿Por qué quieres trabajar aquí?",
+        "Me gusta trabajar con madera. Y quiero mejorar mi neerlandés en el trabajo.",
+        "¿Tienes tú alguna pregunta?",
+        "Sí. ¿Cuántas horas a la semana es el trabajo? ¿Y cuándo puedo empezar?",
+        "Cuatro días a la semana. Te llamo el viernes para decirte si te quedas con el puesto."
+      ],
+      "phrases": [
+        "Tengo … años de experiencia como …",
+        "Sé hacer bien …",
+        "¿Cuántas horas a la semana es el trabajo?",
+        "¿Cuándo sabré si me dan el trabajo?"
+      ],
+      "tip": "Sé puntual y lleva tu CV. Da la mano y mira a la otra persona a los ojos. Di con sinceridad lo que sabes hacer; la experiencia de tu propio país también cuenta. Haz tú una pregunta: muestra que tienes interés. Puedes recibir ayuda para buscar trabajo del municipio, el UWV o un voluntario.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-3-1",
+          "prompt": "'Cuéntame algo de ti.' ¿Qué dices?",
+          "options": [
+            "Tu nombre, qué hacías antes y qué sabes hacer.",
+            "Solo tu dirección.",
+            "Cuánto dinero quieres."
+          ],
+          "explanation": "Di brevemente quién eres, qué experiencia tienes y en qué eres bueno."
+        },
+        {
+          "id": "wegwijs-werk-3-2",
+          "prompt": "¿Cuenta la experiencia laboral de tu propio país?",
+          "options": [
+            "Sí, habla de ella.",
+            "No, nunca.",
+            "Solo si tienes un diploma neerlandés."
+          ],
+          "explanation": "La experiencia de tu país muestra lo que sabes hacer. Habla de ella."
+        },
+        {
+          "id": "wegwijs-werk-3-3",
+          "prompt": "'¿Tienes tú alguna pregunta?' ¿Cuál es una buena respuesta?",
+          "options": [
+            "Hoeveel uur per week is de baan? (¿Cuántas horas a la semana es el trabajo?)",
+            "Nee, ik wil naar huis. (No, quiero irme a casa.)",
+            "Waarom vraagt u dat? (¿Por qué me lo pregunta?)"
+          ],
+          "explanation": "Una pregunta sobre el trabajo muestra que tienes interés."
+        },
+        {
+          "id": "wegwijs-werk-3-4",
+          "prompt": "¿Qué llevas a una entrevista de trabajo?",
+          "options": [
+            "Tu CV.",
+            "Tu contrato de alquiler.",
+            "Tu tarjeta del seguro médico."
+          ],
+          "explanation": "En tu CV aparecen tu formación y tu experiencia laboral."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Pedir un día libre",
+      "goal": "Puedes preguntar si puedes tener un día libre o cambiar tu turno.",
+      "speakers": [
+        "Jefa",
+        "Amina"
+      ],
+      "words": [
+        "libre (sin trabajo)",
+        "el día libre",
+        "las vacaciones",
+        "los días de vacaciones",
+        "solicitar",
+        "cambiar",
+        "la fiesta, la celebración",
+        "aprobar"
+      ],
+      "dialogue": [
+        "Karin, ¿tienes un momento? Quiero preguntarte algo.",
+        "Claro. Dime.",
+        "El mes que viene es el Eid al-Fitr. ¿Puedo tener ese día libre?",
+        "¿Qué fecha es?",
+        "Depende de la luna. Lo sabré con seguridad unos días antes. Quiero cogerme un día de vacaciones.",
+        "Puede ser, pero ese día ya trabaja poca gente. ¿Puedes cambiar tu turno con un compañero?",
+        "Se lo pregunto a Sanne. Ella quiere un día libre la semana que viene.",
+        "Buena idea. Solicítalo también en la app y yo lo apruebo."
+      ],
+      "phrases": [
+        "¿Tienes un momento?",
+        "¿Puedo tener libre el …?",
+        "Quiero cogerme un día de vacaciones.",
+        "¿Quieres cambiarme el turno?"
+      ],
+      "tip": "Pide los días libres con tiempo, mejor unas semanas antes. Tienes derecho a días de vacaciones; tu contrato o tu convenio colectivo (cao) dice cuántos. ¿Quieres un día libre por una fiesta religiosa? Pídelo con tiempo. Tu empleador intenta tenerlo en cuenta, pero puede decir que no si el trabajo de verdad no puede esperar.",
+      "quiz": [
+        {
+          "id": "wegwijs-werk-4-1",
+          "prompt": "No quieres trabajar el 20 de marzo. ¿Qué preguntas?",
+          "options": [
+            "Mag ik op 20 maart vrij? (¿Puedo tener libre el 20 de marzo?)",
+            "Mag ik op 20 maart werken? (¿Puedo trabajar el 20 de marzo?)",
+            "Waar is 20 maart? (¿Dónde está el 20 de marzo?)"
+          ],
+          "explanation": "Vrij zijn significa no trabajar."
+        },
+        {
+          "id": "wegwijs-werk-4-2",
+          "prompt": "¿Cuándo es mejor pedir un día libre?",
+          "options": [
+            "Unas semanas antes.",
+            "El mismo día.",
+            "Después."
+          ],
+          "explanation": "Pídelo con tiempo. Así tu empleador todavía puede ajustar el horario."
+        },
+        {
+          "id": "wegwijs-werk-4-3",
+          "prompt": "'Kun je je dienst ruilen?' ¿Qué significa?",
+          "options": [
+            "Un compañero trabaja tu turno y tú trabajas uno suyo.",
+            "Dejas de trabajar.",
+            "Recibes un sueldo más alto."
+          ],
+          "explanation": "Ruilen: os cambiáis los turnos, para que siga trabajando gente suficiente."
+        },
+        {
+          "id": "wegwijs-werk-4-4",
+          "prompt": "¿Dónde pone cuántos días de vacaciones tienes?",
+          "options": [
+            "En tu contrato de trabajo o el convenio colectivo.",
+            "En tu tarjeta bancaria.",
+            "En la carta del médico de cabecera."
+          ],
+          "explanation": "Tu contrato o tu convenio colectivo dice cuántos días de vacaciones tienes."
+        }
+      ]
+    }
+  ]
+}

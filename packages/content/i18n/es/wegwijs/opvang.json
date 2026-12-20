@@ -1,0 +1,281 @@
+{
+  "unit": "opvang",
+  "title": "En el centro de acogida",
+  "lead": "En el mostrador del COA, comunicar un problema, vivir con compañeros de casa y la primera entrevista en el municipio.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "En el mostrador del COA",
+      "goal": "Puedes preguntar en el mostrador por el correo y pedir una cita con tu asesor.",
+      "speakers": [
+        "Empleada del COA",
+        "Ahmad"
+      ],
+      "words": [
+        "el mostrador",
+        "el correo",
+        "el empleado",
+        "el asesor, el orientador",
+        "la conversación, la entrevista",
+        "el intérprete",
+        "la tarjeta (de identificación)",
+        "mañana por la mañana"
+      ],
+      "dialogue": [
+        "Buenos días. ¿Hay correo para mí?",
+        "Buenos días. ¿Cómo se llama y puedo ver su tarjeta?",
+        "Ahmad Karimi. Aquí tiene.",
+        "Sí, hay una carta para usted. Firme aquí, por favor.",
+        "Gracias. También me gustaría hablar con mi asesor.",
+        "¿De qué se trata?",
+        "De la escuela de mis hijos. ¿Puede estar presente un intérprete?",
+        "Le doy una cita mañana por la mañana a las diez, con intérprete.",
+        "Estupendo, muchas gracias."
+      ],
+      "phrases": [
+        "¿Hay correo para mí?",
+        "Me gustaría hablar con mi asesor.",
+        "Se trata de …",
+        "¿Puede estar presente un intérprete?"
+      ],
+      "tip": "Los empleados del COA te ayudan con la vida en el centro: el correo, las citas, tu habitación, la escuela de tus hijos y encontrar un médico. Lee bien tu correo y guárdalo. Para preguntas sobre tu procedimiento de asilo, ve a VluchtelingenWerk o a tu abogado, no al mostrador.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-1-1",
+          "prompt": "Quieres saber si hay una carta para ti. ¿Qué preguntas en el mostrador?",
+          "options": [
+            "Is er post voor mij? (¿Hay correo para mí?)",
+            "Waar is de balie? (¿Dónde está el mostrador?)",
+            "Hoe laat is het? (¿Qué hora es?)"
+          ],
+          "explanation": "Post son cartas. 'Is er post voor mij?' es lo que preguntas en el mostrador."
+        },
+        {
+          "id": "wegwijs-opvang-1-2",
+          "prompt": "No entiendes bien la conversación con tu asesor. ¿Qué pides?",
+          "options": [
+            "Kan er een tolk bij zijn? (¿Puede estar presente un intérprete?)",
+            "Kan ik een fiets krijgen? (¿Me pueden dar una bici?)",
+            "Is er post voor mij? (¿Hay correo para mí?)"
+          ],
+          "explanation": "Un intérprete traduce la conversación. Pídelo cuando no entiendas algo en una conversación importante."
+        },
+        {
+          "id": "wegwijs-opvang-1-3",
+          "prompt": "Tienes una pregunta sobre tu procedimiento de asilo. ¿Adónde vas?",
+          "options": [
+            "A VluchtelingenWerk o a tu abogado.",
+            "Al supermercado.",
+            "A tus compañeros de casa."
+          ],
+          "explanation": "El COA ayuda con la vida en el centro. Con tu procedimiento ayudan VluchtelingenWerk y tu abogado."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Comunicar un problema en el centro",
+      "goal": "Puedes decir qué está roto en tu habitación o unidad, y dónde.",
+      "speakers": [
+        "Empleada del COA",
+        "Mehret"
+      ],
+      "words": [
+        "la habitación",
+        "la unidad (vivienda)",
+        "la ducha",
+        "el váter",
+        "el grifo",
+        "agua caliente",
+        "comunicar, avisar",
+        "el técnico de mantenimiento"
+      ],
+      "dialogue": [
+        "Hola. En nuestra unidad no hay agua caliente.",
+        "¿Qué unidad es?",
+        "Unidad 12, habitación 3. La ducha está fría, y el grifo de la cocina también.",
+        "¿Desde cuándo?",
+        "Desde ayer.",
+        "Lo apunto. El técnico viene hoy mismo a mirarlo.",
+        "¿Tengo que estar en casa?",
+        "No, tiene llave. Primero llama a la puerta."
+      ],
+      "phrases": [
+        "En nuestra unidad … está roto.",
+        "No hay agua caliente.",
+        "Unidad …, habitación …",
+        "¿Cuándo lo arreglan?"
+      ],
+      "tip": "¿Se ha roto algo en tu habitación o unidad? Comunícalo en el mostrador o de la forma que pida tu centro, y di exactamente dónde: el número de tu unidad y habitación. No intentes arreglarlo tú, y menos con electricidad o gas. ¿Hueles a gas o hay fuego? Sal fuera y llama al 112.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-2-1",
+          "prompt": "La ducha de tu unidad está fría. ¿Qué dices en el mostrador?",
+          "options": [
+            "In onze unit is er geen warm water. (En nuestra unidad no hay agua caliente.)",
+            "Ik wil een nieuwe kamer. (Quiero una habitación nueva.)",
+            "Ik ga douchen. (Me voy a duchar.)"
+          ],
+          "explanation": "Di lo que pasa: 'Er is geen warm water.'"
+        },
+        {
+          "id": "wegwijs-opvang-2-2",
+          "prompt": "¿Qué añades cuando comunicas algo?",
+          "options": [
+            "El número de tu unidad y habitación.",
+            "Tu fecha de nacimiento.",
+            "Los años que tiene la ducha."
+          ],
+          "explanation": "Con el número de unidad y habitación el técnico sabe adónde ir."
+        },
+        {
+          "id": "wegwijs-opvang-2-3",
+          "prompt": "Huele a gas en la cocina. ¿Qué haces?",
+          "options": [
+            "Salir fuera y llamar al 112.",
+            "Arreglarlo tú.",
+            "Ir mañana al mostrador."
+          ],
+          "explanation": "El gas es peligroso. Sal fuera y llama al 112."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Vivir con compañeros de casa",
+      "goal": "Puedes llegar a acuerdos con tus compañeros de casa sobre la limpieza, la cocina y el silencio.",
+      "speakers": [
+        "Hana",
+        "Mariam"
+      ],
+      "words": [
+        "el compañero de casa",
+        "limpiar",
+        "el turno de limpieza (horario)",
+        "la cocina",
+        "los platos (fregar)",
+        "el turno",
+        "tranquilo, silencioso",
+        "las normas de la casa"
+      ],
+      "dialogue": [
+        "Mariam, ¿tienes un momento? Quiero que acordemos algo sobre la cocina.",
+        "Claro. ¿Qué pasa?",
+        "Los platos se quedan sin fregar a menudo. ¿Hacemos un turno de limpieza?",
+        "Buena idea. Yo hago la cocina el lunes y el jueves.",
+        "Entonces yo el martes y el viernes. ¿Y el baño por turnos?",
+        "Perfecto. Una cosa más: ¿puedes hablar más bajo por teléfono por la noche después de las diez? Mis hijos duermen entonces.",
+        "Ay, perdona. No lo sabía. Lo tendré en cuenta.",
+        "Gracias. Colgamos el horario en la cocina."
+      ],
+      "phrases": [
+        "¿Tienes un momento? Quiero que acordemos algo.",
+        "¿Hacemos un horario?",
+        "¿Puedes hacer menos ruido?",
+        "Perdona, no lo sabía."
+      ],
+      "tip": "En un centro vivís muy juntos, a menudo con personas de otros países. Cada centro tiene normas de la casa, por ejemplo sobre el silencio por la noche y la limpieza. ¿Te molesta algo? Dilo con calma y directamente, como es habitual en los Países Bajos. Si no lo resolvéis juntos, pide ayuda a un empleado del COA.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-3-1",
+          "prompt": "Los platos se quedan sin fregar a menudo. ¿Qué propones?",
+          "options": [
+            "Zullen we een schoonmaakrooster maken? (¿Hacemos un turno de limpieza?)",
+            "Ik ga nooit meer koken. (No voy a cocinar nunca más.)",
+            "Ik zeg niets. (No digo nada.)"
+          ],
+          "explanation": "Con un horario todos saben cuándo les toca."
+        },
+        {
+          "id": "wegwijs-opvang-3-2",
+          "prompt": "'De badkamer om de beurt.' ¿Qué significa?",
+          "options": [
+            "Primero limpia uno, después el otro.",
+            "Nadie limpia el baño.",
+            "Siempre lo limpiáis juntos."
+          ],
+          "explanation": "Om de beurt: uno detrás de otro."
+        },
+        {
+          "id": "wegwijs-opvang-3-3",
+          "prompt": "Tu compañero de casa hace ruido por la noche. ¿Qué haces primero?",
+          "options": [
+            "Decírselo con calma.",
+            "Tirar sus cosas.",
+            "Llamar enseguida a la policía."
+          ],
+          "explanation": "Primero dilo con calma y directamente. Si no funciona, pide ayuda a un empleado del COA."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "La primera entrevista en el municipio",
+      "goal": "Puedes decir qué hacías antes y qué quieres, para que el municipio haga un plan contigo.",
+      "speakers": [
+        "Gestor (municipio)",
+        "Yonas"
+      ],
+      "words": [
+        "el gestor de clientes (municipio)",
+        "la integración (inburgering)",
+        "el plan",
+        "la formación, los estudios",
+        "el diploma",
+        "la profesión",
+        "la escuela de idiomas",
+        "el objetivo"
+      ],
+      "dialogue": [
+        "Bienvenido, Yonas. Hoy nos conocemos. Después hacemos juntos un plan para tu integración.",
+        "Gracias. Me gustaría aprender neerlandés rápido.",
+        "Muy bien. ¿Qué estudios tienes?",
+        "Estudié dos años de técnica en Eritrea. Traigo mi diploma.",
+        "Muy bien. ¿Qué quieres hacer más adelante?",
+        "Quiero ser electricista. Y primero quiero trabajar además de ir a la escuela de idiomas.",
+        "Lo apunto en tu plan. También miro si tu diploma se puede reconocer en los Países Bajos.",
+        "¿Cuándo sabré más?",
+        "Dentro de dos semanas. Recibes el plan en casa y lo comentamos juntos."
+      ],
+      "phrases": [
+        "He estudiado …",
+        "He trabajado como …",
+        "Me gustaría ser …",
+        "¿Cuándo sabré más?"
+      ],
+      "tip": "¿Tienes permiso de residencia y vas a vivir en un municipio? Entonces el municipio hace contigo un plan para tu integración, trabajo o estudios. Lleva tus diplomas y papeles del trabajo, también de tu propio país. Di lo que sabes hacer y lo que quieres: así el plan se ajusta mejor a ti.",
+      "quiz": [
+        {
+          "id": "wegwijs-opvang-4-1",
+          "prompt": "El gestor pregunta: '¿Qué estudios tienes?' ¿Qué dices?",
+          "options": [
+            "Ik heb twee jaar techniek gestudeerd. (Estudié dos años de técnica.)",
+            "Ik woon in unit 12. (Vivo en la unidad 12.)",
+            "Ik heb geen post. (No tengo correo.)"
+          ],
+          "explanation": "Di qué has estudiado y cuánto tiempo."
+        },
+        {
+          "id": "wegwijs-opvang-4-2",
+          "prompt": "¿Qué llevas a la entrevista en el municipio?",
+          "options": [
+            "Tus diplomas y papeles del trabajo.",
+            "Nada.",
+            "Solo tu teléfono."
+          ],
+          "explanation": "Con tus diplomas y papeles el municipio ve mejor lo que sabes hacer."
+        },
+        {
+          "id": "wegwijs-opvang-4-3",
+          "prompt": "'Ik wil graag elektricien worden.' ¿Qué dices?",
+          "options": [
+            "Qué trabajo quieres hacer más adelante.",
+            "Que necesitas electricidad.",
+            "Dónde vives."
+          ],
+          "explanation": "'Ik wil … worden' dice qué profesión quieres. Eso ayuda con tu plan."
+        }
+      ]
+    }
+  ]
+}

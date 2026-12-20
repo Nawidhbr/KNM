@@ -1,0 +1,392 @@
+{
+  "theme": "omgangsvormen",
+  "title": "Normas de trato, valores y normas",
+  "lead": "Pedir cita, formas de convivencia, fiestas y celebraciones familiares.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "¿Cómo se trata la gente?",
+      "situation": "Fatima acaba de empezar a trabajar en una oficina. Un compañero le dice: 'Creo que tu plan no es bueno.' Fatima se asusta.",
+      "body": [
+        "En los Países Bajos mucha gente dice directamente lo que piensa. También cuando algo no le gusta. Normalmente no se hace con mala educación. A menudo también explican por qué.",
+        "Las normas de trato (omgangsvormen) son las formas en que las personas se tratan. No son iguales en todas partes. Varían según el grupo, la región y la generación. En el trabajo a veces es distinto que en un club deportivo o en la familia.",
+        "¿No sabes qué es lo habitual? Entonces mira cómo lo hacen los demás, o pregunta. A la mayoría de la gente le gusta que preguntes."
+      ],
+      "remember": "En los Países Bajos las palabras directas suelen decirse con sinceridad. ¿No sabes qué se espera? Mira a tu alrededor o pregunta.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-1-1",
+          "prompt": "Un compañero dice: 'No me parece buena idea.' ¿Qué suele pasar en los Países Bajos?",
+          "options": [
+            "Quiere pelearse contigo.",
+            "Dice con sinceridad lo que piensa.",
+            "Quiere que te despidan."
+          ],
+          "explanation": "Mucha gente en los Países Bajos dice directamente lo que piensa. Normalmente se dice con sinceridad, no con mala educación."
+        },
+        {
+          "id": "omgangsvormen-1-2",
+          "prompt": "¿Son iguales las normas de trato en todo los Países Bajos?",
+          "options": [
+            "Sí, todos lo hacen igual.",
+            "No, solo hombres y mujeres lo hacen distinto.",
+            "No, varían según el grupo, la región y la generación."
+          ],
+          "explanation": "Las normas de trato pueden variar según el grupo social, la región, la generación y la clase."
+        },
+        {
+          "id": "omgangsvormen-1-3",
+          "prompt": "Estás en una fiesta y no sabes qué es lo habitual. ¿Qué es lo mejor?",
+          "options": [
+            "Mirar cómo lo hacen los demás, o preguntar.",
+            "Irte enseguida.",
+            "Hacer lo que hacías en tu país anterior."
+          ],
+          "explanation": "Mirar y preguntar es la mejor manera de aprender lo habitual. A los neerlandeses les gusta que preguntes."
+        },
+        {
+          "id": "omgangsvormen-1-4",
+          "prompt": "¿Por qué muchos neerlandeses dicen directamente que algo no les gusta?",
+          "options": [
+            "Porque la sinceridad es importante para mucha gente.",
+            "Porque es una norma del gobierno.",
+            "Porque no tienen tiempo para hablar."
+          ],
+          "explanation": "Muchos neerlandeses valoran la sinceridad. Por eso dicen directamente lo que piensan, a menudo con el motivo."
+        },
+        {
+          "id": "omgangsvormen-1-5",
+          "prompt": "Vas por primera vez a un club deportivo. ¿Cómo aprendes mejor las normas de trato de allí?",
+          "options": [
+            "Leyendo un libro sobre tu propio país.",
+            "Preguntando a la gente del club y mirando cómo lo hacen.",
+            "Llamando al municipio."
+          ],
+          "explanation": "Cada grupo tiene sus propias normas de trato. Las aprendes mejor de las personas de ese grupo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Pedir cita y ser puntual",
+      "situation": "Youssef tiene mañana a las 10:00 una cita en el municipio. Esta noche se pone enfermo.",
+      "body": [
+        "En los Países Bajos normalmente pides cita con antelación. Lo haces con el médico de cabecera, el municipio y otras organizaciones. En el trabajo también se planifica a menudo una reunión con antelación. Mucha gente usa una agenda.",
+        "A menudo pides cita en línea, en una web o una app. También puedes llamar. Con los compañeros acordáis juntos una hora.",
+        "Mucha gente considera importante que llegues a tiempo. ¿No puedes ir? Entonces cancela lo antes posible. Mucha gente lo considera educado e importante."
+      ],
+      "remember": "Pide cita primero, sé puntual y cancela a tiempo si no puedes ir.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-2-1",
+          "prompt": "Youssef tiene mañana una cita en el municipio, pero está enfermo. ¿Qué hace?",
+          "options": [
+            "Va un día después, sin cita.",
+            "Se queda en casa y no dice nada.",
+            "Cancela lo antes posible."
+          ],
+          "explanation": "Si no puedes ir, cancela a tiempo. Mucha gente en los Países Bajos lo considera importante."
+        },
+        {
+          "id": "omgangsvormen-2-2",
+          "prompt": "Quieres hablar con el médico de cabecera de una molestia. No es urgente. ¿Qué haces?",
+          "options": [
+            "Pides cita primero.",
+            "Vas cuando te viene bien.",
+            "Esperas a que el médico te llame."
+          ],
+          "explanation": "Con el médico de cabecera y con las organizaciones pides cita con antelación, por ejemplo en línea o por teléfono."
+        },
+        {
+          "id": "omgangsvormen-2-3",
+          "prompt": "Tienes una entrevista de trabajo a las 14:00. ¿Cuándo llegas?",
+          "options": [
+            "Hacia las 14:30, da igual.",
+            "A las 14:00 o unos minutos antes.",
+            "Cuando hayas terminado la compra."
+          ],
+          "explanation": "Muchos neerlandeses consideran importante que llegues a tiempo, sobre todo a una entrevista de trabajo."
+        },
+        {
+          "id": "omgangsvormen-2-4",
+          "prompt": "¿Por qué cancelas a tiempo si no puedes ir a una cita?",
+          "options": [
+            "Porque mucha gente lo considera importante y educado.",
+            "Porque la policía lo controla.",
+            "No hace falta, a nadie le importa."
+          ],
+          "explanation": "Mucha gente en los Países Bajos valora la puntualidad y que se cancelen las citas a tiempo."
+        },
+        {
+          "id": "omgangsvormen-2-5",
+          "prompt": "Quieres hablar de tu trabajo con un compañero. ¿Qué es lo habitual?",
+          "options": [
+            "Entras en su reunión.",
+            "Esperas a que venga a ti.",
+            "Acordáis una hora con antelación."
+          ],
+          "explanation": "También en el trabajo es habitual pedir cita con antelación."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Convivencia, matrimonio y pareja registrada",
+      "situation": "Sanne y Mark viven juntos desde hace cinco años. No están casados y tienen dos hijos. Sus vecinos Peter y Ali están casados.",
+      "body": [
+        "En los Países Bajos la gente vive junta de distintas formas. Muchas parejas viven juntas sin casarse. Es algo normal.",
+        "Dos personas pueden casarse o formar una pareja registrada (geregistreerd partnerschap). Ambas cosas están reguladas por ley y se parecen mucho. Entonces tenéis automáticamente derechos y deberes el uno hacia el otro, como el deber de cuidaros.",
+        "Hay algunas diferencias. En un matrimonio los novios dan el 'sí, quiero' (het ja-woord). Las personas casadas que quieren divorciarse siempre tienen que ir al juez.",
+        "Dos hombres o dos mujeres también pueden casarse o formar una pareja registrada. Eso también está regulado por ley.",
+        "Si dos personas viven juntas sin matrimonio ni pareja registrada, no tienen automáticamente derechos y deberes entre sí. Pueden poner acuerdos en un contrato de convivencia (samenlevingscontract)."
+      ],
+      "remember": "La convivencia, el matrimonio y la pareja registrada son habituales en los Países Bajos, también para dos hombres o dos mujeres.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-3-1",
+          "prompt": "Sanne y Mark viven juntos pero no están casados. ¿Qué es cierto?",
+          "options": [
+            "Es normal en los Países Bajos.",
+            "Está prohibido en los Países Bajos.",
+            "Solo se permite con permiso del municipio."
+          ],
+          "explanation": "Vivir juntos sin casarse es normal en los Países Bajos."
+        },
+        {
+          "id": "omgangsvormen-3-2",
+          "prompt": "¿Pueden casarse dos mujeres en los Países Bajos?",
+          "options": [
+            "No, solo un hombre y una mujer pueden casarse.",
+            "Sí, está regulado por ley.",
+            "Solo si viven en Ámsterdam."
+          ],
+          "explanation": "En los Países Bajos las parejas del mismo sexo también pueden casarse o formar una pareja registrada."
+        },
+        {
+          "id": "omgangsvormen-3-3",
+          "prompt": "¿Qué se parece mucho a un matrimonio?",
+          "options": [
+            "Un contrato de alquiler.",
+            "Un contrato de trabajo.",
+            "Una pareja registrada."
+          ],
+          "explanation": "Un matrimonio y una pareja registrada se parecen mucho. Solo hay algunas diferencias."
+        },
+        {
+          "id": "omgangsvormen-3-4",
+          "prompt": "¿Cuál es una diferencia entre un matrimonio y una pareja registrada?",
+          "options": [
+            "En un matrimonio os dais el 'sí, quiero'.",
+            "En una pareja registrada no se pueden tener hijos.",
+            "Una pareja registrada no está regulada por ley."
+          ],
+          "explanation": "En un matrimonio los novios dicen 'sí, quiero'; en una pareja registrada no hace falta."
+        },
+        {
+          "id": "omgangsvormen-3-5",
+          "prompt": "Ahmed y Lina viven juntos sin casarse. ¿Cómo pueden poner por escrito acuerdos sobre su dinero y sus bienes?",
+          "options": [
+            "En un convenio colectivo (cao).",
+            "En un contrato de convivencia (samenlevingscontract).",
+            "En el médico de cabecera."
+          ],
+          "explanation": "Las personas que viven juntas sin matrimonio ni pareja registrada pueden poner acuerdos en un contrato de convivencia."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Fiestas y días de conmemoración",
+      "situation": "Es 4 de mayo, las ocho de la tarde. Rania va por la calle. De repente mucha gente se para y todo se queda en silencio.",
+      "body": [
+        "Los Países Bajos tienen días festivos oficiales: Año Nuevo (1 de enero), Viernes Santo, Pascua, el Día del Rey, el Día de la Liberación (5 de mayo), la Ascensión, Pentecostés y Navidad (25 y 26 de diciembre). El 31 de diciembre mucha gente celebra Nochevieja (Oud en Nieuw).",
+        "Un día festivo no siempre es un día libre. Si estás libre lo dice tu convenio colectivo (cao) o tu contrato de trabajo.",
+        "El Día del Rey (Koningsdag), el 27 de abril, los Países Bajos celebran el cumpleaños del rey. Si el 27 de abril cae en domingo, el Día del Rey es un día antes.",
+        "El 4 de mayo recordamos a las víctimas de la Segunda Guerra Mundial y de guerras y misiones de paz posteriores. A las 20:00 hay dos minutos de silencio en todas partes. El 5 de mayo, Día de la Liberación (Bevrijdingsdag), celebramos que los Países Bajos fueron liberados en 1945.",
+        "Otras fiestas son importantes para algunos grupos. Con Sinterklaas, el 5 de diciembre, los niños reciben regalos. También están, entre otras, el Carnaval, el Eid al-Fitr (Suikerfeest) y Keti Koti. En Keti Koti, el 1 de julio, se recuerda y celebra la abolición de la esclavitud en Surinam y las Antillas Neerlandesas en 1863."
+      ],
+      "remember": "El 4 de mayo a las 20:00 guardas dos minutos de silencio. El 5 de mayo celebramos la libertad.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-4-1",
+          "prompt": "Es 4 de mayo, las 20:00. ¿Qué pasa en todo los Países Bajos?",
+          "options": [
+            "Se lanzan fuegos artificiales.",
+            "Las tiendas abren para una fiesta.",
+            "Hay dos minutos de silencio."
+          ],
+          "explanation": "El 4 de mayo a las 20:00 hay en todas partes dos minutos de silencio para recordar a las víctimas de la guerra."
+        },
+        {
+          "id": "omgangsvormen-4-2",
+          "prompt": "¿Qué celebran los Países Bajos el 5 de mayo?",
+          "options": [
+            "La liberación en 1945.",
+            "El cumpleaños del rey.",
+            "El comienzo del verano."
+          ],
+          "explanation": "El 5 de mayo, Día de la Liberación, celebramos que los Países Bajos fueron liberados en 1945."
+        },
+        {
+          "id": "omgangsvormen-4-3",
+          "prompt": "¿Qué celebramos el Día del Rey?",
+          "options": [
+            "El fin de la guerra.",
+            "El cumpleaños del rey.",
+            "El año nuevo."
+          ],
+          "explanation": "El Día del Rey es la fiesta nacional en la que se celebra el cumpleaños del rey, el 27 de abril."
+        },
+        {
+          "id": "omgangsvormen-4-4",
+          "prompt": "¿Qué se recuerda y celebra en Keti Koti, el 1 de julio?",
+          "options": [
+            "La abolición de la esclavitud.",
+            "La liberación de 1945.",
+            "El cumpleaños del rey."
+          ],
+          "explanation": "En Keti Koti se conmemora la abolición de la esclavitud en Surinam y las Antillas Neerlandesas en 1863."
+        },
+        {
+          "id": "omgangsvormen-4-5",
+          "prompt": "¿Es un día festivo oficial siempre un día libre para los trabajadores?",
+          "options": [
+            "Sí, lo dice la ley.",
+            "Sí, pero solo para quien trabaja para el gobierno.",
+            "No, eso lo dice tu cao o tu contrato."
+          ],
+          "explanation": "Ninguna ley dice que un día festivo sea libre. Lo regula el cao o el contrato de trabajo."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Asociaciones y voluntariado",
+      "situation": "Kofi acaba de mudarse a una ciudad nueva. Casi no conoce a nadie y le gustaría conocer gente.",
+      "body": [
+        "En los Países Bajos hay muchas asociaciones y organizaciones activas. Piensa en clubes deportivos, asociaciones de música, centros de barrio y organizaciones que ayudan a la gente.",
+        "El voluntariado (vrijwilligerswerk) es trabajo que haces sin cobrar y sin estar obligado. Lo haces por otros o por la sociedad. Por ejemplo para alguien que está solo, para un club deportivo o para un refugio de animales.",
+        "Hacerte socio de una asociación o hacer voluntariado te ayuda a conocer gente. Así construyes una red social.",
+        "Puedes encontrar voluntariado a través de tu municipio, un centro de voluntariado o la organización donde quieres ayudar."
+      ],
+      "remember": "Hazte socio de una asociación o haz voluntariado: así conoces gente.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-5-1",
+          "prompt": "Kofi quiere conocer gente en su nueva ciudad. ¿Qué puede ayudar?",
+          "options": [
+            "Hacerse socio de una asociación o hacer voluntariado.",
+            "Esperar a que el municipio lo invite.",
+            "Chatear solo en línea con sus antiguos amigos."
+          ],
+          "explanation": "El voluntariado y participar en asociaciones ayudan a construir una red social."
+        },
+        {
+          "id": "omgangsvormen-5-2",
+          "prompt": "¿Qué es el voluntariado?",
+          "options": [
+            "Trabajo a través de una agencia de trabajo temporal.",
+            "Trabajo que haces sin cobrar y por tu propia voluntad para otros.",
+            "Trabajo que te impone un juez."
+          ],
+          "explanation": "El voluntariado lo haces sin cobrar y voluntariamente, por otros o por la sociedad."
+        },
+        {
+          "id": "omgangsvormen-5-3",
+          "prompt": "¿Dónde puedes encontrar voluntariado?",
+          "options": [
+            "En la Agencia Tributaria.",
+            "Solo en la policía.",
+            "En el municipio o un centro de voluntariado."
+          ],
+          "explanation": "Pregunta en tu municipio, en un centro de voluntariado o en la organización donde quieres ayudar."
+        },
+        {
+          "id": "omgangsvormen-5-4",
+          "prompt": "¿Cuál de estas es una asociación (vereniging)?",
+          "options": [
+            "Un club de fútbol.",
+            "El UWV.",
+            "El municipio."
+          ],
+          "explanation": "Un club deportivo, como un club de fútbol, es una asociación. El UWV y el municipio son organismos públicos."
+        },
+        {
+          "id": "omgangsvormen-5-5",
+          "prompt": "¿Qué te aporta sobre todo participar en una asociación?",
+          "options": [
+            "Una prestación más alta.",
+            "Un permiso de residencia.",
+            "Contactos nuevos y una red social."
+          ],
+          "explanation": "A través de las asociaciones y el voluntariado conoces gente y construyes una red."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Cumpleaños, nacimientos, bodas y fallecimientos",
+      "situation": "La hija de la vecina de Maria cumple diez años. Maria está invitada a la fiesta de cumpleaños.",
+      "body": [
+        "En un cumpleaños (verjaardag) felicitas a quien cumple años. En los Países Bajos a menudo también felicitas a la familia y a otros invitados: '¡Felicidades por tu hija!'",
+        "Después del nacimiento de un bebé a menudo recibes una tarjeta. Entonces puedes ir a ver al bebé (kraambezoek). Es mejor llamar primero. En esa visita a menudo te dan biscote con anís de colores (beschuit met muisjes): azul para un niño, rosa para una niña.",
+        "¿Alguien ha aprobado un examen? Entonces lo felicitas.",
+        "Un matrimonio se celebra oficialmente en el municipio. Algunas personas también tienen una ceremonia religiosa.",
+        "Cuando alguien muere, la familia a menudo pone una esquela en el periódico o envía una tarjeta de luto. Después del funeral a menudo hay café y pastel. Entonces puedes dar el pésame a la familia (condoleren)."
+      ],
+      "remember": "En un cumpleaños felicita también a la familia, y llama primero antes de visitar a un bebé recién nacido.",
+      "quiz": [
+        {
+          "id": "omgangsvormen-6-1",
+          "prompt": "Estás en el cumpleaños de tu vecina. Su marido está a su lado. ¿Qué le dices a menudo a él?",
+          "options": [
+            "'Mi más sentido pésame.'",
+            "'¡Felicidades por tu mujer!'",
+            "'Felices fiestas.'"
+          ],
+          "explanation": "En los Países Bajos no solo felicitas a quien cumple años, sino también a la familia."
+        },
+        {
+          "id": "omgangsvormen-6-2",
+          "prompt": "Tu compañera ha tenido un bebé. Quieres ir a verlo. ¿Qué es educado?",
+          "options": [
+            "Llamar primero para preguntar si les viene bien.",
+            "Ir en mitad de la noche.",
+            "Ir todos los días durante una semana sin decir nada."
+          ],
+          "explanation": "Es educado llamar antes de visitar a un bebé recién nacido."
+        },
+        {
+          "id": "omgangsvormen-6-3",
+          "prompt": "¿Qué te dan a menudo cuando visitas a un bebé recién nacido?",
+          "options": [
+            "Oliebollen (buñuelos).",
+            "Pepernoten (galletas especiadas).",
+            "Biscote con anís de colores (beschuit met muisjes)."
+          ],
+          "explanation": "En la visita a un recién nacido a menudo te dan beschuit met muisjes: azul para un niño, rosa para una niña."
+        },
+        {
+          "id": "omgangsvormen-6-4",
+          "prompt": "¿Dónde se celebra oficialmente un matrimonio en los Países Bajos?",
+          "options": [
+            "En el municipio.",
+            "En la policía.",
+            "En el médico de cabecera."
+          ],
+          "explanation": "Un matrimonio se celebra oficialmente en el municipio. También se puede celebrar una ceremonia religiosa."
+        },
+        {
+          "id": "omgangsvormen-6-5",
+          "prompt": "Ha muerto el padre de tu compañero. ¿Qué es lo habitual?",
+          "options": [
+            "Felicitas a tu compañero.",
+            "Das el pésame a tu compañero, por ejemplo con una tarjeta.",
+            "No dices nada."
+          ],
+          "explanation": "Cuando alguien muere das el pésame a la familia, por ejemplo con una tarjeta o después del funeral."
+        }
+      ]
+    }
+  ]
+}

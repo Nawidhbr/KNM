@@ -1,0 +1,290 @@
+{
+  "unit": "instanties",
+  "title": "Municipio y organismos",
+  "lead": "En la ventanilla del municipio, ayuda con DigiD, poner una denuncia en la policía y una factura que no puedes pagar.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "En la ventanilla del municipio",
+      "goal": "Puedes decir a qué vienes y entender qué tienes que llevar.",
+      "speakers": [
+        "Empleada de ventanilla",
+        "Mohammed"
+      ],
+      "words": [
+        "el municipio",
+        "la ventanilla, el mostrador",
+        "el número de turno",
+        "mudarse",
+        "la dirección",
+        "el documento de identidad",
+        "el permiso de residencia",
+        "la cita"
+      ],
+      "dialogue": [
+        "Buenas tardes. ¿En qué puedo ayudarle?",
+        "Buenas tardes. Me he mudado. Quiero comunicar mi nueva dirección.",
+        "¿Tiene cita?",
+        "Sí, a las dos.",
+        "¿Puedo ver su documento de identidad?",
+        "Aquí tiene mi permiso de residencia.",
+        "Gracias. ¿Trae también su contrato de alquiler?",
+        "Sí, aquí está.",
+        "Perfecto. Su nueva dirección ya está registrada. Recibirá una carta en casa."
+      ],
+      "phrases": [
+        "Vengo por …",
+        "Tengo una cita a las …",
+        "¿Qué tengo que llevar?",
+        "Quiero comunicar mi dirección."
+      ],
+      "tip": "Para muchas cosas en el municipio primero tienes que pedir cita, en la web o por teléfono. Lleva siempre un documento de identidad válido. ¿Te has mudado? Comunica tu nueva dirección al municipio en cinco días. A menudo también se puede en línea con DigiD.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-1-1",
+          "prompt": "'¿En qué puedo ayudarle?' ¿Qué dices?",
+          "options": [
+            "Ik kom voor mijn nieuwe adres. (Vengo por mi nueva dirección.)",
+            "Het gaat goed, dank u. (Estoy bien, gracias.)",
+            "Ik heet de gemeente. (Me llamo el municipio.)"
+          ],
+          "explanation": "Di a qué vienes: 'Ik kom voor …'"
+        },
+        {
+          "id": "wegwijs-instanties-1-2",
+          "prompt": "¿Qué llevas siempre al municipio?",
+          "options": [
+            "Un documento de identidad válido.",
+            "Tu tarjeta bancaria y el PIN.",
+            "Tu boletín de notas."
+          ],
+          "explanation": "Tu documento de identidad muestra quién eres. No des nunca tu PIN a nadie."
+        },
+        {
+          "id": "wegwijs-instanties-1-3",
+          "prompt": "Te has mudado. ¿Cuándo comunicas tu nueva dirección?",
+          "options": [
+            "En cinco días.",
+            "Después de un año.",
+            "No hace falta."
+          ],
+          "explanation": "Comunica la mudanza al municipio en cinco días."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ayuda con DigiD",
+      "goal": "Puedes pedir ayuda con algo que tienes que hacer en línea.",
+      "speakers": [
+        "Empleado de la biblioteca",
+        "Roya"
+      ],
+      "words": [
+        "DigiD (identidad digital)",
+        "iniciar sesión",
+        "la contraseña",
+        "el código de activación",
+        "solicitar",
+        "el ordenador",
+        "el punto de información",
+        "secreto"
+      ],
+      "dialogue": [
+        "Buenos días. Tengo que hacer un trámite con la Agencia Tributaria, pero no sé cómo.",
+        "Entonces está en el lugar correcto, el Informatiepunt Digitale Overheid. ¿Tiene DigiD?",
+        "No, todavía no.",
+        "Entonces primero lo solicitamos juntos. Después recibirá una carta con un código de activación.",
+        "¿Cuánto tarda?",
+        "Unos días. Vuelva después y le seguimos ayudando.",
+        "¿Tengo que pagar por esto?",
+        "No, la ayuda es gratis. Atención: su contraseña es secreta. No se la dé nunca a nadie."
+      ],
+      "phrases": [
+        "No sé cómo funciona esto.",
+        "¿Me puede ayudar con DigiD?",
+        "He olvidado mi contraseña.",
+        "¿La ayuda es gratis?"
+      ],
+      "tip": "Con DigiD entras en servicios de la administración, como la Agencia Tributaria, el municipio o tu aseguradora de salud. ¿Necesitas ayuda? Muchas bibliotecas tienen un Informatiepunt Digitale Overheid; la ayuda es gratis. Tu DigiD y tu contraseña son solo para ti: no se los des nunca a otra persona, ni siquiera a alguien que dice que te está ayudando.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-2-1",
+          "prompt": "¿Para qué usas DigiD?",
+          "options": [
+            "Para entrar en servicios de la administración.",
+            "Para pagar en una tienda.",
+            "Para coger el tren."
+          ],
+          "explanation": "Con DigiD muestras en línea quién eres, por ejemplo ante la Agencia Tributaria o el municipio."
+        },
+        {
+          "id": "wegwijs-instanties-2-2",
+          "prompt": "Alguien llama y te pide tu contraseña de DigiD para ayudarte. ¿Qué haces?",
+          "options": [
+            "No dársela: tu contraseña es secreta.",
+            "Dársela, porque quiere ayudar.",
+            "Dar solo la mitad."
+          ],
+          "explanation": "No des nunca tu contraseña a nadie. La administración tampoco la pide nunca."
+        },
+        {
+          "id": "wegwijs-instanties-2-3",
+          "prompt": "¿Dónde puedes recibir ayuda gratis con DigiD?",
+          "options": [
+            "En el Informatiepunt Digitale Overheid de la biblioteca.",
+            "En el supermercado.",
+            "En la parada del autobús."
+          ],
+          "explanation": "En muchas bibliotecas el Informatiepunt Digitale Overheid te ayuda gratis."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Poner una denuncia en la policía",
+      "goal": "Puedes decir qué ha pasado, cuándo y dónde.",
+      "speakers": [
+        "Agente de policía",
+        "Bashir"
+      ],
+      "words": [
+        "la policía",
+        "poner una denuncia",
+        "robado",
+        "pasar, ocurrir",
+        "el autor",
+        "la prueba",
+        "el número de cuadro (de la bici)",
+        "el testigo"
+      ],
+      "dialogue": [
+        "Buenas tardes. Me han robado la bici. Quiero poner una denuncia.",
+        "Qué fastidio. ¿Cuándo pasó?",
+        "Anoche, entre las siete y las nueve.",
+        "¿Dónde estaba la bici?",
+        "Delante del gimnasio, en la Stationsstraat. Estaba con candado.",
+        "¿Sabe el número de cuadro? A menudo está en el tique de compra.",
+        "Sí, tengo una foto del tique en el teléfono.",
+        "Muy bien. Lo apunto todo. Recibirá una copia de la denuncia."
+      ],
+      "phrases": [
+        "Quiero poner una denuncia.",
+        "Pasó el … a las …",
+        "Me han robado …",
+        "¿Me da una copia?"
+      ],
+      "tip": "¿Te han robado algo o eres víctima de un delito? Pon una denuncia, en la comisaría o, para algunos casos, en línea. Si no es urgente, llama al 0900-8844. En una emergencia, cuando alguien está en peligro, llama al 112. La policía en los Países Bajos ayuda a todo el mundo; puedes denunciar en tu propio idioma con un intérprete.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-3-1",
+          "prompt": "Te han robado la bici. ¿Qué dices en la comisaría?",
+          "options": [
+            "Ik wil aangifte doen. Mijn fiets is gestolen. (Quiero poner una denuncia. Me han robado la bici.)",
+            "Ik wil een fiets kopen. (Quiero comprar una bici.)",
+            "Ik wil mijn adres doorgeven. (Quiero comunicar mi dirección.)"
+          ],
+          "explanation": "Aangifte doen es contar oficialmente a la policía lo que ha pasado."
+        },
+        {
+          "id": "wegwijs-instanties-3-2",
+          "prompt": "Te han robado algo, pero nadie está en peligro. ¿A qué número llamas?",
+          "options": [
+            "Al 0900-8844",
+            "Al 112",
+            "Al número del médico de cabecera."
+          ],
+          "explanation": "El 0900-8844 es la policía cuando no es urgente. El 112 es solo cuando alguien está en peligro."
+        },
+        {
+          "id": "wegwijs-instanties-3-3",
+          "prompt": "El agente pregunta: 'Wanneer is het gebeurd?' ¿Qué dices?",
+          "options": [
+            "Gisteravond om acht uur. (Anoche a las ocho.)",
+            "In de Stationsstraat. (En la Stationsstraat.)",
+            "Een blauwe fiets. (Una bici azul.)"
+          ],
+          "explanation": "'Wanneer' pregunta por el momento. 'Waar' pregunta por el lugar."
+        },
+        {
+          "id": "wegwijs-instanties-3-4",
+          "prompt": "Todavía hablas poco neerlandés. ¿Puedes poner una denuncia igualmente?",
+          "options": [
+            "Sí, con ayuda de un intérprete.",
+            "No, solo en neerlandés.",
+            "No, solo los neerlandeses pueden denunciar."
+          ],
+          "explanation": "Todo el mundo puede poner una denuncia. La policía puede organizar un intérprete."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Una factura que no puedes pagar",
+      "goal": "Puedes llamar para decir que no puedes pagar una factura a tiempo y pedir un plan de pagos.",
+      "speakers": [
+        "Atención al cliente",
+        "Farida"
+      ],
+      "words": [
+        "la factura",
+        "el recordatorio",
+        "el requerimiento de pago",
+        "el plan de pagos",
+        "a plazos",
+        "la deuda",
+        "el número de cliente",
+        "la ayuda con deudas"
+      ],
+      "dialogue": [
+        "Atención al cliente, le atiende Lisa. ¿Cuál es su número de cliente?",
+        "Mi número de cliente es 40 31 77. He recibido un recordatorio.",
+        "Ya lo veo. Son 180 euros.",
+        "Ahora no puedo pagarlo de una vez. ¿Puedo tener un plan de pagos?",
+        "Sí, puede ser. ¿Cuánto puede pagar al mes?",
+        "Sesenta euros al mes.",
+        "Bien. Entonces paga en tres plazos. Recibirá el acuerdo por correo electrónico.",
+        "Muchas gracias. Es un gran alivio."
+      ],
+      "phrases": [
+        "No puedo pagar esta factura a tiempo.",
+        "¿Puedo tener un plan de pagos?",
+        "Puedo pagar … euros al mes.",
+        "¿Me puede enviar el acuerdo?"
+      ],
+      "tip": "¿No puedes pagar una factura? No esperes; llama enseguida. Las empresas a menudo están dispuestas a hacer un plan de pagos. Si esperas demasiado, se añaden costes extra. ¿Tienes más deudas? El municipio ayuda gratis con la ayuda con deudas. Pregunta al wijkteam o mira en la web de tu municipio.",
+      "quiz": [
+        {
+          "id": "wegwijs-instanties-4-1",
+          "prompt": "No puedes pagar una factura a tiempo. ¿Qué haces?",
+          "options": [
+            "Llamas enseguida y pides un plan de pagos.",
+            "Tiras la carta.",
+            "Esperas a que llegue un requerimiento de pago."
+          ],
+          "explanation": "Llama enseguida. Si esperas, se añaden costes extra."
+        },
+        {
+          "id": "wegwijs-instanties-4-2",
+          "prompt": "¿Qué es un plan de pagos?",
+          "options": [
+            "Pagas la cantidad en partes, por ejemplo cada mes.",
+            "Ya no tienes que pagar.",
+            "Pagas el doble."
+          ],
+          "explanation": "Con un plan de pagos pagas a plazos: una parte cada mes."
+        },
+        {
+          "id": "wegwijs-instanties-4-3",
+          "prompt": "Tienes muchas deudas. ¿Quién puede ayudarte gratis?",
+          "options": [
+            "La ayuda con deudas del municipio.",
+            "El supermercado.",
+            "El conductor del autobús."
+          ],
+          "explanation": "El municipio ayuda gratis con las deudas. Pregunta al wijkteam."
+        }
+      ]
+    }
+  ]
+}

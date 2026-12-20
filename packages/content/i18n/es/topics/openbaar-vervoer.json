@@ -1,0 +1,19 @@
+{
+  "slug": "openbaar-vervoer",
+  "title": "Viajar en transporte público",
+  "summary": "Planifica tu viaje, ficha la entrada y la salida: así viajas en tren, autobús, tranvía y metro.",
+  "sections": [
+    {
+      "heading": "Planificar tu viaje",
+      "paragraphs": [
+        "Con un planificador de viajes, como 9292 o la app de la empresa de transporte, ves cuándo sales, dónde haces transbordo y cuánto cuesta el viaje."
+      ]
+    },
+    {
+      "heading": "Fichar la entrada y la salida",
+      "paragraphs": [
+        "Fichas la entrada al principio y la salida al final de tu viaje, con tu tarjeta bancaria, tarjeta de crédito, teléfono o una OV-pas. Con una tarjeta bancaria el dinero del viaje se cobra de tu cuenta. Si viajas a menudo, un abono puede salir más barato."
+      ]
+    }
+  ]
+}

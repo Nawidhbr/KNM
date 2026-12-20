@@ -1,0 +1,25 @@
+{
+  "slug": "schoolsysteem",
+  "title": "El sistema escolar neerlandés",
+  "summary": "De la guardería y la primaria al vmbo, havo, vwo y más allá: cómo está organizada la enseñanza en los Países Bajos.",
+  "sections": [
+    {
+      "heading": "De 0 a 12",
+      "paragraphs": [
+        "Los niños menores de 4 años pueden ir a la guardería; los pequeños con retraso de idioma pueden recibir educación preescolar. La mayoría de los niños empieza la primaria a los cuatro; tiene 8 grupos. En el grupo 8 reciben una recomendación escolar."
+      ]
+    },
+    {
+      "heading": "Después de la primaria",
+      "paragraphs": [
+        "La secundaria tiene praktijkonderwijs, vmbo, havo y vwo. Después vienen, por ejemplo, el mbo, el hbo o la universidad. Para los alumnos que necesitan apoyo extra existe la educación especial."
+      ]
+    },
+    {
+      "heading": "Pública y especial",
+      "paragraphs": [
+        "Hay libertad de enseñanza. Las escuelas públicas están abiertas a todos y no enseñan desde una religión. Las escuelas bijzondere enseñan desde una religión, una convicción o una visión de la educación. El Estado paga las dos."
+      ]
+    }
+  ]
+}

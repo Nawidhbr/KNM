@@ -1,0 +1,19 @@
+{
+  "slug": "verzekeringen",
+  "title": "¿Qué seguros necesitas?",
+  "summary": "Algunos seguros son obligatorios, otros son sensatos. Un resumen.",
+  "sections": [
+    {
+      "heading": "Obligatorio",
+      "paragraphs": [
+        "El seguro médico es obligatorio. ¿Tienes coche, moto o ciclomotor? Entonces debes tener un seguro de responsabilidad civil (WA), que paga los daños a otros."
+      ]
+    },
+    {
+      "heading": "Sensato",
+      "paragraphs": [
+        "El seguro de responsabilidad civil privada no es obligatorio, pero es muy sensato: paga los daños que tú o tus hijos causáis sin querer a otros. ¿Tienes una vivienda con hipoteca? Entonces el prestamista suele exigir un seguro del edificio."
+      ]
+    }
+  ]
+}

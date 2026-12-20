@@ -1,0 +1,391 @@
+{
+  "theme": "gezondheid",
+  "title": "Salud y atención sanitaria",
+  "lead": "El médico de cabecera, la farmacia, las urgencias, el seguro médico y la franquicia.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "El médico de cabecera",
+      "situation": "Samira acaba de mudarse. Lleva unas semanas con dolor de cabeza y duerme mal, pero todavía no tiene médico de cabecera.",
+      "body": [
+        "El médico de cabecera (huisarts) es tu primer punto de contacto cuando estás enfermo o tienes una pregunta sobre tu salud. Eliges tú mismo un médico de cabecera, normalmente en tu barrio, y te inscribes allí. Un médico puede rechazarte, por ejemplo si vives demasiado lejos. ¿No encuentras médico de cabecera? Tu aseguradora de salud te ayuda a buscar.",
+        "Inscribirte no es obligatorio, pero sí sensato: así siempre tienes un médico cuando necesitas atención, y tu salud queda registrada en un historial médico. Para una cita llamas a la consulta o la pides en línea.",
+        "Muchos médicos de cabecera tienen un enfermero de apoyo (praktijkondersteuner, POH). También puedes ir al médico o al POH con problemas de salud mental, como el ánimo bajo, el estrés o dormir mal.",
+        "Lo que hablas con el médico o el POH es confidencial: eso se llama secreto médico (medisch beroepsgeheim). Solo pueden compartirlo con otros si das permiso. ¿Todavía no hablas bien neerlandés? Tienes derecho a usar un intérprete."
+      ],
+      "remember": "Inscríbete con un médico de cabecera. Puedes ir con molestias físicas y psíquicas, y lo que hablas sigue siendo confidencial.",
+      "quiz": [
+        {
+          "id": "gezondheid-1-1",
+          "prompt": "¿Quién elige a tu médico de cabecera?",
+          "options": [
+            "El municipio.",
+            "Tu empleador.",
+            "Tú mismo eliges un médico de cabecera."
+          ],
+          "explanation": "Normalmente eres libre de elegir tú mismo un médico de cabecera y de cambiar de médico."
+        },
+        {
+          "id": "gezondheid-1-2",
+          "prompt": "Un médico de cabecera no acepta a Samira como paciente nueva. ¿Cuál puede ser el motivo?",
+          "options": [
+            "Vive demasiado lejos de la consulta.",
+            "Tiene un nombre extranjero.",
+            "Nunca ha estado enferma."
+          ],
+          "explanation": "Un médico de cabecera puede rechazar a un paciente nuevo en algunos casos, por ejemplo si vive demasiado lejos."
+        },
+        {
+          "id": "gezondheid-1-3",
+          "prompt": "Samira lleva semanas con el ánimo bajo y estresada. ¿Adónde puede ir?",
+          "options": [
+            "Solo a la policía.",
+            "Al médico de cabecera o al enfermero de apoyo.",
+            "A ningún sitio: no hay atención para eso."
+          ],
+          "explanation": "Con problemas de salud mental también puedes ir al médico de cabecera o al enfermero de apoyo (POH)."
+        },
+        {
+          "id": "gezondheid-1-4",
+          "prompt": "¿Puede el médico de cabecera contar a tu empleador lo que te pasa sin tu permiso?",
+          "options": [
+            "Sí, si el empleador lo pregunta.",
+            "Sí, es normal.",
+            "No, el médico tiene secreto médico."
+          ],
+          "explanation": "Lo que hablas con el médico de cabecera está bajo el secreto médico. Solo puede compartirse con otros con tu permiso."
+        },
+        {
+          "id": "gezondheid-1-5",
+          "prompt": "Todavía no hablas bien neerlandés y tienes cita con el médico de cabecera. ¿Qué puedes hacer?",
+          "options": [
+            "Usar un intérprete.",
+            "Nada: debes hablar neerlandés.",
+            "Solo llevar una nota."
+          ],
+          "explanation": "Tienes derecho a usar un intérprete en el médico de cabecera."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Volante y farmacia",
+      "situation": "Pedro lleva meses con problemas en la rodilla. Quiere ver a un especialista en el hospital.",
+      "body": [
+        "Para la atención especializada, por ejemplo en el hospital, normalmente necesitas un volante (verwijsbrief) del médico de cabecera. Esto vale también para gran parte de la atención de salud mental. El médico solo te deriva cuando es médicamente necesario. Si no te deriva, debe explicar por qué.",
+        "¿Vas a un especialista sin un volante válido? Entonces puede que tengas que pagar tú mismo el tratamiento.",
+        "Los medicamentos con receta solo se consiguen con una receta (recept) de un médico. Los recoges en la farmacia (apotheek). El farmacéutico explica cómo usarlos y comprueba otros medicamentos que tomas.",
+        "Para algunos medicamentos no necesitas receta, por ejemplo el paracetamol o la mayoría de los medicamentos para la alergia. Estos también los puedes comprar en la droguería (drogist) o en otras tiendas."
+      ],
+      "remember": "Para un especialista normalmente necesitas un volante del médico de cabecera. Los medicamentos con receta los recoges en la farmacia.",
+      "quiz": [
+        {
+          "id": "gezondheid-2-1",
+          "prompt": "Pedro quiere ver a un especialista en el hospital. ¿Qué necesita normalmente?",
+          "options": [
+            "Una carta del municipio.",
+            "Un volante del médico de cabecera.",
+            "Nada, puede ir sin más."
+          ],
+          "explanation": "Para la atención especializada, por ejemplo en hospitales, necesitas un volante del médico de cabecera."
+        },
+        {
+          "id": "gezondheid-2-2",
+          "prompt": "¿Qué puede pasar si vas a un especialista sin volante?",
+          "options": [
+            "Puede que tengas que pagar tú mismo el tratamiento.",
+            "La policía te pone una multa.",
+            "Tu seguro médico se termina."
+          ],
+          "explanation": "Sin un volante válido puede que tengas que pagar tú mismo el tratamiento, o que solo te traten cuando tengas el volante correcto."
+        },
+        {
+          "id": "gezondheid-2-3",
+          "prompt": "El médico de cabecera receta a Pedro un medicamento con receta. ¿Dónde lo recoge?",
+          "options": [
+            "En el supermercado.",
+            "En la droguería (drogist).",
+            "En la farmacia."
+          ],
+          "explanation": "Los medicamentos con receta solo los consigues en una farmacia, con una receta de tu médico."
+        },
+        {
+          "id": "gezondheid-2-4",
+          "prompt": "Te duele la cabeza y quieres paracetamol. ¿Necesitas receta?",
+          "options": [
+            "Sí, siempre del médico de cabecera.",
+            "No, también lo puedes comprar en la droguería o en otras tiendas.",
+            "Sí, del especialista."
+          ],
+          "explanation": "Para medicamentos sin receta como el paracetamol no necesitas receta. También se venden en la droguería y otras tiendas."
+        },
+        {
+          "id": "gezondheid-2-5",
+          "prompt": "¿Qué hace el farmacéutico cuando recoges un medicamento?",
+          "options": [
+            "Explica cómo usarlo.",
+            "Hace un nuevo diagnóstico.",
+            "Te envía al hospital."
+          ],
+          "explanation": "El farmacéutico explica cómo usar los medicamentos y tiene en cuenta otros medicamentos que usas."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "El dentista, el embarazo y tu bebé",
+      "situation": "Lina está embarazada de su primer hijo. Su hijo de 6 años nunca ha ido al dentista.",
+      "body": [
+        "En los Países Bajos vas al dentista (tandarts) o al higienista dental para revisiones periódicas, aunque no tengas dolor. Eliges tú mismo un dentista y te inscribes allí. Para los menores de 18 años, el seguro básico paga las revisiones y los tratamientos del dentista.",
+        "¿Estás embarazada? Entonces recibes atención de una matrona (verloskundige). Te controla durante el embarazo y ayuda en el parto. La atención de la matrona está en el paquete básico.",
+        "Después del parto recibes atención posparto en casa (kraamzorg). Organízala a tiempo, durante el embarazo. La atención posparto también está en el paquete básico, pero pagas una contribución propia (eigen bijdrage) por hora.",
+        "¿Ha nacido tu bebé? Entonces registras el nacimiento en el municipio. Después recibes una invitación del centro de salud infantil (consultatiebureau). Allí un médico infantil y una enfermera siguen el crecimiento y el desarrollo de tu hijo. Tu hijo también recibe allí las vacunas. El centro es gratuito."
+      ],
+      "remember": "Ve al dentista con regularidad. Durante el embarazo te ayuda la matrona; después del parto, la atención posparto y el consultatiebureau.",
+      "quiz": [
+        {
+          "id": "gezondheid-3-1",
+          "prompt": "¿Cuándo vas al dentista en los Países Bajos?",
+          "options": [
+            "Solo cuando te duelen las muelas.",
+            "Con regularidad, para revisiones.",
+            "Nunca, eso lo hace el médico de cabecera."
+          ],
+          "explanation": "Las visitas regulares al dentista o al higienista dental son habituales en los Países Bajos."
+        },
+        {
+          "id": "gezondheid-3-2",
+          "prompt": "El hijo de 6 años de Lina va al dentista a una revisión. ¿Quién lo paga?",
+          "options": [
+            "El seguro básico.",
+            "La escuela.",
+            "Lina siempre lo paga todo ella misma."
+          ],
+          "explanation": "Para los menores de 18 años, el seguro básico paga las revisiones y los tratamientos del dentista."
+        },
+        {
+          "id": "gezondheid-3-3",
+          "prompt": "Lina está embarazada. ¿Quién la controla normalmente durante el embarazo?",
+          "options": [
+            "El dentista.",
+            "El farmacéutico.",
+            "La matrona."
+          ],
+          "explanation": "Durante el embarazo recibes atención de la matrona. Está en el paquete básico."
+        },
+        {
+          "id": "gezondheid-3-4",
+          "prompt": "¿Qué hace el consultatiebureau?",
+          "options": [
+            "Da clases de conducir.",
+            "Sigue el desarrollo de tu hijo y pone vacunas.",
+            "Vende ropa de bebé."
+          ],
+          "explanation": "En el consultatiebureau un médico infantil y una enfermera siguen el desarrollo de tu hijo. Tu bebé también recibe allí las vacunas."
+        },
+        {
+          "id": "gezondheid-3-5",
+          "prompt": "El bebé de Lina ha nacido y está registrado en el municipio. ¿Qué recibe ella después?",
+          "options": [
+            "Una invitación del consultatiebureau.",
+            "Una factura del municipio.",
+            "Una citación de la policía."
+          ],
+          "explanation": "Después de registrar el nacimiento, recibes una invitación del consultatiebureau, por ejemplo para vacunar a tu hijo."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Urgencias: el servicio de guardia y el 112",
+      "situation": "Es sábado por la noche. El hijo pequeño de Karim tiene mucha fiebre y llora mucho. La consulta del médico está cerrada.",
+      "body": [
+        "¿Está cerrado tu médico de cabecera y no puede esperar al siguiente día laborable? Entonces por la tarde, por la noche y el fin de semana llamas al servicio de médicos de guardia (huisartsenpost). Te dicen si debes ir o si es mejor pedir cita más tarde con tu propio médico.",
+        "Llama siempre primero al huisartsenpost antes de ir a urgencias de un hospital (spoedeisende hulp). La atención del médico de cabecera y del huisartsenpost no cuenta para la franquicia (eigen risico). Por urgencias sí pagas la franquicia.",
+        "¿Está en peligro la vida de alguien? Entonces llama enseguida al 112. Por ejemplo después de un accidente grave, si alguien deja de respirar o en un incendio.",
+        "¿El 112 no envía ambulancia? Entonces te dicen adónde puedes ir, por ejemplo a una consulta de médico de cabecera cercana."
+      ],
+      "remember": "Fuera del horario llamas al huisartsenpost. En una situación de peligro para la vida llamas al 112.",
+      "quiz": [
+        {
+          "id": "gezondheid-4-1",
+          "prompt": "El hijo de Karim tiene mucha fiebre el sábado por la noche. El médico está cerrado. ¿Qué hace Karim?",
+          "options": [
+            "Llama al servicio de médicos de guardia.",
+            "Espera al lunes sin llamar.",
+            "Va a la farmacia para un diagnóstico."
+          ],
+          "explanation": "¿Está cerrada tu consulta y no puede esperar? Entonces llamas al huisartsenpost."
+        },
+        {
+          "id": "gezondheid-4-2",
+          "prompt": "Por la noche quieres ir a urgencias, pero no hay peligro para la vida. ¿Qué haces primero?",
+          "options": [
+            "Vas sin más.",
+            "Llamas primero al servicio de médicos de guardia.",
+            "Llamas al municipio."
+          ],
+          "explanation": "Contacta siempre primero con el huisartsenpost antes de ir a urgencias, salvo si hay peligro para la vida."
+        },
+        {
+          "id": "gezondheid-4-3",
+          "prompt": "¿Pagas la franquicia por el servicio de médicos de guardia?",
+          "options": [
+            "Sí, siempre.",
+            "Solo el fin de semana.",
+            "No, no cuenta para la franquicia."
+          ],
+          "explanation": "Por una visita al huisartsenpost no pagas franquicia."
+        },
+        {
+          "id": "gezondheid-4-4",
+          "prompt": "Ves a alguien caerse en la calle que deja de respirar. ¿Qué haces?",
+          "options": [
+            "Llamas enseguida al 112.",
+            "Mañana llamas al médico de cabecera.",
+            "Llamas al médico de guardia y esperas."
+          ],
+          "explanation": "En una situación de peligro para la vida llamas enseguida al 112."
+        },
+        {
+          "id": "gezondheid-4-5",
+          "prompt": "¿Cuándo llamas al 112?",
+          "options": [
+            "Por un resfriado.",
+            "Cuando quieres una cita con el médico.",
+            "Cuando la vida de alguien está en peligro."
+          ],
+          "explanation": "El 112 es para situaciones de peligro para la vida. Para problemas menos urgentes contactas con el médico de cabecera o el huisartsenpost."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "El seguro médico",
+      "situation": "Oksana viene a vivir a los Países Bajos. Una vecina le dice que debe contratar un seguro médico.",
+      "body": [
+        "Todo el que vive o trabaja en los Países Bajos debe tener un seguro básico (basisverzekering). Cubre la atención del paquete básico, como el médico de cabecera, el hospital, la farmacia, el embarazo y la atención posparto y la atención de salud mental. El gobierno decide qué incluye el paquete básico. También contratas un seguro básico para los menores de 18; ellos no pagan prima.",
+        "Eliges tú mismo una aseguradora de salud. Una aseguradora no puede rechazarte para el seguro básico. Puedes cambiar una vez al año: da de baja tu seguro antiguo antes del 1 de enero.",
+        "El seguro complementario (aanvullende verzekering) es voluntario. Es útil, por ejemplo, para el dentista si tienes 18 años o más, o para la fisioterapia.",
+        "A partir de los 18 años pagas una franquicia (eigen risico): los primeros costes de gran parte de la atención del paquete básico los pagas tú. Por el médico de cabecera no pagas franquicia. Con muchas aseguradoras puedes pagar la franquicia a plazos. La contribución propia (eigen bijdrage) es otra cosa: una parte del coste de algunas atenciones que siempre pagas tú."
+      ],
+      "remember": "El seguro básico es obligatorio, el complementario no. Por el médico de cabecera no pagas franquicia.",
+      "quiz": [
+        {
+          "id": "gezondheid-5-1",
+          "prompt": "¿Debe Oksana contratar un seguro médico si vive en los Países Bajos?",
+          "options": [
+            "No, es voluntario.",
+            "Solo si está enferma.",
+            "Sí, el seguro básico es obligatorio."
+          ],
+          "explanation": "Todo el que vive o trabaja en los Países Bajos debe contratar un seguro básico."
+        },
+        {
+          "id": "gezondheid-5-2",
+          "prompt": "¿Qué es cierto sobre el seguro complementario?",
+          "options": [
+            "Es voluntario.",
+            "Es obligatorio para todos.",
+            "Es solo para niños."
+          ],
+          "explanation": "El seguro básico es obligatorio, el complementario no. Con él te aseguras para atención que el seguro básico no cubre."
+        },
+        {
+          "id": "gezondheid-5-3",
+          "prompt": "¿Qué es la franquicia (eigen risico)?",
+          "options": [
+            "Una multa por llegar tarde al médico.",
+            "La cantidad que primero pagas tú por la atención del paquete básico.",
+            "La prima que paga tu empleador."
+          ],
+          "explanation": "La franquicia es una cantidad obligatoria: primero pagas tú una parte del coste de la atención del paquete básico. Después paga la aseguradora."
+        },
+        {
+          "id": "gezondheid-5-4",
+          "prompt": "Oksana va al médico de cabecera. ¿Paga franquicia por eso?",
+          "options": [
+            "Sí, siempre.",
+            "Solo la primera cita.",
+            "No, la atención del médico de cabecera no tiene franquicia."
+          ],
+          "explanation": "Por la atención del médico de cabecera no pagas franquicia, tampoco en el huisartsenpost."
+        },
+        {
+          "id": "gezondheid-5-5",
+          "prompt": "¿Cada cuánto puedes cambiar de aseguradora de salud?",
+          "options": [
+            "Una vez al año.",
+            "Nunca.",
+            "Solo cuando te mudas."
+          ],
+          "explanation": "Puedes cambiar una vez al año. Das de baja tu seguro básico antiguo antes del 1 de enero."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Organizar la atención: facturas, DigiD y ayuda del municipio",
+      "situation": "El señor Haddad es mayor y vive solo. Ya no puede limpiar bien por sí mismo. También quiere ver en línea sus facturas de atención médica.",
+      "body": [
+        "Un proveedor de atención normalmente envía la factura directamente a tu aseguradora de salud. Puedes ver las facturas en el área personal en línea ('mi cuenta', mijn-omgeving) de tu aseguradora. ¿Hay algo que no está bien? Comunícalo a tu aseguradora. ¿Recibes tú mismo una factura? Entonces la presentas a tu aseguradora, a menudo por la web o la app.",
+        "Mucho en la atención sanitaria se hace de forma digital. Para entrar en tu aseguradora o ver datos sobre tu salud, a menudo necesitas DigiD. ¿No puedes solo? Con DigiD Machtigen otra persona puede ayudarte. Entra con su propio DigiD; tú nunca das tus propios datos de acceso.",
+        "¿Necesitas ayuda para seguir viviendo en casa, por ejemplo con las tareas del hogar? Entonces ve a la ventanilla Wmo o al equipo social de barrio (wijkteam) de tu municipio. El municipio mira contigo qué necesitas.",
+        "El municipio también ayuda con otros problemas, por ejemplo deudas o soledad. La ayuda con deudas del municipio es gratuita."
+      ],
+      "remember": "Tus facturas de atención las ves en línea en tu aseguradora, a menudo con DigiD. Para ayuda en casa o con deudas vas al municipio o al wijkteam.",
+      "quiz": [
+        {
+          "id": "gezondheid-6-1",
+          "prompt": "En tu cuenta en línea de la aseguradora ves un tratamiento que nunca recibiste. ¿Qué haces?",
+          "options": [
+            "Nada, seguramente está bien.",
+            "Lo comunicas a tu aseguradora de salud.",
+            "Llamas al 112."
+          ],
+          "explanation": "¿Hay errores en tu factura en tu cuenta en línea? Comunícalo a tu aseguradora, que lo investigará."
+        },
+        {
+          "id": "gezondheid-6-2",
+          "prompt": "¿Dónde puedes ver normalmente tus facturas de atención médica?",
+          "options": [
+            "En línea, en el área 'mi cuenta' de tu aseguradora.",
+            "Solo en el ayuntamiento.",
+            "En el periódico."
+          ],
+          "explanation": "Un proveedor de atención normalmente envía la factura a tu aseguradora. Después la puedes ver en 'mi cuenta' de la web de tu aseguradora."
+        },
+        {
+          "id": "gezondheid-6-3",
+          "prompt": "El señor Haddad quiere que su hija le ayude a gestionar en línea su atención médica. ¿Cómo lo hace de forma segura?",
+          "options": [
+            "Le da su contraseña de DigiD.",
+            "Escribe su contraseña en una nota junto al ordenador.",
+            "La autoriza a través de DigiD Machtigen."
+          ],
+          "explanation": "Con DigiD Machtigen puedes dar permiso a alguien para ayudarte. Esa persona entra con su propio DigiD; tú no das tus datos de acceso."
+        },
+        {
+          "id": "gezondheid-6-4",
+          "prompt": "El señor Haddad ya no puede limpiar su casa él mismo. ¿Dónde puede pedir ayuda?",
+          "options": [
+            "En la ventanilla Wmo o el wijkteam del municipio.",
+            "En la Agencia Tributaria.",
+            "En la farmacia."
+          ],
+          "explanation": "La ventanilla Wmo o el equipo social de barrio de tu municipio informa sobre la ayuda en casa y ayuda con la solicitud."
+        },
+        {
+          "id": "gezondheid-6-5",
+          "prompt": "Tienes deudas y no sabes cómo resolverlas. ¿Quién puede ayudarte gratis?",
+          "options": [
+            "El médico de cabecera.",
+            "El municipio.",
+            "El supermercado."
+          ],
+          "explanation": "Los municipios ayudan gratis a los vecinos con sus deudas, por ejemplo con asesoramiento presupuestario o un plan de deudas."
+        }
+      ]
+    }
+  ]
+}

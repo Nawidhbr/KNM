@@ -31,6 +31,7 @@ const KMR_NOTE = "Îmtîhana KNM bi holendî ye; ji ber vê yekê nivîsa holend
 const CKB_NOTE = "تاقیکردنەوەی KNM بە هۆڵەندییە، بۆیە دەقە هۆڵەندییەکە بخوێننەوە و وەرگێڕانەکە تەنها بۆ تێگەیشتن بەکاربهێنن.";
 const FA_NOTE = "امتحان KNM به زبان هلندی است، پس متن هلندی را بخوانید و از ترجمه فقط برای فهمیدن استفاده کنید.";
 const SO_NOTE = "Imtixaanka KNM waa Nederlandis, sidaas darteed akhri qoraalka Nederlandiga oo turjumaadda u isticmaal oo keliya fahamka.";
+const ES_NOTE = "El examen KNM es en neerlandés, así que lee el texto neerlandés y usa la traducción solo para entender.";
 const DARI_NOTE = "امتحان KNM به زبان هالندی است، پس متن هالندی را بخوانید و از ترجمه تنها برای فهمیدن استفاده کنید.";
 
 export const HELP: Record<string, Help[]> = {
@@ -82,6 +83,12 @@ export const HELP: Record<string, Help[]> = {
       note: `Turjumaad caawimo oo Soomaali ah: qayb kasta hoosteeda taabo «Soomaali». Turjumaaddan weli lama hubin. ${SO_NOTE}`,
       noteChecked: `Turjumaad caawimo oo Soomaali ah, waxaa hubiyay {by}. ${SO_NOTE}`,
       noteLang: "so", noteDir: "ltr",
+    },
+    {
+      code: "es", lang: "es", dir: "ltr", name: "Español", label: "Spaans",
+      note: `Traducción de ayuda al español: debajo de cada parte, toca «Español». Esta traducción todavía no se ha revisado. ${ES_NOTE}`,
+      noteChecked: `Traducción de ayuda al español, revisada por {by}. ${ES_NOTE}`,
+      noteLang: "es", noteDir: "ltr",
     },
   ],
   kmr: [
@@ -146,6 +153,14 @@ export const HELP: Record<string, Help[]> = {
       note: "Qoraalka asalka ah ee Nederlandiga: qayb kasta hoosteeda taabo «Nederlands». Imtixaanka KNM waa Nederlandis, sidaas darteed sidoo kale baro erayada Nederlandiga.",
       noteChecked: "",
       noteLang: "so", noteDir: "ltr",
+    },
+  ],
+  es: [
+    {
+      code: "nl", lang: "nl", dir: "ltr", name: "Nederlands", label: "Neerlandés",
+      note: "El texto original en neerlandés: debajo de cada parte, toca «Nederlands». El examen KNM es en neerlandés, así que aprende también las palabras neerlandesas.",
+      noteChecked: "",
+      noteLang: "es", noteDir: "ltr",
     },
   ],
 };

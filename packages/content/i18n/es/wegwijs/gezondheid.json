@@ -1,0 +1,322 @@
+{
+  "unit": "gezondheid",
+  "title": "Salud",
+  "lead": "Llamar al médico de cabecera, decir qué te pasa, recoger medicamentos en la farmacia y llamar al 112.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Llamar al médico de cabecera",
+      "goal": "Puedes llamar al médico de cabecera, decir que estás enfermo y pedir una cita.",
+      "speakers": [
+        "Asistente",
+        "Karim"
+      ],
+      "words": [
+        "el médico de cabecera",
+        "la asistente (del médico)",
+        "la fecha de nacimiento",
+        "la molestia, el síntoma",
+        "la fiebre",
+        "toser",
+        "enfermo",
+        "las tres y media"
+      ],
+      "dialogue": [
+        "Consulta De Linde, buenos días. ¿En qué puedo ayudarle?",
+        "Buenos días. Me gustaría pedir una cita. Estoy enfermo.",
+        "¿Cuál es su nombre y su fecha de nacimiento?",
+        "Karim Haddad. Doce de mayo de 1987.",
+        "¿Qué molestias tiene?",
+        "Llevo cinco días con fiebre y toso mucho.",
+        "¿Puede venir esta tarde a las tres y media?",
+        "Sí, puedo. Muchas gracias."
+      ],
+      "phrases": [
+        "Me gustaría pedir una cita.",
+        "Estoy enfermo.",
+        "Tengo fiebre.",
+        "¿Puedo ir hoy mismo?"
+      ],
+      "tip": "Llama al médico de cabecera mejor por la mañana: a menudo puedes ir el mismo día. La asistente pregunta por tus síntomas para saber con qué urgencia debes ir. ¿Es urgente y la consulta está cerrada? Entonces llama al servicio de médicos de guardia (huisartsenpost).",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-1-1",
+          "prompt": "La asistente pregunta: 'Waarmee kan ik u helpen?' (¿En qué puedo ayudarle?) ¿Qué dices?",
+          "options": [
+            "Ik wil graag een afspraak maken. (Me gustaría pedir una cita.)",
+            "Ik woon in Leeuwarden. (Vivo en Leeuwarden.)",
+            "Ik heb een fiets. (Tengo una bici.)"
+          ],
+          "explanation": "Llamas para pedir cita, así que lo dices enseguida."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-2",
+          "prompt": "La asistente pregunta tu fecha de nacimiento. ¿Qué dices?",
+          "options": [
+            "Twaalf mei 1987. (12 de mayo de 1987.)",
+            "Karim Haddad. (tu nombre)",
+            "Vanmiddag om half vier. (Esta tarde a las 15.30.)"
+          ],
+          "explanation": "Tu fecha de nacimiento es el día en que naciste. Con tu nombre y fecha de nacimiento la consulta encuentra tus datos."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-3",
+          "prompt": "¿Qué hora es 'half vier'?",
+          "options": [
+            "15.30 (las tres y media)",
+            "16.30 (las cuatro y media)",
+            "14.30 (las dos y media)"
+          ],
+          "explanation": "'Half vier' es media hora antes de las cuatro: las 15.30. Atención: en español dices 'las tres y media'."
+        },
+        {
+          "id": "wegwijs-gezondheid-1-4",
+          "prompt": "¿Por qué pregunta la asistente por tus síntomas?",
+          "options": [
+            "Para saber con qué urgencia debes ir.",
+            "Porque es curiosa.",
+            "Para enviarte una factura."
+          ],
+          "explanation": "La asistente está formada para valorar la urgencia. Lo que le cuentas es confidencial."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "En el médico de cabecera",
+      "goal": "Puedes decir qué síntomas tienes, desde cuándo, y preguntar qué hacer.",
+      "speakers": [
+        "Médico de cabecera",
+        "Karim"
+      ],
+      "words": [
+        "el dolor",
+        "la garganta",
+        "la cabeza",
+        "la barriga",
+        "respirar",
+        "grave",
+        "el medicamento",
+        "ponerse mejor"
+      ],
+      "dialogue": [
+        "Buenas tardes, señor Haddad. ¿Qué puedo hacer por usted?",
+        "Tengo fiebre y toso. También me duele la garganta.",
+        "¿Desde cuándo lo tiene?",
+        "Desde el viernes. Además duermo mal.",
+        "Voy a escuchar sus pulmones. ¿Puede respirar hondo?",
+        "¿Es grave?",
+        "No, es un virus. Descanse bien y beba mucha agua.",
+        "¿Tengo que tomar medicamentos?",
+        "Puede tomar paracetamol. Si dentro de una semana no está mejor, vuelva a llamar."
+      ],
+      "phrases": [
+        "Me duele …",
+        "Tengo dolor de cabeza.",
+        "Lo tengo desde …",
+        "¿Tengo que tomar medicamentos?",
+        "¿Qué hago si no mejora?"
+      ],
+      "tip": "El médico de cabecera suele preguntar: ¿desde cuándo, cuánto le molesta y qué ha probado? Apunta tus síntomas antes. Puedes llevar a alguien a la cita, y puedes pedir un intérprete. Lo que dices es confidencial.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-2-1",
+          "prompt": "Te duele la garganta. ¿Qué dices?",
+          "options": [
+            "Mijn keel doet pijn. (Me duele la garganta.)",
+            "Mijn keel is ziek. (Mi garganta está enferma.)",
+            "Ik heb een keel. (Tengo una garganta.)"
+          ],
+          "explanation": "En neerlandés dices: 'Mijn … doet pijn.' Por ejemplo: 'Mijn keel doet pijn.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-2",
+          "prompt": "El médico pregunta: 'Sinds wanneer heeft u dat?' (¿Desde cuándo?) ¿Cuál es una buena respuesta?",
+          "options": [
+            "Sinds vrijdag. (Desde el viernes.)",
+            "Tot vrijdag. (Hasta el viernes.)",
+            "Om vrijdag. (palabra equivocada)"
+          ],
+          "explanation": "A 'Sinds wanneer?' respondes con 'sinds': 'Sinds vrijdag.'"
+        },
+        {
+          "id": "wegwijs-gezondheid-2-3",
+          "prompt": "El médico dice: 'Rust goed uit.' ¿Qué haces?",
+          "options": [
+            "Dormir mucho y no trabajar duro.",
+            "Hacer mucho deporte.",
+            "Ir pronto a trabajar."
+          ],
+          "explanation": "Uitrusten significa: descansar, dormir, no hacer trabajo pesado."
+        },
+        {
+          "id": "wegwijs-gezondheid-2-4",
+          "prompt": "El médico dice: 'Wordt het na een week niet beter, bel dan opnieuw.' ¿Qué significa?",
+          "options": [
+            "Si después de una semana sigues enfermo, vuelves a llamar.",
+            "Tienes que llamar todos los días.",
+            "No puedes volver a llamar."
+          ],
+          "explanation": "Opnieuw bellen es volver a llamar. Lo haces si después de una semana no estás mejor."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "En la farmacia",
+      "goal": "Puedes recoger medicamentos y preguntar cómo usarlos.",
+      "speakers": [
+        "Auxiliar de farmacia",
+        "Amina"
+      ],
+      "words": [
+        "la farmacia",
+        "la receta",
+        "la pastilla, el comprimido",
+        "tomar (un medicamento)",
+        "al día",
+        "después de comer",
+        "el prospecto",
+        "el seguro médico"
+      ],
+      "dialogue": [
+        "Buenas tardes. ¿Viene a recoger medicamentos?",
+        "Sí, el médico de cabecera ha enviado una receta. Soy Amina Yusuf.",
+        "¿Cuál es su fecha de nacimiento?",
+        "Tres de marzo de 1995.",
+        "Aquí tiene sus pastillas. Tome una pastilla tres veces al día, después de comer.",
+        "Tres veces al día. ¿Puedo tomarlas con leche?",
+        "Mejor con agua. Y no junto con alcohol.",
+        "¿Tengo que pagar?",
+        "No, esto lo paga su seguro médico."
+      ],
+      "phrases": [
+        "Vengo a recoger mis medicamentos.",
+        "¿Cada cuánto tengo que tomar esto?",
+        "¿Puedo tomarlo junto con …?",
+        "¿Me lo puede explicar otra vez?"
+      ],
+      "tip": "Los medicamentos con receta los recoges en la farmacia. Un analgésico como el paracetamol también lo puedes comprar en una droguería (drogist) o en el supermercado. Lee el prospecto (bijsluiter): dice cómo usar el medicamento. ¿Tienes dudas? Pregunta en la farmacia.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-3-1",
+          "prompt": "'Neem drie keer per dag één tablet.' ¿Cuántas pastillas tomas al día?",
+          "options": [
+            "Drie (tres)",
+            "Eén (una)",
+            "Zes (seis)"
+          ],
+          "explanation": "Una pastilla tres veces al día son tres pastillas al día."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-2",
+          "prompt": "¿Qué es un 'bijsluiter'?",
+          "options": [
+            "Un papel que viene con el medicamento y lo explica.",
+            "Una factura de la farmacia.",
+            "Una cita con el médico de cabecera."
+          ],
+          "explanation": "El prospecto dice cómo usar el medicamento y a qué prestar atención."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-3",
+          "prompt": "No sabes cada cuánto tomar el medicamento. ¿Qué preguntas?",
+          "options": [
+            "Hoe vaak moet ik dit innemen? (¿Cada cuánto tengo que tomar esto?)",
+            "Hoe heet dit medicijn? (¿Cómo se llama este medicamento?)",
+            "Waar is de apotheek? (¿Dónde está la farmacia?)"
+          ],
+          "explanation": "'Hoe vaak' pregunta cuántas veces."
+        },
+        {
+          "id": "wegwijs-gezondheid-3-4",
+          "prompt": "¿Qué significa 'na het eten'?",
+          "options": [
+            "Cuando has terminado de comer.",
+            "Antes de comer.",
+            "En lugar de comer."
+          ],
+          "explanation": "Na significa después. Voor significa antes."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Llamar al 112",
+      "goal": "Sabes cuándo llamar al 112 y puedes decir qué ha pasado y dónde estás.",
+      "speakers": [
+        "Operadora de emergencias",
+        "Omar"
+      ],
+      "words": [
+        "la emergencia",
+        "la ambulancia",
+        "la policía",
+        "los bomberos",
+        "la dirección",
+        "caerse",
+        "respirar",
+        "colgar"
+      ],
+      "dialogue": [
+        "112, ¿qué servicio de emergencia necesita?",
+        "¡Una ambulancia! Mi vecino se ha caído. No se mueve.",
+        "¿Cuál es la dirección?",
+        "Stationsstraat 12 en Assen.",
+        "¿Todavía respira?",
+        "Sí, respira, pero no habla.",
+        "La ambulancia está en camino. Quédese con él y no cuelgue.",
+        "De acuerdo. Me quedo con él."
+      ],
+      "phrases": [
+        "Necesito una ambulancia.",
+        "La dirección es …",
+        "Hay un incendio.",
+        "Hablo poco neerlandés. ¿Habla inglés?"
+      ],
+      "tip": "Llama al 112 solo cuando la vida de alguien está en peligro, por un incendio o un delito que está pasando ahora. ¿Necesitas a la policía pero no es urgente? Llama al 0900-8844. Cuando llames al 112, di primero dónde estás; busca tu dirección si no la sabes.",
+      "quiz": [
+        {
+          "id": "wegwijs-gezondheid-4-1",
+          "prompt": "Tu vecino se cae y no respira bien. ¿Qué número llamas?",
+          "options": [
+            "112",
+            "0900-8844 (policía, no urgente)",
+            "9292 (transporte público)"
+          ],
+          "explanation": "Cuando la vida de alguien está en peligro, llamas al 112."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-2",
+          "prompt": "La operadora pregunta: 'Wat is het adres?' ¿Qué dices?",
+          "options": [
+            "Stationsstraat 12 in Assen. (la dirección)",
+            "Mijn buurman is gevallen. (Mi vecino se ha caído.)",
+            "Ik heet Omar. (Me llamo Omar.)"
+          ],
+          "explanation": "La dirección es la calle, el número y la localidad. Allí va la ambulancia."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-3",
+          "prompt": "¿Qué significa 'Hang niet op'?",
+          "options": [
+            "No termines la llamada.",
+            "Vuelve a llamar más tarde.",
+            "Vete a casa."
+          ],
+          "explanation": "Ophangen es terminar una llamada. La operadora quiere seguir en línea contigo."
+        },
+        {
+          "id": "wegwijs-gezondheid-4-4",
+          "prompt": "Te han robado la bici, pero no hay peligro. ¿A qué número llamas?",
+          "options": [
+            "Al 0900-8844, la policía sin urgencia.",
+            "Al 112",
+            "Al médico de cabecera"
+          ],
+          "explanation": "¿Necesitas a la policía pero no es urgente? Llama al 0900-8844. El 112 es solo para emergencias."
+        }
+      ]
+    }
+  ]
+}

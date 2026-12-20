@@ -1,0 +1,517 @@
+{
+  "theme": "geschiedenis-en-geografie",
+  "title": "Historia y geografía",
+  "lead": "El Siglo de Oro, el pasado colonial, la Segunda Guerra Mundial, las provincias y el transporte público.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "El Siglo de Oro",
+      "situation": "Amir visita el Rijksmuseum de Ámsterdam con su hija. Están delante de un cuadro grande lleno de soldados.",
+      "body": [
+        "En el siglo XVII la República (Republiek), como se llamaban entonces los Países Bajos, se enriqueció con la navegación y el comercio. Los barcos traían especias, azúcar, café, té y porcelana de lugares lejanos. En 1602 se fundó la Compañía Neerlandesa de las Indias Orientales (VOC) para el comercio con Asia. Más tarde llegó la Compañía de las Indias Occidentales (WIC) para el comercio alrededor del océano Atlántico.",
+        "La VOC no era solo una empresa comercial. También hacía la guerra y usaba mucha violencia contra los pueblos de Asia. Eso también forma parte de esta época.",
+        "Gracias a esa riqueza florecieron el arte y la cultura. Entonces trabajaban muchos pintores, como Rembrandt, Johannes Vermeer y Frans Hals. El cuadro más conocido de Rembrandt es La ronda de noche (De Nachtwacht), de 1642. No solo los ricos, también los ciudadanos corrientes tenían cuadros en casa.",
+        "En esa época también se desecaron lagos para ganar tierra. El Beemster, en Holanda Septentrional, se secó con 43 molinos de viento y se convirtió en un pólder. El Beemster está hoy en la Lista del Patrimonio Mundial de la UNESCO."
+      ],
+      "remember": "En el siglo XVII los Países Bajos se enriquecieron con el comercio. Esa época todavía se ve en cuadros, como La ronda de noche de Rembrandt, y en pólderes como el Beemster.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-1-1",
+          "prompt": "¿Qué enriqueció a los Países Bajos en el siglo XVII?",
+          "options": [
+            "El petróleo y el gas.",
+            "La navegación y el comercio.",
+            "El turismo."
+          ],
+          "explanation": "En el siglo XVII creció el comercio con países de ultramar. Empresas como la VOC organizaban ese comercio."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-2",
+          "prompt": "¿Qué era la VOC?",
+          "options": [
+            "Una empresa comercial para el comercio con Asia.",
+            "Un club de fútbol.",
+            "Un partido político."
+          ],
+          "explanation": "En 1602 se fundó la Compañía Neerlandesa de las Indias Orientales para el comercio con Asia. La VOC fue con diferencia la mayor empresa de su tiempo."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-3",
+          "prompt": "¿Quién pintó La ronda de noche?",
+          "options": [
+            "Vincent van Gogh.",
+            "Piet Mondrian.",
+            "Rembrandt."
+          ],
+          "explanation": "La ronda de noche es el cuadro más famoso de Rembrandt. Lo pintó en 1642."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-4",
+          "prompt": "¿Quién tenía cuadros en casa en el siglo XVII?",
+          "options": [
+            "Solo el rey.",
+            "También los ciudadanos corrientes.",
+            "Nadie, los cuadros solo estaban en las iglesias."
+          ],
+          "explanation": "En la República se pintaron millones de cuadros. No solo los ricos, también los ciudadanos corrientes tenían cuadros en casa."
+        },
+        {
+          "id": "geschiedenis-en-geografie-1-5",
+          "prompt": "¿Cómo se convirtió el Beemster en un pólder?",
+          "options": [
+            "El lago se secó con molinos de viento.",
+            "Cayó un meteorito.",
+            "El agua se evaporó sola."
+          ],
+          "explanation": "Para secar el Beemster se construyó un dique alrededor del lago. Después 43 molinos de viento lo vaciaron."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Colonias y esclavitud",
+      "situation": "El 1 de julio Fatima ve en la ciudad una fiesta con música. Su vecina de origen surinamés le cuenta que es Keti Koti.",
+      "body": [
+        "Desde el siglo XVII los Países Bajos tuvieron colonias en Asia y alrededor del océano Atlántico. Por ejemplo las Indias Orientales Neerlandesas (hoy Indonesia), Surinam y las islas del Caribe.",
+        "Comerciantes neerlandeses esclavizaron a personas y comerciaron con ellas. Esas personas esclavizadas tenían que trabajar sin sueldo en plantaciones, en minas y en casas. A menudo hubo resistencia. Solo en 1863 los Países Bajos prohibieron la esclavitud en Surinam y en las islas del Caribe. Cada año, el 1 de julio, se recuerda y celebra con Keti Koti, que en surinamés significa 'cadenas rotas'.",
+        "Después de la Segunda Guerra Mundial Indonesia se independizó; los Países Bajos lo reconocieron en 1949. Surinam se independizó en 1975. Las islas caribeñas Aruba, Curazao, San Martín, Bonaire, San Eustaquio y Saba siguen formando parte del Reino de los Países Bajos."
+      ],
+      "remember": "Los Países Bajos tuvieron colonias y esclavizaron a personas. La esclavitud se abolió en 1863; el 1 de julio es Keti Koti.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-2-1",
+          "prompt": "¿Qué tenían que hacer las personas esclavizadas en las colonias?",
+          "options": [
+            "Trabajar sin sueldo, por ejemplo en plantaciones.",
+            "Ir a la escuela.",
+            "Cobrar impuestos."
+          ],
+          "explanation": "Las personas esclavizadas no recibían sueldo y eran obligadas a trabajar en plantaciones, minas y casas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-2",
+          "prompt": "¿En qué año abolieron los Países Bajos la esclavitud en Surinam y en las islas del Caribe?",
+          "options": [
+            "En 1945.",
+            "En 1602.",
+            "En 1863."
+          ],
+          "explanation": "El 1 de julio de 1863 se abolió la esclavitud en las colonias atlánticas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-3",
+          "prompt": "¿Qué se recuerda y celebra con Keti Koti el 1 de julio?",
+          "options": [
+            "El cumpleaños del rey.",
+            "La abolición de la esclavitud.",
+            "El fin de la Segunda Guerra Mundial."
+          ],
+          "explanation": "El 1 de julio, con Keti Koti ('cadenas rotas'), se recuerda y celebra la abolición de la esclavitud."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-4",
+          "prompt": "¿Cuándo se independizó Surinam?",
+          "options": [
+            "En 1975.",
+            "En 1863.",
+            "Surinam sigue siendo una colonia."
+          ],
+          "explanation": "Surinam se independizó en 1975."
+        },
+        {
+          "id": "geschiedenis-en-geografie-2-5",
+          "prompt": "¿Qué es cierto sobre las islas del Caribe, como Curazao y Bonaire?",
+          "options": [
+            "Pertenecen a Surinam.",
+            "Siguen formando parte del Reino de los Países Bajos.",
+            "Nunca fueron colonia."
+          ],
+          "explanation": "Las islas fueron conquistadas por los Países Bajos en el siglo XVII y siguen formando parte del Reino de los Países Bajos."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Vivir con el agua, el himno y la bandera",
+      "situation": "Kofi conduce por Zelanda. Ve diques largos y una presa enorme en el mar.",
+      "body": [
+        "Una gran parte de los Países Bajos está baja, a veces por debajo del nivel del mar. Los neerlandeses llevan siglos viviendo con la amenaza del agua. Por eso hay diques (dijken), pólderes y molinos de viento.",
+        "En la noche del 31 de enero al 1 de febrero de 1953 se rompieron muchos diques durante una fuerte tormenta en Zelanda, Brabante Occidental y las islas de Holanda Meridional. En esta inundación (watersnoodramp) murieron 1.836 personas.",
+        "Después de la catástrofe se construyeron las Obras del Delta (Deltawerken): presas y barreras contra temporales que protegen el suroeste de los Países Bajos del agua alta. La obra maestra es la barrera contra temporales del Escalda Oriental (Oosterschelde).",
+        "El Wilhelmus es el himno nacional de los Países Bajos. Normalmente solo se canta la primera estrofa. La bandera neerlandesa es roja, blanca y azul. En los partidos deportivos muchos neerlandeses visten de naranja, el color de la casa real."
+      ],
+      "remember": "Los diques, los pólderes, los molinos y las Obras del Delta muestran cómo viven los Países Bajos con el agua. El himno es el Wilhelmus; la bandera es roja, blanca y azul.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-3-1",
+          "prompt": "¿Qué pasó en el suroeste de los Países Bajos en 1953?",
+          "options": [
+            "Un gran terremoto.",
+            "Una inundación: se rompieron muchos diques.",
+            "Una larga sequía."
+          ],
+          "explanation": "En la noche del 31 de enero al 1 de febrero de 1953 se rompieron muchos diques por un temporal. Murieron 1.836 personas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-2",
+          "prompt": "¿Por qué se construyeron las Obras del Delta?",
+          "options": [
+            "Para evitar una inundación como la de 1953.",
+            "Para producir electricidad para las ciudades.",
+            "Para que los barcos naveguen más rápido."
+          ],
+          "explanation": "Las Obras del Delta se construyeron para evitar en el futuro una inundación como la de 1953."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-3",
+          "prompt": "¿Qué muestran los diques, los pólderes y los molinos?",
+          "options": [
+            "Que los Países Bajos tienen muchas montañas.",
+            "Que a los neerlandeses les gusta caminar.",
+            "Que los Países Bajos llevan mucho tiempo viviendo con la amenaza del agua."
+          ],
+          "explanation": "Los pólderes, los molinos, los diques y las Obras del Delta son testimonio de una larga tradición de vivir con la amenaza del agua."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-4",
+          "prompt": "¿Cuál es el himno nacional de los Países Bajos?",
+          "options": [
+            "El Wilhelmus.",
+            "Lang zal ze leven (la canción de cumpleaños).",
+            "La Marsellesa."
+          ],
+          "explanation": "El Wilhelmus es el himno nacional oficial de los Países Bajos. Normalmente solo se canta la primera estrofa."
+        },
+        {
+          "id": "geschiedenis-en-geografie-3-5",
+          "prompt": "¿De qué colores es la bandera neerlandesa?",
+          "options": [
+            "Verde, blanco y rojo.",
+            "Naranja, blanco y verde.",
+            "Rojo, blanco y azul."
+          ],
+          "explanation": "La bandera neerlandesa es roja, blanca y azul. El naranja es el color de la casa real."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "La Segunda Guerra Mundial",
+      "situation": "El 4 de mayo a las ocho de la tarde la calle de repente se queda muy en silencio. Dawit se pregunta por qué.",
+      "body": [
+        "El 10 de mayo de 1940 el ejército alemán invadió los Países Bajos. Tras el bombardeo de Róterdam el ejército neerlandés se rindió. Los Países Bajos estuvieron ocupados cinco años.",
+        "Los ocupantes persiguieron a los judíos. Más de cien mil judíos neerlandeses fueron asesinados en campos de concentración y de exterminio. En toda Europa los nazis asesinaron a unos seis millones de judíos. Esto se llama el Holocausto. La víctima más conocida de los Países Bajos es Ana Frank; su diario de la Casa de atrás (Achterhuis) se lee en todo el mundo.",
+        "El 5 de mayo de 1945 el ejército alemán se rindió y los Países Bajos fueron liberados. Cada año, el 4 de mayo, recordamos a todas las víctimas de la guerra, con dos minutos de silencio a las ocho de la tarde. El 5 de mayo celebramos el Día de la Liberación: que vivimos en libertad.",
+        "El antisemitismo y otras formas de discriminación están prohibidos por ley en los Países Bajos."
+      ],
+      "remember": "Los Países Bajos estuvieron ocupados de 1940 a 1945. El 4 de mayo recordamos a las víctimas, el 5 de mayo celebramos la liberación.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-4-1",
+          "prompt": "¿Cuándo invadió Alemania los Países Bajos?",
+          "options": [
+            "El 10 de mayo de 1940.",
+            "El 5 de mayo de 1945.",
+            "El 1 de febrero de 1953."
+          ],
+          "explanation": "El 10 de mayo de 1940 el ejército alemán invadió los Países Bajos."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-2",
+          "prompt": "¿Qué fue el Holocausto?",
+          "options": [
+            "Una gran inundación.",
+            "El asesinato de millones de judíos por los nazis.",
+            "Un tratado de paz."
+          ],
+          "explanation": "En el Holocausto fueron asesinados unos seis millones de judíos, entre ellos más de cien mil judíos neerlandeses."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-3",
+          "prompt": "¿Qué pasa en los Países Bajos el 4 de mayo?",
+          "options": [
+            "Celebramos el cumpleaños del rey.",
+            "Celebramos el Carnaval.",
+            "Recordamos a las víctimas de la guerra."
+          ],
+          "explanation": "En la Conmemoración Nacional del 4 de mayo recordamos juntos a todas las víctimas de la guerra."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-4",
+          "prompt": "¿Qué celebramos el 5 de mayo?",
+          "options": [
+            "La liberación de los Países Bajos en 1945.",
+            "El fin de la esclavitud.",
+            "El año nuevo."
+          ],
+          "explanation": "El 5 de mayo celebramos la liberación de los Países Bajos en 1945 y que desde entonces vivimos en libertad."
+        },
+        {
+          "id": "geschiedenis-en-geografie-4-5",
+          "prompt": "¿Está permitido el antisemitismo en los Países Bajos?",
+          "options": [
+            "Sí, entra en la libertad de expresión.",
+            "Solo en casa.",
+            "No, la discriminación está prohibida por ley."
+          ],
+          "explanation": "La discriminación, también contra los judíos, está prohibida por ley."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Los Países Bajos después de 1945: migración y cooperación",
+      "situation": "Mehmet cuenta a sus hijos que su abuelo vino de Turquía a los Países Bajos en los años sesenta para trabajar en una fábrica.",
+      "body": [
+        "Después de la Segunda Guerra Mundial llegaron muchas personas a los Países Bajos. De Indonesia vinieron más de 300.000 neerlandeses, indo-neerlandeses y molucos. En los años setenta llegaron unos 300.000 surinameses. También vino mucha gente de las islas del Caribe.",
+        "En los años sesenta había mucho trabajo. Los Países Bajos contrataron trabajadores de países como Italia, España, Turquía y Marruecos. Se les llamaba 'trabajadores invitados' (gastarbeiders), porque se pensaba que solo se quedarían un tiempo. Muchos se quedaron y trajeron a sus familias. Más tarde también llegaron refugiados y personas de otros países de la UE.",
+        "Después de la guerra los Países Bajos empezaron a cooperar estrechamente con otros países para mantener la paz y la seguridad. Los Países Bajos ayudaron a fundar las Naciones Unidas (ONU) en 1945 y la OTAN en 1949. En 1951 empezó la cooperación europea que más tarde se convirtió en la Unión Europea (UE); los Países Bajos estuvieron desde el principio."
+      ],
+      "remember": "Desde 1945 han llegado a los Países Bajos personas de antiguas colonias, trabajadores invitados y refugiados. Los Países Bajos cooperan en la UE, la OTAN y la ONU.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-5-1",
+          "prompt": "¿Por qué se llamaba 'trabajadores invitados' a los trabajadores de países como Turquía y Marruecos?",
+          "options": [
+            "Porque trabajaban en hoteles.",
+            "Porque se pensaba que solo se quedarían temporalmente.",
+            "Porque no cobraban."
+          ],
+          "explanation": "Los Países Bajos buscaban trabajadores temporales, de ahí el nombre de 'trabajadores invitados'. En la práctica muchos se quedaron."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-2",
+          "prompt": "¿De dónde vinieron muchas de las personas que llegaron a los Países Bajos después de la Segunda Guerra Mundial?",
+          "options": [
+            "De antiguas colonias, como Indonesia y Surinam.",
+            "Solo de Alemania.",
+            "Solo de América."
+          ],
+          "explanation": "Después de la guerra llegaron a los Países Bajos, entre otros, más de 300.000 personas de Indonesia y, en los años setenta, unos 300.000 surinameses."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-3",
+          "prompt": "¿Qué es la OTAN?",
+          "options": [
+            "Una cooperación entre países para la paz y la seguridad.",
+            "Un banco neerlandés.",
+            "Una escuela para soldados."
+          ],
+          "explanation": "La OTAN es una cooperación política y militar entre países de Europa y América del Norte. Los Países Bajos fueron uno de sus fundadores en 1949."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-4",
+          "prompt": "¿Cuándo se fundaron las Naciones Unidas?",
+          "options": [
+            "En 1602.",
+            "En 1863.",
+            "En 1945, después de la Segunda Guerra Mundial."
+          ],
+          "explanation": "La ONU se fundó en 1945, después de la Segunda Guerra Mundial, por 51 países, entre ellos los Países Bajos."
+        },
+        {
+          "id": "geschiedenis-en-geografie-5-5",
+          "prompt": "¿Por qué empezaron a cooperar los países europeos después de la guerra?",
+          "options": [
+            "Para elegir juntos a un rey.",
+            "Para evitar una nueva guerra.",
+            "Para cerrar las fronteras."
+          ],
+          "explanation": "Nunca más guerra en Europa: ese fue el motivo principal de la cooperación que llevó a la Unión Europea."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Libertad y autodeterminación",
+      "situation": "En el trabajo Marco oye que su compañera está casada con su mujer. En su país de origen eso no es posible.",
+      "body": [
+        "Sobre todo desde los años sesenta muchos neerlandeses valoran mucho la libertad individual, la emancipación, la tolerancia y la autodeterminación (zelfbeschikking). Autodeterminación significa que puedes decidir sobre tu propia vida y tu propio cuerpo.",
+        "Esto se ve en la ley. Dos hombres o dos mujeres pueden casarse. Una mujer con un embarazo no deseado puede elegir abortar (abortus); para ello puede ir, por ejemplo, al médico de cabecera o a una clínica de aborto.",
+        "La eutanasia también está regulada por ley. En casos especiales un médico puede ayudar a morir a un paciente, pero solo si el paciente lo pide y si ya no se puede hacer nada contra el sufrimiento. Los familiares no pueden pedirla. El médico debe seguir normas estrictas.",
+        "No todo el mundo en los Países Bajos piensa igual sobre estos temas. Pero todos deben respetar la ley y las decisiones de otras personas."
+      ],
+      "remember": "El matrimonio entre personas del mismo sexo, el aborto y la eutanasia están regulados por ley en los Países Bajos. Reflejan la importancia que muchos neerlandeses dan a la autodeterminación.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-6-1",
+          "prompt": "¿Qué valoran muchos neerlandeses desde los años sesenta?",
+          "options": [
+            "La libertad individual y la autodeterminación.",
+            "Que la iglesia lo decida todo.",
+            "Que las mujeres se queden en casa."
+          ],
+          "explanation": "Sobre todo desde los años sesenta muchos neerlandeses dan mucho valor a la libertad individual, la emancipación, la tolerancia y la autodeterminación."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-2",
+          "prompt": "¿Pueden casarse dos mujeres en los Países Bajos?",
+          "options": [
+            "No, está prohibido.",
+            "Solo en Ámsterdam.",
+            "Sí, el matrimonio entre personas del mismo sexo está en la ley."
+          ],
+          "explanation": "El matrimonio entre personas del mismo sexo está recogido en la ley neerlandesa."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-3",
+          "prompt": "Una mujer tiene un embarazo no deseado y piensa en abortar. ¿Adónde puede ir?",
+          "options": [
+            "A ningún sitio, el aborto está prohibido.",
+            "Al médico de cabecera o a una clínica de aborto.",
+            "Solo a la policía."
+          ],
+          "explanation": "Quien piensa en abortar puede ir al médico de cabecera, a una clínica de aborto o a una organización de asesoramiento."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-4",
+          "prompt": "¿Quién puede pedir la eutanasia?",
+          "options": [
+            "El propio paciente.",
+            "La familia del paciente.",
+            "Los vecinos."
+          ],
+          "explanation": "La eutanasia solo es posible si la pide el paciente. La familia o los amigos no pueden pedirla."
+        },
+        {
+          "id": "geschiedenis-en-geografie-6-5",
+          "prompt": "¿Cuándo puede un médico practicar la eutanasia?",
+          "options": [
+            "Siempre, si el paciente es mayor.",
+            "Si la familia lo quiere.",
+            "Solo en casos especiales y si el médico cumple todas las normas."
+          ],
+          "explanation": "La eutanasia es un delito salvo que el médico cumpla todos los requisitos de la Ley de Eutanasia."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Provincias y ciudades",
+      "situation": "Joanna vive en Utrecht. Su hermana está de visita y quiere saber dónde está el parlamento y cuál es la capital.",
+      "body": [
+        "Ámsterdam es la capital de los Países Bajos. El gobierno y el parlamento están en La Haya (Den Haag). Otras ciudades grandes son Róterdam y Utrecht.",
+        "Los Países Bajos tienen doce provincias (provincies): Groninga, Frisia (Fryslân), Drente, Overijssel, Flevoland, Güeldres, Utrecht, Holanda Septentrional, Holanda Meridional, Zelanda, Brabante Septentrional y Limburgo. Groninga, Frisia y Drente están en el norte. Zelanda está en el suroeste, Limburgo y Brabante Septentrional en el sur.",
+        "Cada provincia tiene su propio gobierno. La provincia se ocupa, por ejemplo, de las carreteras provinciales, la naturaleza y el transporte regional.",
+        "Conoce las ciudades y zonas más importantes de tu propia región. Así sabes mejor dónde puedes vivir, trabajar o estudiar."
+      ],
+      "remember": "Ámsterdam es la capital; el gobierno está en La Haya. Los Países Bajos tienen doce provincias.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-7-1",
+          "prompt": "¿Cuál es la capital de los Países Bajos?",
+          "options": [
+            "La Haya.",
+            "Róterdam.",
+            "Ámsterdam."
+          ],
+          "explanation": "Ámsterdam es la capital de los Países Bajos."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-2",
+          "prompt": "¿En qué ciudad está el gobierno?",
+          "options": [
+            "En La Haya.",
+            "En Ámsterdam.",
+            "En Utrecht."
+          ],
+          "explanation": "La capital es Ámsterdam, pero el gobierno está en La Haya."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-3",
+          "prompt": "¿Cuántas provincias tienen los Países Bajos?",
+          "options": [
+            "Ocho.",
+            "Doce.",
+            "Veinte."
+          ],
+          "explanation": "Los Países Bajos tienen doce provincias, de Groninga en el norte a Limburgo en el sur."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-4",
+          "prompt": "¿Qué provincia está en el suroeste de los Países Bajos, junto al mar?",
+          "options": [
+            "Groninga.",
+            "Zelanda.",
+            "Drente."
+          ],
+          "explanation": "Zelanda está en el suroeste. Allí están las Obras del Delta."
+        },
+        {
+          "id": "geschiedenis-en-geografie-7-5",
+          "prompt": "¿Por qué es útil conocer las ciudades y zonas de tu propia región?",
+          "options": [
+            "Así sabes mejor dónde puedes vivir, trabajar o estudiar.",
+            "Es obligatorio para el carné de conducir.",
+            "Así no pagas impuestos."
+          ],
+          "explanation": "Si conoces tu región, ves mejor qué posibilidades hay de vivienda, trabajo y estudios."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Viajar en transporte público",
+      "situation": "Li tiene una entrevista de trabajo en otra ciudad. No tiene coche y quiere ir en tren y autobús.",
+      "body": [
+        "En los Países Bajos puedes viajar en tren, autobús, tranvía y metro. Puedes planificar tu viaje con antelación con un planificador de viajes, por ejemplo 9292 o la app de la empresa de transporte. Muestra cuándo sales, dónde haces transbordo y cuánto cuesta el viaje.",
+        "Hay distintos tipos de billetes. Puedes fichar la entrada y la salida (in- en uitchecken) con tu tarjeta bancaria, tu tarjeta de crédito, tu teléfono o una tarjeta de transporte público (OV-pas). También puedes comprar un billete sencillo o un billete electrónico. ¿Viajas a menudo? Entonces un abono puede salir más barato.",
+        "Ficha siempre la entrada cuando empiezas a viajar y la salida cuando termina tu viaje. Con una tarjeta bancaria el dinero del viaje se cobra de tu cuenta.",
+        "La provincia se ocupa del transporte regional (streekvervoer), como los autobuses de la región."
+      ],
+      "remember": "Planifica tu viaje con un planificador. Ficha la entrada al principio y la salida al final del viaje.",
+      "quiz": [
+        {
+          "id": "geschiedenis-en-geografie-8-1",
+          "prompt": "Li quiere saber cuándo sale su tren y dónde debe hacer transbordo. ¿Qué usa?",
+          "options": [
+            "Un planificador de viajes, como 9292.",
+            "La guía telefónica.",
+            "La web del municipio."
+          ],
+          "explanation": "Con un planificador como 9292 planificas tu viaje en transporte público y también puedes comprar un billete electrónico."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-2",
+          "prompt": "¿Con qué puedes fichar la entrada y la salida en el autobús y el tren?",
+          "options": [
+            "Solo con tu pasaporte.",
+            "Con tu tarjeta bancaria, tarjeta de crédito o una OV-pas.",
+            "Con tu tarjeta del seguro médico."
+          ],
+          "explanation": "Puedes fichar con tu tarjeta bancaria, tarjeta de crédito, teléfono o la OV-pas."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-3",
+          "prompt": "¿Qué haces cuando termina tu viaje en autobús?",
+          "options": [
+            "Fichas la salida.",
+            "Tiras tu tarjeta.",
+            "Nada."
+          ],
+          "explanation": "Fichas la entrada al principio y la salida al final de tu viaje."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-4",
+          "prompt": "Li ficha con su tarjeta bancaria. ¿Cómo paga el viaje?",
+          "options": [
+            "Después recibe una carta del municipio.",
+            "Paga al conductor en efectivo.",
+            "El dinero se cobra de su cuenta."
+          ],
+          "explanation": "Con una tarjeta bancaria el dinero del viaje se cobra directamente de tu cuenta."
+        },
+        {
+          "id": "geschiedenis-en-geografie-8-5",
+          "prompt": "¿Quién se ocupa del transporte regional, como los autobuses de la región?",
+          "options": [
+            "El rey.",
+            "La provincia.",
+            "La escuela."
+          ],
+          "explanation": "El transporte regional en la provincia es tarea de la provincia."
+        }
+      ]
+    }
+  ]
+}

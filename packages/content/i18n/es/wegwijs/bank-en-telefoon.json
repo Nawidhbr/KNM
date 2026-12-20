@@ -1,0 +1,289 @@
+{
+  "unit": "bank-en-telefoon",
+  "title": "Banco y teléfono",
+  "lead": "Abrir una cuenta bancaria, bloquear tu tarjeta, reconocer mensajes falsos y elegir una tarifa de teléfono.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Abrir una cuenta bancaria",
+      "goal": "Puedes abrir una cuenta bancaria y preguntar qué necesitas.",
+      "speakers": [
+        "Empleado del banco",
+        "Ahmad"
+      ],
+      "words": [
+        "el banco",
+        "la cuenta bancaria",
+        "la tarjeta bancaria",
+        "el PIN",
+        "el documento de identidad",
+        "el número de servicio al ciudadano (BSN)",
+        "secreto",
+        "al mes"
+      ],
+      "dialogue": [
+        "Buenas tardes. Quiero abrir una cuenta bancaria.",
+        "Buenas tardes. Claro. ¿Lleva un documento de identidad?",
+        "Sí, aquí está mi documento de residencia.",
+        "Gracias. ¿Cuál es su número de servicio al ciudadano?",
+        "Está en esta carta del municipio.",
+        "Perfecto. Recibirá la tarjeta en casa dentro de unos días. El PIN llega en una carta aparte.",
+        "¿Tengo que pagar algo?",
+        "Por la cuenta paga una pequeña cantidad al mes.",
+        "¿Y qué hago con el PIN?",
+        "Recuérdelo bien. Su PIN es secreto: no se lo diga a nadie."
+      ],
+      "phrases": [
+        "Quiero abrir una cuenta bancaria.",
+        "¿Qué tengo que traer?",
+        "¿Cuánto cuesta al mes?",
+        "¿Puede repetirlo despacio?"
+      ],
+      "tip": "Para el sueldo, las prestaciones o las ayudas necesitas una cuenta bancaria neerlandesa. Lleva un documento de identidad válido, como tu documento de residencia, y tu número de servicio al ciudadano (BSN). Todo el que vive legalmente en los Países Bajos tiene derecho a una cuenta de pago sencilla: la cuenta de pago básica (basisbetaalrekening). Tu PIN es secreto: no lo escribas en la tarjeta y no se lo des nunca a nadie.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-1-1",
+          "prompt": "¿Qué llevas cuando abres una cuenta bancaria?",
+          "options": [
+            "Un documento de identidad válido.",
+            "Tu diploma.",
+            "Una foto de tu casa."
+          ],
+          "explanation": "El banco quiere ver quién eres. Lleva también tu BSN."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-2",
+          "prompt": "El empleado pregunta: '¿Cuál es su número de servicio al ciudadano?' ¿Qué dices?",
+          "options": [
+            "Dat staat op deze brief. (Está en esta carta.)",
+            "Ik woon in Utrecht. (Vivo en Utrecht.)",
+            "Mijn pincode is 1234. (Mi PIN es 1234.)"
+          ],
+          "explanation": "Tu BSN está, por ejemplo, en tu documento de residencia o en una carta del municipio. Tu PIN no lo dices nunca."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-1-3",
+          "prompt": "¿Quién puede saber tu PIN?",
+          "options": [
+            "Solo tú.",
+            "El empleado del banco.",
+            "Tus vecinos."
+          ],
+          "explanation": "Tu PIN es secreto. El banco tampoco lo pide nunca."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Has perdido tu tarjeta bancaria",
+      "goal": "Puedes llamar a tu banco y decir que has perdido tu tarjeta.",
+      "speakers": [
+        "Empleado del banco",
+        "Samira"
+      ],
+      "words": [
+        "perdido (kwijt)",
+        "bloquear",
+        "robado",
+        "perdido (en algún sitio)",
+        "la fecha de nacimiento",
+        "la tarjeta nueva",
+        "enseguida",
+        "el pago"
+      ],
+      "dialogue": [
+        "Buenos días, habla con el banco. ¿En qué puedo ayudarle?",
+        "Buenos días. He perdido mi tarjeta bancaria.",
+        "Qué fastidio. Entonces bloqueamos su tarjeta enseguida. ¿Su nombre y fecha de nacimiento?",
+        "Samira Haddad. Nací el 10 de mayo de 1990.",
+        "Gracias. Su tarjeta ya está bloqueada. Nadie puede pagar con ella.",
+        "¿Recibiré una tarjeta nueva?",
+        "Sí, llegará por correo dentro de unos días. ¿Le han robado la tarjeta?",
+        "No, creo que la he perdido.",
+        "Mire de todos modos en la app si hay pagos que no reconoce.",
+        "Lo haré. Muchas gracias."
+      ],
+      "phrases": [
+        "He perdido mi tarjeta bancaria.",
+        "¿Puede bloquear mi tarjeta?",
+        "Me han robado la tarjeta.",
+        "¿Cuándo recibiré una tarjeta nueva?"
+      ],
+      "tip": "¿Has perdido tu tarjeta o te la han robado? Bloquéala enseguida: en la app de tu banco o llamando a tu banco. El número de teléfono está en la web de tu banco. Si te la han robado, denúncialo también en la policía. Después mira si hay pagos que no has hecho tú, y comunícalos a tu banco.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-2-1",
+          "prompt": "Has perdido tu tarjeta bancaria. ¿Qué haces primero?",
+          "options": [
+            "Bloqueo mi tarjeta enseguida.",
+            "Espero una semana.",
+            "Me compro una cartera nueva."
+          ],
+          "explanation": "Bloquea tu tarjeta enseguida. Así nadie más puede pagar con ella."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-2",
+          "prompt": "Llamas al banco. ¿Qué dices?",
+          "options": [
+            "Mijn bankpas is kwijt. (He perdido mi tarjeta bancaria.)",
+            "Mijn bankpas is mooi. (Mi tarjeta bancaria es bonita.)",
+            "Ik wil een pas kopen. (Quiero comprar una tarjeta.)"
+          ],
+          "explanation": "'Kwijt' significa que ya no tienes algo y no lo encuentras."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-2-3",
+          "prompt": "Te han robado la tarjeta. ¿Dónde lo denuncias también?",
+          "options": [
+            "En la policía.",
+            "En el médico de cabecera.",
+            "En el supermercado."
+          ],
+          "explanation": "Un robo lo denuncias en la policía. La tarjeta la bloquea el banco."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Un mensaje raro",
+      "goal": "Reconoces un mensaje falso del 'banco' o de 'tu hijo' y sabes qué hacer.",
+      "speakers": [
+        "Ellen, la vecina",
+        "Yonas"
+      ],
+      "words": [
+        "el mensaje",
+        "el SMS",
+        "el enlace",
+        "pulsar (klikken)",
+        "falso (nep)",
+        "el estafador",
+        "el código de acceso",
+        "borrar"
+      ],
+      "dialogue": [
+        "Ellen, ¿puedo preguntarte algo? He recibido un SMS de mi banco.",
+        "¿Qué pone?",
+        "Que mi tarjeta ha caducado. Tengo que pulsar un enlace y dar mi código de acceso.",
+        "¡No lo hagas! Seguramente es falso. Un banco nunca pide tus códigos.",
+        "Pero pone que tiene que ser hoy.",
+        "Los estafadores quieren que te des prisa. Llama tú a tu banco, al número de la web.",
+        "¿Y el enlace?",
+        "No lo pulses. Borra el mensaje.",
+        "Ayer también recibí un mensaje: 'Hola papá, este es mi número nuevo. ¿Me puedes enviar dinero?'",
+        "Ten cuidado también con eso. Llama a tu hijo a su número antiguo y pregúntale si es verdad.",
+        "Menos mal que te lo he preguntado. ¡Muchas gracias!"
+      ],
+      "phrases": [
+        "¿Este mensaje es de verdad?",
+        "No pulso el enlace.",
+        "Llamo yo a mi banco.",
+        "No doy mis códigos a nadie."
+      ],
+      "tip": "Los estafadores envían mensajes que parecen de tu banco, de la administración o de un familiar. Un banco nunca pide tu PIN ni tus códigos de acceso y nunca pide que transfieras dinero a una 'cuenta segura'. No pulses enlaces de esos mensajes. ¿Tienes dudas? Llama tú a tu banco, al número de la web o de tu tarjeta. ¿Te han estafado? Llama enseguida a tu banco y denúncialo en la policía.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-3-1",
+          "prompt": "Recibes un SMS del 'banco': pulsa el enlace y da tu código de acceso. ¿Qué haces?",
+          "options": [
+            "No lo pulso, y llamo yo al banco.",
+            "Lo pulso rápido, porque tiene que ser hoy.",
+            "Envío el código."
+          ],
+          "explanation": "Un banco nunca pide tus códigos por SMS, correo o app. Si dudas, llama tú a tu banco."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-2",
+          "prompt": "¿Cuándo pide un banco tu PIN?",
+          "options": [
+            "Nunca.",
+            "Siempre por SMS.",
+            "Cuando hay prisa."
+          ],
+          "explanation": "Tu PIN es solo para ti. Quien lo pide es un estafador."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-3-3",
+          "prompt": "Recibes un WhatsApp: 'Hola mamá, este es mi número nuevo. ¿Me puedes enviar dinero?' ¿Qué haces?",
+          "options": [
+            "Llamo a mi hijo a su número antiguo.",
+            "Envío dinero enseguida.",
+            "Envío mi PIN."
+          ],
+          "explanation": "Los estafadores se hacen pasar por familiares. Llama a tu hijo al número que conoces y pregunta si es verdad."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Una tarifa de teléfono",
+      "goal": "Puedes preguntar en una tienda por una tarjeta SIM o una tarifa y entender lo que pagas.",
+      "speakers": [
+        "Dependiente",
+        "Farida"
+      ],
+      "words": [
+        "la tarjeta SIM",
+        "el contrato, la tarifa",
+        "prepago",
+        "el saldo",
+        "el contrato",
+        "dar de baja",
+        "pensarlo",
+        "firmar"
+      ],
+      "dialogue": [
+        "Hola, ¿le puedo ayudar?",
+        "Sí, busco una tarjeta SIM para mi teléfono.",
+        "¿Quiere prepago o contrato?",
+        "¿Cuál es la diferencia?",
+        "Con prepago paga el saldo por adelantado. Con contrato paga cada mes.",
+        "¿Cuánto cuesta un contrato?",
+        "Este contrato cuesta doce euros al mes. Dura un año.",
+        "¿Qué necesita de mí?",
+        "Su documento de identidad y su cuenta bancaria. El dinero se cobra automáticamente cada mes de su cuenta.",
+        "¿Puedo pensármelo primero?",
+        "Claro. Llévese este folleto."
+      ],
+      "phrases": [
+        "Busco una tarjeta SIM.",
+        "¿Cuánto cuesta al mes?",
+        "¿Cuánto dura el contrato?",
+        "Primero quiero pensarlo."
+      ],
+      "tip": "Con prepago pagas por adelantado y no te comprometes a nada. Para un contrato normalmente necesitas un documento de identidad y una cuenta bancaria neerlandesa. Mira cuánto pagas al mes y cuánto dura el contrato. Después del primer periodo puedes dar de baja un contrato con un mes de preaviso. No firmes nada que no entiendas: siempre puedes pensarlo primero.",
+      "quiz": [
+        {
+          "id": "wegwijs-bank-en-telefoon-4-1",
+          "prompt": "¿Qué es el prepago?",
+          "options": [
+            "Pagas el saldo por adelantado.",
+            "Pagas cada mes, durante un año.",
+            "Llamar es gratis."
+          ],
+          "explanation": "Con prepago primero compras saldo. Cuando se acaba, compras más."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-2",
+          "prompt": "¿Qué preguntas en la tienda sobre el contrato?",
+          "options": [
+            "Hoe lang duurt het contract? (¿Cuánto dura el contrato?)",
+            "Hoe lang duurt de film? (¿Cuánto dura la película?)",
+            "Hoe laat is het? (¿Qué hora es?)"
+          ],
+          "explanation": "Pregunta siempre cuánto pagas al mes y cuánto dura el contrato."
+        },
+        {
+          "id": "wegwijs-bank-en-telefoon-4-3",
+          "prompt": "El dependiente quiere que firmes enseguida, pero no entiendes el contrato. ¿Qué haces?",
+          "options": [
+            "Digo que primero quiero pensarlo.",
+            "Firmo igualmente.",
+            "Doy mi PIN."
+          ],
+          "explanation": "No firmes nada que no entiendas. Llévate el contrato y pide ayuda a alguien."
+        }
+      ]
+    }
+  ]
+}

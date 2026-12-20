@@ -1,0 +1,21 @@
+{
+  "slug": "zorgverzekering-eigen-risico",
+  "title": "El seguro médico y la franquicia",
+  "summary": "El seguro médico es obligatorio. ¿Qué incluye el paquete básico, qué es la franquicia y cuándo puedes cambiar?",
+  "sections": [
+    {
+      "heading": "Obligatorio",
+      "paragraphs": [
+        "Todo el que vive o trabaja en los Países Bajos debe tener un seguro médico. Eliges tú mismo una aseguradora y puedes cambiar cada año.",
+        "El paquete básico es igual para todos. Incluye la atención del médico de cabecera, la enfermería a domicilio, el embarazo y la atención posparto y la salud mental. También puedes contratar voluntariamente un seguro complementario."
+      ]
+    },
+    {
+      "heading": "Franquicia y contribución propia",
+      "paragraphs": [
+        "La franquicia (eigen risico) es una cantidad al año que primero pagas tú por cierta atención del paquete básico. Una visita al médico de cabecera no cuenta para la franquicia. Puedes pagar la franquicia a plazos.",
+        "Para los menores de 18, el dentista y la fisioterapia están en el paquete básico. Los adultos pueden contratar un seguro complementario para eso."
+      ]
+    }
+  ]
+}

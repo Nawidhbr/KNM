@@ -1,0 +1,391 @@
+{
+  "theme": "wonen",
+  "title": "Vivienda",
+  "lead": "Buscar vivienda, tus derechos como inquilino, la energía y el agua, y separar la basura.",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "Tu primera vivienda y tu contrato de alquiler",
+      "situation": "Hamid tiene un permiso de residencia. Todavía vive en un centro de solicitantes de asilo (azc) y espera una vivienda.",
+      "body": [
+        "Las personas con permiso de residencia (statushouders) normalmente reciben su primera vivienda a través del municipio. Los municipios deben dar vivienda a las personas con permiso. También puedes buscar vivienda tú mismo, por ejemplo a través de familia o amigos. Si vienes a vivir con tu pareja como migrante familiar, a menudo vives en su casa.",
+        "¿Alquilas una vivienda? Entonces recibes un contrato de alquiler (huurcontract). Contiene los acuerdos entre tú y el arrendador. Por ejemplo cuánto es el alquiler, cuándo pagas, cuánto es la fianza (borg) y qué normas valen para los inquilinos. El arrendador debe poner el contrato por escrito.",
+        "Lee bien el contrato de alquiler antes de firmar. ¿Hay algo que no está claro? Pide ayuda, por ejemplo en tu municipio o en el Juridisch Loket (asesoría jurídica gratuita).",
+        "El mercado de la vivienda no es igual en todas partes. El tiempo de espera para una vivienda de alquiler es distinto en cada municipio."
+      ],
+      "remember": "Lee bien tu contrato de alquiler antes de firmar: contiene el alquiler, la fianza y los acuerdos con tu arrendador.",
+      "quiz": [
+        {
+          "id": "wonen-1-1",
+          "prompt": "Hamid tiene permiso de residencia y todavía vive en un azc. ¿Quién suele darle su primera vivienda?",
+          "options": [
+            "La policía.",
+            "El municipio.",
+            "Su empleador."
+          ],
+          "explanation": "Los municipios deben dar una vivienda adecuada a las personas con permiso de residencia."
+        },
+        {
+          "id": "wonen-1-2",
+          "prompt": "¿Qué contiene un contrato de alquiler?",
+          "options": [
+            "Los acuerdos entre tú y el arrendador, como el alquiler.",
+            "Tu sueldo y tu horario.",
+            "Tu seguro médico."
+          ],
+          "explanation": "Un contrato de alquiler contiene los acuerdos entre inquilino y arrendador, por ejemplo el alquiler, la fianza y la fecha de inicio."
+        },
+        {
+          "id": "wonen-1-3",
+          "prompt": "¿Debe un arrendador poner el contrato de alquiler por escrito?",
+          "options": [
+            "No, un acuerdo de palabra basta.",
+            "Solo si el inquilino lo pide.",
+            "Sí, el contrato de alquiler debe estar por escrito."
+          ],
+          "explanation": "Un arrendador debe hacer un contrato de alquiler por escrito."
+        },
+        {
+          "id": "wonen-1-4",
+          "prompt": "¿Es igual en todo los Países Bajos el tiempo de espera para una vivienda de alquiler?",
+          "options": [
+            "No, varía en cada municipio.",
+            "Sí, exactamente un año en todas partes.",
+            "Sí, el gobierno lo fija para todo el país."
+          ],
+          "explanation": "El mercado de la vivienda varía según el municipio. Por eso el tiempo de espera es distinto en cada lugar."
+        },
+        {
+          "id": "wonen-1-5",
+          "prompt": "Recibes un contrato de alquiler, pero no entiendes una parte. ¿Qué haces?",
+          "options": [
+            "Firmas enseguida; seguramente está bien.",
+            "Pides ayuda antes de firmar, por ejemplo en el municipio o el Juridisch Loket.",
+            "No firmas y no dices nada al arrendador."
+          ],
+          "explanation": "¿Preguntas sobre tu contrato de alquiler? Puedes ir a tu municipio, al Juridisch Loket o a la Comisión de Alquileres (Huurcommissie)."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tus derechos como inquilino",
+      "situation": "La calefacción de la vivienda que alquila Olga lleva semanas rota. El arrendador no hace nada.",
+      "body": [
+        "Como inquilino tienes deberes. Pagas el alquiler a tiempo y cuidas bien la vivienda. Las reparaciones pequeñas las haces tú, como una tapa nueva para el váter o una arandela en el grifo.",
+        "También tienes derechos. El arrendador debe mantener la vivienda. El mantenimiento grande es cosa del arrendador, como una caldera nueva (cv-ketel) o pintar el exterior. El arrendador tampoco puede entrar sin más en tu casa.",
+        "Tienes protección del alquiler (huurbescherming): el arrendador no puede terminar el alquiler sin más. También estás protegido contra la discriminación y la intimidación por parte del arrendador.",
+        "¿Una subida del alquiler no es correcta? Entonces puedes presentar una objeción a tu arrendador. ¿No os ponéis de acuerdo, por ejemplo sobre el alquiler o el mantenimiento? Entonces en la mayoría de los casos puedes ir a la Comisión de Alquileres (Huurcommissie). Para consejo también puedes ir a tu municipio o al Juridisch Loket."
+      ],
+      "remember": "El mantenimiento grande es cosa del arrendador. ¿No os ponéis de acuerdo? Pide ayuda a la Huurcommissie, al municipio o al Juridisch Loket.",
+      "quiz": [
+        {
+          "id": "wonen-2-1",
+          "prompt": "La caldera de tu vivienda de alquiler está completamente rota. ¿Quién paga una nueva?",
+          "options": [
+            "Tú como inquilino.",
+            "El municipio.",
+            "El arrendador."
+          ],
+          "explanation": "El mantenimiento grande, como una caldera nueva, lo paga el arrendador."
+        },
+        {
+          "id": "wonen-2-2",
+          "prompt": "Tu grifo necesita una arandela nueva. ¿Quién se encarga?",
+          "options": [
+            "Tú como inquilino.",
+            "El arrendador.",
+            "La compañía de agua."
+          ],
+          "explanation": "El mantenimiento diario, como una arandela del grifo, lo hace el inquilino."
+        },
+        {
+          "id": "wonen-2-3",
+          "prompt": "Recibes una subida del alquiler que crees que no es correcta. ¿Qué puedes hacer?",
+          "options": [
+            "Dejar de pagar el alquiler.",
+            "Presentar una objeción a tu arrendador.",
+            "Llamar a la policía."
+          ],
+          "explanation": "Puedes presentar una objeción a una subida del alquiler ante tu arrendador. No dejes de pagar: pagar el alquiler a tiempo es tu deber."
+        },
+        {
+          "id": "wonen-2-4",
+          "prompt": "Tú y tu arrendador no os ponéis de acuerdo sobre el mantenimiento. ¿Adónde puedes ir normalmente?",
+          "options": [
+            "A la Agencia Tributaria.",
+            "Al UWV.",
+            "A la Comisión de Alquileres (Huurcommissie)."
+          ],
+          "explanation": "En un conflicto sobre el alquiler, una subida o el mantenimiento, en la mayoría de los casos puedes ir primero a la Huurcommissie."
+        },
+        {
+          "id": "wonen-2-5",
+          "prompt": "¿Puede tu arrendador entrar sin más en tu casa?",
+          "options": [
+            "Sí, es su casa.",
+            "No, tienes derecho a vivir sin molestias.",
+            "Sí, si tiene llave."
+          ],
+          "explanation": "Como inquilino tienes derecho a vivir sin molestias. El arrendador no puede entrar sin más."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Buscar otra vivienda",
+      "situation": "Nadia y su marido alquilan un piso pequeño. Van a tener un segundo hijo y quieren una casa más grande.",
+      "body": [
+        "Hay tres tipos de vivienda: viviendas de alquiler social (sociale huur), viviendas de alquiler en el sector libre (vrije sector) y viviendas en propiedad (koopwoningen).",
+        "Las viviendas de alquiler social son para personas con ingresos más bajos y tienen un alquiler máximo. Las alquilas a una asociación de viviendas (woningcorporatie). Para ello primero debes inscribirte como demandante de vivienda. Hazlo lo antes posible: a menudo hay que esperar mucho.",
+        "Las asociaciones de viviendas ponen requisitos, por ejemplo sobre tus ingresos y el tamaño de tu familia. Una vivienda de alquiler del sector libre la encuentras, por ejemplo, a través de un agente inmobiliario (makelaar) o en anuncios. Comprar una casa suele hacerse a través de un agente inmobiliario.",
+        "Busca una vivienda que encaje con tu situación y tus ingresos. Tu municipio da información sobre los arrendadores de tu zona."
+      ],
+      "remember": "Inscríbete lo antes posible como demandante de vivienda: el tiempo de espera para una vivienda social suele ser largo.",
+      "quiz": [
+        {
+          "id": "wonen-3-1",
+          "prompt": "¿Qué tres tipos de vivienda hay en los Países Bajos?",
+          "options": [
+            "Casas de ciudad, casas de pueblo y granjas.",
+            "Solo viviendas de alquiler del municipio.",
+            "Alquiler social, sector libre y viviendas en propiedad."
+          ],
+          "explanation": "Puedes conseguir una vivienda a través del alquiler social, del sector libre de alquiler o comprando una casa."
+        },
+        {
+          "id": "wonen-3-2",
+          "prompt": "¿Qué haces primero si quieres una vivienda de alquiler social?",
+          "options": [
+            "Te inscribes en una asociación de viviendas.",
+            "Pagas a un agente inmobiliario.",
+            "Envías una carta al rey."
+          ],
+          "explanation": "Para una vivienda de alquiler social debes inscribirte en una asociación de viviendas u otra organización que ofrezca esas viviendas."
+        },
+        {
+          "id": "wonen-3-3",
+          "prompt": "¿Por qué te inscribes lo antes posible como demandante de vivienda?",
+          "options": [
+            "Porque después ya no puedes inscribirte.",
+            "Porque a menudo hay que esperar mucho una vivienda.",
+            "Porque así no pagas alquiler."
+          ],
+          "explanation": "El tiempo de espera para una vivienda de alquiler social suele ser largo. Cuanto antes te inscribas, mejor."
+        },
+        {
+          "id": "wonen-3-4",
+          "prompt": "¿Quién puede poner requisitos sobre tus ingresos para una vivienda social?",
+          "options": [
+            "El supermercado.",
+            "La escuela de tus hijos.",
+            "La asociación de viviendas."
+          ],
+          "explanation": "Las asociaciones de viviendas pueden poner requisitos sobre tus ingresos y el tamaño de tu familia."
+        },
+        {
+          "id": "wonen-3-5",
+          "prompt": "¿Dónde encuentras información sobre los arrendadores de tu zona?",
+          "options": [
+            "En el municipio.",
+            "En el médico de cabecera.",
+            "En el sindicato."
+          ],
+          "explanation": "El municipio da información sobre las viviendas de alquiler y los arrendadores de tu zona."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Contratar energía, agua e internet",
+      "situation": "Tesfay recibe la llave de su nueva vivienda. Todavía no hay internet y no sabe quién le suministra la electricidad.",
+      "body": [
+        "Cuando recibes una vivienda, contratas tú mismo la conexión de energía, agua e internet. Eliges tú mismo un proveedor de energía y un proveedor de internet. Compara varios proveedores antes de firmar un contrato.",
+        "Cuando empieza tu contrato, a menudo comunicas al proveedor la lectura de los contadores (meterstanden). La lees en los contadores de electricidad, gas y agua.",
+        "¿Hay un corte de luz o de gas, o hueles a gas? Entonces llama al número gratuito de averías 0800 - 9009. ¿No funciona tu internet? Entonces llama a tu proveedor de internet.",
+        "¿Se rompe algo en casa? Organiza la reparación a tiempo. En una vivienda de alquiler comunicas el mantenimiento grande al arrendador; las reparaciones pequeñas las haces tú."
+      ],
+      "remember": "Contratas tú mismo la energía, el agua y el internet. En un corte de luz o gas, o si hueles a gas, llama gratis al 0800 - 9009.",
+      "quiz": [
+        {
+          "id": "wonen-4-1",
+          "prompt": "Recibes una vivienda nueva. ¿Quién contrata la conexión de energía e internet?",
+          "options": [
+            "El municipio siempre lo hace.",
+            "Lo contratas tú mismo.",
+            "Lo contratan tus vecinos."
+          ],
+          "explanation": "Tú eres responsable de conectar la energía, el agua y el internet."
+        },
+        {
+          "id": "wonen-4-2",
+          "prompt": "Hay un corte de luz en tu calle. ¿Qué número llamas?",
+          "options": [
+            "112.",
+            "El número del municipio.",
+            "El número de averías 0800 - 9009."
+          ],
+          "explanation": "En un corte de luz o gas llamas al número nacional gratuito de averías 0800 - 9009."
+        },
+        {
+          "id": "wonen-4-3",
+          "prompt": "Empieza tu nuevo contrato de energía. ¿Qué comunicas a menudo al proveedor?",
+          "options": [
+            "La lectura de los contadores.",
+            "Tu nómina.",
+            "Tu diploma."
+          ],
+          "explanation": "Lees los contadores y comunicas las lecturas al proveedor."
+        },
+        {
+          "id": "wonen-4-4",
+          "prompt": "¿Cómo eliges un proveedor de energía?",
+          "options": [
+            "El municipio lo elige por ti.",
+            "Siempre eliges al vendedor que llama a la puerta.",
+            "Primero comparas distintos proveedores y contratos."
+          ],
+          "explanation": "Conviene comparar proveedores de energía y contratos antes de firmar un contrato."
+        },
+        {
+          "id": "wonen-4-5",
+          "prompt": "Hueles a gas en tu casa. ¿Qué haces?",
+          "options": [
+            "Llamas al número de averías 0800 - 9009.",
+            "Te vas a dormir y lo miras mañana.",
+            "Esperas a que pase el arrendador."
+          ],
+          "explanation": "¿Hueles a gas? Llama enseguida al número gratuito de averías 0800 - 9009."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Tu factura de energía y ahorrar energía",
+      "situation": "A final de año Ana recibe la factura de su proveedor de energía. Tiene que pagar mucho más.",
+      "body": [
+        "La energía y el agua cuestan dinero, y los precios pueden cambiar, a veces mucho. Tu factura de energía muestra cuánto has consumido y lo que cuesta: costes fijos, costes de tu consumo e impuestos.",
+        "Cada mes pagas una cantidad fija: la cuota mensual (termijnbedrag). ¿Consumes más de lo previsto, o sube el precio? Entonces sube tu cuota a tiempo. Así no tendrás que pagar de repente mucho más a final de año.",
+        "Hay contratos con una tarifa fija y con una tarifa variable. Con una tarifa fija el precio se mantiene mientras dure el contrato. Con una tarifa variable el proveedor puede subir o bajar el precio. Los contratos también duran periodos distintos. ¿Terminas antes un contrato fijo? Entonces a menudo pagas una penalización (opzegboete).",
+        "Ahorrar energía es bueno para el medio ambiente y para tu bolsillo. Por ejemplo, pon la calefacción a 19 grados de día y a 15 grados de noche. No te duches más de 5 minutos y lava la ropa a menos temperatura."
+      ],
+      "remember": "Ajusta tu cuota a tiempo y ahorra energía: así evitas una factura alta.",
+      "quiz": [
+        {
+          "id": "wonen-5-1",
+          "prompt": "Ana tiene que pagar mucho más a final de año. ¿Cómo podría haberlo evitado?",
+          "options": [
+            "No comunicando la lectura de sus contadores.",
+            "Subiendo a tiempo su cuota mensual.",
+            "No abriendo la factura."
+          ],
+          "explanation": "Si consumes más o sube el precio, sube tu cuota a tiempo. Así no tendrás que pagar de repente mucho más después."
+        },
+        {
+          "id": "wonen-5-2",
+          "prompt": "¿Cuál es la diferencia entre una tarifa fija y una variable?",
+          "options": [
+            "Con una tarifa fija el precio se mantiene; con una variable puede cambiar.",
+            "Una tarifa fija siempre es gratis.",
+            "No hay diferencia."
+          ],
+          "explanation": "Con una tarifa fija el precio no cambia mientras dure el contrato. Con una tarifa variable el proveedor puede cambiar el precio."
+        },
+        {
+          "id": "wonen-5-3",
+          "prompt": "¿Qué consejo ayuda a ahorrar energía?",
+          "options": [
+            "Dejar las ventanas abiertas todo el día en invierno.",
+            "Ducharse más tiempo.",
+            "Bajar la calefacción por la noche."
+          ],
+          "explanation": "Baja la calefacción por la noche, por ejemplo a 15 grados. Así ahorras energía y dinero."
+        },
+        {
+          "id": "wonen-5-4",
+          "prompt": "¿Por qué es bueno ahorrar energía y agua?",
+          "options": [
+            "Porque el arrendador lo exige.",
+            "Porque así la energía es gratis.",
+            "Es mejor para el medio ambiente y tu factura baja."
+          ],
+          "explanation": "Usar la energía y el agua con moderación es mejor para el medio ambiente y mantiene tu factura lo más baja posible."
+        },
+        {
+          "id": "wonen-5-5",
+          "prompt": "¿Qué ves en tu factura de energía?",
+          "options": [
+            "Tu consumo y lo que cuesta.",
+            "Tu alquiler.",
+            "Tu seguro médico."
+          ],
+          "explanation": "La factura de energía muestra tu consumo y los costes: costes fijos, costes de consumo e impuestos."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Separar la basura",
+      "situation": "Yusuf tiene un tarro de mermelada vacío, periódicos viejos y peladuras de verdura. No sabe en qué contenedor va cada cosa.",
+      "body": [
+        "En los Países Bajos separamos la basura. El papel, el vidrio, el plástico y las pilas se pueden reutilizar en gran parte. Eso ahorra materias primas, energía y dinero. Es mejor para el medio ambiente.",
+        "Hay contenedores o bolsas separados: para los restos de verdura, fruta y jardín (gft), como peladuras y posos de café; para papel y cartón; para vidrio; y en muchos municipios para envases de plástico y metal y briks (pmd). Lo que queda es el resto (restafval).",
+        "Las normas varían según el municipio. Tu municipio te dice qué contenedor es para qué y cuándo se recoge la basura. A veces la llevas tú mismo a un contenedor cercano.",
+        "No tires aparatos rotos con el resto. Los aparatos pequeños los puedes entregar en un contenedor de recogida en tiendas o tiendas de bricolaje. La ropa que ya no usas va a un contenedor de ropa o a una tienda de segunda mano."
+      ],
+      "remember": "Separa tu basura según las normas de tu propio municipio: así se puede reutilizar mucho.",
+      "quiz": [
+        {
+          "id": "wonen-6-1",
+          "prompt": "¿Por qué separamos la basura?",
+          "options": [
+            "Para que los materiales se puedan reutilizar.",
+            "Para pagar menos alquiler.",
+            "Porque así la basura huele menos."
+          ],
+          "explanation": "La basura separada se puede reutilizar en gran parte. Eso ahorra materias primas, energía y dinero."
+        },
+        {
+          "id": "wonen-6-2",
+          "prompt": "¿Dónde tiras la piel de una manzana y los posos de café?",
+          "options": [
+            "Con el vidrio.",
+            "Con el gft (restos orgánicos).",
+            "Con el papel."
+          ],
+          "explanation": "Las peladuras, los posos de café y otros restos de verdura, fruta y jardín van con el gft."
+        },
+        {
+          "id": "wonen-6-3",
+          "prompt": "¿Quién fija las normas de la basura en tu localidad?",
+          "options": [
+            "El supermercado.",
+            "Tu empleador.",
+            "El municipio."
+          ],
+          "explanation": "Las normas de recogida y separación de basura son locales: las fija tu municipio."
+        },
+        {
+          "id": "wonen-6-4",
+          "prompt": "Tu tostadora vieja está rota. ¿Qué haces con ella?",
+          "options": [
+            "La tiras al contenedor del gft.",
+            "La entregas, por ejemplo en un contenedor de recogida de una tienda.",
+            "La dejas al lado del contenedor de la calle."
+          ],
+          "explanation": "Los aparatos rotos no van con la basura normal. Los aparatos pequeños los entregas, por ejemplo en contenedores de tiendas."
+        },
+        {
+          "id": "wonen-6-5",
+          "prompt": "¿Qué es el pmd?",
+          "options": [
+            "Envases de plástico y metal y briks.",
+            "Papel, leche y cajas.",
+            "Restos de jardín."
+          ],
+          "explanation": "Pmd significa envases de plástico y metal y briks. En muchos municipios los entregas juntos."
+        }
+      ]
+    }
+  ]
+}

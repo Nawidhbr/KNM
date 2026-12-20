@@ -1,0 +1,311 @@
+{
+  "unit": "onderweg",
+  "title": "De camino",
+  "lead": "En tren, autobús y bici: comprar un billete, fichar, entender un retraso e ir en bici con seguridad.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "En la estación",
+      "goal": "Puedes preguntar cómo viajar, comprar un billete y sabes que tienes que fichar.",
+      "speakers": [
+        "Empleado del tren",
+        "Samira"
+      ],
+      "words": [
+        "la estación",
+        "el tren",
+        "el billete",
+        "solo ida",
+        "ida y vuelta",
+        "el andén",
+        "fichar la entrada",
+        "fichar la salida",
+        "hacer transbordo"
+      ],
+      "dialogue": [
+        "Buenos días. Quiero ir a Utrecht. ¿Cómo lo hago?",
+        "Puede comprar un billete aquí en la máquina. ¿Solo ida o ida y vuelta?",
+        "Ida y vuelta, por favor. Vuelvo esta noche.",
+        "También puede fichar con su tarjeta bancaria. Acérquela al poste, aquí en los tornos.",
+        "¿Y cuando llegue?",
+        "Entonces ficha la salida con la misma tarjeta. Si no, paga de más.",
+        "¿De qué andén sale el tren?",
+        "De la vía 5. No tiene que hacer transbordo.",
+        "¡Muchas gracias!"
+      ],
+      "phrases": [
+        "Quiero ir a …",
+        "Un billete de ida y vuelta a …, por favor.",
+        "¿De qué andén sale el tren?",
+        "¿Tengo que hacer transbordo?"
+      ],
+      "tip": "Viajar sin billete válido o sin fichar no está permitido: te ponen una multa. Ficha siempre la entrada y la salida, aunque el torno esté abierto. ¿Viajas a menudo? Pregunta en atención al cliente por un abono con descuento. La app de NS muestra cuándo sale el tren y de qué vía.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-1-1",
+          "prompt": "Vas a Utrecht y vuelves el mismo día. ¿Qué billete compras?",
+          "options": [
+            "Een retour. (Ida y vuelta.)",
+            "Een enkele reis. (Solo ida.)",
+            "Een abonnement voor een jaar. (Un abono de un año.)"
+          ],
+          "explanation": "Retour es ida y vuelta. Enkele reis es solo un trayecto."
+        },
+        {
+          "id": "wegwijs-onderweg-1-2",
+          "prompt": "Viajas con tu tarjeta bancaria. ¿Qué debes hacer al llegar?",
+          "options": [
+            "Fichar la salida con la misma tarjeta.",
+            "Nada.",
+            "Comprar un billete nuevo."
+          ],
+          "explanation": "Ficha siempre la salida con la misma tarjeta. Si no, pagas de más."
+        },
+        {
+          "id": "wegwijs-onderweg-1-3",
+          "prompt": "'U moet in Amersfoort overstappen.' ¿Qué significa?",
+          "options": [
+            "En Amersfoort coges otro tren.",
+            "En Amersfoort te bajas y te vas a casa.",
+            "En Amersfoort compras un billete."
+          ],
+          "explanation": "Overstappen: bajarte de un tren y seguir el viaje en otro."
+        },
+        {
+          "id": "wegwijs-onderweg-1-4",
+          "prompt": "¿Qué pasa si viajas sin billete o sin fichar?",
+          "options": [
+            "Te pueden multar.",
+            "Nada, está permitido.",
+            "Te hacen descuento."
+          ],
+          "explanation": "Viajar sin billete válido no está permitido. El revisor te puede multar."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "El tren lleva retraso",
+      "goal": "Entiendes un aviso sobre un retraso y puedes preguntar qué hacer ahora.",
+      "speakers": [
+        "Aviso",
+        "Yusuf",
+        "Viajera"
+      ],
+      "words": [
+        "el retraso",
+        "cancelarse (no circular)",
+        "la vía",
+        "la avería",
+        "el autobús en lugar del tren",
+        "salir",
+        "el minuto, los minutos",
+        "el próximo tren"
+      ],
+      "dialogue": [
+        "El tren a Róterdam de las 10.15 lleva unos 20 minutos de retraso.",
+        "Perdone, ¿qué han dicho? No lo he entendido.",
+        "El tren a Róterdam llega veinte minutos tarde.",
+        "Atención: el tren no sale de la vía 3, sino de la vía 7.",
+        "¿Vía 7? ¿Entonces tengo que ir a otro andén?",
+        "Sí, suba la escalera y luego a la izquierda. Yo también voy hacia allí.",
+        "Estupendo, gracias. ¿Llegaré tarde a mi cita?",
+        "Puede ser. Llámales para decir que llegas más tarde."
+      ],
+      "phrases": [
+        "¿Qué han dicho? No lo he entendido.",
+        "¿De qué vía sale ahora el tren?",
+        "¿Hay otro tren?",
+        "Llego más tarde, el tren lleva retraso."
+      ],
+      "tip": "Los retrasos son frecuentes. Mira las pantallas de la estación o la app de NS; también indican la vía. ¿Llegas tarde a una cita? Llama o envía un mensaje. Con un retraso largo a veces te devuelven dinero: mira la web de la empresa de transporte.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-2-1",
+          "prompt": "'De trein heeft 20 minuten vertraging.' ¿Qué significa?",
+          "options": [
+            "El tren llega 20 minutos tarde.",
+            "El tren llega 20 minutos antes.",
+            "El tren no circula."
+          ],
+          "explanation": "Vertraging significa que el tren llega más tarde de lo previsto."
+        },
+        {
+          "id": "wegwijs-onderweg-2-2",
+          "prompt": "'El tren no sale de la vía 3, sino de la vía 7.' ¿Qué haces?",
+          "options": [
+            "Vas a la vía 7.",
+            "Te quedas en la vía 3.",
+            "Te vas a casa."
+          ],
+          "explanation": "La vía ha cambiado. Vas a la vía nueva: la vía 7."
+        },
+        {
+          "id": "wegwijs-onderweg-2-3",
+          "prompt": "'De trein vervalt.' ¿Qué significa?",
+          "options": [
+            "El tren no circula.",
+            "El tren está lleno.",
+            "El tren es gratis."
+          ],
+          "explanation": "Vervallen significa que el tren no circula. Coge el siguiente tren o mira la app."
+        },
+        {
+          "id": "wegwijs-onderweg-2-4",
+          "prompt": "Por el retraso llegarás tarde al médico de cabecera. ¿Qué haces?",
+          "options": [
+            "Llamas al médico para decir que llegarás tarde.",
+            "No dices nada.",
+            "Vas otro día sin llamar."
+          ],
+          "explanation": "En los Países Bajos avisas cuando llegas tarde a una cita."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "En autobús",
+      "goal": "Puedes preguntar al conductor si el autobús va a tu destino y dónde bajarte.",
+      "speakers": [
+        "Conductor",
+        "Mariam"
+      ],
+      "words": [
+        "el autobús",
+        "la parada de autobús",
+        "el conductor",
+        "bajarse",
+        "subirse",
+        "la parada",
+        "pulsar el botón",
+        "el hospital"
+      ],
+      "dialogue": [
+        "Buenas tardes. ¿Este autobús va al hospital?",
+        "Sí. Fiche en la maquinita.",
+        "¿Dónde tengo que bajarme?",
+        "En la parada Ziekenhuis. Es dentro de seis paradas.",
+        "¿Me puede avisar cuando lleguemos?",
+        "Verá el nombre de la parada en la pantalla. Entonces pulse el botón rojo.",
+        "¿Y entonces para el autobús?",
+        "Sí. ¡No olvide fichar la salida!"
+      ],
+      "phrases": [
+        "¿Este autobús va a …?",
+        "¿Dónde tengo que bajarme?",
+        "¿Cuántas paradas son?",
+        "¿Me puede avisar cuando lleguemos?"
+      ],
+      "tip": "En el autobús normalmente subes por delante y fichas enseguida. ¿Quieres bajarte? Pulsa el botón a tiempo, o el autobús sigue. En la parada pone cuándo viene el autobús. Ofrece tu asiento a alguien que anda con dificultad, está embarazada o lleva un niño: se valora.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-3-1",
+          "prompt": "Quieres saber si el autobús va a la estación. ¿Qué preguntas?",
+          "options": [
+            "Gaat deze bus naar het station? (¿Este autobús va a la estación?)",
+            "Waar is deze bus? (¿Dónde está este autobús?)",
+            "Hoe oud is deze bus? (¿Cuántos años tiene este autobús?)"
+          ],
+          "explanation": "Con 'Gaat deze bus naar …?' preguntas si el autobús va adonde quieres."
+        },
+        {
+          "id": "wegwijs-onderweg-3-2",
+          "prompt": "Se acerca tu parada. ¿Qué haces?",
+          "options": [
+            "Pulsar el botón a tiempo.",
+            "Esperar a que el autobús pare solo.",
+            "Gritar al conductor."
+          ],
+          "explanation": "Pulsa el botón a tiempo. Si no, el autobús sigue si nadie espera en la parada."
+        },
+        {
+          "id": "wegwijs-onderweg-3-3",
+          "prompt": "'Dat is over zes haltes.' ¿Qué significa?",
+          "options": [
+            "Te bajas en la sexta parada.",
+            "Esperas seis minutos.",
+            "Circulan seis autobuses."
+          ],
+          "explanation": "Over zes haltes: después de seis paradas has llegado."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "En bici",
+      "goal": "Conoces las normas más importantes para ir en bici y puedes preguntar dónde dejar la bici.",
+      "speakers": [
+        "Vigilante",
+        "Omid"
+      ],
+      "words": [
+        "la bicicleta",
+        "el carril bici",
+        "el aparcamiento de bicis",
+        "el candado",
+        "la luz",
+        "la preferencia",
+        "retirada (llevada)",
+        "la multa"
+      ],
+      "dialogue": [
+        "Señor, aquí no puede dejar la bici.",
+        "Ah, perdone. ¿Dónde se puede?",
+        "En el aparcamiento de bicis, ahí al lado de la estación. Allí está segura.",
+        "¿Y si la dejo aquí?",
+        "Entonces la pueden retirar. Recuperarla cuesta dinero.",
+        "Gracias. La pongo en el aparcamiento.",
+        "Muy bien. Y no olvide la luz cuando sea de noche."
+      ],
+      "phrases": [
+        "¿Dónde puedo dejar mi bici?",
+        "¿El aparcamiento de bicis es gratis?",
+        "Me han robado la bici.",
+        "Tengo una rueda pinchada."
+      ],
+      "tip": "Ve por el carril bici donde lo haya, y por la derecha de la calzada. De noche debes llevar luz delante (blanca) y detrás (roja). Llevar el teléfono en la mano mientras vas en bici no está permitido. Pon siempre candado a tu bici, mejor dos. ¿Te han robado la bici? Denúncialo en la policía.",
+      "quiz": [
+        {
+          "id": "wegwijs-onderweg-4-1",
+          "prompt": "Es de noche y vas a ir en bici. ¿Qué debes hacer?",
+          "options": [
+            "Encender la luz delantera y la trasera.",
+            "Ir rápido.",
+            "Ir por la acera."
+          ],
+          "explanation": "De noche debes llevar luces: blanca delante y roja detrás."
+        },
+        {
+          "id": "wegwijs-onderweg-4-2",
+          "prompt": "¿Dónde dejas tu bici en la estación?",
+          "options": [
+            "En el aparcamiento de bicis.",
+            "Delante de la entrada de la estación.",
+            "En el andén."
+          ],
+          "explanation": "Pon tu bici en el aparcamiento. Una bici en un sitio equivocado puede ser retirada."
+        },
+        {
+          "id": "wegwijs-onderweg-4-3",
+          "prompt": "¿Puedes llevar el teléfono en la mano mientras vas en bici?",
+          "options": [
+            "No, no está permitido.",
+            "Sí, siempre.",
+            "Solo por la noche."
+          ],
+          "explanation": "Llevar el teléfono en la mano en la bici no está permitido. Te pueden multar."
+        },
+        {
+          "id": "wegwijs-onderweg-4-4",
+          "prompt": "'Mijn band is lek.' ¿Qué pasa?",
+          "options": [
+            "La rueda ha perdido el aire.",
+            "Han robado la bici.",
+            "La luz no funciona."
+          ],
+          "explanation": "Una rueda pinchada tiene un agujerito: se sale el aire. Un taller de bicis puede repararla."
+        }
+      ]
+    }
+  ]
+}

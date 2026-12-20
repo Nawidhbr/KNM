@@ -1,0 +1,27 @@
+{
+  "slug": "huisarts",
+  "title": "El médico de cabecera y el enfermero de apoyo",
+  "summary": "El médico de cabecera es tu primer punto de contacto para problemas de salud, también psíquicos. Cómo funciona.",
+  "sections": [
+    {
+      "heading": "Tu primer punto de contacto",
+      "paragraphs": [
+        "¿Estás enfermo o tienes una pregunta sobre tu salud? Entonces primero vas al médico de cabecera. Eliges tú mismo un médico, normalmente en tu barrio, y te inscribes allí.",
+        "Para una cita llamas a la consulta o la pides en línea."
+      ]
+    },
+    {
+      "heading": "El enfermero de apoyo",
+      "paragraphs": [
+        "Muchos médicos de cabecera tienen un enfermero de apoyo (POH). Al POH puedes ir, por ejemplo, con molestias de larga duración y también con problemas de salud mental."
+      ]
+    },
+    {
+      "heading": "Volante, intérprete y confidencialidad",
+      "paragraphs": [
+        "¿Necesitas atención especializada? Entonces el médico de cabecera te deriva, por ejemplo al hospital o a un psicólogo.",
+        "Tienes derecho a usar un intérprete. Todo lo que hablas con el médico de cabecera o el POH está bajo el secreto médico."
+      ]
+    }
+  ]
+}

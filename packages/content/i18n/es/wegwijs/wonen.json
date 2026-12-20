@@ -1,0 +1,320 @@
+{
+  "unit": "wonen",
+  "title": "Vivienda",
+  "lead": "Conocer a los vecinos, comunicar una reparación, deshacerte de la basura y entender una carta sobre tu alquiler.",
+  "situations": [
+    {
+      "n": 1,
+      "title": "Conocer a los vecinos",
+      "goal": "Puedes presentarte a tus vecinos y preguntar algo sobre la calle.",
+      "speakers": [
+        "Vecina",
+        "Tesfay"
+      ],
+      "words": [
+        "el vecino, la vecina",
+        "al lado",
+        "nuevo",
+        "llamar al timbre",
+        "amable",
+        "el contenedor (de basura)",
+        "recoger",
+        "el barrio"
+      ],
+      "dialogue": [
+        "¡Hola! ¿Es usted el vecino nuevo?",
+        "Sí, soy Tesfay. Vivo desde la semana pasada en el número 14.",
+        "¡Bienvenido a la calle! Soy Ineke. Vivo al lado.",
+        "Encantado de conocerla. ¿Vive usted aquí desde hace mucho?",
+        "Desde hace veinte años. Si necesita algo, puede llamar a mi timbre.",
+        "Muchas gracias, es usted muy amable. ¿Cuándo recogen la basura?",
+        "El contenedor verde el martes, el gris el viernes.",
+        "Gracias. ¡Hasta luego!"
+      ],
+      "phrases": [
+        "Soy su vecino nuevo.",
+        "Vivo en el número …",
+        "Encantado de conocerle.",
+        "¿Cuándo recogen la basura?"
+      ],
+      "tip": "A muchos neerlandeses les gusta que los vecinos nuevos se presenten brevemente. Ten consideración: tarde por la noche la calle suele estar en silencio. ¿Te molestan tus vecinos? Primero háblalo con calma. Si no lo resolvéis, la mediación vecinal (buurtbemiddeling) puede ayudar.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-1-1",
+          "prompt": "Acabas de mudarte. ¿Qué le dices a la vecina?",
+          "options": [
+            "Hallo, ik ben uw nieuwe buurman. (Hola, soy su vecino nuevo.)",
+            "Hallo, waar is de huisarts? (Hola, ¿dónde está el médico de cabecera?)",
+            "Hallo, ik ben ziek. (Hola, estoy enfermo.)"
+          ],
+          "explanation": "Te presentas como el vecino nuevo."
+        },
+        {
+          "id": "wegwijs-wonen-1-2",
+          "prompt": "'Ik woon hiernaast.' ¿Qué significa?",
+          "options": [
+            "En la casa de al lado.",
+            "En otra ciudad.",
+            "Encima de la tienda."
+          ],
+          "explanation": "Hiernaast es la casa justo al lado de esta."
+        },
+        {
+          "id": "wegwijs-wonen-1-3",
+          "prompt": "Quieres saber cuándo recogen la basura. ¿Qué preguntas?",
+          "options": [
+            "Wanneer wordt het afval opgehaald? (¿Cuándo recogen la basura?)",
+            "Waar is het afval? (¿Dónde está la basura?)",
+            "Wie is het afval? (¿Quién es la basura?)"
+          ],
+          "explanation": "Por un momento preguntas con 'wanneer' (cuándo)."
+        },
+        {
+          "id": "wegwijs-wonen-1-4",
+          "prompt": "Tus vecinos hacen mucho ruido todas las noches. ¿Qué haces primero?",
+          "options": [
+            "Hablar con ellos con calma.",
+            "Llamar enseguida al 112.",
+            "Poner tú la música aún más alta."
+          ],
+          "explanation": "Primero habla con calma. Si no funciona, la mediación vecinal puede ayudar. El 112 es solo para emergencias."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Comunicar una reparación",
+      "goal": "Puedes decir qué está roto en tu casa y quedar para la visita de un técnico.",
+      "speakers": [
+        "Asociación de viviendas",
+        "Nadia"
+      ],
+      "words": [
+        "la calefacción",
+        "roto",
+        "no funciona",
+        "la reparación",
+        "el técnico",
+        "gotear",
+        "el arrendador",
+        "estar en casa"
+      ],
+      "dialogue": [
+        "Asociación de viviendas Thuis, le atiende Jeroen. ¿De qué se trata?",
+        "Buenos días. Mi calefacción no funciona. Hace frío en casa.",
+        "¿Cuál es su dirección?",
+        "Kerkstraat 5 en Groninga.",
+        "¿Desde cuándo no funciona la calefacción?",
+        "Desde anoche. Tengo niños pequeños.",
+        "Le envío un técnico mañana por la mañana. ¿Está en casa entre las ocho y las doce?",
+        "Sí, estoy en casa. Muchas gracias."
+      ],
+      "phrases": [
+        "… está roto.",
+        "… no funciona.",
+        "Hay una fuga de agua.",
+        "¿Cuándo viene el técnico?"
+      ],
+      "tip": "¿Alquilas? Las reparaciones grandes, como la caldera (cv-ketel), son cosa del arrendador. Las cosas pequeñas, como una bombilla o la arandela del grifo, las haces tú. Comunica un problema a tiempo, también cuando todavía es pequeño. A menudo puedes hacerlo en la web o la app de tu arrendador.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-2-1",
+          "prompt": "Tu calefacción no funciona. ¿Qué dices?",
+          "options": [
+            "Mijn verwarming doet het niet. (Mi calefacción no funciona.)",
+            "Mijn verwarming is ziek. (Mi calefacción está enferma.)",
+            "Ik doe de verwarming. (Yo hago la calefacción.)"
+          ],
+          "explanation": "Cuando algo no funciona, dices '… doet het niet' o '… is kapot'."
+        },
+        {
+          "id": "wegwijs-wonen-2-2",
+          "prompt": "El técnico viene 'tussen acht en twaalf'. ¿Cuándo estás en casa?",
+          "options": [
+            "Por la mañana, de 8.00 a 12.00.",
+            "A las 20.00.",
+            "Solo a las 12.00."
+          ],
+          "explanation": "Entre las ocho y las doce: toda la mañana. El técnico puede llegar en cualquier momento."
+        },
+        {
+          "id": "wegwijs-wonen-2-3",
+          "prompt": "¿Quién paga una caldera nueva en una vivienda de alquiler?",
+          "options": [
+            "De verhuurder. (El arrendador.)",
+            "De huurder. (El inquilino.)",
+            "De buren. (Los vecinos.)"
+          ],
+          "explanation": "Las reparaciones grandes son cosa del arrendador; las pequeñas las haces tú."
+        },
+        {
+          "id": "wegwijs-wonen-2-4",
+          "prompt": "Sale agua de una tubería debajo del fregadero. ¿Qué dices?",
+          "options": [
+            "Er lekt water. (Hay una fuga de agua.)",
+            "Er is brand. (Hay un incendio.)",
+            "Het water is koud. (El agua está fría.)"
+          ],
+          "explanation": "Cuando sale agua donde no debe, dices: 'Er lekt water.'"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Tirar la basura",
+      "goal": "Puedes preguntar adónde va tu basura y entender la respuesta.",
+      "speakers": [
+        "Vecina",
+        "Ali"
+      ],
+      "words": [
+        "la basura",
+        "el contenedor de vidrio",
+        "el papel",
+        "la peladura",
+        "gft (restos de verdura, fruta y jardín)",
+        "los objetos voluminosos",
+        "el punto limpio",
+        "avisar, pedir cita"
+      ],
+      "dialogue": [
+        "Perdone, ¿puedo preguntarle algo? ¿Adónde va el vidrio?",
+        "El vidrio va al contenedor de vidrio, al lado del supermercado.",
+        "¿Y los periódicos viejos?",
+        "El papel va al contenedor azul.",
+        "¿Y las peladuras de verdura y fruta?",
+        "Van al contenedor verde. Eso es gft.",
+        "También tengo una silla vieja. ¿Puedo dejarla al lado del contenedor?",
+        "No, los objetos voluminosos los avisas al municipio. O los llevas al punto limpio.",
+        "¡Gracias por la explicación!"
+      ],
+      "phrases": [
+        "¿Adónde va …?",
+        "¿En qué contenedor va …?",
+        "¿Cuándo recogen …?",
+        "¿Cómo aviso para recoger muebles viejos?"
+      ],
+      "tip": "Cada municipio tiene sus propias normas para la basura. En la app de basura o en la web de tu municipio ves qué contenedor es para qué y cuándo se vacía. No dejes nunca basura al lado de un contenedor lleno: te pueden multar.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-3-1",
+          "prompt": "¿Adónde va un tarro de mermelada vacío?",
+          "options": [
+            "In de glasbak. (Al contenedor de vidrio.)",
+            "In de blauwe container. (Al contenedor azul.)",
+            "In de groene container. (Al contenedor verde.)"
+          ],
+          "explanation": "Un tarro es de vidrio. El vidrio va al contenedor de vidrio."
+        },
+        {
+          "id": "wegwijs-wonen-3-2",
+          "prompt": "¿Qué es el gft?",
+          "options": [
+            "Restos de verdura, fruta y jardín.",
+            "Vidrio y botellas.",
+            "Ropa vieja."
+          ],
+          "explanation": "Gft significa restos de verdura, fruta y jardín, como peladuras y posos de café."
+        },
+        {
+          "id": "wegwijs-wonen-3-3",
+          "prompt": "Tienes un armario viejo. ¿Qué haces con él?",
+          "options": [
+            "Avisar al municipio para recoger objetos voluminosos, o llevarlo al punto limpio.",
+            "Dejarlo al lado del contenedor.",
+            "Tirarlo al contenedor de vidrio."
+          ],
+          "explanation": "Un armario es un objeto voluminoso. No puede ir al lado del contenedor: te pueden multar."
+        },
+        {
+          "id": "wegwijs-wonen-3-4",
+          "prompt": "Quieres saber en qué contenedor va el papel. ¿Qué preguntas?",
+          "options": [
+            "In welke bak gaat papier? (¿En qué contenedor va el papel?)",
+            "Wanneer is het papier? (¿Cuándo es el papel?)",
+            "Wie heeft papier? (¿Quién tiene papel?)"
+          ],
+          "explanation": "'In welke bak gaat …?' pregunta por el contenedor correcto."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Una carta sobre tu alquiler",
+      "goal": "Entiendes las palabras importantes de una carta sobre tu alquiler y puedes pedir ayuda.",
+      "speakers": [
+        "Hamid",
+        "Voluntaria"
+      ],
+      "words": [
+        "la carta",
+        "el alquiler",
+        "la subida del alquiler",
+        "la cantidad",
+        "al mes",
+        "presentar una objeción",
+        "estar de acuerdo",
+        "antes de"
+      ],
+      "dialogue": [
+        "Tengo una carta de mi arrendador. No la entiendo bien.",
+        "A ver. Trata de una subida del alquiler.",
+        "¿Qué es una subida del alquiler?",
+        "A partir del 1 de julio el alquiler sube: 25 euros más al mes.",
+        "¿Tengo que hacer algo?",
+        "¿No estás de acuerdo? Entonces puedes presentar una objeción. Tiene que ser antes del 1 de julio.",
+        "¿Y si estoy de acuerdo?",
+        "Entonces no tienes que hacer nada. Paga la nueva cantidad a partir de julio."
+      ],
+      "phrases": [
+        "No entiendo esta carta.",
+        "¿Qué tengo que hacer?",
+        "¿Hasta cuándo puedo responder?",
+        "¿Me puede ayudar con esta carta?"
+      ],
+      "tip": "¿No entiendes una carta? No la dejes de lado. Pide ayuda a un voluntario, al centro de barrio, a la biblioteca o al wijkteam. Mira siempre la fecha de la carta: a menudo tienes que responder antes de un día concreto.",
+      "quiz": [
+        {
+          "id": "wegwijs-wonen-4-1",
+          "prompt": "¿Qué significa 'huurverhoging'?",
+          "options": [
+            "El alquiler sube.",
+            "El alquiler baja.",
+            "Te dan una casa nueva."
+          ],
+          "explanation": "Verhoging viene de 'hoog' (alto): el alquiler sube."
+        },
+        {
+          "id": "wegwijs-wonen-4-2",
+          "prompt": "La carta dice: 'Reageer vóór 1 juli.' ¿Hasta cuándo debes responder?",
+          "options": [
+            "Como muy tarde el 30 de junio.",
+            "Después del 1 de julio.",
+            "El 1 de agosto."
+          ],
+          "explanation": "Vóór 1 juli significa antes de que empiece el 1 de julio, así que como muy tarde el 30 de junio."
+        },
+        {
+          "id": "wegwijs-wonen-4-3",
+          "prompt": "No entiendes una carta. ¿Qué le dices a una voluntaria?",
+          "options": [
+            "Kunt u mij helpen met deze brief? (¿Me puede ayudar con esta carta?)",
+            "Ik heb geen brief. (No tengo carta.)",
+            "Deze brief is mooi. (Esta carta es bonita.)"
+          ],
+          "explanation": "Pide ayuda: 'Kunt u mij helpen met deze brief?'"
+        },
+        {
+          "id": "wegwijs-wonen-4-4",
+          "prompt": "No estás de acuerdo con la subida del alquiler. ¿Qué puedes hacer?",
+          "options": [
+            "Presentar una objeción al arrendador.",
+            "Dejar de pagar el alquiler.",
+            "Nada; siempre tienes que pagarla."
+          ],
+          "explanation": "Puedes presentar una objeción al arrendador. Sigue pagando tu alquiler."
+        }
+      ]
+    }
+  ]
+}

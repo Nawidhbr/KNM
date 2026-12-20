@@ -1,0 +1,25 @@
+{
+  "slug": "toeslagen",
+  "title": "Las ayudas y la prestación por hijos",
+  "summary": "La zorgtoeslag, la huurtoeslag y la kinderopvangtoeslag las solicitas en Dienst Toeslagen; la prestación por hijos en el SVB.",
+  "sections": [
+    {
+      "heading": "¿Qué ayudas hay?",
+      "paragraphs": [
+        "Con ingresos bajos puedes recibir una contribución a tus costes: zorgtoeslag para el seguro médico, huurtoeslag para el alquiler y kinderopvangtoeslag para la guardería. Las solicitas en Dienst Toeslagen de la Agencia Tributaria, si tienes derecho."
+      ]
+    },
+    {
+      "heading": "Comunicar cambios",
+      "paragraphs": [
+        "¿Cambian tus ingresos? Entonces comunícalo a tiempo. Si no, puede que recibas demasiado y tengas que devolver dinero más tarde."
+      ]
+    },
+    {
+      "heading": "La prestación por hijos",
+      "paragraphs": [
+        "La prestación por hijos (kinderbijslag) es una contribución a los costes de tus hijos. La solicitas en el Banco de Seguros Sociales (SVB)."
+      ]
+    }
+  ]
+}

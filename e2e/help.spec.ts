@@ -456,3 +456,27 @@ test("Somali: help on the Dutch pages, and pages of its own with the Dutch as he
   expect(sitemap).toContain("/so/topics/toeslagen/");
   expect(sitemap).not.toContain("/so/organisations/privacy/");
 });
+
+test("Spanish: help on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
+  await page.goto("/nl/study/wonen/1/");
+  await page.locator('.help-btn[data-help-switch="es"]').click();
+  const fold = page.locator('.primer-body details.help-tr[data-help-lang="es"]').first();
+  await expect(fold).toBeVisible();
+  await fold.locator("summary").click();
+  await expect(fold.locator(".help-text")).toHaveAttribute("lang", "es");
+  await expect(fold.locator(".help-text")).toContainText("permiso de residencia");
+
+  await page.goto("/es/study/wonen/1/");
+  await expect(page.locator("html")).toHaveAttribute("lang", "es");
+  await expect(page.locator("h1")).toContainText("Tu primera vivienda");
+  await expect(page.locator('.help-btn[data-help-switch="nl"]')).toBeVisible();
+  await page.goto("/es/wegwijs/bank-en-telefoon/3/");
+  await expect(page.locator(".ww-dialogue")).toContainText("Ellen, mag ik je iets vragen?");
+  await expect(page.locator(".ww-dialogue")).toContainText("¿puedo preguntarte algo?");
+  await page.goto("/es/glossary/");
+  await expect(page.locator("#toeslag dd")).toContainText("una contribución del Estado");
+  await page.goto("/es/topics/toeslagen/");
+  await expect(page.locator("h1")).toContainText("Las ayudas");
+  const sitemap = await (await request.get("/sitemap-0.xml")).text();
+  expect(sitemap).toContain("/es/topics/toeslagen/");
+});
