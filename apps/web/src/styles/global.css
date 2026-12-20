@@ -362,6 +362,12 @@ html { overflow-x: clip; }
 .lang-soon { color: var(--muted); cursor: default; }
 .lang-soon small { font-size: 0.75rem; }
 .lang-note { font-size: 0.82rem; margin: 0; }
+/* The short name ("Meedoen") on a phone, where the whole name would push the tools off the screen. */
+.brand-short { display: none; }
+@media (max-width: 480px) {
+  .brand-long { display: none; }
+  .brand-short { display: inline; }
+}
 @media (max-width: 720px) {
   .header-tools { gap: 6px; }
   .header-tools .theme-toggle { width: 36px; height: 36px; }

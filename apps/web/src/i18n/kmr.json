@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tagline": "Ji bo îmtîhana KNM ders bi ders bimeşqînin",
-    "homeDescription": "Xwe ji bo îmtîhana entegrasyonê ya KNM amade bikin: dersên kurt ji bo her mijarê bi ceribandinan, bingeheke zanînê li ser Holandayê û dubarekirin. Bi zimanekî hêsan.",
-    "titleSuffix": "Meşqa KNM"
+    "tagline": "Holendiya rojane û îmtîhana KNM",
+    "homeDescription": "Holendiya ku hûn her roj hewce dikin fêr bibin û ji bo îmtîhana entegrasyonê ya KNM bimeşqînin. Belaş, bi ravekirin bi zimanê we.",
+    "titleSuffix": "Meedoen in Nederland"
   },
   "nav": {
     "main": "Menûya sereke",
@@ -46,14 +46,15 @@
     "results": "Encamên lêgerînê"
   },
   "home": {
-    "kicker": "Zanîna Civaka Holandayê",
-    "title": "Ders bi ders di îmtîhana KNM de derbas bibin",
-    "lead": "Dersên kurt bi zimanekî hêsan li ser kar, xanî, lênêrîna tenduristiyê, dezgeh û dewleta hiqûqê. Piştî her dersê ceribandineke kurt: bi du stêrkan dersa din vedibe.",
-    "start": "Dest bi fêrbûnê bikin",
+    "kicker": "Holendiya rojane û îmtîhana KNM",
+    "title": "Beşdarbûna li Holandayê, ji roja yekem",
+    "lead": "Axaftinên kurt ên rojane bimeşqînin: li cem bijîşkê malbatê, li dibistanê, li şaredariyê û li firotgehê. Û gav bi gav xwe ji bo îmtîhana entegrasyonê ya KNM amade bikin. Bi holendiya hêsan, bi ravekirin bi zimanê we.",
+    "start": "Holendiya rojane",
+    "knmStart": "Ji bo îmtîhana KNM bimeşqînin",
     "continueTo": "Bidomînin bi: {name}",
     "searchLabel": "Di ders û bingeha zanînê de bigerin",
-    "themesTitle": "Heşt mijarên îmtîhanê",
-    "themesLead": "Îmtîhan heşt mijaran digire. Ji ku bixwazin dest pê bikin; di her mijarê de ders yek bi yek vedibin.",
+    "themesTitle": "Meşqa ji bo îmtîhana KNM",
+    "themesLead": "Îmtîhana KNM beşeke girîng a entegrasyonê ye, ji ber vê yekê em bi kûrahî lê dinêrin: heşt mijar bi dersên kurt û ceribandinan. Ji ku derê bixwazin dest pê bikin; di her mijarê de ders yek bi yek vedibin.",
     "topicsTitle": "Bingeha zanînê",
     "topicsLead": "Mijarên îmtîhanê, bi aramî hatine ravekirin.",
     "allTopics": "Hemû mijar",
@@ -63,10 +64,10 @@
     "examLead": "45 deqîqe li ser komputerê li DUO, pirsên bi bijartin û wêneyan, bi holendiya hêsan.",
     "examCta": "Bixwînin îmtîhan çawa dixebite",
     "steps": [
-      "Mijarekê hilbijêrin",
-      "Dersekê kurt bixwînin",
-      "Ceribandinê bikin: bi du stêrkan dersa din vedibe",
-      "Şaşiyên xwe dubare bikin û îmtîhaneke meşqê bikin"
+      "Zimanê xwe hilbijêrin",
+      "Axaftinên rojane bimeşqînin",
+      "Xwe ji bo îmtîhana KNM amade bikin, mijar bi mijar",
+      "Şaşiyên xwe dubare bikin û îmtîhaneke ceribandinê bikin"
     ],
     "stepsTitle": "Çawa dixebite"
   },
@@ -200,7 +201,7 @@
   "about": {
     "title": "Derbarê vê malperê",
     "description": "Ev malper çi ye, ders çawa tên çêkirin û kî li pişt e.",
-    "lead": "Ev malper alîkariya mirovan dike ku xwe ji bo îmtîhana Zanîna Civaka Holandayê (KNM) ya entegrasyonê amade bikin.",
+    "lead": "Ev malper alîkariya nûhatiyan dike ku li Holandayê beşdar bibin: bi holendiya ku ew her roj hewce dikin, û bi meşqa ji bo îmtîhana entegrasyonê ya Zanîna Civaka Holandayê (KNM).",
     "body": [
       "Ders armancên dawî yên îmtîhana KNM dişopînin ku ji 1ê Tîrmeha 2025an ve derbas dibin (Staatscourant 2024, 15802). Her pirseke ceribandinê girêdayî armancekê ye, û her ders û rûpel çavkaniyên xwe nîşan dide.",
       "Ders bi alîkariya zekaya çêkirî (AI) tên nivîsandin û li gorî armancên dawî û çavkaniyên fermî tên kontrolkirin. Werger û ravekirinên bi kurdî jî pêşnûme ne heta ku axêverekî kurdî wan kontrol bike. Ew wek pêşnûme dimînin heta ku mamosteyekî jêhatî yê holendî wek zimanê duyem wan kontrol bike.",
@@ -272,8 +273,8 @@
   },
   "seo": {
     "/": {
-      "title": "Meşqa îmtîhana KNM bi kurdî: ders û pirsên meşqê",
-      "description": "Xwe ji bo îmtîhana entegrasyonê ya KNM amade bikin: dersên kurt bi pirsên meşqê, bi holendiya hêsan û wergera kurdî, û bingeheke zanînê."
+      "title": "Meedoen in Nederland: holendiya rojane û meşqa KNM",
+      "description": "Sepana belaş ji bo nûhatiyan: bi axaftinên kurt holendiya rojane fêr bibin û bi ders û pirsên meşqê xwe ji bo îmtîhana KNM amade bikin. Bi zimanê we."
     },
     "/study/": {
       "title": "Pirsên meşqê yên KNM li gorî mijaran: kar, xanî, tenduristî",
@@ -304,8 +305,8 @@
       "description": "Holendiya ku her roj hewce ne fêr bibin: telefonkirina bijîşk, pirsîna rê, şaredarî, firotgeh û dibistan. Axaftinên kurt bi peyv û ceribandinê."
     },
     "/organisations/": {
-      "title": "KNM û holendî ji bo nûhatiyan: ji bo COA û şaredariyan",
-      "description": "Sepaneke belaş ji bo nûhatiyan: meşqa îmtîhana KNM û holendiya rojane, bi axaftinên ji bo meşqa hevbeş. Ji bo COA, şaredarî û dibistanên ziman."
+      "title": "Meedoen in Nederland: ji bo COA, şaredarî û dibistanên ziman",
+      "description": "Sepana belaş ji bo nûhatiyan: holendiya rojane û meşqa ji bo îmtîhana KNM, bi axaftinan ji bo bi hev re meşqkirinê. Ji bo COA, şaredarî û dibistanên ziman."
     }
   },
   "buy": {
@@ -482,7 +483,7 @@
     "title": "Wegwijs",
     "fullTitle": "Wegwijs: holendiya rojane",
     "description": "Holendiya ku her roj hewce ne fêr bibin: telefonkirina bijîşkê malbatê, pirsîna rê, kirîna tiştan, fêmkirina nameyeke şaredariyê. Axaftinên kurt bi peyv û ceribandinê.",
-    "lead": "Li gel KNM: holendiya ku her roj hewce ne. Her rewşek axaftineke kurt, peyvên sereke, hevokên ku hûn dikarin bikar bînin, şîretek li ser ka tişt li Holandayê çawa dixebitin û ceribandineke kurt heye. Holendî her tim tê nîşandan, bi wateya wê bi kurdî.",
+    "lead": "Holendiya ku her roj hewce ne. Her rewşek axaftineke kurt, peyvên sereke, hevokên ku hûn dikarin bikar bînin, şîretek li ser ka tişt li Holandayê çawa dixebitin û ceribandineke kurt heye. Holendî her tim tê nîşandan, bi wateya wê bi kurdî.",
     "unitLabel": "Beş {n}",
     "situations": "{n} rewş",
     "of": "Rewş {n} ji {m}",
@@ -506,7 +507,7 @@
       "A2": "Hinekî pêşdetir (A2)"
     },
     "homeTitle": "Wegwijs: holendiya rojane",
-    "homeLead": "Li gel KNM: axaftinên kurt ji bo kampê, bijîşkê malbatê, şaredarî, firotgeh û dibistanê. Wan wek lîstika rolan bimeşqînin, bi tenê an bi hev re.",
+    "homeLead": "Axaftinên kurt ji bo kampê, bijîşkê malbatê, şaredarî, firotgeh û dibistanê. Wan wek lîstika rolan bimeşqînin, bi tenê an bi hev re.",
     "homeCta": "Bo Wegwijs",
     "start": "Bi rewşa 1ê dest pê bikin",
     "dutchTitle": "Bi holendî:",
@@ -530,17 +531,17 @@
   },
   "orgs": {
     "title": "Ji bo COA, şaredarî û dibistanên ziman",
-    "description": "Sepaneke belaş ji bo nûhatiyan: meşqa îmtîhana KNM û holendiya rojane. Niştecih çi distînin û ji rêxistina we re çi tîne.",
-    "lead": "Sepanek ji bo nûhatiyan, ji bo niştecih belaş. Pêşî îmtîhana KNM, ji ber ku ew yekem tişt e ku rû bi rû dimînin; li gel wê holendiya rojane. Niştecih bi tenê û bi hev re fêr dibin, û karmendên we dem bi dest dixin.",
+    "description": "Meedoen in Nederland: sepaneke belaş ji bo nûhatiyan bi holendiya rojane û meşqa ji bo îmtîhana KNM. Niştecih çi distînin û ji bo rêxistina we çi tîne.",
+    "lead": "Sepanek ku alîkariya nûhatiyan dike ku li Holandayê beşdar bibin, ji bo niştecihan belaş. Holendiya rojane, ji bo hemû niştecihan ji roja yekem. Û ji ber ku îmtîhana KNM beşeke girîng a entegrasyonê ye, sepan bi kûrahî lê dinêre. Niştecih bi tena serê xwe û bi hev re fêr dibin, û karmendên we wext qezenc dikin.",
     "partsTitle": "Niştecih çi distînin",
     "parts": [
       {
-        "title": "Îmtîhana KNM",
-        "text": "{themes} mijar û {lessons} ders li gorî armancên fêrbûnê yên îmtîhanê, bi ceribandin, dubarekirina jîr û îmtîhaneke meşqê."
-      },
-      {
         "title": "Wegwijs: holendiya rojane",
         "text": "{units} beş bi {situations} rewşan: jiyana li kampê, bijîşkê malbatê, dibistan, kar, firotgeh, bank, polîs, şaredarî û dema vala."
+      },
+      {
+        "title": "Îmtîhana KNM",
+        "text": "{themes} mijar û {lessons} ders li gorî armancên fêrbûnê yên îmtîhanê, bi ceribandin, dubarekirina jîr û îmtîhaneke meşqê."
       },
       {
         "title": "Meşqa axaftinan",
@@ -594,12 +595,12 @@
     "button": "Sepanê bişînin",
     "whatsapp": "Bi WhatsAppê",
     "copied": "Girêdan hat kopîkirin",
-    "message": "Belaş ji bo îmtîhana KNM bimeşqînin û holendiya rojane fêr bibin:"
+    "message": "Holendiya rojane belaş fêr bibe û ji bo îmtîhana KNM bimeşqîne:"
   },
   "start": {
     "title": "Bi xêr hatin",
-    "description": "Dest bi meşqa îmtîhana KNM û holendiya rojane bikin.",
-    "lead": "Belaş ji bo îmtîhana KNM bimeşqînin û holendiya rojane fêr bibin. Zimanê xwe hilbijêrin û dest pê bikin.",
+    "description": "Bi holendiya rojane û meşqa ji bo îmtîhana KNM dest pê bikin.",
+    "lead": "Holendiya ku hûn her roj hewce dikin belaş fêr bibin û ji bo îmtîhana KNM bimeşqînin. Zimanê xwe hilbijêrin û dest pê bikin.",
     "checking": "Kod tê kontrolkirin…",
     "welcome": "Bi xêr hatin! Bi rêya {name} her tişt ji we re vekirî ye.",
     "renews": "Heta ku {name} beşdar dibe, her tişt vekirî dimîne. Ne lazim e hûn tiştekî bikin, û hesab ne lazim e.",
@@ -617,8 +618,8 @@
     "installText": "Wê demê hûn wê bi yek pêlkirinê vedikin, û dersên ku we jixwe vekirine bê înternet jî dixebitin."
   },
   "poster": {
-    "title": "Belaş ji bo îmtîhana KNM bimeşqînin",
-    "lead": "Û holendiya rojane fêr bibin. Li ser telefona xwe, bi zimanê xwe.",
+    "title": "Holendiya rojane, belaş",
+    "lead": "Û meşqa ji bo îmtîhana KNM. Li ser telefona xwe, bi zimanê xwe.",
     "scan": "Kodê bi kameraya telefona xwe bixwînin",
     "place": "Ji bo niştecihên {name}"
   },

@@ -112,7 +112,7 @@ ${rest.length > 4 ? ".qr svg { width: 70mm !important; height: 70mm !important; 
 </head>
 <body>
   <div class="band"></div>
-  <div class="brand">${logo}<span>KNM</span></div>
+  <div class="brand">${logo}<span>Meedoen in Nederland</span></div>
   <h1>${esc(P.title)}</h1>
   <p class="lead">${esc(P.lead)}</p>
   <div class="qr">

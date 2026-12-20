@@ -3,6 +3,7 @@
 :root { --font-arabic: var(--font-body); }
 
 /* Home: a black panel with the title, the search and the main action. */
+.home-wegwijs { margin-top: 28px; }
 .home-panel { background: var(--header); color: var(--header-ink); border-radius: var(--radius-l); padding: 28px 24px; margin: 20px 0 8px; display: grid; gap: 14px; }
 .home-panel .eyebrow { color: var(--on-dark-red); }
 .home-panel h1 { font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1.05; letter-spacing: -0.02em; max-width: 20ch; hyphens: manual; }

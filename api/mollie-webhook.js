@@ -5,7 +5,7 @@
  * the payment itself is fetched from Mollie, so a forged call can do nothing.
  *
  * Vercel environment variables: MOLLIE_API_KEY, ACCESS_SECRET, RESEND_API_KEY (without it no mail is sent; the buyer
- * still has access through the page they return to), MAIL_FROM (default: CONTACT_FROM or KNM <contact@nederlands.app>),
+ * still has access through the page they return to), MAIL_FROM (default: CONTACT_FROM or Meedoen in Nederland <contact@nederlands.app>),
  * CONTACT_TO (Reply-To, default info@nederlands.app).
  */
 import { OFFER } from "../apps/web/src/config/offer.js";
@@ -21,7 +21,7 @@ function mail(locale, { link, until, paymentId, paidAt, site }) {
   const company = [COMPANY.name, COMPANY.address, COMPANY.kvk && `KvK ${COMPANY.kvk}`, COMPANY.vat && `btw-id ${COMPANY.vat}`].filter(Boolean).join(" · ");
   if (locale === "en") {
     return {
-      subject: "Your access to KNM practice",
+      subject: "Your access to Meedoen in Nederland",
       text: [
         "Thank you for your purchase.",
         "",
@@ -31,7 +31,7 @@ function mail(locale, { link, until, paymentId, paidAt, site }) {
         `Your access lasts until ${day(until, locale)}.`,
         "",
         "Your purchase",
-        `Every theme of KNM practice, ${OFFER.days} days of access: ${money(price, locale)} (incl. ${money(vat, locale)} VAT at ${OFFER.vatRate}%)`,
+        `Everything in Meedoen in Nederland (the KNM themes and Wegwijs), ${OFFER.days} days of access: ${money(price, locale)} (incl. ${money(vat, locale)} VAT at ${OFFER.vatRate}%)`,
         `Paid on ${day(paidAt, locale)} · payment ${paymentId}`,
         "You asked for access straight away; with that, the 14-day right of withdrawal has lapsed. Not happy? Mail us within 14 days of buying and you get your money back.",
         `Terms: ${site}/en/terms/`,
@@ -42,7 +42,7 @@ function mail(locale, { link, until, paymentId, paidAt, site }) {
     };
   }
   return {
-    subject: "Je toegang tot KNM oefenen",
+    subject: "Je toegang tot Meedoen in Nederland",
     text: [
       "Bedankt voor je aankoop.",
       "",
@@ -52,7 +52,7 @@ function mail(locale, { link, until, paymentId, paidAt, site }) {
       `Je toegang loopt tot ${day(until, locale)}.`,
       "",
       "Je aankoop",
-      `Alle thema's van KNM oefenen, ${OFFER.days} dagen toegang: ${money(price, locale)} (waarvan ${money(vat, locale)} btw, ${OFFER.vatRate}%)`,
+      `Alles van Meedoen in Nederland (de KNM-thema's en Wegwijs), ${OFFER.days} dagen toegang: ${money(price, locale)} (waarvan ${money(vat, locale)} btw, ${OFFER.vatRate}%)`,
       `Betaald op ${day(paidAt, locale)} · betaling ${paymentId}`,
       "Je hebt gevraagd om directe toegang; daarmee is je bedenktijd van 14 dagen vervallen. Niet tevreden? Mail ons binnen 14 dagen na je aankoop en je krijgt je geld terug.",
       `Voorwaarden: ${site}/nl/terms/`,
@@ -81,7 +81,7 @@ export default async function handler(req, res) {
       method: "POST",
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
       body: JSON.stringify({
-        from: process.env.MAIL_FROM || process.env.CONTACT_FROM || "KNM <contact@nederlands.app>",
+        from: process.env.MAIL_FROM || process.env.CONTACT_FROM || "Meedoen in Nederland <contact@nederlands.app>",
         to: [meta.email],
         reply_to: process.env.CONTACT_TO || "info@nederlands.app",
         subject: m.subject,

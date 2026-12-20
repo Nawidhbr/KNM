@@ -12,8 +12,8 @@ import { configured, makeCode, mollie, origin } from "./_access.js";
 const EMAIL = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/;
 const LOCALES = { nl: "nl_NL", en: "en_US" };
 const TEXT = {
-  nl: `KNM oefenen: alle thema's, ${OFFER.days} dagen toegang`,
-  en: `KNM practice: every theme, ${OFFER.days} days of access`,
+  nl: `Meedoen in Nederland: alles open, ${OFFER.days} dagen toegang`,
+  en: `Meedoen in Nederland: everything open, ${OFFER.days} days of access`,
 };
 
 export default async function handler(req, res) {

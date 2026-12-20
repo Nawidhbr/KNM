@@ -37,7 +37,9 @@ export const PAYMENTS = env.PAYMENTS === "on";
 
 export const SITE = {
   /** The working name of the site; change it here only. */
-  name: "KNM",
+  name: "Meedoen in Nederland",
+  /** The short name, for an installed app's icon label. */
+  short: "Meedoen",
   /**
    * The design (styles/palettes.css): "mondriaan", De Stijl in the red, white and blue of the flag with orange. The
    * header colour of the installed app follows it (THEME_COLOR).

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tagline": "KNM sınavına ders ders hazırlanın",
-    "homeDescription": "KNM uyum sınavına hazırlanın: her konuda kısa dersler ve testler, Hollanda hakkında bilgi sayfaları ve tekrar. Sade bir dille.",
-    "titleSuffix": "KNM alıştırma"
+    "tagline": "Günlük Felemenkçe ve KNM sınavı",
+    "homeDescription": "Her gün ihtiyacınız olan Felemenkçeyi öğrenin ve uyum sürecinin KNM sınavına hazırlanın. Ücretsiz, kendi dilinizde açıklamalarla.",
+    "titleSuffix": "Meedoen in Nederland"
   },
   "nav": {
     "main": "Ana menü",
@@ -46,14 +46,15 @@
     "results": "Arama sonuçları"
   },
   "home": {
-    "kicker": "Hollanda Toplumu Bilgisi",
-    "title": "KNM sınavını ders ders geçin",
-    "lead": "Çalışma, konut, sağlık, kurumlar ve hukuk devleti hakkında sade bir dille kısa dersler. Her dersten sonra kısa bir test: iki yıldızla bir sonraki ders açılır.",
-    "start": "Öğrenmeye başla",
+    "kicker": "Günlük Felemenkçe ve KNM sınavı",
+    "title": "Hollanda'da hayata katılın, ilk günden itibaren",
+    "lead": "Günlük kısa konuşmaları çalışın: aile hekiminde, okulda, belediyede ve mağazada. Ve uyum sürecinin KNM sınavına adım adım hazırlanın. Sade Felemenkçeyle, kendi dilinizde açıklamalarla.",
+    "start": "Günlük Felemenkçe",
+    "knmStart": "KNM sınavına hazırlanın",
     "continueTo": "Devam et: {name}",
     "searchLabel": "Derslerde ve bilgi sayfalarında arayın",
-    "themesTitle": "Sınavın sekiz konusu",
-    "themesLead": "Sınav sekiz konuyu kapsar. İstediğiniz yerden başlayın; her konunun içinde dersler tek tek açılır.",
+    "themesTitle": "KNM sınavına hazırlık",
+    "themesLead": "KNM sınavı uyum sürecinin önemli bir parçasıdır, bu yüzden üzerinde daha ayrıntılı duruyoruz: kısa dersler ve testlerle sekiz konu. İstediğiniz yerden başlayın; her konuda dersler tek tek açılır.",
     "topicsTitle": "Bilgi sayfaları",
     "topicsLead": "Sınavdaki konular, sakin sakin anlatılmış.",
     "allTopics": "Bütün konular",
@@ -63,10 +64,10 @@
     "examLead": "DUO'da bilgisayarda 45 dakika, resimli çoktan seçmeli sorular, sade Felemenkçe ile.",
     "examCta": "Sınavın nasıl yapıldığını okuyun",
     "steps": [
-      "Bir konu seçin",
-      "Kısa bir ders okuyun",
-      "Testi yapın: iki yıldızla bir sonraki ders açılır",
-      "Hatalarınızı tekrar edin ve bir deneme sınavına girin"
+      "Dilinizi seçin",
+      "Günlük konuşmaları çalışın",
+      "KNM sınavına konu konu hazırlanın",
+      "Hatalarınızı tekrar edin ve deneme sınavı yapın"
     ],
     "stepsTitle": "Nasıl çalışır"
   },
@@ -200,7 +201,7 @@
   "about": {
     "title": "Bu site hakkında",
     "description": "Bu sitenin ne olduğu, derslerin nasıl hazırlandığı ve sitenin arkasında kimin olduğu.",
-    "lead": "Bu site, insanların uyum sürecindeki Hollanda Toplumu Bilgisi (KNM) sınavına hazırlanmasına yardım eder.",
+    "lead": "Bu site yeni gelenlerin Hollanda'da hayata katılmasına yardım eder: her gün ihtiyaç duydukları Felemenkçeyle ve uyum sürecinin Hollanda Toplumu Bilgisi (KNM) sınavına hazırlıkla.",
     "body": [
       "Dersler, 1 Temmuz 2025'ten beri geçerli olan KNM sınavının öğrenme hedeflerini izler (Staatscourant 2024, 15802). Her test sorusu bir hedefe aittir ve her ders ve sayfa kaynaklarını belirtir.",
       "Dersler yapay zekâ yardımıyla taslak olarak yazılır ve öğrenme hedeflerine ve resmî kaynaklara göre kontrol edilir. Yetkin bir ikinci dil olarak Felemenkçe öğretmeni inceleyene kadar taslak olarak işaretli kalırlar.",
@@ -272,8 +273,8 @@
   },
   "seo": {
     "/": {
-      "title": "KNM sınavına hazırlık: dersler ve alıştırma soruları",
-      "description": "KNM uyum sınavına hazırlanın: her konuda alıştırma sorulu kısa dersler, sade Türkçe açıklamalar ve Hollanda hakkında bilgi sayfaları."
+      "title": "Meedoen in Nederland: günlük Felemenkçe ve KNM hazırlığı",
+      "description": "Yeni gelenler için ücretsiz uygulama: kısa konuşmalarla günlük Felemenkçe öğrenin, ders ve alıştırma sorularıyla KNM sınavına hazırlanın. Kendi dilinizde."
     },
     "/study/": {
       "title": "KNM alıştırma soruları: çalışma, konut, sağlık",
@@ -304,8 +305,8 @@
       "description": "Her gün ihtiyacınız olan Felemenkçeyi öğrenin: aile hekimini aramak, yol sormak, belediye, mağaza ve okul. Kelimeli ve testli kısa konuşmalar."
     },
     "/organisations/": {
-      "title": "Yeni gelenler için KNM ve Felemenkçe: COA ve belediyeler",
-      "description": "Yeni gelenler için ücretsiz bir uygulama: KNM sınavına hazırlık ve günlük Felemenkçe, birlikte çalışılacak konuşmalarla. COA, belediyeler ve dil okulları için."
+      "title": "Meedoen in Nederland: COA, belediyeler ve dil okulları için",
+      "description": "Yeni gelenler için ücretsiz uygulama: günlük Felemenkçe ve KNM sınavına hazırlık, birlikte çalışmak için konuşmalarla. COA, belediyeler ve dil okulları için."
     }
   },
   "buy": {
@@ -480,7 +481,7 @@
     "title": "Wegwijs",
     "fullTitle": "Wegwijs: günlük Felemenkçe",
     "description": "Her gün ihtiyacınız olan Felemenkçeyi öğrenin: aile hekimini aramak, yol sormak, alışveriş yapmak, belediyeden gelen bir mektubu anlamak. Kelimeli ve testli kısa konuşmalar.",
-    "lead": "KNM'nin yanında: her gün ihtiyacınız olan Felemenkçe. Her durumda kısa bir konuşma, önemli kelimeler, kullanabileceğiniz cümleler, Hollanda'da işlerin nasıl yürüdüğüne dair bir ipucu ve kısa bir test var. Felemenkçe metin her zaman gösterilir, Türkçe anlamıyla birlikte.",
+    "lead": "Her gün ihtiyacınız olan Felemenkçe. Her durumda kısa bir konuşma, önemli kelimeler, kullanabileceğiniz cümleler, Hollanda'da işlerin nasıl yürüdüğüne dair bir ipucu ve kısa bir test var. Felemenkçe metin her zaman gösterilir, Türkçe anlamıyla birlikte.",
     "unitLabel": "Bölüm {n}",
     "situations": "{n} durum",
     "of": "Durum {n} / {m}",
@@ -504,7 +505,7 @@
       "A2": "Biraz daha ileri (A2)"
     },
     "homeTitle": "Wegwijs: günlük Felemenkçe",
-    "homeLead": "KNM'nin yanında: kabul merkezi, aile hekimi, belediye, mağaza ve okul için kısa konuşmalar. Bunları tek başınıza veya birlikte rol oyunu olarak çalışın.",
+    "homeLead": "Kabul merkezi, aile hekimi, belediye, mağaza ve okul için kısa konuşmalar. Bunları tek başınıza veya birlikte rol oyunu olarak çalışın.",
     "homeCta": "Wegwijs'e git",
     "start": "1. durumla başla",
     "dutchTitle": "Felemenkçe:",
@@ -528,17 +529,17 @@
   },
   "orgs": {
     "title": "COA, belediyeler ve dil okulları için",
-    "description": "Yeni gelenler için ücretsiz bir uygulama: KNM sınavına hazırlık ve günlük Felemenkçe. Sakinlerin neler aldığı ve kuruluşunuza neler kazandırdığı.",
-    "lead": "Yeni gelenler için bir uygulama, sakinler için ücretsiz. Önce KNM sınavı, çünkü ilk karşılaştıkları odur; yanında günlük Felemenkçe. Sakinler kendi başlarına ve birlikte öğrenir, çalışanlarınız da zaman kazanır.",
+    "description": "Meedoen in Nederland: yeni gelenler için günlük Felemenkçe ve KNM sınavına hazırlık sunan ücretsiz bir uygulama. Sakinlerin ne aldığı ve kurumunuza ne kazandırdığı.",
+    "lead": "Yeni gelenlerin Hollanda'da hayata katılmasına yardım eden, sakinler için ücretsiz bir uygulama. Günlük Felemenkçe, ilk günden itibaren tüm sakinler için. KNM sınavı uyum sürecinin önemli bir parçası olduğu için uygulama bu konuda daha da derine iner. Sakinler tek başına ve birlikte öğrenir, çalışanlarınız zaman kazanır.",
     "partsTitle": "Sakinler neler alıyor",
     "parts": [
       {
-        "title": "KNM sınavı",
-        "text": "Sınavın öğrenme hedeflerini izleyen {themes} konu ve {lessons} ders; testler, akıllı tekrar ve bir deneme sınavıyla."
-      },
-      {
         "title": "Wegwijs: günlük Felemenkçe",
         "text": "{situations} durumlu {units} bölüm: kabul merkezinde yaşamak, aile hekimi, okul, iş, mağaza, banka, polis, belediye ve boş zaman."
+      },
+      {
+        "title": "KNM sınavı",
+        "text": "Sınavın öğrenme hedeflerini izleyen {themes} konu ve {lessons} ders; testler, akıllı tekrar ve bir deneme sınavıyla."
       },
       {
         "title": "Konuşma alıştırması",
@@ -592,12 +593,12 @@
     "button": "Uygulamayı gönder",
     "whatsapp": "WhatsApp ile",
     "copied": "Bağlantı kopyalandı",
-    "message": "KNM sınavına ücretsiz hazırlan ve günlük Felemenkçe öğren:"
+    "message": "Günlük Felemenkçeyi ücretsiz öğren ve KNM sınavına hazırlan:"
   },
   "start": {
     "title": "Hoş geldiniz",
-    "description": "KNM sınavına ve günlük Felemenkçeye hazırlanmaya başlayın.",
-    "lead": "KNM sınavına ücretsiz hazırlanın ve günlük Felemenkçe öğrenin. Dilinizi seçin ve başlayın.",
+    "description": "Günlük Felemenkçe ile ve KNM sınavına hazırlıkla başlayın.",
+    "lead": "Her gün ihtiyacınız olan Felemenkçeyi ücretsiz öğrenin ve KNM sınavına hazırlanın. Dilinizi seçin ve başlayın.",
     "checking": "Kod kontrol ediliyor…",
     "welcome": "Hoş geldiniz! {name} sayesinde her şey sizin için açık.",
     "renews": "{name} katıldığı sürece her şey açık kalır. Hiçbir şey yapmanız gerekmez ve bir hesaba ihtiyacınız yoktur.",
@@ -615,8 +616,8 @@
     "installText": "O zaman tek dokunuşla açarsınız ve daha önce açtığınız dersler internetsiz de çalışır."
   },
   "poster": {
-    "title": "KNM sınavına ücretsiz hazırlanın",
-    "lead": "Ve günlük Felemenkçe öğrenin. Telefonunuzda, kendi dilinizde.",
+    "title": "Günlük Felemenkçe, ücretsiz",
+    "lead": "Ve KNM sınavına hazırlık. Telefonunuzda, kendi dilinizde.",
     "scan": "Kodu telefonunuzun kamerasıyla tarayın",
     "place": "{name} sakinleri için"
   },

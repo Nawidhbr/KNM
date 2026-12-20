@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tagline": "Practise for the KNM exam, lesson by lesson",
-    "homeDescription": "Prepare for the KNM civic integration exam: short lessons per theme with tests, a knowledge base about the Netherlands and review. In simple language.",
-    "titleSuffix": "KNM practice"
+    "tagline": "Everyday Dutch and the KNM exam",
+    "homeDescription": "Learn the Dutch you need every day and practise for the KNM exam of civic integration. Free, with explanations in your own language.",
+    "titleSuffix": "Meedoen in Nederland"
   },
   "nav": {
     "main": "Main menu",
@@ -46,14 +46,15 @@
     "results": "Search results"
   },
   "home": {
-    "kicker": "Knowledge of Dutch Society",
-    "title": "Pass your KNM exam, lesson by lesson",
-    "lead": "Short lessons in simple language about work, housing, healthcare, public bodies and the rule of law. After each lesson a short test: with two stars the next lesson opens.",
-    "start": "Start learning",
+    "kicker": "Everyday Dutch and the KNM exam",
+    "title": "Finding your way in the Netherlands, from day one",
+    "lead": "Practise short everyday conversations: at the GP, at school, at the municipality and in the shop. And prepare step by step for the KNM exam of civic integration. In plain Dutch, with explanations in your own language.",
+    "start": "Everyday Dutch",
+    "knmStart": "Practise for the KNM exam",
     "continueTo": "Continue with: {name}",
     "searchLabel": "Search the lessons and the knowledge base",
-    "themesTitle": "The eight themes of the exam",
-    "themesLead": "The exam covers eight themes. Start wherever you like; within each theme the lessons open one by one.",
+    "themesTitle": "Practising for the KNM exam",
+    "themesLead": "The KNM exam is an important part of civic integration, so we go into it in more depth: eight themes with short lessons and tests. Start where you like; in each theme the lessons open one by one.",
     "topicsTitle": "Knowledge base",
     "topicsLead": "Subjects from the exam, explained calmly.",
     "allTopics": "All subjects",
@@ -63,9 +64,9 @@
     "examLead": "45 minutes on a computer at DUO, multiple-choice questions with pictures, in simple Dutch.",
     "examCta": "Read how the exam works",
     "steps": [
-      "Choose a theme",
-      "Read a short lesson",
-      "Take the test: with two stars the next lesson opens",
+      "Choose your language",
+      "Practise everyday conversations",
+      "Prepare for the KNM exam, theme by theme",
       "Review your mistakes and take a practice exam"
     ],
     "stepsTitle": "How it works"
@@ -200,7 +201,7 @@
   "about": {
     "title": "About this site",
     "description": "What this site is, how the lessons are made and who is behind it.",
-    "lead": "This site helps people prepare for the Knowledge of Dutch Society (KNM) exam of the civic integration.",
+    "lead": "This site helps newcomers take part in the Netherlands: with the Dutch they need every day, and with practice for the Knowledge of Dutch Society (KNM) exam of civic integration.",
     "body": [
       "The lessons follow the attainment targets of the KNM exam in force since 1 July 2025 (Staatscourant 2024, 15802). Every test question belongs to a target, and every lesson and page names its sources.",
       "The lessons are drafted with the help of AI and checked against the attainment targets and official sources. They stay marked as drafts until a qualified Dutch-as-a-second-language teacher has reviewed them.",
@@ -272,8 +273,8 @@
   },
   "seo": {
     "/": {
-      "title": "KNM exam practice: lessons and practice questions",
-      "description": "Prepare for the KNM civic integration exam: short lessons per theme with practice questions, explanations in simple language and a knowledge base."
+      "title": "Meedoen in Nederland: everyday Dutch and KNM exam practice",
+      "description": "Free app for newcomers: learn everyday Dutch with short conversations and practise for the KNM exam with lessons and practice questions. In your own language."
     },
     "/study/": {
       "title": "KNM practice questions by theme: work, housing, health",
@@ -304,8 +305,8 @@
       "description": "Learn the Dutch you need every day: calling the GP, asking the way, the municipality, shops and school. Short conversations with words and a test."
     },
     "/organisations/": {
-      "title": "KNM and Dutch for newcomers: for COA and municipalities",
-      "description": "A free app for newcomers: KNM exam practice and everyday Dutch, with conversations to practise together. For COA, municipalities and language schools."
+      "title": "Meedoen in Nederland: app for COA, municipalities and schools",
+      "description": "Free app for newcomers: everyday Dutch and practice for the KNM exam, with conversations to practise together. For COA, municipalities and language schools."
     }
   },
   "buy": {
@@ -480,7 +481,7 @@
     "title": "Wegwijs",
     "fullTitle": "Wegwijs: everyday Dutch",
     "description": "Learn the Dutch you need every day: calling the GP, asking the way, shopping, understanding a letter from the municipality. Short conversations with words and a test.",
-    "lead": "Beside the KNM: the Dutch you need every day. Each situation has a short conversation, the key words, sentences you can use, a tip about how things work in the Netherlands and a short test. The Dutch is always shown, with its meaning in English.",
+    "lead": "The Dutch you need every day. Each situation has a short conversation, the key words, sentences you can use, a tip about how things work in the Netherlands and a short test. The Dutch is always shown, with its meaning in English.",
     "unitLabel": "Part {n}",
     "situations": "{n} situations",
     "of": "Situation {n} of {m}",
@@ -504,7 +505,7 @@
       "A2": "A bit further (A2)"
     },
     "homeTitle": "Wegwijs: everyday Dutch",
-    "homeLead": "Beside the KNM: short conversations for reception, the GP, the municipality, the shop and school. Practise them as a role play, alone or together.",
+    "homeLead": "Short conversations for reception, the GP, the municipality, the shop and school. Practise them as a role play, alone or together.",
     "homeCta": "To Wegwijs",
     "start": "Start with situation 1",
     "dutchTitle": "In Dutch:",
@@ -528,17 +529,17 @@
   },
   "orgs": {
     "title": "For COA, municipalities and language schools",
-    "description": "A free app for newcomers: practice for the KNM exam and everyday Dutch. What residents get and what it brings your organisation.",
-    "lead": "An app for newcomers, free for the resident. First the KNM exam, because that is what they face first; beside it, everyday Dutch. Residents learn on their own and together, and your staff get time back.",
+    "description": "Meedoen in Nederland: a free app for newcomers with everyday Dutch and practice for the KNM exam. What residents get and what it brings your organisation.",
+    "lead": "An app that helps newcomers take part in the Netherlands, free for residents. Everyday Dutch, for every resident from the first day. And because the KNM exam is an important part of civic integration, the app goes into it in extra depth. Residents learn alone and together, and your staff gain time.",
     "partsTitle": "What residents get",
     "parts": [
       {
-        "title": "The KNM exam",
-        "text": "{themes} themes and {lessons} lessons following the exam's learning objectives, with tests, smart review and a practice exam."
-      },
-      {
         "title": "Wegwijs: everyday Dutch",
         "text": "{units} parts with {situations} situations: living in reception, the GP, school, work, the shop, the bank, the police, the municipality and free time."
+      },
+      {
+        "title": "The KNM exam",
+        "text": "{themes} themes and {lessons} lessons following the exam's learning objectives, with tests, smart review and a practice exam."
       },
       {
         "title": "Practising conversations",
@@ -592,12 +593,12 @@
     "button": "Send the app",
     "whatsapp": "Via WhatsApp",
     "copied": "Link copied",
-    "message": "Practise for the KNM exam for free and learn everyday Dutch:"
+    "message": "Learn everyday Dutch for free and practise for the KNM exam:"
   },
   "start": {
     "title": "Welcome",
-    "description": "Start practising for the KNM exam and everyday Dutch.",
-    "lead": "Practise for the KNM exam for free and learn everyday Dutch. Choose your language and start.",
+    "description": "Start with everyday Dutch and practise for the KNM exam.",
+    "lead": "Learn the Dutch you need every day for free and practise for the KNM exam. Choose your language and start.",
     "checking": "Checking the code…",
     "welcome": "Welcome! Through {name} you have everything open.",
     "renews": "As long as {name} takes part, everything stays open. You don't need to do anything, and you don't need an account.",
@@ -615,8 +616,8 @@
     "installText": "Then you open it with one tap, and lessons you have already opened also work without internet."
   },
   "poster": {
-    "title": "Practise for the KNM exam for free",
-    "lead": "And learn everyday Dutch. On your phone, in your own language.",
+    "title": "Everyday Dutch, for free",
+    "lead": "And practice for the KNM exam. On your phone, in your own language.",
     "scan": "Scan the code with your phone's camera",
     "place": "For residents of {name}"
   },
@@ -704,9 +705,9 @@
   },
   "sheet": {
     "title": "Product sheet",
-    "description": "One page about the KNM app for COA, municipalities and language schools, to print or pass on.",
-    "headline": "KNM and Dutch for newcomers",
-    "sub": "Free for residents, paid for by the organisation with a licence per location.",
+    "description": "One page about Meedoen in Nederland for COA, municipalities and language schools, to print or forward.",
+    "headline": "Meedoen in Nederland",
+    "sub": "Everyday Dutch and practice for the KNM exam. Free for residents, paid for by the organisation with a licence per location.",
     "print": "Print or save as PDF",
     "privacy": "No account, no names, no email addresses. Progress stays on the device; per location we only count how often the code was opened.",
     "privacyTitle": "Privacy",

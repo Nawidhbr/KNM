@@ -8,7 +8,7 @@ import startScript from "../../scripts/start.js?url";
  * Where a location's QR code leads (/<locale>/start/?l=<code>, the code from api/_licence.js): the code is checked
  * with /api/redeem, the licence is kept in this browser as `licence` ({ code, until, loc, name, checked }) and every
  * page then carries data-access (head-study.js). The page welcomes the resident by the location's name, offers the
- * languages and the two ways in (the KNM, Wegwijs) and installing the app. Without a code it is a plain start page,
+ * languages and the two ways in (Wegwijs, the KNM) and installing the app. Without a code it is a plain start page,
  * which also shows a licence kept earlier, so the language buttons (to /<code>/start/) need no code.
  * Not indexed and not in the sitemap.
  */
@@ -49,13 +49,13 @@ const texts = Object.fromEntries(["checking", "welcome", "renews", "invalid", "u
     </section>
 
     <div class="start-choices">
-      <a class="card start-choice" href={`/${locale}/study/`}>
-        <strong>{S.knmTitle} <span class="arr" aria-hidden="true">→</span></strong>
-        <span>{S.knmText}</span>
-      </a>
       <a class="card start-choice" href={`/${locale}/wegwijs/`}>
         <strong>{S.wegwijsTitle} <span class="arr" aria-hidden="true">→</span></strong>
         <span>{S.wegwijsText}</span>
+      </a>
+      <a class="card start-choice" href={`/${locale}/study/`}>
+        <strong>{S.knmTitle} <span class="arr" aria-hidden="true">→</span></strong>
+        <span>{S.knmText}</span>
       </a>
     </div>
 

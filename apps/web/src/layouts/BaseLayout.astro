@@ -124,8 +124,8 @@ const tabs = studyHere
       <div class="site-tabs">
         <div class="wrap wrap-wide">
           <a class="brand" href={`/${locale}/`}>
-            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="36" height="36"><rect width="64" height="64" fill="var(--stijl-black)" /><rect x="4" y="4" width="38" height="38" fill="var(--stijl-orange)" /><rect x="46" y="4" width="14" height="38" fill="var(--stijl-blue)" /><rect x="4" y="46" width="38" height="14" fill="var(--stijl-white)" /><rect x="46" y="46" width="14" height="14" fill="var(--stijl-red)" /><path d="M15 12v22M17 22l9-10M19 21l8 13" stroke="var(--stijl-black)" stroke-width="4.5" stroke-linecap="square" fill="none" /></svg></span>
-            <span class="brand-latin">{SITE.name}</span>
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="36" height="36"><rect width="64" height="64" fill="var(--stijl-black)" /><rect x="4" y="4" width="38" height="38" fill="var(--stijl-orange)" /><rect x="46" y="4" width="14" height="38" fill="var(--stijl-blue)" /><rect x="4" y="46" width="38" height="14" fill="var(--stijl-white)" /><rect x="46" y="46" width="14" height="14" fill="var(--stijl-red)" /><path d="M13 34V13l10 12 10-12v21" stroke="var(--stijl-black)" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter" fill="none" /></svg></span>
+            <span class="brand-latin"><span class="brand-long">{SITE.name}</span><span class="brand-short">{SITE.short}</span></span>
           </a>
           <nav class="site-nav" aria-label={N.main}>
             {nav.map((item) => <a href={item.href} aria-current={item.current ? "page" : undefined}>{item.label}</a>)}

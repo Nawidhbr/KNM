@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tagline": "Oefen voor het KNM-examen, les voor les",
-    "homeDescription": "Leer voor het KNM-examen van de inburgering: korte lessen per thema met toetsen, een kennisbank over Nederland en herhalen. In eenvoudig Nederlands.",
-    "titleSuffix": "KNM oefenen"
+    "tagline": "Nederlands voor elke dag en het KNM-examen",
+    "homeDescription": "Leer het Nederlands dat je elke dag nodig hebt en oefen voor het KNM-examen van de inburgering. Gratis, met uitleg in je eigen taal.",
+    "titleSuffix": "Meedoen in Nederland"
   },
   "nav": {
     "main": "Hoofdmenu",
@@ -46,14 +46,15 @@
     "results": "Zoekresultaten"
   },
   "home": {
-    "kicker": "Kennis van de Nederlandse Maatschappij",
-    "title": "Haal je KNM-examen, les voor les",
-    "lead": "Korte lessen in eenvoudig Nederlands over werk, wonen, zorg, instanties en de rechtsstaat. Na elke les een korte toets: met twee sterren gaat de volgende les open.",
-    "start": "Begin met leren",
+    "kicker": "Nederlands voor elke dag en het KNM-examen",
+    "title": "Meedoen in Nederland, vanaf de eerste dag",
+    "lead": "Oefen korte gesprekken voor elke dag: bij de huisarts, op school, bij de gemeente en in de winkel. En leer stap voor stap voor het KNM-examen van de inburgering. In eenvoudig Nederlands, met uitleg in je eigen taal.",
+    "start": "Nederlands voor elke dag",
+    "knmStart": "Oefen voor het KNM-examen",
     "continueTo": "Verder met: {name}",
     "searchLabel": "Zoek in de lessen en de kennisbank",
-    "themesTitle": "De acht thema's van het examen",
-    "themesLead": "Het examen gaat over acht thema's. Begin waar je wilt; in elk thema gaan de lessen een voor een open.",
+    "themesTitle": "Oefenen voor het KNM-examen",
+    "themesLead": "Het KNM-examen is een belangrijk deel van de inburgering, daarom gaan we er dieper op in: acht thema's met korte lessen en toetsen. Begin waar je wilt; in elk thema gaan de lessen een voor een open.",
     "topicsTitle": "Kennisbank",
     "topicsLead": "Onderwerpen uit het examen, rustig uitgelegd.",
     "allTopics": "Alle onderwerpen",
@@ -63,9 +64,9 @@
     "examLead": "45 minuten op de computer bij DUO, meerkeuzevragen met plaatjes, in eenvoudig Nederlands.",
     "examCta": "Lees hoe het examen werkt",
     "steps": [
-      "Kies een thema",
-      "Lees een korte les",
-      "Maak de toets: met twee sterren gaat de volgende les open",
+      "Kies je taal",
+      "Oefen gesprekken voor elke dag",
+      "Leer voor het KNM-examen, thema voor thema",
       "Herhaal je fouten en maak een oefenexamen"
     ],
     "stepsTitle": "Zo werkt het"
@@ -200,7 +201,7 @@
   "about": {
     "title": "Over deze site",
     "description": "Wat deze site is, hoe de lessen gemaakt worden en wie erachter zit.",
-    "lead": "Deze site helpt inburgeraars zich voor te bereiden op het examen Kennis van de Nederlandse Maatschappij (KNM).",
+    "lead": "Deze site helpt nieuwkomers mee te doen in Nederland: met het Nederlands dat ze elke dag nodig hebben, en met oefenen voor het examen Kennis van de Nederlandse Maatschappij (KNM) van de inburgering.",
     "body": [
       "De lessen volgen de eindtermen van het KNM-examen die sinds 1 juli 2025 gelden (Staatscourant 2024, 15802). Elke toetsvraag hoort bij een eindterm, en elke les en pagina noemt haar bronnen.",
       "De lessen worden opgesteld met hulp van AI en gecontroleerd tegen de eindtermen en officiële bronnen. Ze blijven als concept gemarkeerd tot een bevoegde NT2-docent ze heeft nagekeken.",
@@ -272,8 +273,8 @@
   },
   "seo": {
     "/": {
-      "title": "KNM oefenen voor het inburgeringsexamen: lessen en oefenvragen",
-      "description": "Oefen voor het KNM-examen van de inburgering: korte lessen per thema met oefenvragen, uitleg in eenvoudig Nederlands en een kennisbank over Nederland."
+      "title": "Meedoen in Nederland: Nederlands voor elke dag en KNM oefenen",
+      "description": "Gratis app voor nieuwkomers: leer Nederlands voor elke dag met korte gesprekken en oefen voor het KNM-examen met lessen en oefenvragen. In je eigen taal."
     },
     "/study/": {
       "title": "KNM oefenvragen per thema: werk, wonen, zorg en meer",
@@ -304,8 +305,8 @@
       "description": "Leer het Nederlands dat je elke dag nodig hebt: de huisarts bellen, de weg vragen, de gemeente, de winkel en school. Korte gesprekken met woorden en een toets."
     },
     "/organisations/": {
-      "title": "KNM en Nederlands voor nieuwkomers: voor COA en gemeenten",
-      "description": "Gratis app voor nieuwkomers: KNM-examen oefenen en Nederlands voor elke dag, met gesprekken om samen te oefenen. Voor COA, gemeenten en taalscholen."
+      "title": "Meedoen in Nederland: app voor COA, gemeenten en taalscholen",
+      "description": "Gratis app voor nieuwkomers: Nederlands voor elke dag en oefenen voor het KNM-examen, met gesprekken om samen te oefenen. Voor COA, gemeenten en taalscholen."
     }
   },
   "buy": {
@@ -482,7 +483,7 @@
     "title": "Wegwijs",
     "fullTitle": "Wegwijs: Nederlands voor elke dag",
     "description": "Leer Nederlands voor elke dag: de huisarts bellen, de weg vragen, boodschappen doen, een brief van de gemeente begrijpen. Korte gesprekken met woorden en een toets.",
-    "lead": "Naast de KNM: het Nederlands dat je elke dag nodig hebt. Elke situatie heeft een kort gesprek, de belangrijkste woorden, zinnen die je kunt gebruiken, een tip over hoe het in Nederland gaat en een korte toets.",
+    "lead": "Het Nederlands dat je elke dag nodig hebt. Elke situatie heeft een kort gesprek, de belangrijkste woorden, zinnen die je kunt gebruiken, een tip over hoe het in Nederland gaat en een korte toets.",
     "unitLabel": "Deel {n}",
     "situations": "{n} situaties",
     "of": "Situatie {n} van {m}",
@@ -506,7 +507,7 @@
       "A2": "Iets verder (A2)"
     },
     "homeTitle": "Wegwijs: Nederlands voor elke dag",
-    "homeLead": "Naast de KNM: korte gesprekken voor de opvang, de huisarts, de gemeente, de winkel en de school. Oefen ze als rollenspel, alleen of samen.",
+    "homeLead": "Korte gesprekken voor de opvang, de huisarts, de gemeente, de winkel en de school. Oefen ze als rollenspel, alleen of samen.",
     "homeCta": "Naar Wegwijs",
     "start": "Begin met situatie 1",
     "dutchTitle": "In het Nederlands:",
@@ -530,17 +531,17 @@
   },
   "orgs": {
     "title": "Voor COA, gemeenten en taalscholen",
-    "description": "Een gratis app voor nieuwkomers: oefenen voor het KNM-examen en Nederlands voor elke dag. Wat bewoners krijgen en wat het uw organisatie oplevert.",
-    "lead": "Een app voor nieuwkomers, gratis voor de bewoner. Eerst het KNM-examen, want dat komt als eerste op hen af; daarnaast Nederlands voor elke dag. Bewoners leren zelf en samen, en uw begeleiders krijgen tijd terug.",
+    "description": "Meedoen in Nederland: een gratis app voor nieuwkomers met Nederlands voor elke dag en oefenen voor het KNM-examen. Wat bewoners krijgen en wat het oplevert.",
+    "lead": "Een app waarmee nieuwkomers meedoen in Nederland, gratis voor de bewoner. Nederlands voor elke dag, voor alle bewoners vanaf de eerste dag. En omdat het KNM-examen een belangrijk deel van de inburgering is, gaat de app daar extra diep op in. Bewoners leren zelf en samen, en uw begeleiders krijgen tijd terug.",
     "partsTitle": "Wat bewoners krijgen",
     "parts": [
       {
-        "title": "Het KNM-examen",
-        "text": "{themes} thema's en {lessons} lessen langs de eindtermen, met toetsen, slim herhalen en een oefenexamen."
-      },
-      {
         "title": "Wegwijs: Nederlands voor elke dag",
         "text": "{units} delen met {situations} situaties: het leven in de opvang, de huisarts, school, werk, de winkel, de bank, de politie, de gemeente en vrije tijd."
+      },
+      {
+        "title": "Het KNM-examen",
+        "text": "{themes} thema's en {lessons} lessen langs de eindtermen, met toetsen, slim herhalen en een oefenexamen."
       },
       {
         "title": "Gesprekken oefenen",
@@ -594,12 +595,12 @@
     "button": "Stuur de app door",
     "whatsapp": "Via WhatsApp",
     "copied": "Link gekopieerd",
-    "message": "Oefen gratis voor het KNM-examen en leer Nederlands voor elke dag:"
+    "message": "Leer gratis Nederlands voor elke dag en oefen voor het KNM-examen:"
   },
   "start": {
     "title": "Welkom",
-    "description": "Begin met oefenen voor het KNM-examen en met Nederlands voor elke dag.",
-    "lead": "Oefen gratis voor het KNM-examen en leer Nederlands voor elke dag. Kies je taal en begin.",
+    "description": "Begin met Nederlands voor elke dag en met oefenen voor het KNM-examen.",
+    "lead": "Leer gratis het Nederlands dat je elke dag nodig hebt en oefen voor het KNM-examen. Kies je taal en begin.",
     "checking": "De code wordt gecontroleerd…",
     "welcome": "Welkom! Via {name} heb je alles open.",
     "renews": "Zolang {name} meedoet, blijft alles open. Je hoeft niets te doen, en je hebt geen account nodig.",
@@ -617,8 +618,8 @@
     "installText": "Dan open je hem met één tik, en lessen die je al hebt geopend werken ook zonder internet."
   },
   "poster": {
-    "title": "Gratis oefenen voor het KNM-examen",
-    "lead": "En Nederlands leren voor elke dag. Op je telefoon, in je eigen taal.",
+    "title": "Nederlands voor elke dag, gratis",
+    "lead": "En oefenen voor het KNM-examen. Op je telefoon, in je eigen taal.",
     "scan": "Scan de code met de camera van je telefoon",
     "place": "Voor bewoners van {name}"
   },
@@ -706,9 +707,9 @@
   },
   "sheet": {
     "title": "Productblad",
-    "description": "Eén pagina over de KNM-app voor het COA, gemeenten en taalscholen, om te printen of door te sturen.",
-    "headline": "KNM en Nederlands voor nieuwkomers",
-    "sub": "Gratis voor bewoners, betaald door de organisatie met een licentie per locatie.",
+    "description": "Eén pagina over Meedoen in Nederland voor het COA, gemeenten en taalscholen, om te printen of door te sturen.",
+    "headline": "Meedoen in Nederland",
+    "sub": "Nederlands voor elke dag en oefenen voor het KNM-examen. Gratis voor bewoners, betaald door de organisatie met een licentie per locatie.",
     "print": "Printen of opslaan als pdf",
     "privacy": "Geen account, geen namen, geen e-mailadressen. De voortgang blijft op het toestel; per locatie tellen we alleen hoe vaak de code is geopend.",
     "privacyTitle": "Privacy",

@@ -7,7 +7,10 @@ import { lessonPath, themePath, themes } from "../../lib/course";
 import { organization, website } from "../../lib/structured-data";
 import ShareApp from "../../components/ShareApp.astro";
 
-/** The home page: what the site is, the way into the study portal, the eight themes, the knowledge base and what is changing. */
+/**
+ * The home page of Meedoen in Nederland: everyday Dutch (Wegwijs) first, for every newcomer, then the KNM exam, an important
+ * part of civic integration and so worked out in more depth (the eight themes), the knowledge base and what is changing.
+ */
 export const getStaticPaths = localePaths;
 const { locale } = Astro.params as { locale: string };
 const ui = t(locale);
@@ -26,8 +29,8 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
     <h1>{H.title}</h1>
     <p class="lead">{H.lead}</p>
     <div class="hero-actions">
-      {first && <a class="btn btn-red" href={lessonPath(locale, first.id, 1)} data-home-continue data-label={H.continueTo}>{H.start}</a>}
-      <a class="btn btn-outline" href={`/${locale}/topics/knm-examen/`}>{H.examCta}</a>
+      <a class="btn btn-red" href={`/${locale}/wegwijs/`}>{H.start}</a>
+      {first && <a class="btn btn-outline" href={lessonPath(locale, first.id, 1)} data-home-continue data-label={H.continueTo}>{H.knmStart}</a>}
     </div>
     </div>
     <div class="home-steps">
@@ -38,6 +41,12 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
         ))}
       </ol>
     </div>
+  </section>
+
+  <section class="card practice-exam home-wegwijs" aria-labelledby="wegwijs-title">
+    <h2 id="wegwijs-title">{ui.wegwijs.homeTitle}</h2>
+    <p>{ui.wegwijs.homeLead}</p>
+    <p class="practice-more"><a class="btn btn-outline" href={`/${locale}/wegwijs/`}>{ui.wegwijs.homeCta}</a></p>
   </section>
 
   <section aria-labelledby="themes-title">
@@ -72,12 +81,6 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
         );
       })}
     </ul>
-  </section>
-
-  <section class="card practice-exam" aria-labelledby="wegwijs-title">
-    <h2 id="wegwijs-title">{ui.wegwijs.homeTitle}</h2>
-    <p>{ui.wegwijs.homeLead}</p>
-    <p class="practice-more"><a class="btn btn-outline" href={`/${locale}/wegwijs/`}>{ui.wegwijs.homeCta}</a></p>
   </section>
 
   <ShareApp locale={locale} />
