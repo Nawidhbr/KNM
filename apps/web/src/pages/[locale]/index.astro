@@ -6,6 +6,7 @@ import { getNews, getThemeIndex, getTopics, has, tx } from "@knm/content";
 import { lessonPath, themePath, themes } from "../../lib/course";
 import { organization, website } from "../../lib/structured-data";
 import ShareApp from "../../components/ShareApp.astro";
+import heroVideoScript from "../../scripts/hero-video.js?url";
 
 /**
  * The home page of Meedoen in Nederland: everyday Dutch (Wegwijs) first, for every newcomer, then the KNM exam, an important
@@ -33,7 +34,15 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
       {first && <a class="btn btn-outline" href={lessonPath(locale, first.id, 1)} data-home-continue data-label={H.continueTo}>{H.knmStart}</a>}
     </div>
     </div>
-    <div class="home-steps">
+    <div class="home-steps has-film">
+      {/* The intro film (made in Google Flow, the welcome words in the site's languages laid over it; public/video/): silent, played once, stopping on its last frame; with reduced motion only that frame shows. */}
+      <figure class="home-film">
+        <video poster="/video/home-intro-hd-start.webp" data-still="/video/home-intro-hd-end.webp" autoplay muted playsinline preload="auto" aria-hidden="true">
+          <source src="/video/home-intro-hd.webm" type="video/webm" />
+          <source src="/video/home-intro-hd.mp4" type="video/mp4" />
+        </video>
+        <script is:inline src={heroVideoScript}></script>
+      </figure>
       <p class="eyebrow">{H.stepsTitle}</p>
       <ol>
         {(H.steps as string[]).map((x, i) => (

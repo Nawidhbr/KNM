@@ -171,6 +171,14 @@
   }
 }
 
+/* Home with the intro film: the film is the white field at the top of the blue column, under a black line. */
+:root[data-palette="mondriaan"] .home-steps.has-film { padding-top: 0; background: var(--stijl-blue); }
+:root[data-palette="mondriaan"] .home-steps.has-film .home-film { margin: 0 -22px 26px; border-bottom: 2px solid var(--ink); }
+@media (min-width: 900px) {
+  :root[data-palette="mondriaan"] .home-steps.has-film { padding-top: 0; background: var(--stijl-blue); }
+  :root[data-palette="mondriaan"] .home-steps.has-film .home-film { margin: 0 -34px 30px; }
+}
+
 /* Lessons. */
 :root[data-palette="mondriaan"] .situation { border-inline-start: 4px solid var(--blue); }
 :root[data-palette="mondriaan"] .remember { border: 0; border-top: 2px solid var(--ink); background: var(--red-soft); }

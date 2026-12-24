@@ -8,6 +8,8 @@
 .home-panel .eyebrow { color: var(--on-dark-red); }
 .home-panel h1 { font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1.05; letter-spacing: -0.02em; max-width: 20ch; hyphens: manual; }
 .home-panel-main { display: grid; gap: 14px; align-content: start; }
+.home-film { margin: 0 0 18px; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface); }
+.home-film video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .home-steps ol { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
 .home-steps li { display: flex; align-items: center; gap: 12px; color: var(--header-sub); }
 .home-steps .tile:not(.tile-current) { background: transparent; border-color: var(--header-sub); color: var(--header-ink); }
