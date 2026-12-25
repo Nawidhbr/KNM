@@ -218,7 +218,7 @@
       "Holendî ji tomarên li ser malpera me bi xwe tê xwendin. Zimanên din ji aliyê gerok an amûra we bi xwe ve tên xwendin; em ji bo vê tiştekî naşînin. Hin gerok ji bo dengên xwe xizmeteke serhêl a çêkerê gerokê bikar tînin.",
       "Li ser malpera zindî em serdanan bê cookie dijmêrin (Vercel Web Analytics), û çend gavan: ceribandin an îmtîhaneke meşqê qediya (derbas bû an na), dayînek dest pê kir an qediya. Tiştek ku dikare we nas bike nayê parastin.",
       "Heke skrîpteke li ser rûpelekê xelet biçe, raporeke kurt a şaşiyê ji servera me re tê şandin: rûpel, peyam, guhertoya malperê û navê geroka we. Tiştek li ser we.",
-      "Heke hûn sepanê bi koda QR ya cihekî (wek mînak navendeke pêşwazîkirinê) vekin, geroka we koda û navê wî cihî diparêze, da ku her tişt vekirî bimîne. Hefteyê carekê geroka we ji servera me dipirse ka lîsansa cihî hîn derbas dibe; tenê ew kod tê şandin. Em dijmêrin koda cihekî çend caran tê vekirin, bêyî tiştekî li ser we.",
+      "Heke hûn sepanê bi koda QR ya cihekî (wek mînak navendeke pêşwazîkirinê) vekin, geroka we koda û navê wî cihî diparêze, da ku her tişt vekirî bimîne. Hefteyê carekê geroka we ji servera me dipirse ka lîsansa cihî hîn derbas dibe; tenê ew kod tê şandin. Ji bo her cihî em dijmêrin kod çend caran tê vekirin û çend test û îmtîhanên ceribandinê têne qedandin, bêyî tiştekî li ser we.",
       "Heke hûn forma têkiliyê bikar bînin, peyama we bi e-nameyê ji me re tê şandin. Ew li ser malperê nayê parastin."
     ],
     "payments": [
@@ -570,7 +570,7 @@
     "access": [
       "Her cihek koda xwe ya QR distîne, li ser posterekî A4 ji bo daliqandinê, bi ravekirinê bi holendî, îngilîzî, darî, farisî, erebî, tirkî, tigrînî, kurdî, somalî, spanî û fransî.",
       "Niştecih kodê bi telefona xwe dixwînin, zimanê xwe hildibijêrin û her tişt yekser ji wan re vekirî ye: bê hesab, bê nav, bê navnîşana e-nameyê.",
-      "Heta ku lîsans derbas dibe, her tişt vekirî dimîne. Sepan vê her hefte bi xwe kontrol dike, û ji bo her cihî em dibînin kod çend caran hat vekirin."
+      "Heta ku lîsans derbas dibe, her tişt vekirî dimîne. Sepan vê her hefte bi xwe kontrol dike, û ji bo her cihî em dibînin kod çend caran hat vekirin û çend ders û îmtîhanên ceribandinê hatin qedandin."
     ],
     "docsTitle": "Ji bo xwendin û parvekirinê",
     "docs": {

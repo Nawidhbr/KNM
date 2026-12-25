@@ -218,7 +218,7 @@
       "Dutch is read aloud from recordings on our own site. Other languages are read by your own browser or device; we send nothing for that. Some browsers do use an online service of the browser's maker for their voices.",
       "On the live site we count visits without cookies (Vercel Web Analytics), and a few steps: a test or practice exam finished (passed or not), a payment started or completed. Nothing is kept that could identify you.",
       "If a script on a page goes wrong, a short error report is sent to our server: the page, the message, the site version and your browser's name. Nothing about you.",
-      "If you open the app through a location's QR code (for example a reception centre), your browser keeps that location's code and name, so that everything stays open. Once a week your browser asks our server whether the location's licence is still running; only that code is sent. We count how often a location's code is opened, without anything about you.",
+      "If you open the app through a location's QR code (for example a reception centre), your browser keeps that location's code and name, so that everything stays open. Once a week your browser asks our server whether the location's licence is still running; only that code is sent. Per location we count how often the code is opened and how many tests and practice exams are finished, without anything about you.",
       "If you use the contact form, your message is emailed to us. It is not stored on the site."
     ],
     "payments": [
@@ -568,7 +568,7 @@
     "access": [
       "Every location gets its own QR code, on an A4 poster to put up, with the explanation in Dutch, English, Dari, Farsi, Arabic, Turkish, Tigrinya, Kurdish, Somali, Spanish and French.",
       "Residents scan the code with their phone, choose their language and have everything open straight away: no account, no name, no email address.",
-      "As long as the licence runs, everything stays open. The app checks this by itself every week, and per location we see how often the code was opened."
+      "As long as the licence runs, everything stays open. The app checks this by itself every week, and per location we see how often the code was opened and how many lessons and practice exams were finished."
     ],
     "docsTitle": "To read and pass on",
     "docs": {
@@ -644,7 +644,7 @@
       {
         "h": "What we count",
         "p": [
-          "Visits and a few steps (a test or practice exam finished, a location's code opened), without cookies, with Vercel Web Analytics. According to Vercel, visitors are not stored but recognised by a hash of the request that expires after 24 hours; we see only totals. Per location we see how often the code was opened, not by whom."
+          "Visits and a few steps (a test or practice exam finished, a location's code opened), without cookies, with Vercel Web Analytics. According to Vercel, visitors are not stored but recognised by a hash of the request that expires after 24 hours; we see only totals. A reader who opened the app through a location's QR code also sends that location's code with those steps (not the person), so per location we see how often the code was opened and how many lessons, conversations and practice exams were finished, not by whom."
         ]
       },
       {
@@ -709,7 +709,7 @@
     "headline": "Meedoen in Nederland",
     "sub": "Everyday Dutch and practice for the KNM exam. Free for residents, paid for by the organisation with a licence per location.",
     "print": "Print or save as PDF",
-    "privacy": "No account, no names, no email addresses. Progress stays on the device; per location we only count how often the code was opened.",
+    "privacy": "No account, no names, no email addresses. Progress stays on the device; per location we only count numbers: codes opened, lessons and practice exams finished.",
     "privacyTitle": "Privacy",
     "languagesTitle": "Languages",
     "languages": "Simple Dutch, with a help translation in English, Dari, Farsi, Arabic, Turkish, Tigrinya, Kurdish (Kurmanji and Sorani), Somali, Spanish and French.",

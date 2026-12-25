@@ -1,0 +1,44 @@
+# On the first of every month: the overview per location of the month before (scripts/location-report.mjs), as an
+# issue labelled "maandoverzicht", so GitHub mails it and it can be forwarded to the organisations. Also by hand
+# (Actions → Location report → Run workflow, optionally with a month YYYY-MM). Needs the secret VERCEL_TOKEN (a
+# Vercel access token of the team); without it the run stops with a note. About one Actions minute a month.
+name: Location report
+
+on:
+  schedule:
+    - cron: "41 6 1 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Month (YYYY-MM); empty for last month"
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/location-report.mjs
+            api/_licences.js
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Make the overview
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: node scripts/location-report.mjs ${{ github.event.inputs.month }} > report.md
+      - name: Open the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create maandoverzicht --color 21468B --description "Monthly overview per location" -R "$GITHUB_REPOSITORY" 2>/dev/null || true
+          title=$(head -1 report.md | sed 's/^# //')
+          gh issue create -R "$GITHUB_REPOSITORY" --label maandoverzicht --title "$title" --body-file report.md

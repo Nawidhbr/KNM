@@ -38,6 +38,12 @@ effect only in a new build).
 | `PAYMENTS` | `on` shows the offer and locks themes 2–8 for readers without access. Needs the business details in `apps/web/src/config/company.js`. | Last, after a test purchase. |
 | `PREVIEW_LOCALES` | A language code from `PREVIEWABLE` (`config/site.ts`) builds that language's pages for review: linked in the language menu, never indexed, not in the sitemap, and its help on the Dutch pages. **Preview environment only**, never Production. Every prepared language is live now, so the list is empty. | While a speaker checks a new language. |
 
+GitHub secret (repository settings → Secrets and variables → Actions), not a Vercel variable:
+
+| Secret | What it does | When |
+| --- | --- | --- |
+| `VERCEL_TOKEN` | Lets `.github/workflows/location-report.yml` read the counts per location from Vercel's Web Analytics API for the monthly overview (`scripts/location-report.mjs`). A Vercel access token scoped to the team, made in Vercel under Account settings → Tokens. | Before the first pilot month ends. |
+
 ## Launch checklist
 
 1. Vercel settings as above; the `uptime` workflow passes.

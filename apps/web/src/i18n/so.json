@@ -218,7 +218,7 @@
    "Nederlandiga waxaa lagu akhriyaa duubisyo ku jira boggeenna. Luqadaha kale waxaa akhriya browser-kaaga ama qalabkaaga; taas waxba uma dirno. Browser-yada qaarkood codadkooda waxay u isticmaalaan adeeg online ah oo uu leeyahay shirkadda browser-ka samaysay.",
    "Bogga tooska ah waxaan ku tirinnaa booqashooyinka iyadoon cookies la isticmaalin (Vercel Web Analytics), iyo dhowr tallaabo: imtixaan ama imtixaan tijaabo ah oo la dhammeeyay (la gudbay ama aan la gudbin), lacag-bixin la bilaabay ama la dhammeeyay. Waxba lama kaydiyo oo lagu aqoonsan karo.",
    "Haddii script bog ku jira uu khaldamo, warbixin khalad oo gaaban ayaa loo diraa server-keenna: bogga, fariinta, nooca bogga iyo magaca browser-kaaga. Waxba kuma saabsana adiga.",
-   "Haddii aad app-ka ku furto QR code-ka goob (tusaale ahaan xarun soo dhaweyn), browser-kaagu wuxuu kaydiyaa code-ka iyo magaca goobtaas, si wax walba u furnaadaan. Toddobaadkiiba mar browser-kaagu wuxuu server-keenna weydiiyaa in shatiga goobtu weli socdo; code-kaas oo keliya ayaa la diraa. Waxaan tirinnaa inta jeer ee code goob la furo, iyadoon waxba kaa la ogaan.",
+   "Haddii aad app-ka ku furto QR code-ka goob (tusaale ahaan xarun soo dhaweyn), browser-kaagu wuxuu kaydiyaa code-ka iyo magaca goobtaas, si wax walba u furnaadaan. Toddobaadkiiba mar browser-kaagu wuxuu server-keenna weydiiyaa in shatiga goobtu weli socdo; code-kaas oo keliya ayaa la diraa. Goob kasta waxaan tirinnaa inta jeer ee code-ka la furo iyo inta imtixaan iyo imtixaan tababar ah la dhammeeyo, iyadoon waxba kaa la ogaan.",
    "Haddii aad isticmaasho foomka xiriirka, fariintaada iimayl ahaan ayaa noo la soo diraa. Boggu ma kaydiyo."
   ],
   "payments": [
@@ -572,7 +572,7 @@
   "access": [
    "Goob kasta waxay helaysaa QR code u gaar ah, oo ku yaal boodhka A4 ah oo la dhejin karo, oo sharaxaaddu ku qoran tahay Nederlandis, Ingiriis, Dari, Faarsi, Carabi, Turki, Tigrinya, Kurdi, Soomaali, Isbaanish iyo Faransiis.",
    "Dadka degan waxay code-ka ku iskaan gareeyaan taleefankooda, luqaddooda ayay doortaan, wax walbana isla markiiba waa u furan yihiin: akoon, magac iyo iimayl midna ma jiro.",
-   "Inta shatigu socdo, wax walba way furnaanayaan. App-ku si iskiis ah ayuu toddobaad kasta u hubiyaa, goob kastana waxaan aragnaa inta jeer ee code-ka la furay."
+   "Inta shatigu socdo, wax walba way furnaanayaan. App-ku si iskiis ah ayuu toddobaad kasta u hubiyaa, goob kastana waxaan aragnaa inta jeer ee code-ka la furay iyo inta cashar iyo imtixaan tababar ah la dhammeeyay."
   ],
   "docsTitle": "Wax la akhriyo oo la gudbiyo",
   "docs": {

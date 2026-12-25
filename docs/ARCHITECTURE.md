@@ -38,8 +38,12 @@ Each location is one entry in `api/_licences.js` (id, organisation, name, from, 
 cannot be guessed. `/api/redeem` checks the signature and the list and answers with at most 30 days of access, never
 beyond the licence's last day. The start page keeps it in the browser as `licence` ({ code, until, loc, name,
 checked }); `head-study.js` counts it like bought access; `licence-refresh.js` asks again once a week, so a licence
-that ends stops within about a month. Nothing about the resident is sent or kept; the only count is the Web Analytics
-event "Licence opened" with the location's id. `npm run licence -- <id>` makes the link, the QR code and the A4
+that ends stops within about a month. Nothing about the resident is sent or kept; what is counted is the Web Analytics
+event "Licence opened" with the location's id, and while a licence is active `window.__track` (scripts/head-study.js)
+adds that id (`loc`) to the other counted steps ("Test finished", "Exam finished"). The monthly overview per location
+(`scripts/location-report.mjs`, run on the first of the month by `.github/workflows/location-report.yml`, which opens
+an issue labelled `maandoverzicht`) reads those counts from Vercel's Web Analytics API with the secret `VERCEL_TOKEN`:
+new phones, KNM lessons and Wegwijs conversations passed, practice exams taken and passed. `npm run licence -- <id>` makes the link, the QR code and the A4
 poster (see docs/DEPLOY.md).
 
 ## Checks

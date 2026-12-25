@@ -218,7 +218,7 @@
    "El neerlandés se lee en voz alta con grabaciones de nuestro propio sitio. Otros idiomas los lee tu propio navegador o dispositivo; para eso no enviamos nada. Algunos navegadores sí usan un servicio en línea del fabricante del navegador para sus voces.",
    "En el sitio en vivo contamos las visitas sin cookies (Vercel Web Analytics), y algunos pasos: una prueba o un examen de prueba terminado (superado o no), un pago iniciado o completado. No se guarda nada que pueda identificarte.",
    "Si un script de una página falla, se envía un breve informe de error a nuestro servidor: la página, el mensaje, la versión del sitio y el nombre de tu navegador. Nada sobre ti.",
-   "Si abres la app con el código QR de un lugar (por ejemplo un centro de acogida), tu navegador guarda el código y el nombre de ese lugar, para que todo siga abierto. Una vez por semana tu navegador pregunta a nuestro servidor si la licencia del lugar sigue vigente; solo se envía ese código. Contamos cuántas veces se abre el código de un lugar, sin nada sobre ti.",
+   "Si abres la app con el código QR de un lugar (por ejemplo un centro de acogida), tu navegador guarda el código y el nombre de ese lugar, para que todo siga abierto. Una vez por semana tu navegador pregunta a nuestro servidor si la licencia del lugar sigue vigente; solo se envía ese código. Por lugar contamos cuántas veces se abre el código y cuántas pruebas y exámenes de práctica se terminan, sin nada sobre ti.",
    "Si usas el formulario de contacto, tu mensaje se nos envía por correo electrónico. No se guarda en el sitio."
   ],
   "payments": [
@@ -572,7 +572,7 @@
   "access": [
    "Cada lugar recibe su propio código QR, en un póster A4 para colgar, con la explicación en neerlandés, inglés, dari, farsi, árabe, turco, tigriña, kurdo, somalí, español y francés.",
    "Los residentes escanean el código con su teléfono, eligen su idioma y tienen todo abierto al momento: sin cuenta, sin nombre, sin correo electrónico.",
-   "Mientras la licencia esté vigente, todo sigue abierto. La app lo comprueba sola cada semana, y por lugar vemos cuántas veces se abrió el código."
+   "Mientras la licencia esté vigente, todo sigue abierto. La app lo comprueba sola cada semana, y por lugar vemos cuántas veces se abrió el código y cuántas lecciones y exámenes de práctica se terminaron."
   ],
   "docsTitle": "Para leer y compartir",
   "docs": {

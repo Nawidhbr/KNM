@@ -218,7 +218,7 @@
       "Felemenkçe, kendi sitemizdeki ses kayıtlarından okunur. Diğer diller kendi tarayıcınız veya cihazınız tarafından okunur; bunun için hiçbir şey göndermeyiz. Bazı tarayıcılar sesleri için tarayıcı üreticisinin çevrimiçi bir hizmetini kullanır.",
       "Canlı sitede ziyaretleri çerezsiz sayarız (Vercel Web Analytics) ve birkaç adımı da: bitirilen bir test veya deneme sınavı (geçilmiş ya da geçilmemiş), başlatılan veya tamamlanan bir ödeme. Sizi tanımlayabilecek hiçbir şey saklanmaz.",
       "Bir sayfadaki bir betik hata verirse, sunucumuza kısa bir hata raporu gönderilir: sayfa, mesaj, sitenin sürümü ve tarayıcınızın adı. Sizinle ilgili hiçbir şey yoktur.",
-      "Uygulamayı bir yerin QR koduyla açarsanız (örneğin bir kabul merkezi), tarayıcınız o yerin kodunu ve adını saklar; böylece her şey açık kalır. Tarayıcınız haftada bir kez sunucumuza o yerin lisansının hâlâ geçerli olup olmadığını sorar; yalnızca o kod gönderilir. Bir yerin kodunun ne sıklıkla açıldığını, sizinle ilgili hiçbir bilgi olmadan sayarız.",
+      "Uygulamayı bir yerin QR koduyla açarsanız (örneğin bir kabul merkezi), tarayıcınız o yerin kodunu ve adını saklar; böylece her şey açık kalır. Tarayıcınız haftada bir kez sunucumuza o yerin lisansının hâlâ geçerli olup olmadığını sorar; yalnızca o kod gönderilir. Her yer için kodun ne sıklıkla açıldığını ve kaç test ile deneme sınavının bitirildiğini, sizinle ilgili hiçbir bilgi olmadan sayarız.",
       "İletişim formunu kullanırsanız, mesajınız bize e-postayla gönderilir. Sitede saklanmaz."
     ],
     "payments": [
@@ -568,7 +568,7 @@
     "access": [
       "Her yer, asmak için A4 bir posterde kendi QR kodunu alır; açıklama Felemenkçe, İngilizce, Darice, Farsça, Arapça, Türkçe, Tigrinya, Kürtçe, Somalice, İspanyolca ve Fransızcadır.",
       "Sakinler kodu telefonlarıyla tarar, dillerini seçer ve her şey hemen açılır: hesap yok, isim yok, e-posta adresi yok.",
-      "Lisans geçerli olduğu sürece her şey açık kalır. Uygulama bunu her hafta kendisi kontrol eder ve her yer için kodun ne sıklıkla açıldığını görürüz."
+      "Lisans geçerli olduğu sürece her şey açık kalır. Uygulama bunu her hafta kendisi kontrol eder ve her yer için kodun ne sıklıkla açıldığını ve kaç ders ile deneme sınavının bitirildiğini görürüz."
     ],
     "docsTitle": "Okumak ve paylaşmak için",
     "docs": {

@@ -5,8 +5,16 @@
 (() => {
   // Counting steps without cookies (Vercel Web Analytics custom events, live site only): a test finished, the practice
   // exam finished, a purchase started and completed. Nothing about the reader; the queue is read by /_vercel/insights.
+  // A reader who came in through a location's QR code has its location id added (`loc`), so the monthly overview per
+  // location (docs/ARCHITECTURE.md) can count its lessons, Wegwijs tests and exams; nothing else about them is sent.
   window.va = window.va || ((...params) => { (window.vaq = window.vaq || []).push(params); });
-  window.__track = (name, data) => { try { window.va("event", { name, data }); } catch {} };
+  window.__track = (name, data) => {
+    try {
+      let loc;
+      try { const l = JSON.parse(localStorage.getItem("licence") || "null"); if (l && l.loc && l.until > Date.now()) loc = l.loc; } catch {}
+      window.va("event", { name, data: loc && !(data && data.loc) ? { ...(data || {}), loc } : data });
+    } catch {}
+  };
   const { path, gates, tracks, paid = [], paidW = [] } = window.__studyVars || { path: [], gates: {}, tracks: [] };
   try {
     const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "") ?? d; } catch { return d; } };

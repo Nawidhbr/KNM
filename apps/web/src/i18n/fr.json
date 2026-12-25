@@ -218,7 +218,7 @@
    "Le néerlandais est lu à voix haute à partir d'enregistrements sur notre propre site. Les autres langues sont lues par votre propre navigateur ou appareil ; nous n'envoyons rien pour cela. Certains navigateurs utilisent toutefois un service en ligne du fabricant du navigateur pour leurs voix.",
    "Sur le site en ligne, nous comptons les visites sans cookies (Vercel Web Analytics), et quelques étapes : un test ou un examen blanc terminé (réussi ou non), un paiement commencé ou terminé. Rien n'est gardé qui pourrait vous identifier.",
    "Si un script d'une page plante, un court rapport d'erreur est envoyé à notre serveur : la page, le message, la version du site et le nom de votre navigateur. Rien sur vous.",
-   "Si vous ouvrez l'application avec le code QR d'un lieu (par exemple un centre d'accueil), votre navigateur garde le code et le nom de ce lieu, pour que tout reste ouvert. Une fois par semaine, votre navigateur demande à notre serveur si la licence du lieu est toujours valable ; seul ce code est envoyé. Nous comptons combien de fois le code d'un lieu est ouvert, sans rien sur vous.",
+   "Si vous ouvrez l'application avec le code QR d'un lieu (par exemple un centre d'accueil), votre navigateur garde le code et le nom de ce lieu, pour que tout reste ouvert. Une fois par semaine, votre navigateur demande à notre serveur si la licence du lieu est toujours valable ; seul ce code est envoyé. Par lieu, nous comptons combien de fois le code est ouvert et combien de tests et d'examens d'entraînement sont terminés, sans rien sur vous.",
    "Si vous utilisez le formulaire de contact, votre message nous est envoyé par e-mail. Il n'est pas gardé sur le site."
   ],
   "payments": [
@@ -572,7 +572,7 @@
   "access": [
    "Chaque lieu reçoit son propre code QR, sur une affiche A4 à accrocher, avec l'explication en néerlandais, anglais, dari, farsi, arabe, turc, tigrigna, kurde, somali, espagnol et français.",
    "Les résidents scannent le code avec leur téléphone, choisissent leur langue et ont tout ouvert immédiatement : pas de compte, pas de nom, pas d'adresse e-mail.",
-   "Tant que la licence court, tout reste ouvert. L'application le vérifie d'elle-même chaque semaine, et par lieu nous voyons combien de fois le code a été ouvert."
+   "Tant que la licence court, tout reste ouvert. L'application le vérifie d'elle-même chaque semaine, et par lieu nous voyons combien de fois le code a été ouvert et combien de leçons et d'examens d'entraînement ont été terminés."
   ],
   "docsTitle": "À lire et à transmettre",
   "docs": {
