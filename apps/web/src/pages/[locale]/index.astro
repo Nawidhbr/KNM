@@ -24,7 +24,15 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
 ---
 
 <BaseLayout title={ui.meta.tagline} description={ui.meta.homeDescription} path="/" locale={locale} wide jsonLd={[organization(), website(locale)]}>
-  <section class="home-panel">
+  <section class="home-panel has-film">
+    {/* The intro film, first on phones and at the top of the right column on wider screens (made in Google Flow, the welcome words in the site's languages laid over it; public/video/): silent, played once, stopping on its last frame; with reduced motion only that frame shows. */}
+    <figure class="home-film">
+      <video poster="/video/home-intro-hd-start.webp" data-still="/video/home-intro-hd-end.webp" autoplay muted playsinline preload="auto" aria-hidden="true">
+        <source src="/video/home-intro-hd.webm" type="video/webm" />
+        <source src="/video/home-intro-hd.mp4" type="video/mp4" />
+      </video>
+      <script is:inline src={heroVideoScript}></script>
+    </figure>
     <div class="home-panel-main">
     <p class="eyebrow">{H.kicker}</p>
     <h1>{H.title}</h1>
@@ -34,15 +42,7 @@ const dateOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(intl
       {first && <a class="btn btn-outline" href={lessonPath(locale, first.id, 1)} data-home-continue data-label={H.continueTo}>{H.knmStart}</a>}
     </div>
     </div>
-    <div class="home-steps has-film">
-      {/* The intro film (made in Google Flow, the welcome words in the site's languages laid over it; public/video/): silent, played once, stopping on its last frame; with reduced motion only that frame shows. */}
-      <figure class="home-film">
-        <video poster="/video/home-intro-hd-start.webp" data-still="/video/home-intro-hd-end.webp" autoplay muted playsinline preload="auto" aria-hidden="true">
-          <source src="/video/home-intro-hd.webm" type="video/webm" />
-          <source src="/video/home-intro-hd.mp4" type="video/mp4" />
-        </video>
-        <script is:inline src={heroVideoScript}></script>
-      </figure>
+    <div class="home-steps">
       <p class="eyebrow">{H.stepsTitle}</p>
       <ol>
         {(H.steps as string[]).map((x, i) => (

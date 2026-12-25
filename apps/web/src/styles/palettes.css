@@ -171,13 +171,16 @@
   }
 }
 
-/* Home with the intro film: the film is the white field at the top of the blue column, under a black line. */
-:root[data-palette="mondriaan"] .home-steps.has-film { padding-top: 0; background: var(--stijl-blue); }
-:root[data-palette="mondriaan"] .home-steps.has-film .home-film { margin: 0 -22px 26px; border-bottom: 2px solid var(--ink); }
+/* Home with the intro film: first on phones, above the title; on wider screens the white field at the top of the blue
+   column, the title beside both. */
+:root[data-palette="mondriaan"] .home-panel.has-film .home-film { margin: 0; border-bottom: 2px solid var(--ink); }
 @media (min-width: 900px) {
-  :root[data-palette="mondriaan"] .home-steps.has-film { padding-top: 0; background: var(--stijl-blue); }
-  :root[data-palette="mondriaan"] .home-steps.has-film .home-film { margin: 0 -34px 30px; }
+  :root[data-palette="mondriaan"] .home-panel.has-film { grid-template-rows: auto 1fr; }
+  :root[data-palette="mondriaan"] .home-panel.has-film .home-panel-main { grid-column: 1; grid-row: 1 / span 2; }
+  :root[data-palette="mondriaan"] .home-panel.has-film .home-film { grid-column: 2; grid-row: 1; border-inline-start: 2px solid var(--ink); }
+  :root[data-palette="mondriaan"] .home-panel.has-film .home-steps { grid-column: 2; grid-row: 2; padding-top: 30px; background: var(--stijl-blue); }
 }
+:root[data-palette="mondriaan"] .home-panel.has-film .home-steps { padding-top: 26px; background: var(--stijl-blue); }
 
 /* Lessons. */
 :root[data-palette="mondriaan"] .situation { border-inline-start: 4px solid var(--blue); }
