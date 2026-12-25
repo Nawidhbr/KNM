@@ -98,6 +98,7 @@
         "fa-af": "می‌توانید پول بپردازید و سؤال‌های صندوق‌دار را بفهمید."
       },
       "picture": "coins",
+      "film": "kassa",
       "speakers": [
         { "nl": "Kassamedewerker", "en": "Cashier", "fa-af": "صندوق‌دار" },
         { "nl": "Ahmad", "en": "Ahmad", "fa-af": "احمد" }

@@ -91,8 +91,18 @@ const mic = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path
 
     <section class="card">
       <h2>{W.dialogue}</h2>
-      <div class={s.picture ? "situation-with-pic" : undefined}>
-        {s.picture && <Picture id={s.picture} class="situation-pic" />}
+      {s.film && (
+        <figure class="ww-film">
+          {/* A short silent film of the situation (Google Flow, in the style of the drawings); loaded only when played. */}
+          <video controls muted playsinline preload="none" poster={`/video/wegwijs/${s.film}.webp`} aria-label={W.filmLabel}>
+            <source src={`/video/wegwijs/${s.film}.webm`} type="video/webm" />
+            <source src={`/video/wegwijs/${s.film}.mp4`} type="video/mp4" />
+          </video>
+          <figcaption>{W.film}</figcaption>
+        </figure>
+      )}
+      <div class={s.picture && !s.film ? "situation-with-pic" : undefined}>
+        {s.picture && !s.film && <Picture id={s.picture} class="situation-pic" />}
         <ol class="ww-dialogue">
           {s.dialogue.map((l) => (
             <li class="ww-line" data-who={l.who}>

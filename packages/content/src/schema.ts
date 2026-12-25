@@ -152,6 +152,8 @@ export const Situation = z.object({
   /** "After this you can …" */
   goal: Text,
   picture: z.string().regex(/^[a-z]+$/).optional(),
+  /** A short silent film of the situation (made in Google Flow): public/video/wegwijs/<film>.{webm,mp4} and <film>.webp, the first frame. */
+  film: z.string().regex(/^[a-z0-9-]+$/).optional(),
   /** Who speaks in the conversation (1–3 people), by their role or name. */
   speakers: z.array(Text).min(1).max(3),
   words: z.array(Text).min(4).max(14),

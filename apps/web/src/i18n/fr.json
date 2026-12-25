@@ -491,6 +491,8 @@
   "of": "Situation {n} sur {m}",
   "goal": "Après cette leçon, vous savez :",
   "dialogue": "La conversation",
+    "film": "Regardez d'abord le film, puis lisez et écoutez la conversation.",
+    "filmLabel": "Film de cette situation (sans son)",
   "words": "Mots",
   "phrases": "Comment le dire",
   "tip": "Bon à savoir",

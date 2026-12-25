@@ -487,6 +487,8 @@
     "of": "Situation {n} of {m}",
     "goal": "After this lesson you can:",
     "dialogue": "The conversation",
+    "film": "Watch the film first, then read and listen to the conversation.",
+    "filmLabel": "Film of this situation (without sound)",
     "words": "Words",
     "phrases": "How to say it",
     "tip": "Good to know",

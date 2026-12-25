@@ -491,6 +491,8 @@
   "of": "Xaaladda {n} ee {m}",
   "goal": "Casharkan kadib waxaad awoodaa:",
   "dialogue": "Wadahadalka",
+    "film": "Marka hore daawo filimka, kadibna akhri oo dhegeyso wadahadalka.",
+    "filmLabel": "Filimka xaaladdan (cod la'aan)",
   "words": "Erayo",
   "phrases": "Sida loo dhaho",
   "tip": "Waa wanaagsan tahay in la ogaado",

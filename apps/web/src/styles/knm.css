@@ -369,3 +369,8 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
   .sheet-band { margin: 0 -16mm 10mm; height: 5mm; }
   .sheet-band, .sheet-contact { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
+
+/* Wegwijs: a short silent film above the conversation (a situation's `film`). */
+.ww-film { margin: 0 0 18px; }
+.ww-film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--surface); border: 2px solid var(--ink); }
+.ww-film figcaption { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }

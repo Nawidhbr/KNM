@@ -487,6 +487,8 @@
     "of": "Durum {n} / {m}",
     "goal": "Bu dersten sonra şunu yapabilirsiniz:",
     "dialogue": "Konuşma",
+    "film": "Önce filmi izleyin, sonra konuşmayı okuyun ve dinleyin.",
+    "filmLabel": "Bu durumun filmi (sessiz)",
     "words": "Kelimeler",
     "phrases": "Nasıl söylenir",
     "tip": "Bilmekte fayda var",
