@@ -18,7 +18,7 @@ security headers, redirects and cache rules) and the functions in `api/` (contac
 | Node.js Version | 22.x |
 | Domains | `www.nederlands.app` (primary); `nederlands.app` redirects to it |
 
-`.github/workflows/uptime.yml` checks every hour, and after every production deploy, that the security headers are
+`.github/workflows/uptime.yml` checks every three hours (Actions minutes are shared with The Mantiqi), and after every production deploy, that the security headers are
 sent and that the functions answer. If not, it opens an issue labelled `uptime` that names this cause.
 
 ## Environment variables

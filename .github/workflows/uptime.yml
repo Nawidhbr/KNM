@@ -1,4 +1,4 @@
-# Every hour, and after each production deploy: is the live site up, quick and set up as built?
+# Every three hours, and after each production deploy: is the live site up, quick and set up as built?
 # - the main pages answer 200 within 8 seconds, with the right content;
 # - the security headers of vercel.json are sent (a Vercel project that builds from apps/web instead of the
 #   repository root silently drops vercel.json and the functions in api/);
@@ -10,7 +10,7 @@ name: Uptime
 
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "23 */3 * * *"
   deployment_status:
   workflow_dispatch:
 
