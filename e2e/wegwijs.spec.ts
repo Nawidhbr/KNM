@@ -1,5 +1,12 @@
 import { expect, test } from "@playwright/test";
 
+// The help languages on a Dutch page sit in one folding picker (components/HelpPicker.astro): open it, then choose.
+async function pickHelp(page: import("@playwright/test").Page, code: string) {
+  const pick = page.locator(".help-pick").first();
+  if ((await pick.count()) && !(await pick.evaluate((d) => (d as HTMLDetailsElement).open))) await pick.locator("summary").click();
+  await page.locator(`.help-btn[data-help-switch="${code}"]`).first().click();
+}
+
 // Wegwijs (everyday Dutch): open from the start, the Dutch always shown, its meaning in the page's language or as a
 // help text on the Dutch pages; a passed situation gets its stars and joins review.
 test("a situation shows the Dutch with its meaning and counts once its test is passed", async ({ page }) => {
@@ -24,7 +31,7 @@ test("on the Dutch pages the meaning is a help text, off until turned on", async
   await page.goto("/nl/wegwijs/eerste-stappen/1/");
   const meaning = page.locator('.ww-words .meaning[data-help-lang="fa-af"]').first();
   await expect(meaning).toBeHidden();
-  await page.locator('.help-btn[data-help-switch="fa-af"]').click();
+  await pickHelp(page, "fa-af");
   await expect(meaning).toBeVisible();
   await expect(page.locator('.ww-words .meaning[data-help-lang="ar"]').first()).toBeHidden();
   await expect(page.locator(".ww-words .meaning:not(.help-tr)")).toHaveCount(0);

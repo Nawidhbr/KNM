@@ -17,7 +17,15 @@ themeButton.addEventListener("click", () => {
   const switches = [...document.querySelectorAll("[data-help-switch]")];
   // data-help holds the codes turned on, separated by spaces (Dari on the Dutch pages, Dutch on the Dari pages).
   const codes = () => (root.dataset.help || "").split(" ").filter(Boolean);
-  const sync = () => switches.forEach((b) => b.setAttribute(b.getAttribute("role") === "switch" ? "aria-checked" : "aria-pressed", String(codes().includes(b.dataset.helpSwitch))));
+  const sync = () => {
+    switches.forEach((b) => b.setAttribute(b.getAttribute("role") === "switch" ? "aria-checked" : "aria-pressed", String(codes().includes(b.dataset.helpSwitch))));
+    // The picker on a lesson shows which languages are on (components/HelpPicker.astro).
+    for (const pick of document.querySelectorAll(".help-pick")) {
+      const on = [...pick.querySelectorAll("[data-help-switch]")].filter((b) => codes().includes(b.dataset.helpSwitch));
+      const cur = pick.querySelector("[data-help-current]");
+      if (cur) cur.textContent = on.map((b) => b.textContent.trim()).join(", ");
+    }
+  };
   for (const b of switches) {
     b.addEventListener("click", () => {
       const code = b.dataset.helpSwitch;
@@ -27,6 +35,8 @@ themeButton.addEventListener("click", () => {
       try { if (next.length) localStorage.setItem("help", next.join(" ")); else localStorage.removeItem("help"); } catch {}
       window.__track?.("Help translation", { lang: code, on: on ? "yes" : "no" });
       sync();
+      const pick = b.closest(".help-pick");
+      if (pick && on) pick.open = false;
     });
   }
   sync();
@@ -94,5 +104,14 @@ themeButton.addEventListener("click", () => {
       cta.href = cta.href.replace(/study\/.*$/, `study/${id}/${tr.next.split("-").pop()}/`);
       cta.textContent = cta.dataset.label.replace("{name}", step?.n || "");
     }
+  }
+})();
+
+// The language button in the header opens the settings menu at its list of languages.
+(() => {
+  const menu = document.getElementById("settings");
+  const target = document.getElementById("settings-lang");
+  for (const b of document.querySelectorAll("[data-to-lang]")) {
+    b.addEventListener("click", () => requestAnimationFrame(() => { try { target?.scrollIntoView({ block: "start" }); } catch {} }));
   }
 })();

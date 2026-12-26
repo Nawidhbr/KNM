@@ -374,3 +374,24 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .ww-film { margin: 0 0 18px; }
 .ww-film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--surface); border: 2px solid var(--ink); }
 .ww-film figcaption { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
+
+/* The help-translation picker (components/HelpPicker.astro): one button that folds open the languages. */
+.say-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.say-row .help-btn, .say-row .say-btn { margin: 0; }
+.help-pick { position: relative; }
+.help-pick > summary { list-style: none; cursor: pointer; }
+.help-pick > summary::-webkit-details-marker { display: none; }
+.help-pick-on:not(:empty) { font-weight: 700; unicode-bidi: isolate; padding-inline-start: 8px; border-inline-start: 1px solid currentColor; }
+.help-pick-caret { margin-inline-start: 4px; font-size: 0.8em; }
+.help-pick[open] .help-pick-caret { transform: rotate(180deg); }
+.help-pick[open] { flex-basis: 100%; }
+.help-pick-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 6px; margin-top: 8px; padding: 10px; border: 2px solid var(--ink); background: var(--surface); }
+.help-pick-item { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; padding: 10px 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; text-align: start; cursor: pointer; }
+.help-pick-item[aria-pressed="true"] { background: var(--red-fill); color: var(--on-red); border-color: var(--ink); font-weight: 700; }
+.help-pick-item[aria-pressed="true"]::after { content: "✓"; }
+
+/* Wegwijs overview: the parts as a short list to jump to; on phones the situations show their titles only. */
+.ww-jump { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.ww-jump a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid var(--line); text-decoration: none; color: var(--ink); font-size: 0.92rem; background: var(--surface); }
+.ww-jump-n { display: inline-grid; place-items: center; min-width: 1.5em; height: 1.5em; background: var(--ink); color: var(--bg); font-weight: 700; font-size: 0.8rem; }
+@media (max-width: 720px) { .ww-path small, .ww-path .name br { display: none; } }

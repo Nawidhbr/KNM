@@ -1,6 +1,13 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
+// The help languages on a Dutch page sit in one folding picker (components/HelpPicker.astro): open it, then choose.
+async function pickHelp(page: import("@playwright/test").Page, code: string) {
+  const pick = page.locator(".help-pick").first();
+  if ((await pick.count()) && !(await pick.evaluate((d) => (d as HTMLDetailsElement).open))) await pick.locator("summary").click();
+  await page.locator(`.help-btn[data-help-switch="${code}"]`).first().click();
+}
+
 // Help translations (config/help.ts, components/Help.astro): Dari folded under the Dutch of a lesson, off until the
 // reader turns it on, remembered for every page, also in review; never on the exam or the English pages.
 test("the Dari help translation is off until turned on, then folds open under each part", async ({
@@ -12,7 +19,7 @@ test("the Dari help translation is off until turned on, then folds open under ea
     .first();
   await expect(fold).toBeHidden();
   const toggle = page.locator('.help-btn[data-help-switch="fa-af"]');
-  await toggle.click();
+  await pickHelp(page, "fa-af");
   await expect(toggle).toHaveAttribute("aria-pressed", "true");
   await expect(
     page.locator('.help-note[data-help-lang="fa-af"]'),
@@ -134,7 +141,7 @@ test("the Dari pages are right to left, with the Dutch original folded under eac
   await expect(
     page.locator('.help-btn[data-help-switch="fa-af"]'),
   ).toHaveAttribute("aria-pressed", "false");
-  await page.locator('.help-btn[data-help-switch="fa-af"]').click();
+  await pickHelp(page, "fa-af");
   await page.goto("/fa-af/study/werk-en-inkomen/1/");
   await expect(page.locator(".help-btn")).toHaveAttribute(
     "aria-pressed",
@@ -237,7 +244,7 @@ test("Arabic is a second help language: on its own, right to left, and both can 
     .locator('.primer-body details.help-tr[data-help-lang="ar"]')
     .first();
   await expect(ar).toBeHidden();
-  await page.locator('.help-btn[data-help-switch="ar"]').click();
+  await pickHelp(page, "ar");
   await expect(ar).toBeVisible();
   await expect(
     page
@@ -247,7 +254,7 @@ test("Arabic is a second help language: on its own, right to left, and both can 
   await ar.locator("summary").click();
   await expect(ar.locator(".help-text")).toHaveAttribute("dir", "rtl");
   await expect(ar.locator(".help-text")).toHaveAttribute("lang", "ar");
-  await page.locator('.help-btn[data-help-switch="fa-af"]').click();
+  await pickHelp(page, "fa-af");
   await expect(page.locator("html")).toHaveAttribute("data-help", "ar fa-af");
 });
 
@@ -256,7 +263,7 @@ test("Turkish: a help translation on the Dutch pages, and pages of its own with 
   request,
 }) => {
   await page.goto("/nl/study/wonen/1/");
-  await page.locator('.help-btn[data-help-switch="tr"]').click();
+  await pickHelp(page, "tr");
   const fold = page
     .locator('.primer-body details.help-tr[data-help-lang="tr"]')
     .first();
@@ -296,7 +303,7 @@ test("Tigrinya: a help translation on the Dutch pages, and pages of its own with
   request,
 }) => {
   await page.goto("/nl/study/wonen/1/");
-  await page.locator('.help-btn[data-help-switch="ti"]').click();
+  await pickHelp(page, "ti");
   const fold = page
     .locator('.primer-body details.help-tr[data-help-lang="ti"]')
     .first();
@@ -342,7 +349,7 @@ test("Kurdish: Kurmanji and Sorani help on the Dutch pages, and pages of their o
     ["kmr", "destûra rûniştinê"],
     ["ckb", "مۆڵەتی نیشتەجێبوون"],
   ]) {
-    await page.locator(`.help-btn[data-help-switch="${code}"]`).click();
+    await pickHelp(page, code);
     const fold = page
       .locator(`.primer-body details.help-tr[data-help-lang="${code}"]`)
       .first();
@@ -406,7 +413,7 @@ test("Kurdish: Kurmanji and Sorani help on the Dutch pages, and pages of their o
 
 test("Farsi: help on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
   await page.goto("/nl/study/wonen/1/");
-  await page.locator('.help-btn[data-help-switch="fa"]').click();
+  await pickHelp(page, "fa");
   const fold = page.locator('.primer-body details.help-tr[data-help-lang="fa"]').first();
   await expect(fold).toBeVisible();
   await fold.locator("summary").click();
@@ -433,7 +440,7 @@ test("Farsi: help on the Dutch pages, and pages of its own with the Dutch as hel
 
 test("Somali: help on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
   await page.goto("/nl/study/wonen/1/");
-  await page.locator('.help-btn[data-help-switch="so"]').click();
+  await pickHelp(page, "so");
   const fold = page.locator('.primer-body details.help-tr[data-help-lang="so"]').first();
   await expect(fold).toBeVisible();
   await fold.locator("summary").click();
@@ -459,7 +466,7 @@ test("Somali: help on the Dutch pages, and pages of its own with the Dutch as he
 
 test("Spanish: help on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
   await page.goto("/nl/study/wonen/1/");
-  await page.locator('.help-btn[data-help-switch="es"]').click();
+  await pickHelp(page, "es");
   const fold = page.locator('.primer-body details.help-tr[data-help-lang="es"]').first();
   await expect(fold).toBeVisible();
   await fold.locator("summary").click();
@@ -483,7 +490,7 @@ test("Spanish: help on the Dutch pages, and pages of its own with the Dutch as h
 
 test("French: help on the Dutch pages, and pages of its own with the Dutch as help", async ({ page, request }) => {
   await page.goto("/nl/study/wonen/1/");
-  await page.locator('.help-btn[data-help-switch="fr"]').click();
+  await pickHelp(page, "fr");
   const fold = page.locator('.primer-body details.help-tr[data-help-lang="fr"]').first();
   await expect(fold).toBeVisible();
   await fold.locator("summary").click();

@@ -659,3 +659,8 @@ picture > source { display: none; }
 /* A lesson or term checked by a teacher (components/ReviewBadge.astro). */
 .badge.badge-reviewed { border-color: var(--ink); color: var(--ink); }
 .badge.badge-reviewed::before { content: "✓ "; }
+
+/* The language button in the header (BaseLayout.astro). */
+.lang-chip { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 0.92rem; font-weight: 700; cursor: pointer; }
+.lang-chip-name { max-width: 9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 520px) { .lang-chip { width: 36px; padding: 0; justify-content: center; } .lang-chip-name { display: none; } }

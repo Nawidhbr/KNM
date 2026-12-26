@@ -31,6 +31,10 @@ const first = all[0];
     <h1>{W.fullTitle}</h1>
     <p class="lead">{W.lead}</p>
     {first && <div class="hero-actions"><a class="btn btn-red" href={situationPath(locale, first.id, 1)}>{W.start}</a></div>}
+    {/* A short list of the parts, so a reader can jump to the one they need instead of scrolling past all of them. */}
+    <nav class="ww-jump" aria-label={W.title}>
+      {all.map((u) => <a href={`#${u.id}`}><span class="ww-jump-n">{u.n}</span>{tx(u.title, locale)}</a>)}
+    </nav>
   </header>
 
   {all.map((u) => (

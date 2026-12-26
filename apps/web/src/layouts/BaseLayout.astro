@@ -85,20 +85,15 @@ const icon = {
   talk: '<path d="M4 5h16v10H9l-5 4z"></path><path d="M8 9h8M8 12h5"></path>',
   news: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2"></path><path d="M8 9h5M8 13h5"></path>',
 };
-const tabs = studyHere
-  ? [
-      { href: `/${locale}/`, label: N.home, icon: icon.home, current: false },
-      { href: `/${locale}/study/`, label: N.themes, icon: icon.book, current: under("/study/") },
-      { href: `/${locale}/wegwijs/`, label: N.wegwijs, icon: icon.talk, current: under("/wegwijs/") },
-      { href: `/${locale}/practice/`, label: N.practice, icon: icon.review, current: under("/practice/", "/exam/", "/transfer/") },
-      { href: `/${locale}/glossary/`, label: N.glossary, icon: icon.words, current: under("/glossary/") },
-    ]
-  : [
-      { href: `/${locale}/`, label: N.home, icon: icon.home, current: here === `/${locale}/` },
-      { href: `/${locale}/topics/`, label: N.topics, icon: icon.topics, current: under("/topics/") },
-      { href: `/${locale}/news/`, label: N.newsShort, icon: icon.news, current: under("/news/") },
-      { href: `/${locale}/study/`, label: N.studyShort, icon: icon.book, current: false, study: true },
-    ];
+// One tab bar everywhere (phones): Wegwijs and the KNM themes first, so the two parts are one tap away on every page;
+// the knowledge base and the news are reached from the home page (and the header on wider screens).
+const tabs = [
+  { href: `/${locale}/`, label: N.home, icon: icon.home, current: here === `/${locale}/` },
+  { href: `/${locale}/wegwijs/`, label: N.wegwijs, icon: icon.talk, current: under("/wegwijs/") },
+  { href: `/${locale}/study/`, label: N.themes, icon: icon.book, current: under("/study/") },
+  { href: `/${locale}/practice/`, label: N.practice, icon: icon.review, current: under("/practice/", "/exam/", "/transfer/") },
+  { href: `/${locale}/glossary/`, label: N.glossary, icon: icon.words, current: under("/glossary/") },
+];
 ---
 
 <!doctype html>
@@ -133,6 +128,11 @@ const tabs = studyHere
           </nav>
           <div class="header-tools">
             <Search locale={locale} />
+            {/* The language, visible at once: a newcomer looks for their own language before anything else. Opens the settings menu, whose list of languages it scrolls to. */}
+            <button type="button" class="lang-chip" popovertarget="settings" data-to-lang>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>
+              <span class="sr-only">{ui.header.language}: </span><span class="lang-chip-name" lang={locale} dir={dirOf(locale)}>{SITE.languages.find((l) => l.code === locale)?.name ?? locale}</span>
+            </button>
             <button type="button" class="theme-toggle settings-toggle" popovertarget="settings" aria-label={ui.header.settings} title={ui.header.settings}>
               <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>
             </button>
@@ -160,7 +160,7 @@ const tabs = studyHere
                 <p class="muted install-help" hidden data-ios={ui.header.installIos} data-other={ui.header.installOther}></p>
               </div>
               <p class="settings-download"><a href={`/${locale}/download/`}>{ui.download.menu}</a></p>
-              <p class="eyebrow">{ui.header.language}</p>
+              <p class="eyebrow" id="settings-lang">{ui.header.language}</p>
               <ul>
                 {SITE.languages.map((l) => {
                   const live = LIVE_LOCALES.includes(l.code);

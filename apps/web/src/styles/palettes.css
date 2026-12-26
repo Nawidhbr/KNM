@@ -185,3 +185,4 @@
 /* Lessons. */
 :root[data-palette="mondriaan"] .situation { border-inline-start: 4px solid var(--blue); }
 :root[data-palette="mondriaan"] .remember { border: 0; border-top: 2px solid var(--ink); background: var(--red-soft); }
+:root[data-palette="mondriaan"] .site-tabs .lang-chip { border: 2px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); height: 36px; }
