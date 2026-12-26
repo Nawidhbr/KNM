@@ -86,7 +86,7 @@ const icon = {
   news: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2"></path><path d="M8 9h5M8 13h5"></path>',
 };
 // One tab bar everywhere (phones): Wegwijs and the KNM themes first, so the two parts are one tap away on every page;
-// the knowledge base and the news are reached from the home page (and the header on wider screens).
+// the knowledge base and the news are reached from the home page, the settings menu and the footer (and the header on wider screens).
 const tabs = [
   { href: `/${locale}/`, label: N.home, icon: icon.home, current: here === `/${locale}/` },
   { href: `/${locale}/wegwijs/`, label: N.wegwijs, icon: icon.talk, current: under("/wegwijs/") },
@@ -160,6 +160,7 @@ const tabs = [
                 <p class="muted install-help" hidden data-ios={ui.header.installIos} data-other={ui.header.installOther}></p>
               </div>
               <p class="settings-download"><a href={`/${locale}/download/`}>{ui.download.menu}</a></p>
+              <p class="settings-download"><a href={`/${locale}/topics/`}>{N.topics}</a> · <a href={`/${locale}/news/`}>{N.news}</a></p>
               <p class="eyebrow" id="settings-lang">{ui.header.language}</p>
               <ul>
                 {SITE.languages.map((l) => {
@@ -209,7 +210,7 @@ const tabs = [
     <footer class="site-footer">
       <div class="wrap wrap-wide">
         <p>{fmt(ui.footer.draft, { site: SITE.name })}</p>
-        <p><a href={`/${locale}/about/`}>{N.about}</a> · <a href={`/${locale}/contact/`}>{N.contact}</a> · <a href={`/${locale}/organisations/`}>{ui.orgs.footer}</a> · <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={`/${locale}/privacy/`}>{ui.footer.privacy}</a> · <a href={`/${locale}/accessibility/`}>{ui.footer.accessibility}</a>{selling() && <> · <a href={`/${locale}/terms/`}>{ui.footer.terms}</a></>}</p>
+        <p><a href={`/${locale}/topics/`}>{N.topics}</a> · <a href={`/${locale}/news/`}>{N.news}</a> · <a href={`/${locale}/about/`}>{N.about}</a> · <a href={`/${locale}/contact/`}>{N.contact}</a> · <a href={`/${locale}/organisations/`}>{ui.orgs.footer}</a> · <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={`/${locale}/privacy/`}>{ui.footer.privacy}</a> · <a href={`/${locale}/accessibility/`}>{ui.footer.accessibility}</a>{selling() && <> · <a href={`/${locale}/terms/`}>{ui.footer.terms}</a></>}</p>
       </div>
     </footer>
     <div id="gloss-pop" class="gloss-pop" popover role="dialog" aria-labelledby="gloss-plain" data-src={`/${locale}/glossary.json`} data-label={ui.gloss.label} data-lock-title={ui.lock.title} data-lock-lesson={ui.lock.lessonBody} data-lock-cta={ui.lock.cta}>

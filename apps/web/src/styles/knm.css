@@ -395,3 +395,10 @@ html[data-help~="nl"] .help-tr[data-help-lang="nl"] { display: block; }
 .ww-jump a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid var(--line); text-decoration: none; color: var(--ink); font-size: 0.92rem; background: var(--surface); }
 .ww-jump-n { display: inline-grid; place-items: center; min-width: 1.5em; height: 1.5em; background: var(--ink); color: var(--bg); font-weight: 700; font-size: 0.8rem; }
 @media (max-width: 720px) { .ww-path small, .ww-path .name br { display: none; } }
+
+/* Home on phones: the titles carry the page; the leads, summaries and older news are a tap further. */
+@media (max-width: 720px) {
+  .theme-card .theme-lead,
+  .topic-list li a span { display: none; }
+  .news-list li:nth-child(n + 3) { display: none; }
+}
