@@ -55,3 +55,15 @@ describe("length of a recording", () => {
     expect(plausible("Pardon, waar is de rijst?", 17)).toBe(false);
   });
 });
+
+describe("numbers, times and joined words", () => {
+  it("reads number words and times the way a transcript writes them", () => {
+    expect(tokens("Twaalf mei, om 16.30 uur")).toEqual(["12", "mei", "om", "16", "30", "uur"]);
+    expect(tokens("om 16:30 uur")).toEqual(["om", "16", "30", "uur"]);
+  });
+  it("accepts a transcript that splits or joins a word", () => {
+    const items = [{ text: "Alleen als haar familie dat goedvindt." }];
+    const heard = "Alleen als haar familie dat goed vindt.".split(" ").map((w, i) => ({ w, s: i * 0.4, e: i * 0.4 + 0.3 }));
+    expect(align(items, heard)[0].score).toBeGreaterThanOrEqual(0.85);
+  });
+});

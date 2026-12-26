@@ -21,7 +21,8 @@ const root = join(audioDir, "../../../../..");
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const has = (n) => process.argv.includes(n);
 
-export const MODEL = "gemini-3.8-flash-tts";
+// --model gemini-3.8-flash-lite-tts: the same voices with a daily limit of their own (used to finish a run in one day).
+export const MODEL = arg("--model", "gemini-3.8-flash-tts");
 export const VOICES = {
   teacher: arg("--teacher", "Fola"),
   f1: arg("--f1", "Lumi"), f2: arg("--f2", "Kore"), m1: arg("--m1", "Rami"), m2: arg("--m2", "Puck"),
@@ -116,15 +117,20 @@ function toMp3(pcm, file) {
   return Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file]).toString());
 }
 
-/** Speech to text with word times (gemini-3.5-transcribe, verbatim, Dutch): [{ w, s, e }] in seconds. */
+/**
+ * Speech to text with word times (verbatim, Dutch): [{ w, s, e }] in seconds. gemini-3.5-transcribe first; when its
+ * daily limit is reached, gemini-transcribe-1, which answers the same way; when both are used up the run stops.
+ */
+const STT = ["gemini-3.5-transcribe", "gemini-transcribe-1"];
 async function transcribe(key, pcm) {
   const mp3 = execFileSync("ffmpeg", ["-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "pipe:0", "-ar", "16000", "-b:a", "48k", "-f", "mp3", "pipe:1"], { input: pcm, maxBuffer: 1 << 28 });
-  const body = {
-    model: "gemini-3.5-transcribe",
-    input: [{ type: "audio", data: mp3.toString("base64"), mime_type: "audio/mp3" }],
-    generation_config: { transcription_config: { language_codes: ["nl-NL"], mode: { type: "verbatim", timestamp_granularities: ["word"] } } },
-  };
   for (let attempt = 0; ; attempt++) {
+    if (!STT.length) throw new DailyLimit("both transcription models reached their daily limit");
+    const body = {
+      model: STT[0],
+      input: [{ type: "audio", data: mp3.toString("base64"), mime_type: "audio/mp3" }],
+      generation_config: { transcription_config: { language_codes: ["nl-NL"], mode: { type: "verbatim", timestamp_granularities: ["word"] } } },
+    };
     const r = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
       method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify(body),
     });
@@ -137,12 +143,31 @@ async function transcribe(key, pcm) {
       }
       return words;
     }
+    const msg = (await r.text()).slice(0, 300);
+    if (r.status === 429 && /per day/i.test(msg)) { console.log(`${STT.shift()} reached its daily limit`); attempt = -1; continue; }
     if ((r.status === 429 || r.status >= 500) && attempt < 5) { await new Promise((ok) => setTimeout(ok, 4000 * 2 ** attempt)); continue; }
-    throw new Error(`transcribe HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    throw new Error(`transcribe HTTP ${r.status}: ${msg}`);
   }
 }
 
-export const tokens = (t) => norm(t).toLowerCase().replace(/[‘’`]/g, "'").split(/[\s\-–—/]+/).map((w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")).filter(Boolean);
+// Number words as digits, so "twaalf" in a text matches "12" in a transcript (and "16.30" matches "16:30").
+const NUMS = Object.fromEntries(["nul", "één", "twee", "drie", "vier", "vijf", "zes", "zeven", "acht", "negen", "tien", "elf", "twaalf", "dertien",
+  "veertien", "vijftien", "zestien", "zeventien", "achttien", "negentien", "twintig"].map((w, i) => [w, String(i)])
+  .concat([["dertig", "30"], ["veertig", "40"], ["vijftig", "50"], ["zestig", "60"], ["zeventig", "70"], ["tachtig", "80"], ["negentig", "90"], ["honderd", "100"], ["duizend", "1000"]]));
+export const tokens = (t) => norm(t).toLowerCase().replace(/[‘’`]/g, "'").replace(/(\d)[.:,](\d)/g, "$1 $2")
+  .split(/[\s\-–—/]+/).map((w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")).filter(Boolean).map((w) => NUMS[w] ?? w);
+
+/** Edit distance of two strings, as a share of the longer one: 0 the same, 1 nothing alike. */
+const distance = (a, b) => {
+  if (!a.length || !b.length) return 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length] / Math.max(a.length, b.length);
+};
 
 /**
  * Lines the words of the texts up with the words heard (edit distance), so each text gets its stretch of the
@@ -174,7 +199,10 @@ export function align(items, heard) {
     if (!got.length) return { score: 0 };
     const first = Math.min(...got), last = Math.max(...got);
     const added = extra.filter((v, h) => v >= 0 && h > first && h < last).length;
-    return { score: right / (idx.length + added), s: hyp[first].s, e: hyp[last].e };
+    // Word for word, or letter for letter where the transcript joins or splits words ("goedvindt", "goed vindt").
+    const byWord = right / (idx.length + added);
+    const byLetter = 1 - distance(idx.map((k) => ref[k].w).join(""), hyp.slice(first, last + 1).map((h) => h.n).join(""));
+    return { score: Math.max(byWord, byLetter), s: hyp[first].s, e: hyp[last].e };
   });
 }
 
@@ -219,8 +247,21 @@ async function main() {
   const roleOf = voices();
   const only = arg("--only", "")?.split(",").filter(Boolean);
   let todo = texts().filter((x) => (only?.length ? only.includes(x.key) : true));
-  if (!has("--redo") && out === audioDir) todo = todo.filter((x) => log.done[x.key] !== `${MODEL}/${VOICES[roleOf(x.text)]}`);
+  if (!has("--redo") && out === audioDir) todo = todo.filter((x) => !String(log.done[x.key] ?? "").endsWith(`/${VOICES[roleOf(x.text)]}`)); // made with this voice, by either model
   todo = todo.slice(0, Number(arg("--limit", todo.length)));
+  if (has("--recheck")) {
+    // The doubtful recordings again, without recording: put together with a pause between them, transcribed once, and
+    // scored by the same rule.
+    const byKey = new Map(texts().map((x) => [x.key, x]));
+    const items = log.doubtful.map((k) => byKey.get(k)).filter(Boolean);
+    const gap = Buffer.alloc(24000 * 2 * 1.2);
+    const parts = items.map((x) => execFileSync("ffmpeg", ["-loglevel", "error", "-i", join(out, `${x.key}.mp3`), "-f", "s16le", "-ac", "1", "-ar", "24000", "pipe:1"], { maxBuffer: 1 << 26 }));
+    const spans = align(items, await transcribe(key, Buffer.concat(parts.flatMap((p) => [p, gap]))));
+    items.forEach((x, i) => { if (spans[i].score >= MIN_SCORE) log.doubtful = log.doubtful.filter((k) => k !== x.key); else console.log(`still doubtful (${spans[i].score.toFixed(2)}): ${x.text}`); });
+    writeFileSync(logFile, `${JSON.stringify(log, null, 1)}\n`);
+    console.log(`${log.doubtful.length} doubtful left`);
+    return;
+  }
   console.log(`${todo.length} to record`);
 
   // Batches of one voice, in the order of the content, up to --chars characters and --items texts.
